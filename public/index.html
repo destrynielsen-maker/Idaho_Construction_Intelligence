@@ -431,9 +431,12 @@ function progressConflicts(permit){
 }
 function progressSourceCard(source){
   const label=source.source_name||source.issuer;
+  const coverageWindow=safeDate(source.coverage_start)&&safeDate(source.coverage_end)
+    ?`${source.coverage_start} to ${source.coverage_end}`:'Unknown';
   return `<article class="health-item"><strong>${progressLink(source.source_url,label)}</strong><div class="meta">${esc(source.issuer)} · ${esc(source.state)}</div>
     <dl class="source-metrics"><div><dt>Last successful refresh</dt><dd>${esc(safeTimestamp(source.last_successful_refresh))}</dd></div>
-    <div><dt>Latest date covered</dt><dd>${esc(progressDate(source.latest_date_covered))}</dd></div></dl></article>`;
+    <div><dt>Latest official record date</dt><dd>${esc(progressDate(source.latest_official_record_date))}</dd></div>
+    <div><dt>Verified report or query window</dt><dd>${esc(coverageWindow)}</dd></div></dl></article>`;
 }
 function progressRow(permit){
   const planning=permit.record_kind==='planning';

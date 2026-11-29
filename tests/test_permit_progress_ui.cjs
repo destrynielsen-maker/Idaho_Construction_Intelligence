@@ -173,7 +173,7 @@ test('building stage filter and CSV distinguish approval and issuance', async ()
   await context.bootPermitProgress();
   assert.match(control('building-rows').innerHTML, /BP2026-0879[\s\S]+stage-review">Building review approved · issuance unverified[\s\S]+BP2026-0839[\s\S]+stage-issued">Issued[\s\S]+Issuance"><div>Yes[\s\S]+2026-11-12/);
   assert.doesNotMatch(control('building-rows').innerHTML, /PLAN-1/);
-  assert.match(control('sources').innerHTML, /Last successful refresh[\s\S]+Latest date covered[\s\S]+2026-11-26/);
+  assert.match(control('sources').innerHTML, /Last successful refresh[\s\S]+Latest official record date<\/dt><dd>Unknown[\s\S]+Verified report or query window<\/dt><dd>Unknown/);
 
   control('stage').value = 'review_approved_no_issue';
   control('stage').events.get('change')();
@@ -260,6 +260,15 @@ test('freshness is from the exact issuer and source stream', () => {
   assert.match(csv, /"Boise issued","https:\/\/example.gov\/boise\/permit\/1"/);
   assert.match(csv, /2026-11-26/);
   assert.doesNotMatch(csv, /2026-11-23/);
+});
+
+test('progress source cards separate latest evidence from a verified window', () => {
+  const { context } = runtime();
+  const card = context.progressSourceCard({ ...source, latest_official_record_date: '2026-11-24',
+    coverage_start: '2026-11-21', coverage_end: '2026-11-27' });
+  assert.match(card, /Latest official record date<\/dt><dd>2026-11-24/);
+  assert.match(card, /Verified report or query window<\/dt><dd>2026-11-21 to 2026-11-27/);
+  assert.doesNotMatch(card, /2026-11-26/);
 });
 
 test('permit progress coverage cards use the matching planning or issued report', () => {
