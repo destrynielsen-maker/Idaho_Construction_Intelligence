@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 from datetime import date, datetime
+from hashlib import sha256
 import re
 from io import BytesIO
 from urllib.parse import urlparse
@@ -81,7 +82,8 @@ class NampaPermitCollector:
                 if not _official_weekly_url(response.url) or not response.content.startswith(b'%PDF'):
                     raise ValueError('not an official weekly PDF')
                 reader=PdfReader(BytesIO(response.content))
-                text='\n'.join(page.extract_text() or '' for page in reader.pages)
+                page_text = [page.extract_text() or '' for page in reader.pages]
+                text='\n'.join(page_text)
                 if not re.search(r'CITY OF NAMPA,\s*Department of Building Safety',text,re.I) or not re.search(r'Permit Activity Type Report',text,re.I):
                     raise ValueError('unrecognized City permit report')
                 period=_published_period(text)
@@ -93,6 +95,16 @@ class NampaPermitCollector:
                 except Exception:
                     layout=''  # Dates remain usable; do not borrow names from flattened PDF text.
                 permits=parse_nampa(text,self.name,url,layout=layout,period=period)
+                permit_pages = {}
+                for page, contents in enumerate(page_text, 1):
+                    for permit_id in re.findall(r'^\s*Permit Number:\s*([A-Z0-9-]+)\s+Situs:', contents, re.I | re.M):
+                        permit_pages.setdefault(permit_id.upper(), set()).add(page)
+                digest = sha256(response.content).hexdigest()
+                for permit in permits:
+                    permit.raw['source_pdf_sha256'] = digest
+                    pages = permit_pages.get(permit.permit_number.upper(), set())
+                    if len(pages) == 1:
+                        permit.raw['source_pdf_page'] = next(iter(pages))
             except (requests.RequestException,ValueError,OSError) as exc:
                 rejected.append(f'{label}: {type(exc).__name__}')
                 continue
@@ -106,7 +118,9 @@ class NampaPermitCollector:
             if state=='stale':note+=f' WARNING: latest verified issue date is older than {self.freshness_days} days.'
             return CollectorResult(self.name, url, permits, note, status=state,
                 latest_issued_date=newest.isoformat(), report_period_end=end.isoformat(),
-                progress=[issued_progress(permit) for permit in permits], progress_complete=True,
+                progress=[issued_progress(permit, evidence_version='nampa-weekly-v1', party_role='contractor',
+                                          source_role=permit.raw.get('contractor_role')) for permit in permits],
+                progress_complete=True, progress_coverage_start=period[0].isoformat(),
                 progress_source_name='Nampa weekly permit activity report (issued new construction)')
         raise RuntimeError(f'{discovery_error}No validated City weekly PDF; {", ".join(rejected) or "no linked report"}')
 

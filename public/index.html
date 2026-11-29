@@ -3,90 +3,217 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
   <title>Idaho Construction Intelligence</title>
+  <script id="appearance-initializer">
+    (() => {
+      const key = 'idaho-dashboard-appearance';
+      const system = window.matchMedia('(prefers-color-scheme: dark)');
+      let appearance = 'system';
+      try {
+        const saved = window.localStorage.getItem(key);
+        if (saved === 'light' || saved === 'dark') appearance = saved;
+      } catch { /* Storage may be unavailable in this browser context. */ }
+      const apply = () => {
+        document.documentElement.dataset.appearance = appearance === 'system'
+          ? (system.matches ? 'dark' : 'light') : appearance;
+      };
+      apply();
+      system.addEventListener('change', () => { if (appearance === 'system') apply(); });
+      document.addEventListener('DOMContentLoaded', () => {
+        const control = document.getElementById('appearance');
+        control.value = appearance;
+        control.addEventListener('change', () => {
+          appearance = control.value;
+          apply();
+          try { window.localStorage.setItem(key, appearance); }
+          catch { /* The current tab still honors this selection. */ }
+        });
+      }, { once: true });
+    })();
+  </script>
   <style>
-    :root { font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; color: #172033; background: #f5f7fb; }
+    :root {
+      color-scheme: light;
+      font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      --page: #F1F5F9;
+      --panel: #FFFFFF;
+      --alternate: #F8FAFC;
+      --text: #172033;
+      --muted: #475569;
+      --link: #1D4ED8;
+      --line: #CBD5E1;
+      --control-edge: #64748B;
+      --hover: #E8EFF9;
+      --selected: #DBEAFE;
+      --badge: #E2E8F0;
+      --success: #166534;
+      --error: #991B1B;
+      --stale-text: #854D0E;
+      --stale-bg: #FEF3C7;
+      --stage-review-text: #5B21B6;
+      --stage-review-bg: #EDE9FE;
+      --stage-issued-text: #14532D;
+      --stage-issued-bg: #DCFCE7;
+      color: var(--text);
+      background: var(--page);
+    }
+    :root[data-appearance="dark"] {
+      color-scheme: dark;
+      --page: #111827;
+      --panel: #1F2937;
+      --alternate: #172130;
+      --text: #F3F4F6;
+      --muted: #CBD5E1;
+      --link: #93C5FD;
+      --line: #475569;
+      --control-edge: #94A3B8;
+      --hover: #29384D;
+      --selected: #2D4667;
+      --badge: #334155;
+      --success: #86EFAC;
+      --error: #FCA5A5;
+      --stale-text: #FCD34D;
+      --stale-bg: #412E1F;
+      --stage-review-text: #DDD6FE;
+      --stage-review-bg: #35284D;
+      --stage-issued-text: #A7F3D0;
+      --stage-issued-bg: #13382F;
+    }
     * { box-sizing: border-box; }
-    body { margin: 0; }
-    header { background: #172033; color: white; padding: 28px max(20px, calc((100vw - 1500px)/2)); }
-    header h1 { margin: 0 0 6px; font-size: 28px; }
-    header p { margin: 0; opacity: .8; }
+    body { margin: 0; font-size: 1rem; line-height: 1.5; }
+    header {
+      display: flex; align-items: end; justify-content: space-between; flex-wrap: wrap; gap: 1rem 2rem;
+      background: var(--panel); border-bottom: 1px solid var(--line);
+      padding: 1.5rem max(1.375rem, calc((100% - 1456px) / 2));
+    }
+    header h1 { margin: 0 0 .25rem; font-size: 1.75rem; line-height: 1.2; }
+    header p { margin: 0; color: var(--muted); }
+    .appearance-control { display: grid; gap: .25rem; min-width: min(11rem, 100%); }
+    .appearance-control label { font-weight: 600; }
     main { max-width: 1500px; margin: 0 auto; padding: 22px; }
-    .cards { display: grid; grid-template-columns: repeat(5, minmax(150px, 1fr)); gap: 12px; margin-bottom: 18px; }
-    .card, .panel { background: white; border: 1px solid #e1e6ef; border-radius: 12px; box-shadow: 0 1px 2px rgba(0,0,0,.03); }
+    .cards { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px; margin-bottom: 18px; }
+    .card, .panel { min-width: 0; background: var(--panel); border: 1px solid var(--line); border-radius: 12px; }
     .card { padding: 16px; }
-    .card .label { color: #667085; font-size: 13px; }
-    .card .value { font-size: 25px; font-weight: 700; margin-top: 6px; }
+    .card .label { color: var(--muted); font-size: .9375rem; }
+    .card .value { font-size: 1.5rem; font-weight: 700; margin-top: 4px; overflow-wrap: anywhere; }
     .panel { padding: 16px; margin-bottom: 16px; }
     .filters { display: grid; grid-template-columns: 1.3fr repeat(5, minmax(0, .7fr)); gap: 10px; }
-    input, select { width: 100%; padding: 9px 10px; border: 1px solid #cfd6e2; border-radius: 8px; background: white; }
+    input, select, button { font: inherit; color: var(--text); }
+    input:not([type="radio"]), select, button {
+      min-height: 44px; min-width: 0; max-width: 100%; padding: .5rem .625rem;
+      border: 1px solid var(--control-edge); border-radius: 8px; background: var(--panel);
+    }
+    input:not([type="radio"]), select { width: 100%; }
+    input::placeholder { opacity: 1; color: var(--muted); }
+    input[type="radio"] { accent-color: var(--link); }
+    button { cursor: pointer; font-weight: 600; white-space: normal; }
+    :is(button, select):not(:disabled):hover { background: var(--hover); }
+    :is(button, select):not(:disabled):active { background: var(--selected); }
+    :is(button, select):disabled { cursor: default; color: var(--muted); background: var(--alternate); border-color: var(--line); opacity: 1; }
+    :focus-visible { outline: 3px solid var(--link); outline-offset: 2px; }
+    ::selection { color: var(--text); background: var(--selected); }
+    a { color: var(--link); text-underline-offset: .16em; overflow-wrap: anywhere; }
+    a:hover { text-decoration-thickness: .13em; }
     .feeds { display: flex; flex-wrap: wrap; gap: 8px; }
-    .feeds a { text-decoration: none; border: 1px solid #cfd6e2; border-radius: 999px; padding: 7px 11px; color: #172033; background: white; }
-    .table-wrap { overflow-x: auto; }
-    table { width: 100%; border-collapse: collapse; font-size: 13px; }
-    th { text-align: left; color: #667085; border-bottom: 1px solid #dfe5ee; padding: 10px 8px; white-space: nowrap; }
-    th.sortable { cursor: pointer; user-select: none; }
-    th.sortable:hover { color:#172033; background:#f8fafc; }
-    th.sortable .sort-arrow { display:inline-block; width:14px; margin-left:4px; color:#98a2b3; }
-    th.sortable.active { color:#172033; }
-    th.sortable.active .sort-arrow { color:#175cd3; }
-    td { padding: 10px 8px; border-bottom: 1px solid #edf0f5; vertical-align: top; }
+    .feeds a {
+      display: inline-flex; align-items: center; min-height: 44px; border: 1px solid var(--control-edge);
+      border-radius: 999px; padding: .375rem .75rem;
+    }
+    .feeds a:hover { background: var(--hover); }
+    .table-wrap { max-width: 100%; overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; font-size: 1rem; }
+    th { text-align: left; color: var(--muted); border-bottom: 1px solid var(--line); padding: .625rem; }
+    th.sortable { padding: .2rem; }
+    .sort-control { width: 100%; border: 0; border-radius: 4px; color: var(--muted); text-align: left; }
+    .sort-control:focus-visible { outline-offset: -3px; }
+    .sort-arrow { margin-left: .25em; color: var(--link); }
+    th.sortable.active .sort-control { color: var(--text); background: var(--selected); }
+    td { padding: .75rem .625rem; border-bottom: 1px solid var(--line); vertical-align: top; overflow-wrap: anywhere; }
+    tbody tr:nth-child(even) { background: var(--alternate); }
     td.money, td.score, td.units, td.date { white-space: nowrap; }
-    .badge { display:inline-block; padding:3px 7px; border-radius:999px; background:#eef2f7; font-size:11px; font-weight:600; white-space:nowrap; }
-    .muted { color:#667085; }
-    .source-ok { font-weight: 700; color: #067647; }
-    .source-error { font-weight: 700; color: #b42318; }
-    .health-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:10px; margin-top:10px; }
-    .health-item { border:1px solid #e1e6ef; border-radius:10px; padding:11px 12px; background:#fbfcfe; }
-    .health-item .meta { color:#667085; font-size:12px; margin-top:4px; line-height:1.45; }
-    .source-metrics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px 9px;margin:10px 0}.source-metrics div{min-width:0;overflow-wrap:anywhere}.source-metrics dt{font-size:11px;color:#667085;font-weight:600}.source-metrics dd{margin:0;font-size:13px}.compact-health-title{display:flex;align-items:start;justify-content:space-between;gap:8px;flex-wrap:wrap}.compact-health-title strong{font-size:15px}.source-diagnostic{border-top:1px solid #e1e6ef;margin-top:8px;font-size:12px;overflow-wrap:anywhere}.source-diagnostic summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:600}.source-diagnostic summary::before{content:'▸';margin-right:5px}.source-diagnostic[open] summary::before{content:'▾'}.source-diagnostic p{margin:0 0 8px}.source-evidence-gap{color:#667085}
-    @media(max-width:560px){.health-grid{grid-template-columns:minmax(0,1fr)}.source-metrics dd{font-size:12px}}
+    .badge { display: inline-block; max-width: 100%; padding: .2rem .5rem; border-radius: 8px; background: var(--badge); font-size: .875rem; font-weight: 600; overflow-wrap: anywhere; }
+    .muted { color: var(--muted); }
+    .stage-review { color: var(--stage-review-text); background: var(--stage-review-bg); }
+    .stage-issued { color: var(--stage-issued-text); background: var(--stage-issued-bg); }
+    .source-ok { font-weight: 700; color: var(--success); }
+    .source-error { font-weight: 700; color: var(--error); }
+    .source-stale { color: var(--stale-text); background: var(--stale-bg); border-radius: 4px; padding: .125rem .3rem; }
+    .health-grid { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,16rem),1fr)); gap: 10px; margin-top: 10px; }
+    .health-item { min-width: 0; border: 1px solid var(--line); border-radius: 10px; padding: .75rem; background: var(--alternate); overflow-wrap: anywhere; }
+    .health-item .meta { color: var(--muted); font-size: .9375rem; margin-top: 4px; }
+    .source-metrics { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: .5rem .625rem; margin: .625rem 0; }
+    .source-metrics div { min-width: 0; overflow-wrap: anywhere; }
+    .source-metrics dt { font-size: .875rem; color: var(--muted); font-weight: 600; }
+    .source-metrics dd { margin: 0; font-size: .9375rem; }
+    .compact-health-title { display: flex; align-items: start; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+    .source-diagnostic { border-top: 1px solid var(--line); margin-top: 8px; font-size: .9375rem; overflow-wrap: anywhere; }
+    .source-diagnostic summary { cursor: pointer; min-height: 44px; display: flex; align-items: center; font-weight: 600; }
+    .source-diagnostic summary::before { content: '▸'; margin-right: 5px; }
+    .source-diagnostic[open] summary::before { content: '▾'; }
+    .source-diagnostic p { margin: 0 0 8px; }
+    .source-evidence-gap { color: var(--muted); }
     .health-summary { display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap; align-items:center; }
-    a { color: #175cd3; }
-    @media(max-width: 900px) { .cards { grid-template-columns: repeat(2, 1fr); } .filters { grid-template-columns: 1fr 1fr; } }
-    @media(max-width: 560px) { .cards, .filters { grid-template-columns: 1fr; } main { padding: 12px; } }
+    @media (max-width: 56.25rem) { .cards, .filters { grid-template-columns: repeat(2,minmax(0,1fr)); } }
     .filters > * { min-width: 0; width: 100%; }
     .report-pager { display:flex; gap:8px; flex-wrap:wrap; align-items:center; margin:8px 0; }
-    .report-pager button, #export { min-height:44px; padding:6px 12px; }
     .report-sort { display:none; }
     #permit-results td, #shared-reporting-status { overflow-wrap:anywhere; }
-    .permit-progress h2 { margin:0; font-size:20px; }
+    .permit-progress h2 { margin:0; font-size:1.25rem; }
     .permit-progress [hidden] { display:none; }
     .permit-progress .progress-summary { margin:4px 0 12px; }
     .progress-controls { display:flex; flex-wrap:wrap; gap:10px 14px; align-items:end; margin:14px 0 8px; }
-    .progress-controls label { display:block; font-size:13px; font-weight:600; }
+    .progress-controls > label { flex: 1 1 9rem; min-width: 0; }
+    .progress-controls label { display:block; font-size:.9375rem; font-weight:600; }
     .progress-controls select, .progress-controls input[type="search"] { display:block; min-height:44px; margin-top:4px; }
-    .progress-kind { display:flex; flex-wrap:wrap; gap:0 12px; align-items:center; border:0; padding:0; margin:0; }
-    .progress-kind legend { font-size:13px; font-weight:600; }
+    .progress-kind { display:flex; flex-wrap:wrap; gap:0 12px; align-items:center; border:0; padding:0; margin:0; min-width:0; }
+    .progress-kind legend { font-size:.9375rem; font-weight:600; }
     .progress-kind label { display:flex; gap:6px; min-height:44px; align-items:center; }
     .progress-kind input { width:auto; }
-    #progress-export { min-height:44px; padding:6px 12px; }
-    .progress-table td { overflow-wrap:anywhere; }
     .progress-date { white-space:nowrap; }
     .progress-changes summary { cursor:pointer; line-height:1.5; min-height:28px; }
     .progress-changes ul { margin:4px 0; padding-left:18px; }
     .progress-changes li + li { margin-top:6px; }
-    @media(max-width: 560px) {
-      .report-sort { display:flex; gap:8px; align-items:center; margin:8px 0; }
-      #permit-results { min-width:0; width:100%; }
-      #permit-results thead { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); }
-      #permit-results tbody, #permit-results tr { display:block; }
-      #permit-results tr { border:1px solid var(--line,#334155); border-radius:8px; padding:4px 8px; margin:8px 0; }
-      #permit-results td { display:grid; grid-template-columns:minmax(85px,36%) minmax(0,1fr); align-items:start; gap:8px; white-space:normal; border:0; padding:5px 0; }
-      #permit-results td::before { content:attr(data-label); font-weight:600; }
-      #permit-results td > span { min-width:0; }
-      .progress-table thead { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); }
-      .progress-table tbody, .progress-table tbody tr { display:block; }
-      .progress-table tbody tr { border:1px solid #dfe5ee; border-radius:8px; margin-top:8px; padding:4px 8px; }
-      .progress-table td { display:grid; grid-template-columns:minmax(90px,36%) minmax(0,1fr); gap:8px; padding:5px 0; border:0; }
-      .progress-table td::before { content:attr(data-label); font-weight:600; }
+    @media (max-width: 46rem) {
+      .report-sort { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 8px 0; }
+      .report-sort select { flex: 1 1 8rem; width: auto; }
+      :is(#permit-results,.progress-table) thead { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); }
+      .sort-control { display: none; }
+      :is(#permit-results,.progress-table) :is(tbody,tbody tr) { display: block; }
+      :is(#permit-results,.progress-table) tbody tr { border: 1px solid var(--line); border-radius: 8px; margin: .5rem 0; padding: .25rem .5rem; }
+      :is(#permit-results,.progress-table) td { display: flex; flex-wrap: wrap; align-items: baseline; gap: .125rem .5rem; padding: .375rem 0; border: 0; white-space: normal; }
+      :is(#permit-results,.progress-table) td::before { content: attr(data-label); flex: 0 1 36%; min-width: min(7rem,100%); font-weight: 600; }
+      :is(#permit-results,.progress-table) td > * { flex: 1 1 10rem; min-width: min(10rem,100%); }
+      .progress-date { white-space: normal; }
+    }
+    @media (max-width: 35rem) {
+      header { padding: 1rem 12px; }
+      main { padding: 12px; }
+      .panel { padding: 12px; }
+      .filters { grid-template-columns: minmax(0,1fr); }
+      .health-grid { grid-template-columns: minmax(0,1fr); }
+      .source-metrics { grid-template-columns: minmax(0,1fr); }
+    }
+    @media (forced-colors: active) {
+      :focus-visible { outline-color: Highlight; }
+      .sort-control { border: 1px solid ButtonText; }
     }
   </style>
 </head>
 <body>
 <header>
-  <h1>Idaho Construction Intelligence</h1>
-  <p>New single-family, multifamily and commercial building-permit leads</p>
+  <div>
+    <h1>Idaho Construction Intelligence</h1>
+    <p>New single-family, multifamily and commercial building-permit leads</p>
+  </div>
+  <div class="appearance-control">
+    <label for="appearance">Appearance</label>
+    <select id="appearance">
+      <option value="light">Soft Light</option>
+      <option value="dark">Slate Dark</option>
+      <option value="system" selected>Use System</option>
+    </select>
+  </div>
 </header>
 <main>
   <section class="cards">
@@ -153,12 +280,12 @@
 
   <section class="panel">
     <p class="muted">Published under existing qualification; inclusion does not prove a project is active or available to buy. Date window uses the legacy listing date. Use Date evidence to separate actual issuance, applications, planning and unverified records.</p><div class="filters">
-      <input id="search" placeholder="Search address, builder, project, permit…">
+      <input id="search" type="search" aria-label="Search construction opportunities" placeholder="Search address, builder, project, permit…">
       <select id="evidence" aria-label="Date evidence"><option value="">All date evidence</option><option value="issued">Issued</option><option value="application received">Application received</option><option value="planning">Planning</option><option value="unverified">Unverified legacy</option></select>
-      <select id="classification"><option value="">All types</option><option>MULTIFAMILY</option><option>SINGLE_FAMILY</option><option>COMMERCIAL</option></select>
-      <select id="jurisdiction"><option value="">All jurisdictions</option></select>
-      <select id="days"><option value="0">All dates</option><option value="7">Last 7 days</option><option value="30" selected>Last 30 days</option><option value="90">Last 90 days</option><option value="365">Last year</option></select>
-      <select id="minScore"><option value="0">Any score</option><option value="20">Score 20+</option><option value="30" selected>Score 30+</option><option value="40">Score 40+</option><option value="50">Score 50+</option></select>
+      <select id="classification" aria-label="Permit type"><option value="">All types</option><option>MULTIFAMILY</option><option>SINGLE_FAMILY</option><option>COMMERCIAL</option></select>
+      <select id="jurisdiction" aria-label="Jurisdiction"><option value="">All jurisdictions</option></select>
+      <select id="days" aria-label="Date range"><option value="0">All dates</option><option value="7">Last 7 days</option><option value="30" selected>Last 30 days</option><option value="90">Last 90 days</option><option value="365">Last year</option></select>
+      <select id="minScore" aria-label="Minimum score"><option value="0">Any score</option><option value="20">Score 20+</option><option value="30" selected>Score 30+</option><option value="40">Score 40+</option><option value="50">Score 50+</option></select>
     </div>
   </section>
 
@@ -167,20 +294,20 @@
       <div><strong>Construction opportunities</strong><div class="muted" id="updated"></div></div>
       <div><div class="muted" id="count" aria-live="polite"></div><button id="export" type="button">Export matching CSV</button></div>
     </div>
-    <label class="report-sort">Sort <select id="mobileSort"><option value="score">Score</option><option value="issued_date">Source date</option><option value="classification">Type</option><option value="jurisdiction">Jurisdiction</option><option value="project">Project / Address</option><option value="contractor">Contractor</option><option value="units">Units</option><option value="valuation">Valuation</option><option value="permit_number">Permit</option></select><button id="mobileDirection" type="button">Descending</button></label>
+    <div class="report-sort"><label for="mobileSort">Sort</label><select id="mobileSort"><option value="score">Score</option><option value="issued_date">Source date</option><option value="classification">Type</option><option value="jurisdiction">Jurisdiction</option><option value="project">Project / Address</option><option value="contractor">Contractor</option><option value="units">Units</option><option value="valuation">Valuation</option><option value="permit_number">Permit</option></select><button id="mobileDirection" type="button">Descending</button></div>
     <nav class="report-pager" aria-label="Results pages"><button id="prevPage" type="button">Previous</button><span id="pageSummary" aria-live="polite"></span><button id="nextPage" type="button">Next</button></nav>
-    <div class="table-wrap">
+    <div class="table-wrap" role="region" aria-label="Construction opportunities results" tabindex="0">
       <table id="permit-results" role="table">
         <thead><tr>
-          <th class="sortable active" data-sort="score">Score<span class="sort-arrow">▼</span></th>
-          <th class="sortable" data-sort="issued_date">Source date<span class="sort-arrow"></span></th>
-          <th class="sortable" data-sort="classification">Type<span class="sort-arrow"></span></th>
-          <th class="sortable" data-sort="jurisdiction">Jurisdiction<span class="sort-arrow"></span></th>
-          <th class="sortable" data-sort="project">Project / Address<span class="sort-arrow"></span></th>
-          <th class="sortable" data-sort="contractor">Reported contractor / role<span class="sort-arrow"></span></th>
-          <th class="sortable" data-sort="units">Units<span class="sort-arrow"></span></th>
-          <th class="sortable" data-sort="valuation">Valuation<span class="sort-arrow"></span></th>
-          <th class="sortable" data-sort="permit_number">Permit<span class="sort-arrow"></span></th>
+          <th scope="col" aria-label="Score" aria-sort="descending" class="sortable active" data-sort="score"><button class="sort-control" type="button">Score<span class="sort-arrow" aria-hidden="true">▼</span></button></th>
+          <th scope="col" aria-label="Source date" class="sortable" data-sort="issued_date"><button class="sort-control" type="button">Source date<span class="sort-arrow" aria-hidden="true"></span></button></th>
+          <th scope="col" aria-label="Type" class="sortable" data-sort="classification"><button class="sort-control" type="button">Type<span class="sort-arrow" aria-hidden="true"></span></button></th>
+          <th scope="col" aria-label="Jurisdiction" class="sortable" data-sort="jurisdiction"><button class="sort-control" type="button">Jurisdiction<span class="sort-arrow" aria-hidden="true"></span></button></th>
+          <th scope="col" aria-label="Project / Address" class="sortable" data-sort="project"><button class="sort-control" type="button">Project / Address<span class="sort-arrow" aria-hidden="true"></span></button></th>
+          <th scope="col" aria-label="Reported contractor / role" class="sortable" data-sort="contractor"><button class="sort-control" type="button">Reported contractor / role<span class="sort-arrow" aria-hidden="true"></span></button></th>
+          <th scope="col" aria-label="Units" class="sortable" data-sort="units"><button class="sort-control" type="button">Units<span class="sort-arrow" aria-hidden="true"></span></button></th>
+          <th scope="col" aria-label="Valuation" class="sortable" data-sort="valuation"><button class="sort-control" type="button">Valuation<span class="sort-arrow" aria-hidden="true"></span></button></th>
+          <th scope="col" aria-label="Permit" class="sortable" data-sort="permit_number"><button class="sort-control" type="button">Permit<span class="sort-arrow" aria-hidden="true"></span></button></th>
         </tr></thead>
         <tbody id="rows"></tbody>
       </table>
@@ -190,7 +317,7 @@
   <section class="panel">
     <strong>Idaho rep permit & planning sources</strong>
     <div class="muted" style="margin-top:4px">Automated feeds plus research portals for early-stage prospecting.</div>
-    <div class="table-wrap" style="margin-top:10px">
+    <div class="table-wrap" role="region" aria-label="Idaho permit and planning sources" tabindex="0" style="margin-top:10px">
       <table>
         <thead><tr><th>Market</th><th>Grade</th><th>Mode</th><th>How to use it</th></tr></thead>
         <tbody id="directory"></tbody>
@@ -253,7 +380,7 @@ function downloadCsv(){
 }
 const progressStages={
   application_under_review:'Application under review',
-  review_approved_no_issue:'Review approved · issuance unverified',
+  review_approved_no_issue:'Building review approved · issuance unverified',
   issued:'Issued',
   closed:'Closed',
   unknown:'Unknown',
@@ -296,6 +423,12 @@ function progressHistory(permit){
     <br><span class="muted">Official event date ${esc(progressDate(change.event_date))} · Observed ${esc(safeTimestamp(change.observed_at))}</span></li>`);
   return `<details class="progress-changes"><summary>Changes (${changes.length})</summary><ul>${items.join('')}</ul></details>`;
 }
+function progressConflicts(permit){
+  if(!Array.isArray(permit.evidence_conflicts))return '';
+  const conflicts=permit.evidence_conflicts.filter(label=>typeof label==='string'&&label.trim());
+  if(!conflicts.length)return '';
+  return `<details class="progress-changes progress-conflicts"><summary>Conflicting source evidence</summary><ul>${conflicts.map(label=>`<li>${esc(label)}</li>`).join('')}</ul></details>`;
+}
 function progressSourceCard(source){
   const label=source.source_name||source.issuer;
   return `<article class="health-item"><strong>${progressLink(source.source_url,label)}</strong><div class="meta">${esc(source.issuer)} · ${esc(source.state)}</div>
@@ -306,13 +439,16 @@ function progressRow(permit){
   const planning=permit.record_kind==='planning';
   const cell=(label,html)=>`<td data-label="${label}"><div>${html}</div></td>`;
   const text=(label,value)=>cell(label,esc(value));
-  const stage=text('Stage',progressStages[progressStage(permit)]);
+  const stageKey=progressStage(permit);
+  const stageClass=stageKey==='issued'?' stage-issued':stageKey==='review_approved_no_issue'?' stage-review':'';
+  const stage=cell('Stage',`<span class="badge${stageClass}">${esc(progressStages[stageKey])}</span>`);
   const received=text('Received',progressDate(permit.received_date));
   const review=cell('Review',`${esc(progressText(permit.review_result))}<br><span class="progress-date muted">${esc(progressDate(permit.review_date))}</span>`);
   const issued=cell('Issuance',`${esc(progressText(permit.issued_flag))}<br><span class="progress-date muted">${esc(progressDate(permit.issue_date))}</span>`);
   const status=progressText(permit.source_status);
   const statusUrl=progressUrl(permit.source_status_url);
-  const sourceStatus=statusUrl&&statusUrl!==progressUrl(permit.source_url)?cell('Source status',progressLink(statusUrl,status)):text('Source status',status);
+  const statusText=statusUrl&&statusUrl!==progressUrl(permit.source_url)?progressLink(statusUrl,status):esc(status);
+  const sourceStatus=cell('Source status',statusText+progressConflicts(permit));
   return `<tr>${cell(planning?'Planning record':'Permit',progressLink(permit.source_url,permit.permit_id))}
     ${text('Issuer',`${permit.issuer} · ${permit.state}`)}
     ${planning?received:stage+received+review+issued+text('Closed',progressDate(permit.closed_date))}
@@ -481,11 +617,12 @@ function sourceCard(item,snapshot){
   let freshness=safeDate(latest)?(Number.isInteger(r?.source_age_days)&&r.source_age_days>=0?r.source_age_days+' days at snapshot':'Dated evidence'):'Not verified';
   if(retainedOnly)freshness='Retained evidence; current freshness unverified';
   if(safeDate(latest)&&r?.date_provenance==='prior_success')freshness+=' · prior successful collection';
-  if(r?.freshness_status==='stale'||String(status?.status||'').toLowerCase()==='stale')freshness+=' · source flagged stale';
-  const metric=(k,v)=>`<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`;
+  const stale=r?.freshness_status==='stale'||String(status?.status||'').toLowerCase()==='stale';
+  if(stale)freshness+=' · source flagged stale';
+  const metric=(k,v,accent=false)=>`<div><dt>${esc(k)}</dt><dd${accent?' class="source-stale"':''}>${esc(v)}</dd></div>`;
   const diagnostics=status?.note? `<details class="source-diagnostic"><summary>Diagnostic details</summary><p>${esc(status.note)}</p></details>`:'';
   return `<article class="health-item" data-source-id="${esc(item.id)}"><div class="compact-health-title"><strong>${esc(item.label)}</strong><span class="badge source-${key==='failed'?'error':key==='ok'?'ok':'neutral'}">${esc(health)}</span></div>
-  <div class="meta">${esc(item.coverage)}</div><dl class="source-metrics">${metric('Permit stage',item.stage)}${metric('Freshness',freshness)}
+  <div class="meta">${esc(item.coverage)}</div><dl class="source-metrics">${metric('Permit stage',item.stage)}${metric('Freshness',freshness,stale)}
   ${metric(latestLabel,safeDate(latest)?latest:'Unknown')}${metric('Last successful collection',safeTimestamp(lastSuccess))}
   ${metric('Observed this attempt',observations+qualifies)}${metric('Retained historical records',sourceCount(r?.retained_records))}</dl>
   ${canyonIssueEvidence(item)}${key==='failed'?'<p class="meta source-evidence-gap">No successful observation in this run. That does not mean zero permits were issued.</p>':''}${diagnostics}</article>`;

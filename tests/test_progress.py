@@ -130,3 +130,43 @@ class PermitProgressTest(TestCase):
         self.ledger.save(self.canonical, self.public)
         self.assertFalse(self.canonical.exists())
         self.assertEqual(json.loads(self.public.read_text(encoding='utf-8')), {'sources': [], 'permits': []})
+
+    def test_scoped_stage_change_is_verified_once_across_loaded_runs(self):
+        version = {'progress_evidence_version': 'canyon-tracker-v1'}
+        self.observe([record(**version, source_status='Active / In Progress')], FIRST)
+        self.ledger.save(self.canonical, self.public)
+        self.ledger = PermitProgress.load(self.canonical)
+        issued = record(**version, stage='issued', issue_date='2026-11-24', issued_flag=True,
+                        source_status='Active / In Progress', source_evidence={'PemitIssued': 'Permit Issued'})
+        self.observe([issued], SECOND)
+        permit = self.ledger.permits[PERMIT_KEY]
+        event, = permit['changes']
+        self.assertEqual((event['field'], event['previous_value'], event['new_value']),
+                         ('stage', 'application_under_review', 'issued'))
+        self.assertEqual((event['source_url'], event['event_date'], event['observed_at'], event['verified']),
+                         (URL, '2026-11-24', SECOND, True))
+        self.ledger.save(self.canonical, self.public)
+        self.ledger = PermitProgress.load(self.canonical)
+        self.observe([issued], THIRD)
+        self.observe([], FOURTH)
+        self.assertEqual(self.ledger.permits[PERMIT_KEY]['first_observed_at'], FIRST)
+        self.assertEqual(self.ledger.permits[PERMIT_KEY]['changes'], [event])
+        self.assertEqual(self.ledger.permits[PERMIT_KEY]['stage'], 'issued')
+
+    def test_source_backfill_and_version_change_update_state_without_event(self):
+        older = record(permit_id='Backfill', progress_evidence_version='v1')
+        correction = record(permit_id='Correction', progress_evidence_version='v1')
+        self.observe([older, correction], FIRST)
+        self.observe([{**older, 'stage': 'issued', 'issue_date': '2026-11-21', 'issued_flag': True},
+                      {**correction, 'progress_evidence_version': 'v2', 'stage': 'issued',
+                       'issue_date': '2026-11-24', 'issued_flag': True}], SECOND)
+        self.assertTrue(all(row['stage'] == 'issued' and row['changes'] == [] for row in self.ledger.permits.values()))
+
+    def test_conflicting_source_issue_date_is_retained_and_labeled(self):
+        issued = record(stage='issued', issue_date='2026-11-23', issued_flag=True, progress_evidence_version='v1')
+        self.observe([issued], FIRST)
+        self.observe([{**issued, 'issue_date': '2026-11-24'}], SECOND)
+        fact = self.ledger.permits[PERMIT_KEY]
+        self.assertEqual(fact['issue_date'], '2026-11-23')
+        self.assertIn('Official issue date differs between observations', fact['evidence_conflicts'])
+        self.assertEqual(fact['changes'], [])

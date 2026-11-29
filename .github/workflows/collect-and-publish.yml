@@ -152,7 +152,7 @@ jobs:
           ARCHIVE_DIR: ${{ steps.probe.outcome == 'success' && 'scout-pages-first' || 'scout-pages-retry' }}
         run: |
           [[ "$UPLOADED_ID" =~ ^[1-9][0-9]*$ ]]
-          python scripts/check_pages_snapshot.py --manifest "$RUNNER_TEMP/scout-pages.json" archive "$RUNNER_TEMP/$ARCHIVE_DIR/artifact.tar" public
+          python scripts/check_pages_snapshot.py --manifest "$RUNNER_TEMP/scout-pages.json" archive "$RUNNER_TEMP/$ARCHIVE_DIR/artifact.tar" public --require-progress-exports
       - name: Publish GitHub Pages
         id: deployment
         if: ${{ !cancelled() && steps.verify.outcome == 'success' && github.ref == 'refs/heads/main' }}

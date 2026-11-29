@@ -32,6 +32,13 @@ def progress_from_tracker_attributes(attributes, today):
     review_date = canyon_utc_civil(attributes.get('BP_Building_Review_ResultDate'), today)
     issue_date = canyon_utc_civil(attributes.get('PermitIssuedDate'), today)
     closed_date = canyon_utc_civil(attributes.get('BP_DateClosed'), today)
+    evidence = {'BP_ReceivedDate': received, 'BP_Building_Review_ResultDate': review_date,
+                'PermitIssuedDate': issue_date, 'BP_DateClosed': closed_date}
+    conflicts = [f'{field}: invalid civil date' for field, value in evidence.items()
+                 if attributes.get(field) not in (None, '') and value is None]
+    if received:
+        conflicts.extend(f'{field}: precedes receipt' for field, value in evidence.items()
+                         if value is not None and value < received)
     # Do not certify a milestone with a date recorded before receipt.
     if received:
         review_date = review_date if review_date and review_date >= received else None
@@ -45,12 +52,15 @@ def progress_from_tracker_attributes(attributes, today):
     review = source_text(attributes.get('BP_Building_Review_Result'))
     issue_flag = source_text(attributes.get('PemitIssued'))
     issued = issue_flag == 'Permit Issued'
+    explicitly_not_issued = (issue_flag or '').casefold() in {'not issued', 'permit not issued'}
+    if explicitly_not_issued and issue_date:
+        conflicts.append('PemitIssued: contradicts PermitIssuedDate')
     disposition = (status or '').casefold()
     if disposition == 'closed' or (disposition in {'expired', 'withdrawn', 'void'} and closed_date):
         stage = 'closed'
     elif disposition in {'expired', 'withdrawn', 'void'}:
         stage = 'unknown'
-    elif issued or issue_date:
+    elif (issued or issue_date) and not (explicitly_not_issued and issue_date):
         stage = 'issued'
     elif (review or '').casefold() == 'approved':
         stage = 'review_approved_no_issue'
@@ -62,15 +72,26 @@ def progress_from_tracker_attributes(attributes, today):
     query = urlencode({'where': "BP_PermitNumber = '" + number.replace("'", "''") + "'",
                        'outFields': 'BP_PermitNumber,BP_Status,BP_Approval_Status,BP_ReceivedDate,'
                                     'BP_Building_Review_Result,BP_Building_Review_ResultDate,PemitIssued,'
-                                    'PermitIssuedDate,BP_DateClosed',
+                                    'PermitIssuedDate,BP_DateClosed,BP_ProjectInfo,BP_Contractor',
                        'returnGeometry': 'false', 'f': 'pjson'})
+    url = f'{LAYER_URL}/query?{query}'
+    project = source_text(attributes.get('BP_ProjectInfo'))
+    contractor = source_text(attributes.get('BP_Contractor'))
+    roles = ([dict(name=contractor, role='contractor', source_role='BP_Contractor', source_url=url)]
+             if contractor and len(contractor) <= 240 and not any(ord(char) < 32 for char in contractor) else [])
     return {
         'state': 'ID', 'issuer': 'Canyon County', 'permit_id': number, 'record_kind': 'building_permit',
         'stage': stage, 'received_date': received.isoformat() if received else None,
         'review_result': review, 'review_date': review_date.isoformat() if review_date else None,
-        'issued_flag': True if issued else None, 'issue_date': issue_date.isoformat() if issue_date else None,
+        'issued_flag': True if issued else False if explicitly_not_issued else None,
+        'issue_date': issue_date.isoformat() if issue_date else None,
         'closed_date': closed_date.isoformat() if closed_date else None,
         'source_disposition': disposition or None,
         'source_status': ' / '.join(filter(None, (status, approval))) or None,
-        'source_url': f'{LAYER_URL}/query?{query}', 'inspection_status': 'unknown',
+        'source_url': url, 'inspection_status': 'unknown',
+        'project_name': ' '.join(project.split())[:240] if project else None, 'named_parties': roles,
+        'source_evidence': {**{field: value.isoformat() if value is not None else None
+                               for field, value in evidence.items()},
+                            'BP_Building_Review_Result': review, 'PemitIssued': issue_flag},
+        'evidence_conflicts': conflicts, 'progress_evidence_version': 'canyon-tracker-v1',
     }

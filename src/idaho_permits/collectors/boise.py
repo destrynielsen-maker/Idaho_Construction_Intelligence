@@ -66,6 +66,7 @@ def _planning_progress(permit: Permit) -> dict:
         'state': permit.state, 'issuer': permit.jurisdiction, 'permit_id': permit.permit_number,
         'record_kind': 'planning', 'stage': 'planning', 'source_status': permit.status,
         'source_url': url, 'inspection_status': 'unknown',
+        'project_name': ' '.join((permit.project_name or '').split())[:240] or None,
     }
 
 
@@ -193,7 +194,8 @@ class BoiseIssuedPermitCollector:
             received = permit.raw['received_date'] or None
             if received and received > permit.issued_date:
                 received = None
-            progress.append(issued_progress(permit, received_date=received))
+            progress.append(issued_progress(permit, received_date=received, evidence_version='boise-accela-v1',
+                                            party_role='licensed_professional', source_role='Licensed Professional'))
         return CollectorResult(
             self.name,
             self.source_url,
@@ -202,6 +204,8 @@ class BoiseIssuedPermitCollector:
             progress=progress,
             progress_complete=True,
             progress_source_name='Boise Accela (issued new buildings, 45-day window)',
+            progress_coverage_start=issue_cutoff.isoformat(),
+            progress_coverage_end=today.isoformat(),
         )
 
     def _configure_session(self, session: requests.Session) -> None:

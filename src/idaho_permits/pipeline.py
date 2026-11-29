@@ -28,6 +28,7 @@ from .collectors.victor import VictorPlanningCollector
 from .dashboard import write_public_data
 from .feeds import write_all_feeds
 from .progress import DATE_FIELDS, PermitProgress
+from .progress_exports import write_progress_exports
 from .reporting import prior_status, reporting_report
 from .storage import load_permits,save_permits
 
@@ -39,10 +40,24 @@ def _verify_history(before, after):
         raise RuntimeError(f"Permit history preservation gate failed: {len(missing)} missing IDs, {len(altered)} altered first-seen timestamps")
 
 
+def _verify_progress_history(before, after):
+    for key, row in before.items():
+        current = after.get(key)
+        previous_changes = row['changes']
+        if (current is None or current.get('first_observed_at') != row.get('first_observed_at') or
+                current['changes'][:len(previous_changes)] != previous_changes):
+            raise RuntimeError('Permit progress history preservation gate failed')
+
+
 PROGRESS_EVENTS = {
     'received': ('unknown', 'received_date', 'latest_application_date'),
     'approval': ('review_approved_no_issue', 'review_date', 'latest_review_date'),
     'issued': ('issued', 'issue_date', 'latest_issued_date'),
+}
+SCOPED_PROGRESS_SOURCES = {
+    'Canyon County': ('Canyon County', 'Canyon County DSD Building Permit Tracker'),
+    'Boise': ('Boise', 'Boise Development Tracker (planning cases)'),
+    'Boise Issued Building Permits': ('Boise', 'Boise Accela (issued new buildings, 45-day window)'),
 }
 
 
@@ -101,6 +116,7 @@ def run(root: Path):
     now=datetime.now(timezone.utc).replace(microsecond=0).isoformat(); store=root/'data'/'permits.json'; existing=load_permits(store); statuses=[]; total=0; observations={}; original_ids=set(existing) if store.is_file() else None; historic_first_seen={key:p.first_seen_at for key,p in existing.items()}; previous=prior_status(root/'public'/'data'/'sources.json')
     progress_store = root/'data'/'permit-progress.json'
     progress = PermitProgress.load(progress_store)
+    previous_progress = dict(progress.permits)
     for c in COLLECTORS:
         progress_only = getattr(c, 'progress_only', False) is True
         progress_kind = getattr(c, 'progress_kind', 'application')
@@ -140,10 +156,17 @@ def run(root: Path):
                 issuer = 'Boise' if r.source == 'Boise Issued Building Permits' else r.source
                 observed_at = datetime.now(timezone.utc).replace(microsecond=0).isoformat()
                 progress_source = r.progress_source_name or r.source
+                status.update(progress_issuer=issuer, progress_source_name=progress_source,
+                              progress_complete=r.progress_complete)
+                coverage_end = r.progress_coverage_end or r.report_period_end
+                if r.progress_coverage_start is None:
+                    coverage_end = coverage_end or r.latest_issued_date  # legacy latest-date display only
                 try:
                     progress.observe(progress_source, r.source_url, r.progress, observed_at,
                         complete=r.progress_complete,
-                        coverage_end=r.progress_coverage_end or r.report_period_end or r.latest_issued_date,
+                        coverage_end=coverage_end,
+                        coverage_start=r.progress_coverage_start,
+                        latest_official_record_date=r.latest_issued_date,
                         default_issuer=('ID', issuer))
                 except ValueError:
                     status['progress_error'] = 'The source returned invalid or conflicting progress evidence.'
@@ -164,12 +187,21 @@ def run(root: Path):
             statuses.append(status); observations[r.source]=r.permits
         except Exception as e:
             failure = {'source':c.name,'status':'error','records_seen':0,'qualifying_records':0,'source_url':getattr(c,'pdf_url',getattr(c,'landing_url','')),'note':f'{type(e).__name__}: {e}'}
+            if c.name in SCOPED_PROGRESS_SOURCES:
+                failure['progress_issuer'], failure['progress_source_name'] = SCOPED_PROGRESS_SOURCES[c.name]
+            elif c.name == 'Nampa':
+                failure['progress_issuer'] = 'Nampa'
             if progress_only:
                 failure['progress_only'] = True
             statuses.append(failure)
     permits=list(existing.values())
     for p in permits: classify_permit(p)
     _verify_history(historic_first_seen,existing)
-    save_permits(store,permits,now); write_public_data(root/'public',permits,statuses,now,reporting_report(statuses,observations,permits,original_ids,previous,now)); write_all_feeds(root/'public'/'feeds',permits,_site_base_url())
+    _verify_progress_history(previous_progress, progress.permits)
+    reporting = reporting_report(statuses,observations,permits,original_ids,previous,now)
+    save_permits(store,permits,now)
+    write_public_data(root/'public',permits,statuses,now,reporting)
     progress.save(progress_store, root/'public'/'data'/'permit-progress.json')
+    write_progress_exports(root/'public', progress, statuses, reporting, now)
+    write_all_feeds(root/'public'/'feeds', permits, _site_base_url(), progress=progress.permits)
     return {'generated_at':now,'total_collected_this_run':total,'total_stored':len(permits),'qualifying_stored':sum(p.qualifies for p in permits),'sources':statuses}
