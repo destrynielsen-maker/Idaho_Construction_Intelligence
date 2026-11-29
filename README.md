@@ -60,3 +60,6 @@ python -m http.server 8000 --directory public
 Set **Settings → Pages → Source** to **GitHub Actions**. The included workflow runs the collector, commits refreshed persistent data when it changes, and publishes `public/` to Pages. It is also scheduled every six hours.
 
 See `docs/SOURCE_NOTES.md` for source-specific behavior and limitations.
+
+See [Idaho permit data for Scout](docs/TREASURE_VALLEY_EXPORTS.md) for the public JSON and CSV contract,
+verified event history, and the local branch brief that reads an authorized private relationship register.

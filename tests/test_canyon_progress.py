@@ -51,3 +51,12 @@ class CanyonProgressTests(unittest.TestCase):
                          ('issued', '2026-11-12', None))
         malformed = progress_from_tracker_attributes({**row, 'BP_ReceivedDate': 'Invalid'}, TODAY)
         self.assertIsNone(malformed['issue_date'])
+
+    def test_flag_date_conflict_preserves_evidence_and_reports_it(self):
+        row = {**IN_PROGRESS, 'BP_PermitNumber': 'BP2026-0002', 'BP_ReceivedDate': 1793577600000,
+               'PemitIssued': 'Permit Not Issued', 'PermitIssuedDate': 1794441600000}
+        result = progress_from_tracker_attributes(row, TODAY)
+        self.assertIs(result['issued_flag'], False)
+        self.assertEqual(result['source_evidence']['PermitIssuedDate'], '2026-11-12')
+        self.assertIn('PemitIssued: contradicts PermitIssuedDate', result['evidence_conflicts'])
+        self.assertNotEqual(result['stage'], 'issued')

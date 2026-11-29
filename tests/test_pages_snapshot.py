@@ -53,6 +53,17 @@ class SnapshotTest(unittest.TestCase):
         with self.assertRaisesRegex(ValueError,'Missing required'):
             gate.verify_archive(self.bundle,self.public)
 
+    def test_production_profile_requires_progress_exports(self):
+        self.bundle_with(self.files.items())
+        with self.assertRaisesRegex(ValueError, 'Missing required'):
+            gate.verify_archive(self.bundle, self.public, require_progress_exports=True)
+        for key in gate.PROGRESS_EXPORTS:
+            self.files[key] = key.encode()
+            (self.public/key).write_bytes(self.files[key])
+        self.bundle_with(self.files.items())
+        self.assertEqual(set(gate.verify_archive(self.bundle, self.public, require_progress_exports=True)['assets']),
+                         set(self.files))
+
     def test_live_payload_retry_and_wrong_site(self):
         from urllib.parse import urlsplit
         expected='https://test.invalid/repo/'

@@ -8,6 +8,66 @@ const vm = require('node:vm');
 
 const html = fs.readFileSync(path.join(__dirname, '../public/index.html'), 'utf8');
 const script = html.match(/<script>([\s\S]+)<\/script>/)[1].replace(/^boot\(\);\s*bootPermitProgress\(\);\s*$/m, '');
+const appearanceScript = html.match(/<script id="appearance-initializer">([\s\S]*?)<\/script>/);
+
+function appearanceRuntime({ saved, dark = false, storageDenied = false } = {}) {
+  const dataset = {};
+  const listeners = {};
+  const media = { matches: dark, addEventListener(name, handler) { listeners[name] = handler; } };
+  const control = { value: '', addEventListener(name, handler) { listeners[`control-${name}`] = handler; } };
+  const window = {
+    matchMedia(query) {
+      assert.equal(query, '(prefers-color-scheme: dark)');
+      return media;
+    },
+    localStorage: {
+      getItem() { if (storageDenied) throw new Error('Storage denied'); return saved; },
+      setItem(_key, value) { if (storageDenied) throw new Error('Storage denied'); saved = value; },
+    },
+  };
+  const document = {
+    documentElement: { dataset },
+    getElementById(id) { assert.equal(id, 'appearance'); return control; },
+    addEventListener(name, handler) { listeners[name] = handler; },
+  };
+  vm.runInNewContext(appearanceScript[1], { window, document });
+  return {
+    dataset, control, saved: () => saved,
+    ready: () => listeners.DOMContentLoaded(),
+    choose(value) { control.value = value; listeners['control-change'](); },
+    osColor(isDark) { media.matches = isDark; listeners.change(); },
+  };
+}
+
+test('the saved appearance applies in the head before styles and ignores OS changes until Use System', () => {
+  assert(appearanceScript.index < html.indexOf('<style>'));
+  const appearance = appearanceRuntime({ saved: 'dark' });
+  assert.equal(appearance.dataset.appearance, 'dark');
+  appearance.ready();
+  assert.equal(appearance.control.value, 'dark');
+  appearance.osColor(false);
+  assert.equal(appearance.dataset.appearance, 'dark');
+  appearance.choose('light');
+  assert.equal(appearance.saved(), 'light');
+  appearance.osColor(true);
+  assert.equal(appearance.dataset.appearance, 'light');
+  appearance.choose('system');
+  assert.equal(appearance.saved(), 'system');
+  assert.equal(appearance.dataset.appearance, 'dark');
+  appearance.osColor(false);
+  assert.equal(appearance.dataset.appearance, 'light');
+});
+
+test('appearance defaults to the device theme when storage is missing or denied', () => {
+  for (const options of [{ dark: true }, { dark: true, saved: 'invalid' }, { dark: true, storageDenied: true }]) {
+    const appearance = appearanceRuntime(options);
+    assert.equal(appearance.dataset.appearance, 'dark');
+    appearance.ready();
+    assert.equal(appearance.control.value, 'system');
+    appearance.choose('light');
+    assert.equal(appearance.dataset.appearance, 'light');
+  }
+});
 const source = {
   state: 'ID', issuer: 'Canyon County', source_url: 'https://example.gov/permits',
   last_successful_refresh: '2026-11-28T06:00:00Z', latest_date_covered: '2026-11-26',
@@ -51,6 +111,17 @@ function runtime(fetch) {
   vm.runInContext(script, context);
   return { context, control: suffix => document.querySelector('#progress-' + suffix), download: () => downloaded.text() };
 }
+
+test('public conflict labels are written and escaped alongside the existing source status', () => {
+  const { context } = runtime();
+  assert.doesNotMatch(context.progressRow(approval), /Conflicting source evidence/);
+  const permit = { ...approval, evidence_conflicts: ['Source reports different issue dates', '<img>', '', null] };
+  const row = context.progressRow(permit);
+  assert.match(row, /stage-review">Building review approved · issuance unverified/);
+  assert.match(row, /Active \/ In Progress<details[^>]*><summary>Conflicting source evidence<\/summary>/);
+  assert.match(row, /<li>Source reports different issue dates<\/li><li>&lt;img&gt;<\/li>/);
+  assert.equal(context.progressStage(permit), 'review_approved_no_issue');
+});
 
 test('Hayden issue evidence requires the city report flag and appears in the lead CSV', () => {
   const { context } = runtime();
@@ -100,7 +171,7 @@ test('building stage filter and CSV distinguish approval and issuance', async ()
     ok: true, json: async () => ({ sources: [source], permits: [approval, issuance, planning] }),
   }));
   await context.bootPermitProgress();
-  assert.match(control('building-rows').innerHTML, /BP2026-0879[\s\S]+Review approved · issuance unverified[\s\S]+BP2026-0839[\s\S]+Issuance"><div>Yes[\s\S]+2026-11-12/);
+  assert.match(control('building-rows').innerHTML, /BP2026-0879[\s\S]+stage-review">Building review approved · issuance unverified[\s\S]+BP2026-0839[\s\S]+stage-issued">Issued[\s\S]+Issuance"><div>Yes[\s\S]+2026-11-12/);
   assert.doesNotMatch(control('building-rows').innerHTML, /PLAN-1/);
   assert.match(control('sources').innerHTML, /Last successful refresh[\s\S]+Latest date covered[\s\S]+2026-11-26/);
 

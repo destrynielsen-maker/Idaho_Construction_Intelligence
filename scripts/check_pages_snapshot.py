@@ -11,14 +11,17 @@ from urllib.request import Request, urlopen
 REQUIRED = {'index.html', 'data/permits.json', 'data/sources.json', 'data/builders.json',
             'feeds/commercial.xml', 'feeds/multifamily.xml', 'feeds/new-construction.xml',
             'feeds/single-family.xml', 'feeds/top-opportunities.xml'}
+PROGRESS_EXPORTS = {'data/permit-progress.json', 'data/permit-progress.csv', 'data/permit-events.json',
+                    'data/permit-events.csv', 'data/planning.json', 'data/planning.csv', 'data/source-health.csv'}
 
 def sha(data):
     return hashlib.sha256(data).hexdigest()
 
-def verify_archive(archive, public):
+def verify_archive(archive, public, *, require_progress_exports=False):
     expected = {p.relative_to(public).as_posix(): sha(p.read_bytes())
                 for p in public.rglob('*') if p.is_file()}
-    if not REQUIRED <= expected.keys():
+    required = REQUIRED | PROGRESS_EXPORTS if require_progress_exports else REQUIRED
+    if not required <= expected.keys():
         raise ValueError('Missing required generated Pages assets')
     observed = {}
     with tarfile.open(archive, 'r:') as bundle:
@@ -65,13 +68,14 @@ def main():
     a=cmds.add_parser('archive')
     a.add_argument('tar',type=Path)
     a.add_argument('public',type=Path)
+    a.add_argument('--require-progress-exports', action='store_true')
     a=cmds.add_parser('live')
     a.add_argument('page_url')
     a.add_argument('expected_url')
     a.add_argument('stamp')
     a=p.parse_args()
     if a.kind=='archive':
-        manifest=verify_archive(a.tar,a.public)
+        manifest=verify_archive(a.tar,a.public,require_progress_exports=a.require_progress_exports)
         a.manifest.write_text(json.dumps(manifest,sort_keys=True)+'\n')
         print('Verified artifact:',manifest['tar_sha256'],len(manifest['assets']),'files')
     else:

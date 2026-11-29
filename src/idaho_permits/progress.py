@@ -1,11 +1,13 @@
 """Persist source-observed permit progress independently of the lead ledger."""
 
+from hashlib import sha256
 import json
 import re
 from datetime import date, datetime, timezone
 from pathlib import Path
 from tempfile import NamedTemporaryFile
 from urllib.parse import urlsplit
+from zoneinfo import ZoneInfo
 
 
 DATE_FIELDS = ('received_date', 'review_date', 'issue_date', 'closed_date')
@@ -15,6 +17,11 @@ TRACKED_FIELDS = ('stage', 'received_date', 'review_result', 'review_date', 'iss
 BUILDING_STAGES = {'application_under_review', 'review_approved_no_issue', 'issued', 'closed', 'unknown'}
 TERMINAL_DISPOSITIONS = {'closed', 'expired', 'withdrawn', 'void'}
 STAGE_DATE_FIELD = {'review_approved_no_issue': 'review_date', 'issued': 'issue_date', 'closed': 'closed_date'}
+MOUNTAIN = ZoneInfo('America/Boise')
+PARTY_ROLES = {'owner', 'developer', 'builder', 'general_contractor', 'contractor',
+               'licensed_professional', 'framing_contractor', 'manufacturer'}
+SOURCE_EVIDENCE_FIELDS = {'BP_ReceivedDate', 'BP_Building_Review_Result', 'BP_Building_Review_ResultDate',
+                          'PemitIssued', 'PermitIssuedDate', 'BP_DateClosed', 'pdf_page', 'pdf_sha256'}
 
 
 def _text(value):
@@ -62,6 +69,25 @@ def _identity(state, issuer):
     return state, issuer
 
 
+def _parties(values):
+    if not isinstance(values, list):
+        raise ValueError('Expected a list of permit roles')
+    roles = []
+    for party in values:
+        if not isinstance(party, dict) or party.get('role') not in PARTY_ROLES:
+            raise ValueError('Unrecognized permit role')
+        roles.append(dict(name=_text(party.get('name')), role=party['role'],
+                          source_role=_text(party.get('source_role')), source_url=_source_url(party.get('source_url'))))
+    return roles
+
+
+def _evidence(values):
+    if not isinstance(values, dict):
+        raise ValueError('Expected a permit evidence object')
+    return {key: _text(value) if value is not None else None for key, value in values.items()
+            if key in SOURCE_EVIDENCE_FIELDS}
+
+
 def _permit(row, today):
     if not isinstance(row, dict):
         raise ValueError('Expected a permit progress record')
@@ -86,6 +112,15 @@ def _permit(row, today):
     result['source_status_url'] = _source_url(status_url) if result['source_status'] is not None else None
     disposition = row.get('source_disposition')
     result['source_disposition'] = _text(disposition) if disposition is not None else None
+    result['project_name'] = _text(row['project_name']) if row.get('project_name') is not None else None
+    result['named_parties'] = _parties(row.get('named_parties', []))
+    result['source_evidence'] = _evidence(row.get('source_evidence', {}))
+    conflicts = row.get('evidence_conflicts', [])
+    if not isinstance(conflicts, list):
+        raise ValueError('Expected a list of permit evidence conflicts')
+    result['evidence_conflicts'] = sorted({_text(value) for value in conflicts})
+    version = row.get('progress_evidence_version')
+    result['progress_evidence_version'] = _text(version) if version is not None else None
     return result
 
 
@@ -101,18 +136,57 @@ def _event_date(field, row):
     return None
 
 
-def _refresh_row(old, row, now):
+def _verified_event(old, row, stored, now):
+    if (old.get('progress_evidence_version') != row['progress_evidence_version'] or
+            old['source_name'] != row['source_name'] or old['evidence_conflicts'] or stored['evidence_conflicts']):
+        return None
+    previous, stage = old['stage'], stored['stage']
+    if previous == stage or row['stage'] != stage:
+        return None
+    approved = (stage == 'review_approved_no_issue' and previous == 'application_under_review' and
+                (row['review_result'] or '').casefold() == 'approved')
+    issued = (stage == 'issued' and previous in {'application_under_review', 'review_approved_no_issue'} and
+              not (old['issued_flag'] is True or old['issue_date']) and
+              (row['issued_flag'] is True or row['issue_date'] is not None))
+    closed = (stage == 'closed' and previous in {'issued', 'review_approved_no_issue', 'application_under_review'} and
+              row['source_disposition'] in TERMINAL_DISPOSITIONS and
+              row['source_disposition'] != old['source_disposition'])
+    if not (approved or issued or closed):
+        return None
+    official_date = _event_date('stage', row)
+    baseline_date = _timestamp(old['last_observed_at']).astimezone(MOUNTAIN).date()
+    if official_date is not None and date.fromisoformat(official_date) < baseline_date:
+        return None  # A newly supplied historical fact updates the record, not observed progress.
+    evidence_url = row['source_status_url'] or row['source_url']
+    identity = [row['key'], 'stage', previous, stage, now, official_date, row['source_name']]
+    event_id = sha256(json.dumps(identity, ensure_ascii=False).encode('utf-8')).hexdigest()
+    return dict(event_id=event_id, field='stage', previous_value=previous, new_value=stage,
+                observed_at=now, event_date=official_date, source_url=evidence_url, source_name=row['source_name'],
+                source_status=row['source_status'], source_evidence=row['source_evidence'], verified=True)
+
+
+def _refresh_row(old, row, now, *, complete):
     if old is None:
-        return {**row, 'last_observed_at': now, 'changes': []}
+        return {**row, 'first_observed_at': now, 'last_observed_at': now, 'changes': []}
     if old['record_kind'] != row['record_kind']:
         raise ValueError('Permit progress identity changed between a planning record and a building permit')
     if _timestamp(now) < _timestamp(old['last_observed_at']):
         return old
 
     stored = {**old, 'last_observed_at': now, 'source_url': row['source_url'], 'source_name': row['source_name']}
+    for field in ('project_name', 'named_parties'):
+        if row[field]:
+            stored[field] = row[field]
+    if row['source_evidence'] or row['source_name'] != old['source_name']:
+        stored['source_evidence'] = row['source_evidence']
+    stored['evidence_conflicts'] = row['evidence_conflicts']
+    stored['progress_evidence_version'] = row['progress_evidence_version']
     for field in TRACKED_FIELDS:
         if row[field] is not None and not (field == 'inspection_status' and row[field] == 'unknown'):
             stored[field] = row[field]
+    if row['progress_evidence_version'] and old['issue_date'] and row['issue_date'] not in (None, old['issue_date']):
+        stored['issue_date'] = old['issue_date']
+        stored['evidence_conflicts'] = sorted({*stored['evidence_conflicts'], 'Official issue date differs between observations'})
     if stored['review_result'] != old['review_result']:
         stored['review_date'] = row['review_date']
     if row['source_status'] is not None:
@@ -131,9 +205,13 @@ def _refresh_row(old, row, now):
     elif (row['stage'] == 'unknown' or old['stage'] == 'closed'
           or (old['stage'] == 'issued' and row['stage'] not in {'issued', 'closed'})):
         stored['stage'] = old['stage']
-    changes = [dict(field=field, previous_value=old[field], new_value=stored[field], observed_at=now,
-                    event_date=None if reopened and field == 'stage' else _event_date(field, row))
-               for field in TRACKED_FIELDS if old[field] != stored[field]]
+    if row['progress_evidence_version'] is not None:
+        change = _verified_event(old, row, stored, now) if complete else None
+        changes = [change] if change is not None else []
+    else:
+        changes = [dict(field=field, previous_value=old[field], new_value=stored[field], observed_at=now,
+                        event_date=None if reopened and field == 'stage' else _event_date(field, row))
+                   for field in TRACKED_FIELDS if old[field] != stored[field]]
     stored['changes'] = old['changes'] + changes
     return stored
 
@@ -161,7 +239,11 @@ class PermitProgress:
             if key != record.get('key') or key in ledger.permits or not isinstance(record.get('changes'), list):
                 raise ValueError('Invalid or duplicate permit progress ledger identity')
             name = record.get('source_name')
-            ledger.permits[key] = {**row, 'last_observed_at': stamp.isoformat(), 'changes': record['changes'],
+            first = record.get('first_observed_at')
+            if first and _timestamp(first) > stamp:
+                raise ValueError('Permit was first observed after its last observation')
+            ledger.permits[key] = {**row, 'first_observed_at': _timestamp(first).isoformat() if first else None,
+                                   'last_observed_at': stamp.isoformat(), 'changes': record['changes'],
                                    'source_name': _text(name) if name is not None else None}
         for record in data['sources']:
             if not isinstance(record, dict):
@@ -175,7 +257,10 @@ class PermitProgress:
             ledger.sources[key] = dict(state=state, issuer=issuer, source_name=name,
                 source_url=_source_url(record.get('source_url')),
                 last_successful_refresh=_timestamp(success).isoformat() if success is not None else None,
-                latest_date_covered=_iso_date(record.get('latest_date_covered')))
+                latest_date_covered=_iso_date(record.get('latest_date_covered')),
+                latest_official_record_date=_iso_date(record.get('latest_official_record_date')),
+                coverage_start=_iso_date(record.get('coverage_start')),
+                coverage_end=_iso_date(record.get('coverage_end')))
         sources_by_issuer = {}
         for state, issuer, source_name in ledger.sources:
             sources_by_issuer.setdefault((state, issuer), []).append(source_name)
@@ -186,13 +271,17 @@ class PermitProgress:
         return ledger
 
     def observe(self, source_name, source_url, rows, observed_at, *, complete=False, coverage_end=None,
-                default_issuer=None):
+                coverage_start=None, latest_official_record_date=None, default_issuer=None):
         if not isinstance(rows, list) or type(complete) is not bool:
             raise ValueError('Invalid permit progress batch')
         source_name, source_url = _text(source_name), _source_url(source_url)
         stamp = _timestamp(observed_at)
         now = stamp.isoformat()
         end = _iso_date(coverage_end, stamp.date()) if complete else None
+        start = _iso_date(coverage_start, stamp.date()) if complete else None
+        official = _iso_date(latest_official_record_date, stamp.date())
+        if start is not None and (end is None or start > end):
+            raise ValueError('Invalid explicit permit coverage interval')
         observed = {}
         groups = {}
         for record in rows:
@@ -208,24 +297,29 @@ class PermitProgress:
             state, issuer = _identity(*default_issuer)
             groups[(state, issuer.upper(), source_name)] = []
 
-        pending_permits = {key: _refresh_row(self.permits.get(key), row, now) for key, row in observed.items()}
+        pending_permits = {key: _refresh_row(self.permits.get(key), row, now, complete=complete)
+                           for key, row in observed.items()}
         pending_sources = {}
         for key, group in groups.items():
             old = self.sources.get(key, {})
             issuer = old.get('issuer') or (group[0]['issuer'] if group else default_issuer[1])
-            dates = [row[field] for row in group for field in DATE_FIELDS if row[field] is not None] if complete else []
-            if end is not None:
-                dates.append(end)
-            newest = max(dates, default=None)
+            observed_dates = [row[field] for row in group for field in DATE_FIELDS if row[field] is not None]
+            latest_official = max(filter(None, [*observed_dates, official, old.get('latest_official_record_date')]),
+                                  default=None)
+            newest = max(filter(None, [*(observed_dates if complete else ()), end]), default=None)
             previous_end = old.get('latest_date_covered')
             coverage_url = source_url
             if previous_end is not None and (newest is None or newest < previous_end):
                 newest, coverage_url = previous_end, old['source_url']
             last_success = old.get('last_successful_refresh')
+            interval_start, interval_end = old.get('coverage_start'), old.get('coverage_end')
             if complete and (last_success is None or stamp >= _timestamp(last_success)):
                 last_success = now
+                if start is not None and (interval_end is None or end >= interval_end):
+                    interval_start, interval_end = start, end
             pending_sources[key] = dict(state=key[0], issuer=issuer, source_name=source_name, source_url=coverage_url,
-                last_successful_refresh=last_success, latest_date_covered=newest)
+                last_successful_refresh=last_success, latest_date_covered=newest, latest_official_record_date=latest_official,
+                coverage_start=interval_start, coverage_end=interval_end)
 
         self.permits.update(pending_permits)
         self.sources.update(pending_sources)

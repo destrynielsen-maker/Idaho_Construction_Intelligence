@@ -1,0 +1,180 @@
+import csv
+import json
+from pathlib import Path
+from tempfile import TemporaryDirectory
+from types import SimpleNamespace
+import unittest
+
+from idaho_permits.progress_exports import write_progress_exports
+
+
+NOW = '2026-11-29T18:21:13+00:00'
+PRIOR_REFRESH = '2026-11-28T18:35:06+00:00'
+URL = 'https://example.gov/permits'
+
+
+def record(issuer, permit_id, *, record_kind='building_permit', **values):
+    return dict(key=f'ID:{issuer}:{permit_id}'.upper(), state='ID', issuer=issuer, permit_id=permit_id,
+                record_kind=record_kind, stage='planning' if record_kind == 'planning' else 'issued',
+                source_url=URL, source_name='Official register', last_observed_at=NOW, changes=[], **values)
+
+
+def event(event_id, **values):
+    return dict(dict(event_id=event_id, field='stage', previous_value='review_approved_no_issue',
+                     new_value='issued', observed_at=NOW, event_date='2026-11-29', source_name='Official register',
+                     source_url=URL, source_status='Active / In Progress', verified=True), **values)
+
+
+class ProgressExportsTests(unittest.TestCase):
+    def setUp(self):
+        directory = TemporaryDirectory()
+        self.addCleanup(directory.cleanup)
+        self.public = Path(directory.name)
+        self.data = self.public / 'data'
+        self.data.mkdir()
+        self.sources = dict(generated_at=NOW, collector_status=[], directory=[], reporting_v1={'schema_version': 1})
+        (self.data / 'sources.json').write_text(json.dumps(self.sources), encoding='utf-8')
+        (self.data / 'permit-progress.json').write_bytes(b'{"compatibility":"preserve legacy dashboard"}')
+
+    def read_json(self, name):
+        return json.loads((self.data / name).read_text(encoding='utf-8'))
+
+    def read_csv(self, name):
+        with (self.data / name).open(encoding='utf-8', newline='') as stream:
+            return list(csv.DictReader(stream))
+
+    def export(self, permits=(), sources=(), statuses=(), reports=()):
+        ledger = SimpleNamespace(permits={entry['key']: entry for entry in permits}, sources=dict(enumerate(sources)))
+        write_progress_exports(self.public, ledger, statuses, {'sources': reports}, NOW)
+
+    def test_exports_preserve_compatibility_and_split_planning_by_stable_key(self):
+        issued = record('Canyon County', 'SAME-ID', issued_flag=True, issue_date='2026-11-12',
+                        evidence_conflicts=['Source status is generic.'], project_name='  =2+2',
+                        source_evidence={'PemitIssued': 'True', 'PermitIssuedDate': '2026-11-12',
+                                         'private_notes': 'private specimen'},
+                        named_parties=[dict(name='Example Builder LLC', role='general_contractor', source_url=URL,
+                                            source_role='Registered builder', account_notes='private specimen')],
+                        branch_relationship='private specimen')
+        planning = record('Boise', 'SAME-ID', record_kind='planning', source_status='Pending',
+                          project_name='Plan A, Phase 3', private_note='private specimen')
+        unknown = record('Canyon County', 'NO-ISSUE')
+        self.export([issued, planning, unknown])
+
+        building_rows = {row['key']: row for row in self.read_csv('permit-progress.csv')}
+        self.assertEqual(set(building_rows), {issued['key'], unknown['key']})
+        published = building_rows[issued['key']]
+        self.assertEqual((published['issue_date'], published['issued_flag'], published['first_observed_at']),
+                         ('2026-11-12', 'true', ''))
+        self.assertEqual(published['project_name'], "'  =2+2")
+        self.assertEqual(json.loads(published['source_evidence']),
+                         {'PemitIssued': 'True', 'PermitIssuedDate': '2026-11-12'})
+        self.assertEqual(json.loads(published['evidence_conflicts']), issued['evidence_conflicts'])
+        self.assertEqual(json.loads(published['named_parties']), [dict(name='Example Builder LLC',
+                         role='general_contractor', source_url=URL, source_role='Registered builder')])
+        self.assertEqual(building_rows[unknown['key']]['issued_flag'], '')
+        self.assertEqual(building_rows[unknown['key']]['named_parties'], '[]')
+
+        plan, = self.read_json('planning.json')['planning']
+        csv_plan, = self.read_csv('planning.csv')
+        self.assertEqual(plan['key'], planning['key'])
+        self.assertEqual(csv_plan['key'], plan['key'])
+        self.assertEqual(csv_plan['project_name'], plan['project_name'])
+        self.assertEqual(csv_plan['source_status'], plan['source_status'])
+        self.assertIsNone(plan['issue_date'])
+        sources = self.read_json('sources.json')
+        self.assertEqual({key: sources[key] for key in self.sources}, self.sources)
+        self.assertEqual((self.data / 'permit-progress.json').read_bytes(), b'{"compatibility":"preserve legacy dashboard"}')
+        for path in self.data.iterdir():
+            self.assertNotIn('private specimen', path.read_text(encoding='utf-8'))
+
+    def test_only_verified_building_transitions_receive_standalone_events(self):
+        permit = record('Canyon County', 'T-1')
+        transition = event('event-1', dealer_branch='private specimen',
+                           source_evidence={'pdf_page': '7', 'pdf_sha256': 'a' * 64})
+        no_date = event('event-2', field='source_status', previous_value='Old status', new_value='New status',
+                        event_date=None)
+        permit['changes'] = [event('legacy', verified=None), transition, transition, no_date]
+        plan = record('Boise', 'PLAN-1', record_kind='planning')
+        plan['changes'] = [event('plan-status')]
+        self.export([permit, plan])
+
+        payload = self.read_json('permit-events.json')
+        self.assertEqual(payload['generated_at'], NOW)
+        self.assertEqual([row['event_id'] for row in payload['events']], ['event-1', 'event-2'])
+        for json_row, csv_row in zip(payload['events'], self.read_csv('permit-events.csv'), strict=True):
+            self.assertEqual(json_row['permit_key'], permit['key'])
+            for field in ('event_id', 'permit_key', 'observed_at', 'source_url', 'source_status'):
+                self.assertEqual(json_row[field], csv_row[field])
+            self.assertEqual(csv_row['event_date'], json_row['event_date'] or '')
+            self.assertEqual(json.loads(csv_row['previous_value']), json_row['previous_value'])
+            self.assertEqual(json.loads(csv_row['new_value']), json_row['new_value'])
+            self.assertEqual(json.loads(csv_row['source_evidence']), json_row['source_evidence'])
+            self.assertNotIn('dealer_branch', json_row)
+
+    def test_conflicting_event_ids_fail_before_any_public_file_changes(self):
+        first = record('Canyon County', 'T-1')
+        second = record('Boise', 'T-2')
+        first['changes'] = [event('same-id')]
+        second['changes'] = [event('same-id')]
+        with self.assertRaisesRegex(ValueError, 'different verified events'):
+            self.export([first, second])
+        self.assertEqual(self.read_json('sources.json'), self.sources)
+        self.assertFalse((self.data / 'permit-events.csv').exists())
+
+    def test_source_health_preserves_verified_history_without_widening_coverage(self):
+        tracker = dict(state='ID', issuer='Canyon County', source_name='Canyon County DSD Building Permit Tracker',
+                       source_url=URL, last_successful_refresh=PRIOR_REFRESH, latest_date_covered='2026-11-27')
+        boise_issue = dict(state='ID', issuer='Boise', source_name='Boise Accela (issued new buildings, 45-day window)',
+                           source_url=URL, last_successful_refresh=PRIOR_REFRESH,
+                           latest_official_record_date='2026-11-24', coverage_start='2026-10-15', coverage_end='2026-11-28')
+        boise_plan = dict(state='ID', issuer='Boise', source_name='Boise Development Tracker (planning cases)',
+                          source_url=URL, last_successful_refresh=None)
+        statuses = [dict(source='Canyon County', status='error', note='Tracker timed out', source_url=URL),
+                    dict(source='Boise Issued Building Permits', status='ok', source_url=URL),
+                    dict(source='Boise', status='ok', progress_complete=False, source_url=URL),
+                    dict(source='Nampa', status='degraded', note='Issued residential fallback only', source_url=URL)]
+        reports = [dict(id='canyon-county', mode='automatic', last_attempt_at=NOW, collection_outcome='error',
+                        latest_authoritative_date='2026-11-24'),
+                   dict(id='boise-planning', mode='automatic', last_success_at=NOW),
+                   dict(id='coverage-gap', label='Uncollected issuer', mode='lookup', coverage='Search by known permit')]
+        self.export(sources=[boise_plan, boise_issue, tracker], statuses=statuses, reports=reports)
+
+        rows = self.read_json('sources.json')['source_health']
+        by_name = {row['source_name']: row for row in rows}
+        canyon = by_name[tracker['source_name']]
+        self.assertEqual((canyon['status'], canyon['last_attempt_at'], canyon['last_successful_refresh']),
+                         ('failed', NOW, PRIOR_REFRESH))
+        self.assertEqual(canyon['latest_official_record_date'], '2026-11-24')
+        self.assertIsNone(canyon['coverage_start'])
+        self.assertIsNone(canyon['coverage_end'])
+        self.assertEqual(canyon['limitation'], 'Tracker timed out')
+        issued = by_name[boise_issue['source_name']]
+        self.assertEqual((issued['issuer'], issued['status'], issued['coverage_start'], issued['coverage_end']),
+                         ('Boise', 'successful', '2026-10-15', '2026-11-28'))
+        self.assertEqual(issued['record_kind'], 'building_permit')
+        self.assertEqual(by_name[boise_plan['source_name']]['status'], 'partial')
+        self.assertEqual(by_name[boise_plan['source_name']]['record_kind'], 'planning')
+        self.assertIsNone(by_name[boise_plan['source_name']]['last_successful_refresh'])
+        self.assertEqual(by_name['Nampa']['status'], 'partial')
+        self.assertEqual(by_name['Uncollected issuer']['status'], 'lookup_only')
+        csv_rows = self.read_csv('source-health.csv')
+        self.assertEqual(len(csv_rows), len(rows))
+        for json_row, csv_row in zip(rows, csv_rows, strict=True):
+            self.assertEqual(csv_row, {key: '' if value is None else value for key, value in json_row.items()})
+
+    def test_alternate_scope_does_not_inherit_current_attempt_or_coverage(self):
+        fallback = dict(state='ID', issuer='Nampa', source_name='Nampa Civic Access (issued new dwellings only)',
+                        source_url=URL, last_successful_refresh=PRIOR_REFRESH, coverage_start='2026-11-22',
+                        coverage_end='2026-11-28')
+        status = dict(source='Nampa', status='degraded', progress_source_name='Nampa weekly PDF',
+                      note='The latest PDF was incomplete.', source_url=URL)
+        self.export(sources=[fallback], statuses=[status])
+        health = {row['source_name']: row for row in self.read_json('sources.json')['source_health']}
+        retained = health[fallback['source_name']]
+        current = health[status['progress_source_name']]
+        self.assertEqual((retained['status'], retained['last_attempt_at'], retained['last_successful_refresh']),
+                         ('unknown', None, PRIOR_REFRESH))
+        self.assertEqual(retained['coverage_end'], '2026-11-28')
+        self.assertEqual((current['status'], current['last_attempt_at'], current['last_successful_refresh']),
+                         ('partial', NOW, None))
+        self.assertIsNone(current['coverage_end'])

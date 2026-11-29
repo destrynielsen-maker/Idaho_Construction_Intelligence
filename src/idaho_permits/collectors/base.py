@@ -13,3 +13,4 @@ class CollectorResult:
     progress_complete: bool=False
     progress_source_name: str | None=None
     progress_coverage_end: str | None=None
+    progress_coverage_start: str | None=None

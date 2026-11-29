@@ -72,7 +72,9 @@ def parse_batch(payload, lo, hi):
         note += f' Verified {len(permits)} of {observed} search results; {unavailable} case detail page(s) unavailable.'
     return CollectorResult('Nampa', SITE+'#/search', permits, note, status='degraded',
         latest_issued_date=max(p.issued_date for p in permits), report_period_end=hi.isoformat(),
-        progress=[issued_progress(permit) for permit in permits], progress_complete=unavailable == 0,
+        progress=[issued_progress(permit, evidence_version='nampa-civic-access-v1', party_role='contractor',
+                                  source_role=permit.raw.get('contractor_role')) for permit in permits],
+        progress_complete=unavailable == 0, progress_coverage_start=lo.isoformat(),
         progress_source_name='Nampa Civic Access (issued new dwellings only)')
 
 def collect_css(today=None):
