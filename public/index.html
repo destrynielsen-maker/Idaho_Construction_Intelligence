@@ -412,12 +412,18 @@ const sourceProfiles={
   'Bingham County':['bingham-county-issued','Bingham County','Issued building permits','Bingham County issued residential and commercial building permits in Permit Progress'],
   'Emmett':['emmett-approvals','City of Emmett','Building review approvals','City of Emmett monthly new-home building review approvals in Permit Progress'],
   'Jefferson County':['jefferson-county-applications','Jefferson County','Building applications','Jefferson County administered structural building applications in Permit Progress'],
+  'Victor':['victor-planning','City of Victor','Planning only','City of Victor land-use and subdivision case statuses in Permit Progress'],
   'Post Falls':['post-falls','Post Falls','Issued building permits','City of Post Falls rolling 90-day building permit window'],
   'Meridian':['meridian','Meridian','Issued building permits','City of Meridian building permit reports'],
   'Nampa':['nampa','Nampa','Issued building permits','City of Nampa weekly building permit reports'],
+  'Garden City':['garden-city','Garden City','Issued building permits','City of Garden City issued new buildings'],
+  'Hailey':['hailey','Hailey','Issued building permits','City of Hailey issued new buildings'],
+  'Blackfoot':['blackfoot','Blackfoot','Issued building permits','City of Blackfoot issued detached new homes'],
+  'Moscow':['moscow','Moscow','Issued building permits','City of Moscow issued new single-family and commercial buildings'],
+  'Bannock County':['bannock-county','Bannock County','Issued building permits','Bannock County issued new single-family dwellings'],
 };
 const sourceGapProfiles={
-  'eastern-idaho-issued-gap':['Eastern Idaho coverage gaps','City-issued permits not collected','Idaho Falls, Rexburg, Pocatello and Blackfoot city-issued permits'],
+  'eastern-idaho-issued-gap':['Eastern Idaho coverage gaps','City-issued permits not collected','Idaho Falls, Rexburg and Pocatello city-issued permits'],
 };
 function safeDate(d){return typeof d==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(d)}
 function safeTimestamp(d){return d&&Number.isFinite(new Date(d).getTime())?mt(d):'Unknown'}

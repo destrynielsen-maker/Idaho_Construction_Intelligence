@@ -190,3 +190,30 @@ test('freshness is from the exact issuer and source stream', () => {
   assert.match(csv, /2026-11-26/);
   assert.doesNotMatch(csv, /2026-11-23/);
 });
+
+test('permit progress coverage cards use the matching planning or issued report', () => {
+  const { context } = runtime();
+  const generated_at = '2026-11-28T06:00:00Z';
+  const profiles = [
+    ['Victor', 'victor-planning'], ['Garden City', 'garden-city'], ['Hailey', 'hailey'],
+    ['Blackfoot', 'blackfoot'], ['Moscow', 'moscow'], ['Bannock County', 'bannock-county'],
+  ];
+  const snapshot = {
+    generated_at,
+    collector_status: profiles.map(([source]) => ({ source, status: 'ok', records_seen: 3 })),
+    reporting_v1: { schema_version: 1, generated_at, sources: profiles.map(([name, id]) => ({
+      id, label: name, coverage: name + ' verified scope', collection_outcome: 'success',
+      observed_records: 3, last_success_at: generated_at,
+      latest_authoritative_date: name === 'Victor' ? null : '2026-11-24',
+      latest_date_kind: name === 'Victor' ? null : 'issued',
+    })) },
+  };
+  for (const [name, id] of profiles) {
+    const card = context.sourceCardData(snapshot).find(entry => entry.raw?.source === name);
+    assert.equal(card.id, id);
+    const html = context.sourceCard(card, snapshot);
+    assert.ok(html.includes(name + ' verified scope'));
+    assert.match(html, name === 'Victor' ? /Planning only[\s\S]+Latest planning date<\/dt><dd>Unknown/
+                                       : /Issued building permits[\s\S]+Latest issued date<\/dt><dd>2026-11-24/);
+  }
+});
