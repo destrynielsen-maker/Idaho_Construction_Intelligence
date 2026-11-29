@@ -17,6 +17,7 @@ DATE = re.compile(r'\d{2}-[A-Za-z]{3}-\d{2}')
 
 
 class HaileyPermitCollector(MonthlyReportCollector):
+    track_issued_progress = True
     name = 'Hailey'
     county = 'Blaine'
     source_name = 'City of Hailey detailed issued building permit report'

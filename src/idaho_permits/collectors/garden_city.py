@@ -17,6 +17,7 @@ EXCLUDED = re.compile(r'\b(?:existing building|shell finish|tenant improvement|r
 
 
 class GardenCityPermitCollector(MonthlyReportCollector):
+    track_issued_progress = True
     name = 'Garden City'
     county = 'Ada'
     source_name = 'Garden City issued building permit CSV'

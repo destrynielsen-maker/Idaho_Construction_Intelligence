@@ -8,6 +8,7 @@ from pypdf import PdfReader
 
 from .base import CollectorResult
 from .common import discover_links, get
+from .issued_progress import issued_progress
 from ..models import Permit
 
 
@@ -59,7 +60,10 @@ class KootenaiCountyCollector:
         permits = []
         parsed_reports = []
         seen_permits = set()
-        for start, label, url in report_links[:6]:
+        selected = report_links[:6]
+        today = date.today()
+        progress, conflicting, coverage, matched_reports = {}, set(), [], 0
+        for start, label, url in selected:
             response = get(url, referer=ARCHIVE_URL)
             if "pdf" not in response.headers.get("content-type", "").lower() and not response.content.startswith(b"%PDF"):
                 continue
@@ -70,17 +74,39 @@ class KootenaiCountyCollector:
                 if permit.key not in seen_permits:
                     permits.append(permit)
                     seen_permits.add(permit.key)
+            if not start or start > today or start.weekday() != 6 or not re.search(r'(?m)^\s*PERMITS ISSUED\s*$', text) or not re.search(
+                    r'Permit/Issue\s+Type/SubType/Status', text):
+                continue
+            end = start + timedelta(days=6)
+            dates = [date.fromisoformat(permit.issued_date) for permit in parsed]
+            if any(not start <= issued <= min(end, today) for issued in dates):
+                continue
+            matched_reports += 1
+            coverage.append(end if end <= today else max(dates, default=start))
+            for permit in parsed:
+                prior = progress.get(permit.key)
+                if prior and prior['issue_date'] != permit.issued_date:
+                    conflicting.add(permit.key)
+                progress.setdefault(permit.key, issued_progress(permit))
 
         latest_start, latest_label, latest_url = report_links[0]
         note = "Latest weekly archive reports: " + "; ".join(parsed_reports[:3])
         if latest_start:
             # Kootenai names each report for the Sunday starting the reporting week.
             latest_end = latest_start + timedelta(days=6)
-            age = (date.today() - latest_end).days
+            age = (today - latest_end).days
             note += f". Latest report period {latest_start.isoformat()} through {latest_end.isoformat()} ({age} days old)"
             if age > self.freshness_days:
                 note += f" WARNING: newest published Kootenai weekly report is older than {self.freshness_days} days"
-        return CollectorResult(self.name, latest_url, permits, note)
+        result = CollectorResult(self.name, latest_url, permits, note)
+        if matched_reports:
+            result.progress = [row for key, row in progress.items() if key not in conflicting]
+            result.progress_complete = matched_reports == len(selected) and not conflicting
+            result.progress_source_name = 'Kootenai County weekly building permit report'
+            result.progress_coverage_end = max(coverage).isoformat()
+            if not result.progress_complete:
+                result.note += '. Permit Progress excludes any report period or issue date with unresolved evidence.'
+        return result
 
 
 def _layout_pdf_text(content: bytes) -> str:

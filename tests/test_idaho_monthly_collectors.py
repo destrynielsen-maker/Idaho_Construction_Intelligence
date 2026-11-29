@@ -56,6 +56,13 @@ class IdahoMonthlyCollectorTests(TestCase):
         self.assertEqual(get.call_args.args, (oct_url,))
         self.assertEqual(result.latest_issued_date, '2026-10-09')
         self.assertEqual(result.report_period_end, '2026-10-31')
+        self.assertEqual(result.progress_source_name, collector.source_name)
+        self.assertEqual(result.progress_coverage_end, '2026-10-31')
+        self.assertTrue(result.progress_complete)
+        self.assertEqual([(row['permit_id'], row['stage'], row['issue_date']) for row in result.progress],
+                         [('BLD-001', 'issued', '2026-10-07'), ('BLD-002', 'issued', '2026-10-08')])
+        self.assertTrue(all(row['issued_flag'] is True and row['inspection_status'] == 'unknown'
+                            for row in result.progress))
 
     def test_garden_rejects_out_of_period_issued_record_and_duplicate_identity(self):
         collector = GardenCityPermitCollector()
