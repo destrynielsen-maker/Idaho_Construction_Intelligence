@@ -5,6 +5,7 @@ from datetime import date, datetime, timedelta, timezone
 import requests
 
 from .base import CollectorResult
+from .issued_progress import issued_progress
 from ..models import Permit
 
 LAYER_URL = 'https://gis.postfalls.gov/server/rest/services/Building_Permits/FeatureServer/17'
@@ -32,6 +33,15 @@ def _number(value) -> float | None:
         return float(value) if value not in (None, '') else None
     except (TypeError, ValueError):
         return None
+
+
+def _post_falls_progress(permit):
+    try:
+        submitted = date.fromisoformat(_date(permit.raw.get('USER_Date_Submitted')))
+    except (OverflowError, OSError, ValueError):
+        submitted = None
+    received = submitted.isoformat() if submitted and submitted <= date.fromisoformat(permit.issued_date) else None
+    return dict(issued_progress(permit, received_date=received), issued_flag=True)
 
 
 def permit_from_attributes(a: dict, cutoff: date, today: date) -> Permit | None:
@@ -178,5 +188,8 @@ class PostFallsPermitCollector:
             note += f'; newest issued permit {newest.isoformat()} ({age} days old)'
             if age > STALE_AFTER_DAYS:
                 note += f'; WARNING source is more than {STALE_AFTER_DAYS} days behind current date'
+        latest = newest.isoformat() if newest else None
         return CollectorResult(self.name, LAYER_URL, list(unique.values()), note,
-                               latest_issued_date=newest.isoformat() if newest else None)
+                               latest_issued_date=latest, progress=[_post_falls_progress(p) for p in unique.values()],
+                               progress_complete=True, progress_source_name='City of Post Falls Building Permits GIS',
+                               progress_coverage_end=latest)

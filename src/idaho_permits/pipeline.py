@@ -5,15 +5,18 @@ from pathlib import Path
 from .classify import classify_permit
 from .collectors.ada_county import AdaCountyApplicationCollector
 from .collectors.bannock import BannockCountyPermitCollector
+from .collectors.bingham_county import BinghamCountyPermitCollector
 from .collectors.blackfoot import BlackfootPermitCollector
 from .collectors.boise import BoiseDevelopmentCollector,BoiseIssuedPermitCollector
 from .collectors.caldwell import CaldwellCompassCollector
 from .collectors.canyon_county import CanyonCountyPermitCollector
 from .collectors.coeur_dalene import CoeurDAleneCollector
 from .collectors.eagle import EaglePermitCollector
+from .collectors.emmett import EmmettApprovalCollector
 from .collectors.garden_city import GardenCityPermitCollector
 from .collectors.hailey import HaileyPermitCollector
 from .collectors.hayden import HaydenPermitCollector
+from .collectors.jefferson_county import JeffersonCountyApplicationCollector
 from .collectors.jerome import JeromePermitCollector
 from .collectors.kootenai_county import KootenaiCountyCollector
 from .collectors.moscow import MoscowPermitCollector
@@ -21,9 +24,10 @@ from .collectors.nampa import NampaPermitCollector
 from .collectors.post_falls import PostFallsPermitCollector
 from .collectors.report_pages import MeridianCollector
 from .collectors.twin_falls_city import TwinFallsCityPermitCollector
+from .collectors.victor import VictorPlanningCollector
 from .dashboard import write_public_data
 from .feeds import write_all_feeds
-from .progress import PermitProgress
+from .progress import DATE_FIELDS, PermitProgress
 from .reporting import prior_status, reporting_report
 from .storage import load_permits,save_permits
 
@@ -35,17 +39,55 @@ def _verify_history(before, after):
         raise RuntimeError(f"Permit history preservation gate failed: {len(missing)} missing IDs, {len(altered)} altered first-seen timestamps")
 
 
-def _verify_application_progress(issuer, result):
-    if result.source != issuer or result.permits or result.latest_issued_date or not isinstance(result.progress, list):
-        raise ValueError('Application progress source returned unexpected lead data or no progress batch')
+PROGRESS_EVENTS = {
+    'received': ('unknown', 'received_date', 'latest_application_date'),
+    'approval': ('review_approved_no_issue', 'review_date', 'latest_review_date'),
+    'issued': ('issued', 'issue_date', 'latest_issued_date'),
+}
+
+
+def _verify_progress_only(issuer, result, kind):
+    if ((kind not in {'application', 'planning'} and kind not in PROGRESS_EVENTS) or result.source != issuer
+            or result.permits or not isinstance(result.progress, list)):
+        raise ValueError('Progress-only source returned unexpected lead data or no progress batch')
+    event = PROGRESS_EVENTS.get(kind)
+    other_dates = tuple(field for field in DATE_FIELDS if event and field != event[1])
+    expected_kind = 'planning' if kind == 'planning' else 'building_permit'
+    dates = []
     for row in result.progress:
         if (not isinstance(row, dict) or row.get('state') != 'ID' or row.get('issuer') != issuer
-                or row.get('record_kind') != 'building_permit' or row.get('stage') == 'issued'
-                or row.get('issued_flag') is not None or row.get('issue_date') is not None):
+                or row.get('record_kind') != expected_kind):
+            raise ValueError('Progress-only source returned evidence outside its issuer or record scope')
+        if kind == 'planning':
+            if (row.get('stage') != 'planning' or not row.get('source_status')
+                    or any(row.get(field) is not None for field in (
+                        'review_result', 'review_date', 'issued_flag', 'issue_date', 'closed_date', 'source_disposition'))
+                    or row.get('inspection_status') not in (None, 'unknown')):
+                raise ValueError('Planning progress source returned evidence outside its planning observations')
+            continue
+        if kind == 'issued':
+            if row.get('issued_flag') is not True:
+                raise ValueError('Issued progress source returned a permit without verified issuance')
+        elif row.get('stage') == 'issued' or row.get('issued_flag') is not None or row.get('issue_date') is not None:
             raise ValueError('Application progress source returned evidence outside its building application scope')
+        if event:
+            stage, field, _ = event
+            event_date = row.get(field)
+            if row.get('stage') != stage or not isinstance(event_date, str):
+                raise ValueError('Progress-only permit is missing the expected stage or source event date')
+            if (any(row.get(other) is not None for other in other_dates)
+                    or row.get('review_result') != ('Approved' if kind == 'approval' else None)
+                    or row.get('source_disposition') is not None
+                    or row.get('inspection_status') not in (None, 'unknown')):
+                raise ValueError('Progress-only permit contains evidence beyond its declared event')
+            dates.append(event_date)
+    latest_date = max(dates, default=None)
+    if result.latest_issued_date != (latest_date if kind == 'issued' else None):
+        raise ValueError('Progress-only issue date does not match the verified permit records')
+    return latest_date
 
 
-COLLECTORS=[BoiseDevelopmentCollector(),BoiseIssuedPermitCollector(),EaglePermitCollector(),CanyonCountyPermitCollector(),CaldwellCompassCollector(),CoeurDAleneCollector(),KootenaiCountyCollector(),PostFallsPermitCollector(),MeridianCollector(),NampaPermitCollector(),GardenCityPermitCollector(),HaileyPermitCollector(),BlackfootPermitCollector(),MoscowPermitCollector(),BannockCountyPermitCollector(),HaydenPermitCollector(),AdaCountyApplicationCollector(),TwinFallsCityPermitCollector(),JeromePermitCollector()]
+COLLECTORS=[BoiseDevelopmentCollector(),BoiseIssuedPermitCollector(),EaglePermitCollector(),CanyonCountyPermitCollector(),CaldwellCompassCollector(),CoeurDAleneCollector(),KootenaiCountyCollector(),PostFallsPermitCollector(),MeridianCollector(),NampaPermitCollector(),GardenCityPermitCollector(),HaileyPermitCollector(),BlackfootPermitCollector(),MoscowPermitCollector(),BannockCountyPermitCollector(),HaydenPermitCollector(),AdaCountyApplicationCollector(),TwinFallsCityPermitCollector(),JeromePermitCollector(),BinghamCountyPermitCollector(),EmmettApprovalCollector(),JeffersonCountyApplicationCollector(),VictorPlanningCollector()]
 
 def _site_base_url():
     x=os.getenv('SITE_BASE_URL','').strip()
@@ -61,10 +103,10 @@ def run(root: Path):
     progress = PermitProgress.load(progress_store)
     for c in COLLECTORS:
         progress_only = getattr(c, 'progress_only', False) is True
+        progress_kind = getattr(c, 'progress_kind', 'application')
         try:
             r=c.collect()
-            if progress_only:
-                _verify_application_progress(c.name, r)
+            event_date = _verify_progress_only(c.name, r, progress_kind) if progress_only else None
             # A current-only source observation is not a deletion instruction.
             # Omitted keys keep their historical row and last_seen timestamp;
             # the observation applied to reporting includes only returned rows.
@@ -90,7 +132,7 @@ def run(root: Path):
                 p.first_seen_at=old.first_seen_at if old else now; p.last_seen_at=now; existing[p.key]=p
             status={'source':r.source,'status':r.status,'records_seen':len(r.permits),'qualifying_records':qual,'source_url':r.source_url,'note':r.note}
             if omitted_count:status['retained_not_observed_in_latest_pull']=omitted_count
-            if r.latest_issued_date:status['latest_issued_date']=r.latest_issued_date
+            if r.latest_issued_date and not progress_only:status['latest_issued_date']=r.latest_issued_date
             if r.report_period_end:status['report_period_end']=r.report_period_end
             if progress_only:
                 status['progress_only'] = True
@@ -113,9 +155,12 @@ def run(root: Path):
                         status['records_seen'] = len(r.progress)
                         status['progress_retained_records'] = sum(row['issuer'] == issuer and row['source_name'] == progress_source
                                                                 for row in progress.permits.values())
+                        if event_date:
+                            status[PROGRESS_EVENTS[progress_kind][2]] = event_date
                         if r.progress_complete:
                             status['progress_success_at'] = observed_at
-                            status['latest_application_date'] = r.progress_coverage_end
+                            if progress_kind == 'application':
+                                status['latest_application_date'] = r.progress_coverage_end
             statuses.append(status); observations[r.source]=r.permits
         except Exception as e:
             failure = {'source':c.name,'status':'error','records_seen':0,'qualifying_records':0,'source_url':getattr(c,'pdf_url',getattr(c,'landing_url','')),'note':f'{type(e).__name__}: {e}'}

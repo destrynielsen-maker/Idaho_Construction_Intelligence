@@ -12,6 +12,7 @@ ISSUED_ROW = re.compile(r'\b([A-Z]{1,6}-\d{2}-\d+)\s{2,}(\d{1,2}/\d{1,2}/20\d{2}
 
 
 class BannockCountyPermitCollector(MonthlyReportCollector):
+    track_issued_progress = True
     name = 'Bannock County'
     county = 'Bannock'
     source_name = 'Bannock County monthly issued building permits'

@@ -1,4 +1,5 @@
 import json
+from dataclasses import replace
 from datetime import datetime, timezone
 from pathlib import Path
 from tempfile import TemporaryDirectory
@@ -14,6 +15,86 @@ from idaho_permits.storage import save_permits
 
 
 class ProgressPipelineTest(TestCase):
+    def test_planning_status_only_records_change_once_and_preserves_absent_cases(self):
+        url = 'https://example.invalid/city-planning'
+        row = dict(state='ID', issuer='Victor', permit_id='LU2026-01', record_kind='planning', stage='planning',
+                   source_url=url, source_status='Pending')
+        previous = dict(row, permit_id='SD2026-01')
+        batch = CollectorResult('Victor', url, [], progress=[row, previous], progress_complete=True)
+        approved = replace(batch, progress=[dict(row, source_status='Approved')])
+        malformed = replace(batch, progress=[dict(row, source_status='Issued', issue_date='2026-11-25')])
+        source = SimpleNamespace(name='Victor', landing_url=url, progress_only=True, progress_kind='planning',
+                                 collect=Mock(side_effect=[batch, approved, approved, malformed]))
+        with TemporaryDirectory() as directory, patch.object(pipeline, 'COLLECTORS', [source]), \
+                patch.object(pipeline, 'datetime', wraps=datetime) as clock:
+            clock.now.return_value = datetime(2026, 11, 26, 8, tzinfo=timezone.utc)
+            root = Path(directory)
+            self.assertEqual(pipeline.run(root)['sources'][0]['status'], 'ok')
+            clock.now.return_value = datetime(2026, 11, 27, 8, tzinfo=timezone.utc)
+            pipeline.run(root)
+            clock.now.return_value = datetime(2026, 11, 28, 8, tzinfo=timezone.utc)
+            pipeline.run(root)
+            public = root / 'public' / 'data'
+            progress_file = public / 'permit-progress.json'
+            before = progress_file.read_bytes()
+            progress = json.loads(before)
+            first, absent = progress['permits']
+            self.assertEqual(first['changes'], [dict(field='source_status', previous_value='Pending',
+                new_value='Approved', observed_at='2026-11-27T08:00:00+00:00', event_date=None)])
+            self.assertEqual((absent['source_status'], absent['changes']), ('Pending', []))
+            self.assertIsNone(progress['sources'][0]['latest_date_covered'])
+            self.assertEqual(progress['sources'][0]['last_successful_refresh'], '2026-11-28T08:00:00+00:00')
+            result = pipeline.run(root)
+            self.assertEqual(result['sources'][0]['status'], 'error')
+            self.assertEqual(progress_file.read_bytes(), before)
+            self.assertEqual(result['total_stored'], 0)
+            for feed in (root / 'public' / 'feeds').glob('*.xml'):
+                self.assertEqual(ElementTree.parse(feed).findall('./channel/item/guid'), [])
+
+    def test_issued_progress_source_preserves_issue_evidence_without_leads(self):
+        issuer = 'Bingham County'
+        url = 'https://example.invalid/county-issued-reports'
+        stamp = datetime(2026, 11, 28, 8, tzinfo=timezone.utc)
+        issue_date = '2026-10-28'
+        row = dict(state='ID', issuer=issuer, permit_id='BPR-26-01', record_kind='building_permit', stage='issued',
+                   issue_date=issue_date, issued_flag=True, source_url=url)
+        batch = CollectorResult(issuer, url, [], latest_issued_date=issue_date, progress=[row],
+                                progress_complete=True, progress_coverage_end='2026-10-31')
+        lead = Permit('ID', issuer, 'WRONG-LEAD', issue_date, 'New single-family building', 'Example', 'Example', url)
+        source = SimpleNamespace(name=issuer, landing_url=url, progress_only=True, progress_kind='issued',
+            collect=Mock(side_effect=[batch, replace(batch, permits=[lead]), replace(batch, latest_issued_date='2026-10-29'),
+                                      replace(batch, progress=[dict(row, issued_flag=None)]),
+                                      replace(batch, progress=[dict(row, issuer='Blackfoot')]),
+                                      replace(batch, progress=[dict(row, source_disposition='closed')]),
+                                      replace(batch, progress=[dict(row, closed_date='2026-11-02')])]))
+        with TemporaryDirectory() as directory, patch.object(pipeline, 'COLLECTORS', [source]), \
+                patch.object(pipeline, 'datetime', wraps=datetime) as clock:
+            clock.now.return_value = stamp
+            root = Path(directory)
+            public = root/'public'/'data'
+            result = pipeline.run(root)
+            self.assertEqual(result['total_stored'], 0)
+            status, = result['sources']
+            self.assertEqual((status['records_seen'], status['qualifying_records']), (1, 0))
+            self.assertEqual(status['latest_issued_date'], issue_date)
+            self.assertNotIn('latest_application_date', status)
+            source_report = json.loads((public/'sources.json').read_text(encoding='utf-8'))['reporting_v1']['sources'][0]
+            self.assertEqual((source_report['latest_date_kind'], source_report['latest_authoritative_date']), ('issued', issue_date))
+            self.assertEqual((source_report['observed_records'], source_report['retained_records']), (1, 1))
+            before = (public/'permit-progress.json').read_bytes()
+            progress = json.loads(before)
+            self.assertEqual(progress['sources'][0]['latest_date_covered'], '2026-10-31')
+            self.assertEqual((progress['permits'][0]['issued_flag'], progress['permits'][0]['issue_date']), (True, issue_date))
+            for malformed in ('unexpected lead', 'wrong summary date', 'unverified issue flag', 'wrong issuer',
+                              'unverified terminal disposition', 'unverified closure date'):
+                with self.subTest(malformed=malformed):
+                    result = pipeline.run(root)
+                    self.assertEqual(result['sources'][0]['status'], 'error')
+                    self.assertEqual((public/'permit-progress.json').read_bytes(), before)
+                    self.assertEqual(result['total_stored'], 0)
+            for feed in (root/'public'/'feeds').glob('*.xml'):
+                self.assertEqual(ElementTree.parse(feed).findall('./channel/item/guid'), [])
+
     def test_application_only_source_reports_coverage_without_publishing_leads(self):
         url = 'https://example.invalid/county-building-applications'
         stamp = datetime(2026, 11, 28, 8, tzinfo=timezone.utc)

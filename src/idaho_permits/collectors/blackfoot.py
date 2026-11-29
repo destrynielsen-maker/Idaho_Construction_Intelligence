@@ -14,6 +14,7 @@ EXCLUDED = re.compile(r'\b(?:existing|addition|remodel\w*|alter\w*|replacement|r
 
 
 class BlackfootPermitCollector(MonthlyReportCollector):
+    track_issued_progress = True
     name = 'Blackfoot'
     county = 'Bingham'
     source_name = 'City of Blackfoot issued building permit report'

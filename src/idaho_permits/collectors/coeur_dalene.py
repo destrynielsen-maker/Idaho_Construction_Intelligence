@@ -7,6 +7,7 @@ import requests
 
 from .base import CollectorResult
 from .common import BROWSER_HEADERS, pdf_text
+from .issued_progress import issued_progress
 from ..models import Permit
 
 
@@ -44,7 +45,8 @@ class CoeurDAleneCollector:
                 f'for {window}; no report parsed'
             )
 
-        permits = parse(pdf_text(response.content), REPORT_URL)
+        text = pdf_text(response.content)
+        permits = parse(text, REPORT_URL)
         if not permits:
             # No published empty-report marker has been verified. Layout drift and
             # a real absence of primary records are indistinguishable here.
@@ -61,7 +63,16 @@ class CoeurDAleneCollector:
         )
         if newest:
             note += f'; newest primary building permit issued {newest}'
-        return CollectorResult(self.name, REPORT_URL, permits, note)
+        result = CollectorResult(self.name, REPORT_URL, permits, note)
+        headings = {' '.join(line.split()) for line in text.splitlines()}
+        if {'Issued Building Permits', f'From {start:%m/%d/%Y} to {end:%m/%d/%Y}',
+                'Issued: Valuation: Type:'} <= headings:
+            result.progress = [dict(issued_progress(permit), issued_flag=True, source_status='Issued')
+                               for permit in permits]
+            result.progress_complete = True
+            result.progress_source_name = "Coeur d'Alene Issued Permits"
+            result.progress_coverage_end = end.isoformat()
+        return result
 
 
 def money(value: str | None):

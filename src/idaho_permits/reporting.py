@@ -24,6 +24,10 @@ SOURCES = {
     'Blackfoot': ('blackfoot', 'Blackfoot', 'issued', {'City of Blackfoot issued building permit report'}),
     'Moscow': ('moscow', 'Moscow', 'issued', {'City of Moscow Monthly Building Permits Issued'}),
     'Bannock County': ('bannock-county', 'Bannock County', 'issued', {'Bannock County monthly issued building permits'}),
+    'Bingham County': ('bingham-county-issued', 'Bingham County', 'issued', set()),
+    'Emmett': ('emmett-approvals', 'City of Emmett', 'approval', set()),
+    'Jefferson County': ('jefferson-county-applications', 'Jefferson County', 'application', set()),
+    'Victor': ('victor-planning', 'City of Victor', 'planning', set()),
 }
 
 COVERAGE = {
@@ -46,13 +50,16 @@ COVERAGE = {
     'Blackfoot': 'City of Blackfoot · issued detached new homes',
     'Moscow': 'City of Moscow · issued new single-family and commercial buildings',
     'Bannock County': 'Bannock County · county-issued new single-family dwellings',
+    'Bingham County': 'Bingham County · issued residential and commercial building permits in Permit Progress',
+    'Emmett': 'City of Emmett · monthly new-home building review approvals in Permit Progress',
+    'Jefferson County': 'Jefferson County · county-administered structural building applications in Permit Progress',
+    'Victor': 'City of Victor · published land-use and subdivision case status in Permit Progress',
 }
 EASTERN_GAPS = (
-    ('bingham-manual', 'Bingham County', 'manual', 'Bingham County · official reports require manual review; not collected here'),
     ('eastern-idaho-issued-gap', 'Eastern Idaho coverage gaps', 'uncovered',
      'Idaho Falls, Rexburg and Pocatello city-issued permits not collected here'),
 )
-EXPLICIT_REPORT_DATES = {'Meridian','Nampa','Post Falls','Eagle','Garden City','Hailey','Blackfoot','Moscow','Bannock County','Hayden','Twin Falls','Jerome'}
+EXPLICIT_REPORT_DATES = {'Meridian','Nampa','Post Falls','Eagle','Garden City','Hailey','Blackfoot','Moscow','Bannock County','Hayden','Twin Falls','Jerome','Bingham County'}
 
 def prior_status(path: Path):
     try:
@@ -137,7 +144,10 @@ def reporting_report(statuses, observations, permits, original_ids, previous, no
         partial=state in {'degraded','stale'} and has_evidence
         succeeded=state=='ok' and has_evidence
         if progress_only:
-            report_date = validated(status.get('latest_application_date'), today)
+            if kind == 'application':
+                report_date = validated(status.get('latest_application_date'), today)
+            elif kind == 'approval':
+                report_date = validated(status.get('latest_review_date'), today)
             succeeded = state == 'ok' and bool(status.get('progress_success_at'))
             partial = not succeeded and state != 'error' and bool(status.get('records_seen'))
         # Meridian index discovery may fail while its official direct PDFs give

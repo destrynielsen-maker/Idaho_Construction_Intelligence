@@ -25,6 +25,7 @@ def archive_id(url):
 
 
 class MoscowPermitCollector(MonthlyReportCollector):
+    track_issued_progress = True
     name = 'Moscow'
     county = 'Latah'
     source_name = 'City of Moscow Monthly Building Permits Issued'

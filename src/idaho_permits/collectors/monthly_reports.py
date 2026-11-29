@@ -11,6 +11,7 @@ from urllib.parse import quote, urljoin, urlsplit
 from urllib.request import HTTPRedirectHandler, Request, build_opener
 
 from .base import CollectorResult
+from .issued_progress import issued_progress
 from ..models import Permit
 
 
@@ -103,6 +104,7 @@ def pdf_layout(data, *, normalize_rotation=False):
 class MonthlyReportCollector:
     crawl_delay = 0
     scope = 'explicit new-building classes only'
+    track_issued_progress = False
 
     def report_month(self, label, url):
         raise NotImplementedError
@@ -172,8 +174,19 @@ class MonthlyReportCollector:
         recent = selected[0]
         end = recent.replace(day=monthrange(recent.year, recent.month)[1])
         latest = max(observed.values())
-        return CollectorResult(self.name, self.landing_url, permits,
+        result = CollectorResult(self.name, self.landing_url, permits,
             f'{len(observed)} issued permits checked across {len(selected)} monthly reports; '
             f'{len(permits)} accepted ({self.scope}); last issue {latest.isoformat()}.',
             status='stale' if (today - end).days > 60 else 'ok', latest_issued_date=latest.isoformat(),
             report_period_end=end.isoformat())
+        if self.track_issued_progress:
+            if any(permit.jurisdiction != self.name or permit.status != 'Issued'
+                   or (permit.raw or {}).get('issue_date_verified') is not True
+                   or observed.get(permit.permit_number) is None
+                   or observed[permit.permit_number].isoformat() != permit.issued_date for permit in permits):
+                raise ValueError('Permit Progress requires verified issuer and issue date evidence for each permit')
+            result.progress = [issued_progress(permit) for permit in permits]
+            result.progress_complete = True
+            result.progress_source_name = self.source_name
+            result.progress_coverage_end = (end if end <= today else latest).isoformat()
+        return result
