@@ -1,0 +1,93 @@
+name: Synthetic Permit Progress history proof
+
+on:
+  push:
+    branches:
+      - diagnostic/permit-progress-history
+
+permissions:
+  actions: read
+  contents: read
+
+jobs:
+  history-proof:
+    if: ${{ !github.event.deleted }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      PYTHONPATH: src
+      SOURCE_HEAD: ${{ github.event.before }}
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 2
+          persist-credentials: false
+
+      - name: Verify diagnostic checkout
+        env:
+          FORCED: ${{ github.event.forced }}
+        run: |
+          [[ "$GITHUB_REF" == refs/heads/diagnostic/permit-progress-history ]]
+          [[ "$GITHUB_RUN_ATTEMPT" == 1 && "$FORCED" == false ]]
+          [[ "$(git rev-parse HEAD)" == "$GITHUB_SHA" ]]
+
+      - name: Generate and serialize synthetic permit event history
+        if: github.event.created
+        run: |
+          [[ "$SOURCE_HEAD" == 0000000000000000000000000000000000000000 ]]
+          python3 scripts/prove_permit_progress_history.py seed \
+            --output "$RUNNER_TEMP/idaho-history-seed" --repository "$GITHUB_REPOSITORY" \
+            --run-id "$GITHUB_RUN_ID" --head "$GITHUB_SHA"
+
+      - name: Upload the synthetic ledger and provenance
+        if: github.event.created
+        uses: actions/upload-artifact@v4
+        with:
+          name: synthetic-permit-history-${{ github.run_id }}
+          path: |
+            ${{ runner.temp }}/idaho-history-seed/ledger.json
+            ${{ runner.temp }}/idaho-history-seed/manifest.json
+          if-no-files-found: error
+          retention-days: 1
+
+      - name: Resolve the successful seed run at the exact preceding head
+        if: ${{ !github.event.created }}
+        id: seed
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          [[ "$SOURCE_HEAD" =~ ^[a-f0-9]{40}$ ]]
+          [[ "$(git rev-parse HEAD^)" == "$SOURCE_HEAD" ]]
+          [[ "$(git rev-parse 'HEAD^{tree}')" == "$(git rev-parse "$SOURCE_HEAD^{tree}")" ]]
+          runs=$(gh api --method GET "repos/$GITHUB_REPOSITORY/actions/runs" --paginate --slurp \
+            -f head_sha="$SOURCE_HEAD" -f status=success -f event=push -f branch="$GITHUB_REF_NAME")
+          seed_run=$(jq -er --arg head "$SOURCE_HEAD" --arg repo "$GITHUB_REPOSITORY" \
+            --arg branch "$GITHUB_REF_NAME" '
+              [.[].workflow_runs[] | select(
+                .head_sha == $head and .head_branch == $branch and .head_repository.full_name == $repo and
+                .event == "push" and .status == "completed" and .conclusion == "success" and .run_attempt == 1 and
+                (.path | split("@")[0]) == ".github/workflows/permit-progress-history-proof.yml") | .id]
+              | if length == 1 then .[0] else error("Expected one successful seed run at the exact preceding head") end
+            ' <<< "$runs")
+          [[ "$seed_run" =~ ^[1-9][0-9]*$ && "$seed_run" != "$GITHUB_RUN_ID" ]]
+          printf 'run_id=%s\n' "$seed_run" >> "$GITHUB_OUTPUT"
+
+      - name: Download the exact successful seed run artifact
+        if: ${{ !github.event.created }}
+        uses: actions/download-artifact@v4
+        with:
+          name: synthetic-permit-history-${{ steps.seed.outputs.run_id }}
+          path: ${{ runner.temp }}/idaho-history-checkpoint
+          github-token: ${{ github.token }}
+          repository: ${{ github.repository }}
+          run-id: ${{ steps.seed.outputs.run_id }}
+
+      - name: Verify checkpoint hash and replay the unchanged official snapshot
+        if: ${{ !github.event.created }}
+        env:
+          SEED_RUN_ID: ${{ steps.seed.outputs.run_id }}
+        run: |
+          python3 scripts/prove_permit_progress_history.py verify \
+            --output "$RUNNER_TEMP/idaho-history-replay" --checkpoint "$RUNNER_TEMP/idaho-history-checkpoint" \
+            --repository "$GITHUB_REPOSITORY" --run-id "$GITHUB_RUN_ID" --head "$GITHUB_SHA" \
+            --source-run-id "$SEED_RUN_ID" --source-head "$SOURCE_HEAD"
