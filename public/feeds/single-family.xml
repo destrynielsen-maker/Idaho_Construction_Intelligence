@@ -6,7 +6,31 @@
     <description>Idaho Single Family</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 30 Nov 2026 12:42:37 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 18:43:14 +0000</lastBuildDate>
+    <item>
+      <title>[25] Kootenai County: NEW SFR | Wood Residence — 20998 S Watson Rd</title>
+      <link>https://kcgov.us/Archive/ViewFile/Item/3630</link>
+      <description>Issued | SINGLE_FAMILY | ELA CONSTRUCTION LLC | 542,597</description>
+      <guid isPermaLink="false">ID:KOOTENAI COUNTY:RES26-1489</guid>
+    </item>
+    <item>
+      <title>[25] Kootenai County: NEW SFR w/ATTACHED GARAGE | Groth Residence — 2957 [TEMP] E Sundown Drive</title>
+      <link>https://kcgov.us/Archive/ViewFile/Item/3630</link>
+      <description>Issued | SINGLE_FAMILY | TRUE NORTH HOMES LLC DBA | 560,321</description>
+      <guid isPermaLink="false">ID:KOOTENAI COUNTY:RES26-1634</guid>
+    </item>
+    <item>
+      <title>[20] Kootenai County: NEW SFR w/ATTACHED GARAGE | Townsend — 4833 (TEMP) W HIGHLAND</title>
+      <link>https://kcgov.us/Archive/ViewFile/Item/3630</link>
+      <description>Issued | SINGLE_FAMILY | SILVERLEAF BUILDERS LLC | 494,594</description>
+      <guid isPermaLink="false">ID:KOOTENAI COUNTY:RES26-1902</guid>
+    </item>
+    <item>
+      <title>[25] Kootenai County: NEW SFR w/ATTACHED GARAGE | Clagstone Country — 34070 (TEMP) N WANDERING</title>
+      <link>https://kcgov.us/Archive/ViewFile/Item/3630</link>
+      <description>Issued | SINGLE_FAMILY | MOUNTAIN HIGH HOME BUILDERS | 854,312</description>
+      <guid isPermaLink="false">ID:KOOTENAI COUNTY:RES26-1665</guid>
+    </item>
     <item>
       <title>[20] Eagle: New Single Family Home — 6444 W. Carnock Dr.</title>
       <link>https://portal.iworq.net/EAGLE/permit/600/29973196</link>
@@ -56,6 +80,30 @@
       <guid isPermaLink="false">ID:NAMPA:RES-19147-2026</guid>
     </item>
     <item>
+      <title>[20] Canyon County: NEW SFR W/ ATTACHED GARAGE — 3617 E LEWIS LN, Nampa</title>
+      <link>https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1</link>
+      <description>Application under review | SINGLE_FAMILY | REINHART GERRY | 0</description>
+      <guid isPermaLink="false">ID:CANYON COUNTY:BP2026-0885</guid>
+    </item>
+    <item>
+      <title>[20] Canyon County: NEW SFR W/ ATTACHED GARAGE — 0 HWY 20 26, Parma   836600000</title>
+      <link>https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1</link>
+      <description>Building review approved, issuance not recorded | SINGLE_FAMILY | MORRISON JOSHUA | 0</description>
+      <guid isPermaLink="false">ID:CANYON COUNTY:BP2026-0889</guid>
+    </item>
+    <item>
+      <title>[25] Kootenai County: NEW SFR w/ATTACHED GARAGE | DeLanoy — 32608 [TEMP] N LEONARD</title>
+      <link>https://kcgov.us/Archive/ViewFile/Item/3630</link>
+      <description>Issued | SINGLE_FAMILY | SAFEHAVEN HOMES &amp; DESIGN LLC | 765,563</description>
+      <guid isPermaLink="false">ID:KOOTENAI COUNTY:RES26-1799</guid>
+    </item>
+    <item>
+      <title>[25] Kootenai County: NEW SFR w/ATTACHED GARAGE | Timbered Ridge — 24270 [TEMP] N CEYLON RD</title>
+      <link>https://kcgov.us/Archive/ViewFile/Item/3630</link>
+      <description>Issued | SINGLE_FAMILY | TIMBERED RIDGE HOMES LLC | 830,910</description>
+      <guid isPermaLink="false">ID:KOOTENAI COUNTY:RES26-1912</guid>
+    </item>
+    <item>
       <title>[20] Eagle: New Home — 7784 W FLATHEAD LAKE ST</title>
       <link>https://portal.iworq.net/EAGLE/permit/600/29969839</link>
       <description>Stage unknown | SINGLE_FAMILY | Stetson Homes Inc | 0</description>
@@ -84,6 +132,12 @@
       <link>https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/aebe387d-f242-4aaf-8453-b45edb1964f0</link>
       <description>Issued | SINGLE_FAMILY | Hubble Homes LLC | Valuation not reported</description>
       <guid isPermaLink="false">ID:NAMPA:RES-19111-2026</guid>
+    </item>
+    <item>
+      <title>[20] Kootenai County: NEW SFR w/ATTACHED GARAGE | Renko Homes LLC — 26920 [TEMP] N Asulkan</title>
+      <link>https://kcgov.us/Archive/ViewFile/Item/3630</link>
+      <description>Issued | SINGLE_FAMILY | Contractor unknown | 815,094</description>
+      <guid isPermaLink="false">ID:KOOTENAI COUNTY:RES26-1819</guid>
     </item>
     <item>
       <title>[15] Nampa: NEW SFD LT06 BLK01 Stoddard Crossing — 3723 S Anise Ave Nampa ID 83686</title>
@@ -647,7 +701,7 @@
     <item>
       <title>[20] Canyon County: NEW SFR W/ ATTACHED GARAGE AND RV BAY — 14301 RED RIVER AVE, Nampa   836510000</title>
       <link>https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1</link>
-      <description>Building review approved, issuance not recorded | SINGLE_FAMILY | ZZ CONSTRUCTION | 0</description>
+      <description>Building review approved, issuance not recorded | SINGLE_FAMILY | ZZ CONSTRUCTION | 366,714</description>
       <guid isPermaLink="false">ID:CANYON COUNTY:BP2026-0848</guid>
     </item>
     <item>
@@ -1153,60 +1207,6 @@
       <link>https://portal.iworq.net/EAGLE/permit/600/29842535</link>
       <description>Stage unknown | SINGLE_FAMILY | STERLING HOMES INC | 0</description>
       <guid isPermaLink="false">ID:EAGLE:268690</guid>
-    </item>
-    <item>
-      <title>[20] Coeur d'Alene: BUILDING NEW SFD — 1511 N LINCOLN WY</title>
-      <link>https://building.cdaid.org/Reports/IssuedPermits</link>
-      <description>Issued | SINGLE_FAMILY | JASON MORETT DBA HOMES NORTHWEST LLC | 225,000</description>
-      <guid isPermaLink="false">ID:COEUR D'ALENE:151515-B</guid>
-    </item>
-    <item>
-      <title>[20] Boise: 2-10 Kirsten #2 — 6444 S KANARA AVE, Boise ID 83709</title>
-      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00PKM&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
-      <description>Issued | SINGLE_FAMILY | Rocky Allison | 77,990</description>
-      <guid isPermaLink="false">ID:BOISE:BLD26-02427</guid>
-    </item>
-    <item>
-      <title>[20] Boise: 1-10 Kirsten #2 — 6412 S KANARA AVE, Boise ID 83709</title>
-      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00PJU&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
-      <description>Issued | SINGLE_FAMILY | COREY BARTON HOMES INC | 89,990</description>
-      <guid isPermaLink="false">ID:BOISE:BLD26-02424</guid>
-    </item>
-    <item>
-      <title>[20] Boise: Asin Rental — 6216 W YORK ST, Boise ID 83704</title>
-      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00IDI&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
-      <description>Issued | SINGLE_FAMILY | ASIN HOMES LLC | 240,000</description>
-      <guid isPermaLink="false">ID:BOISE:BLD26-01754</guid>
-    </item>
-    <item>
-      <title>[20] Boise: Stutzman Rental — 6214 W YORK ST, 83704</title>
-      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00ID9&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
-      <description>Issued | SINGLE_FAMILY | ASIN HOMES LLC | 240,000</description>
-      <guid isPermaLink="false">ID:BOISE:BLD26-01753</guid>
-    </item>
-    <item>
-      <title>[20] Twin Falls: New single-family building — 572 Brads Pl</title>
-      <link>https://www.tfid.org/Archive/ViewFile/Item/3493#page=6</link>
-      <description>Issued | SINGLE_FAMILY | Hayden Homes Idaho LLC | 281,427</description>
-      <guid isPermaLink="false">ID:TWIN FALLS:26-2976</guid>
-    </item>
-    <item>
-      <title>[25] Kootenai County: NEW SFR | LH Homes LLC — 24990 [TEMP] N Ellington</title>
-      <link>https://kcgov.us/Archive/ViewFile/Item/3605</link>
-      <description>Issued | SINGLE_FAMILY | L H HOMES LLC | 577,899</description>
-      <guid isPermaLink="false">ID:KOOTENAI COUNTY:RES26-1501</guid>
-    </item>
-    <item>
-      <title>[20] Eagle: New Home — 7642 W FLATHEAD LAKE ST</title>
-      <link>https://portal.iworq.net/EAGLE/permit/600/29841822</link>
-      <description>Stage unknown | SINGLE_FAMILY | BOISE PLH, LLC | 0</description>
-      <guid isPermaLink="false">ID:EAGLE:268687</guid>
-    </item>
-    <item>
-      <title>[20] Eagle: New Home — 2096 N HONALEE AVE</title>
-      <link>https://portal.iworq.net/EAGLE/permit/600/29841749</link>
-      <description>Stage unknown | SINGLE_FAMILY | Toll Bros, Inc | 0</description>
-      <guid isPermaLink="false">ID:EAGLE:268686</guid>
     </item>
   </channel>
 </rss>

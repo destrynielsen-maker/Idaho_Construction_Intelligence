@@ -48,6 +48,12 @@
     "valuation_total": 0
   },
   {
+    "contractor": "TIMBERED RIDGE HOMES LLC",
+    "count": 16,
+    "score_total": 400,
+    "valuation_total": 11520206.04
+  },
+  {
     "contractor": "HUBBLE HOMES",
     "count": 11,
     "score_total": 395,
@@ -58,12 +64,6 @@
     "count": 19,
     "score_total": 380,
     "valuation_total": 4100860.7
-  },
-  {
-    "contractor": "TIMBERED RIDGE HOMES LLC",
-    "count": 15,
-    "score_total": 375,
-    "valuation_total": 10689296.11
   },
   {
     "contractor": "CHAMNESS CONSTRUCTION AND DESIGN, LLC",
@@ -222,6 +222,12 @@
     "valuation_total": 1004016.0
   },
   {
+    "contractor": "ELA CONSTRUCTION LLC",
+    "count": 4,
+    "score_total": 117,
+    "valuation_total": 3111317.24
+  },
+  {
     "contractor": "MONARCH CUSTOM HOMES",
     "count": 4,
     "score_total": 102,
@@ -262,12 +268,6 @@
     "count": 2,
     "score_total": 94,
     "valuation_total": 4618842.43
-  },
-  {
-    "contractor": "ELA CONSTRUCTION LLC",
-    "count": 3,
-    "score_total": 92,
-    "valuation_total": 2568720.52
   },
   {
     "contractor": "FOOTHILLS PIS",
@@ -372,6 +372,12 @@
     "valuation_total": 2009412.9400000002
   },
   {
+    "contractor": "TRUE NORTH HOMES LLC DBA",
+    "count": 3,
+    "score_total": 70,
+    "valuation_total": 1569595.21
+  },
+  {
     "contractor": "BIG COUNTRY FENCING",
     "count": 2,
     "score_total": 65,
@@ -444,6 +450,12 @@
     "valuation_total": 909123.38
   },
   {
+    "contractor": "TV GROUP LLC DBA BEAR HOMES",
+    "count": 3,
+    "score_total": 60,
+    "valuation_total": 1061741.1600000001
+  },
+  {
     "contractor": "SCHWEITZER ENGINEERING LABORATORIES INC",
     "count": 1,
     "score_total": 55,
@@ -492,6 +504,18 @@
     "valuation_total": 1100000.0
   },
   {
+    "contractor": "SAFEHAVEN HOMES & DESIGN LLC",
+    "count": 2,
+    "score_total": 50,
+    "valuation_total": 1682572.01
+  },
+  {
+    "contractor": "MOUNTAIN HIGH HOME BUILDERS",
+    "count": 2,
+    "score_total": 50,
+    "valuation_total": 1642118.1
+  },
+  {
     "contractor": "BRADY ERIC OAKLAND",
     "count": 1,
     "score_total": 50,
@@ -514,12 +538,6 @@
     "count": 2,
     "score_total": 45,
     "valuation_total": 819418.3200000001
-  },
-  {
-    "contractor": "TRUE NORTH HOMES LLC DBA",
-    "count": 2,
-    "score_total": 45,
-    "valuation_total": 1009273.98
   },
   {
     "contractor": "SAWYERS CONSTRUCTION",
@@ -768,12 +786,6 @@
     "valuation_total": 610314.24
   },
   {
-    "contractor": "TV GROUP LLC DBA BEAR HOMES",
-    "count": 2,
-    "score_total": 40,
-    "valuation_total": 773588.76
-  },
-  {
     "contractor": "STONE PRECISION CONTRACTORS INC",
     "count": 2,
     "score_total": 40,
@@ -966,12 +978,6 @@
     "valuation_total": 1200000.0
   },
   {
-    "contractor": "SAFEHAVEN HOMES & DESIGN LLC",
-    "count": 1,
-    "score_total": 25,
-    "valuation_total": 917008.96
-  },
-  {
     "contractor": "HAROLD SAND CONSTRUCTION DBA",
     "count": 1,
     "score_total": 25,
@@ -1018,12 +1024,6 @@
     "count": 1,
     "score_total": 25,
     "valuation_total": 577899.07
-  },
-  {
-    "contractor": "MOUNTAIN HIGH HOME BUILDERS",
-    "count": 1,
-    "score_total": 25,
-    "valuation_total": 787805.73
   },
   {
     "contractor": "IDADREAM HOMES LLC",
@@ -1305,7 +1305,7 @@
     "contractor": "ZZ CONSTRUCTION",
     "count": 1,
     "score_total": 20,
-    "valuation_total": 0
+    "valuation_total": 366714.48
   },
   {
     "contractor": "HIGHLAND HOMES LLC",
@@ -2314,5 +2314,23 @@
     "count": 1,
     "score_total": 20,
     "valuation_total": 352936.5
+  },
+  {
+    "contractor": "MORRISON JOSHUA",
+    "count": 1,
+    "score_total": 20,
+    "valuation_total": 0
+  },
+  {
+    "contractor": "REINHART GERRY",
+    "count": 1,
+    "score_total": 20,
+    "valuation_total": 0
+  },
+  {
+    "contractor": "SILVERLEAF BUILDERS LLC",
+    "count": 1,
+    "score_total": 20,
+    "valuation_total": 494594.01
   }
 ]
