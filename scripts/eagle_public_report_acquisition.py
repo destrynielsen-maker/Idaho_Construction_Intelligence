@@ -8,13 +8,13 @@ import json
 import re
 import tempfile
 from pathlib import Path
+from time import monotonic
 from urllib.parse import urlsplit, urljoin, parse_qs
 from datetime import datetime, timedelta
 from zoneinfo import ZoneInfo
 from urllib.robotparser import RobotFileParser
 
 import requests
-from playwright.sync_api import sync_playwright, TimeoutError as PlaywrightTimeout
 
 HOST = "lf.cityofeagle.org"
 ROOT = "https://" + HOST
@@ -23,6 +23,8 @@ PUBLIC_ENTRY = ROOT + "/WebLink/?dbid=0&repo=CityofEagle"
 UA = "EaglePermitReportResearch"
 RESTRICT = re.compile(r"verify (?:that )?you(?:'re| are) not a robot|human verification|captcha|access denied|sign in to continue|login required|authentication required", re.I)
 REPORT = re.compile(r"^Building Permit Report\s*[-–]\s*(\d{1,2})[-./](\d{1,2})[-./](\d{4})$", re.I)
+DIRECTORY_POLLS = 32
+DIRECTORY_WAIT_MS = 250
 
 def check_robots():
     r = requests.get(ROOT + "/robots.txt", headers={"User-Agent": UA}, timeout=15, allow_redirects=False)
@@ -30,8 +32,10 @@ def check_robots():
         return None
     if r.status_code != 200:
         raise RuntimeError("robots policy unavailable: HTTP " + str(r.status_code))
+    if "text/html" in r.headers.get("Content-Type", "").lower() or RESTRICT.search(r.text):
+        raise RuntimeError("robots policy response was not usable")
     parser = RobotFileParser()
-    parser.parse(r.text.splitlines())
+    parser.parse(r.text.lstrip("\ufeff").splitlines())
     if not all(parser.can_fetch(UA, u) for u in (PUBLIC_ENTRY, FOLDER)):
         raise RuntimeError("robots policy prohibits report acquisition")
     return parser
@@ -54,50 +58,114 @@ def public_href(url, robots, kind):
             and q.get("repo")==["CityofEagle"] and q.get("dbid")==["0"]
             and len(q.get("id",[]))==1 and q["id"][0].isdigit())
 
-def discover_reports(page, guard, robots):
-    """Follow only visible report-related directory links from the supplied parent."""
-    today=datetime.now(ZoneInfo("America/Boise")).date()
-    cutoff=today-timedelta(days=45)
-    years={str(today.year), str(cutoff.year)}
-    months=set()
-    for i in range(46):
-        day=today-timedelta(days=i)
-        months.add(day.strftime("%B").lower())
-        months.add(day.strftime("%b").lower())
-        months.add(str(day.month))
-        months.add(f"{day.month:02}")
-    queue=[FOLDER]; seen=set(); reports={}
-    while queue and len(seen)<14:
-        url=queue.pop(0)
-        id_=parse_qs(urlsplit(url).query).get("id",[""])[0]
-        if id_ in seen: continue
-        seen.add(id_)
-        page.goto(url,wait_until="domcontentloaded",timeout=30000)
-        page.wait_for_timeout(1500)
+def _document_id(url):
+    return parse_qs(urlsplit(url).query).get("id", [None])[0]
+
+
+def _at_directory(current, requested, robots):
+    if not allowed_url(current, robots):
+        return False
+    if requested == PUBLIC_ENTRY:
+        url = urlsplit(current)
+        query = parse_qs(url.query)
+        return (url.path.lower() in {"/weblink/", "/weblink/welcome.aspx"}
+                and query.get("repo", ["CityofEagle"]) == ["CityofEagle"]
+                and query.get("dbid", ["0"]) == ["0"])
+    return public_href(current, robots, "Browse") and _document_id(current) == _document_id(requested)
+
+
+def _visible_links(page, robots):
+    links = set()
+    for frame in page.frames:
+        rows = frame.locator("a[href]").evaluate_all(
+            "(els)=>els.filter(e=>e.getClientRects().length).map(e=>[(e.innerText||e.textContent||'').trim(),e.href])"
+        )
+        for label, href in rows:
+            label = " ".join(label.split())
+            if label and len(label) <= 100 and any(public_href(href, robots, kind) for kind in ("Browse", "DocView")):
+                links.add((label, href))
+    return links
+
+
+def _folder_links(links, label, robots):
+    return {href for text, href in links if text.casefold() == label.casefold() and public_href(href, robots, "Browse")}
+
+
+def _directory(page, url, phase, guard, robots, ready):
+    """Read a normal public directory once, then wait for stable visible links."""
+    if not allowed_url(url, robots):
+        raise RuntimeError("robots policy prohibits report acquisition")
+    if not _at_directory(page.url, url, robots):
+        page.goto(url, wait_until="domcontentloaded", timeout=15000)
+    links, previous, settled = set(), None, False
+    deadline = monotonic() + DIRECTORY_POLLS * DIRECTORY_WAIT_MS / 1000
+    for attempt in range(DIRECTORY_POLLS):
         guard()
-        links=[]
-        for fr in page.frames:
-            links.extend(fr.locator("a[href]").evaluate_all("(els)=>els.filter(e=>e.getClientRects().length).map(e=>({label:(e.innerText||e.textContent||'').trim().replace(/\\s+/g,' '),href:e.href}))"))
-        dirs=[]
-        for l in links:
-            label=l["label"]; href=l["href"]
-            if not label or len(label)>100: continue
-            d=report_date(label)
-            if d and cutoff<=d<=today and public_href(href,robots,"DocView"):
-                reports[href]=(d,label,href,page.url)
-            elif public_href(href,robots,"Browse"):
-                low=label.lower().strip()
-                match=("building permit report" in low or low in years or low in months
-                    or any(re.fullmatch(r"(?:\d{1,2}\s*[-. ]\s*)?"+re.escape(m)+r"(?:\s+20\d{2})?",low) for m in months)
-                    or bool(re.fullmatch(r"(?:building permit reports?\s*[-–]?\s*)?(?:"+"|".join(years)+r")",low)))
-                if match:
-                    dirs.append((label,href))
-                    if parse_qs(urlsplit(href).query).get("id",[""])[0] not in seen: queue.append(href)
-        print(json.dumps({"directory":page.url,"report_folders":dirs,"dated_reports":len(reports)}),flush=True)
-    result=sorted(reports.values(),reverse=True)
-    if len(result)<2:
-        raise RuntimeError("Parent directory did not expose two recent weekly reports; inspect directory navigation evidence")
-    return result[:2]
+        links = _visible_links(page, robots) if _at_directory(page.url, url, robots) else set()
+        if links == previous and ready(links):
+            settled = True
+            break
+        previous = links
+        if attempt == DIRECTORY_POLLS - 1 or monotonic() >= deadline:
+            break
+        page.wait_for_timeout(DIRECTORY_WAIT_MS)
+    print(json.dumps({"eagle_discovery": {
+        "phase": phase,
+        "directory_id": _document_id(url),
+        "links": len(links),
+        "dated_reports": sum(report_date(label) is not None and public_href(href, robots, "DocView")
+                             for label, href in links),
+        "ready": settled,
+    }}), flush=True)
+    if not settled:
+        raise RuntimeError("Public report directory did not become ready")
+    return links
+
+
+def _follow_folder(page, url, phase, label, guard, robots):
+    matches = lambda links: _folder_links(links, label, robots)
+    links = _directory(page, url, phase, guard, robots, matches)
+    options = matches(links)
+    if len({_document_id(href) for href in options}) != 1:
+        raise RuntimeError("Public report directory has ambiguous folder links")
+    return min(options)
+
+
+def discover_reports(page, guard, robots, *, today=None):
+    """Follow the public labels for Building Permits, Building Permit Reports and year."""
+    today = today or datetime.now(ZoneInfo("America/Boise")).date()
+    cutoff = today - timedelta(days=45)
+    building = _follow_folder(page, PUBLIC_ENTRY, "entry", "Building Permits", guard, robots)
+    reports = _follow_folder(page, building, "building-permits", "Building Permit Reports", guard, robots)
+    years = sorted({str(today.year), str(cutoff.year)}, reverse=True)
+    folders = _directory(page, reports, "report-folder", guard, robots,
+                         lambda links: any(_folder_links(links, year, robots) for year in years))
+    candidates = {}
+    for year in years:
+        options = _folder_links(folders, year, robots)
+        if not options:
+            continue
+        if len({_document_id(href) for href in options}) != 1:
+            raise RuntimeError("Public report directory has ambiguous year links")
+        folder = min(options)
+
+        def has_reports(links):
+            return any((day := report_date(label)) is not None and str(day.year) == year and
+                       public_href(href, robots, "DocView") for label, href in links)
+
+        links = _directory(page, folder, "year-" + year, guard, robots, has_reports)
+        for label, href in sorted(links):
+            day = report_date(label)
+            if day and str(day.year) == year and cutoff <= day <= today and public_href(href, robots, "DocView"):
+                candidates.setdefault(day, {})[_document_id(href)] = (day, label, href, folder)
+        if len(candidates) >= 2:
+            break
+    if len(candidates) < 2:
+        raise RuntimeError("Public year folders did not expose two recent weekly reports")
+    newest = sorted(candidates, reverse=True)[:2]
+    if any(len(candidates[day]) != 1 for day in newest):
+        raise RuntimeError("Public report directory has ambiguous documents for a selected date")
+    return [next(iter(candidates[day].values())) for day in newest]
 
 def verify_pdf(path):
     raw = path.read_bytes()
@@ -129,6 +197,8 @@ def verify_pdf(path):
 
 
 def main():
+    from playwright.sync_api import sync_playwright, TimeoutError as PlaywrightTimeout
+
     args=argparse.ArgumentParser()
     args.add_argument('--output',type=Path,help='Temporary collector input, not a public export')
     options=args.parse_args()
@@ -199,9 +269,9 @@ def main():
             for report_day, report_title, report_href, report_folder in discovered:
                 for viewer in context.pages:
                     if viewer!=page: viewer.close()
-                page.goto(report_folder,wait_until="domcontentloaded",timeout=30000)
-                page.wait_for_timeout(1500)
-                guard()
+                _directory(page, report_folder, "report-link", guard, robots,
+                           lambda links: any(label == report_title and _document_id(href) == _document_id(report_href)
+                                             and public_href(href, robots, "DocView") for label, href in links))
                 selected=[(label,item) for label,item in entries() if label==report_title and urljoin(page.url,item.get_attribute("href") or "")==report_href and public_href(report_href,robots,"DocView")]
                 if len(selected)!=1:
                     raise RuntimeError("discovered report is not a unique visible document link")

@@ -14,7 +14,9 @@ permissions:
   contents: read
 jobs:
   acquire:
-    if: github.head_ref == 'independent/eagle-official-report-acquisition'
+    if: >-
+      github.head_ref == 'independent/eagle-official-report-acquisition' ||
+      (github.head_ref == 'eagle-official-source-recovery' && github.event.pull_request.head.repo.full_name == github.repository)
     runs-on: ubuntu-latest
     timeout-minutes: 7
     steps:
@@ -35,6 +37,7 @@ jobs:
           PYTHONPATH: src
         run: python scripts/eagle_report_replay.py "$RUNNER_TEMP/eagle-reports.json"
       - name: Run full repository tests
+        if: github.head_ref == 'independent/eagle-official-report-acquisition'
         env:
           PYTHONPATH: src
         run: python -m unittest discover -s tests -v

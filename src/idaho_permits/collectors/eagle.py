@@ -176,7 +176,14 @@ def permits_from_listing(html,base_url=PORTAL_URL):
     return rows
 
 class EaglePermitCollector:
-    name='Eagle'; landing_url=PORTAL_URL
+    name='Eagle'
+
+    @property
+    def landing_url(self):
+        from .eagle_reports import DIRECTORY, enabled
+
+        return DIRECTORY if enabled() else PORTAL_URL
+
     def collect(self):
         from .eagle_reports import enabled, collect_reports
         if enabled():

@@ -22,6 +22,24 @@ from ..classify import classify_permit
 SOURCE="City of Eagle weekly building permit report"
 DIRECTORY="https://lf.cityofeagle.org/WebLink/Browse.aspx?id=100694&dbid=0&repo=CityofEagle"
 SCRIPT=Path(__file__).resolve().parents[3]/"scripts"/"eagle_public_report_acquisition.py"
+DISCOVERY_PHASE = re.compile(r"entry|building-permits|report-folder|year-20\d{2}|report-link")
+ACQUISITION_REASONS = (
+    "robots policy unavailable: HTTP ",
+    "robots policy response was not usable",
+    "robots policy prohibits report acquisition",
+    "restricted public archive response: ",
+    "unexpected or restricted viewer location",
+    "public archive requires verification or authentication",
+    "Public report directory did not become ready",
+    "Public report directory has ambiguous folder links",
+    "Public report directory has ambiguous year links",
+    "Public year folders did not expose two recent weekly reports",
+    "Public report directory has ambiguous documents for a selected date",
+    "discovered report is not a unique visible document link",
+    "public report viewer did not deliver a PDF",
+    "document period does not match directory label",
+    "two distinct reports required",
+)
 KINDS={
     ("Building Residenti","New Home-","New Home"):"New single-family dwelling",
     ("Building Residential","New Home Single","New Home"):"New single-family dwelling",
@@ -108,18 +126,53 @@ def parse_batch(payload,today=None):
     return CollectorResult("Eagle",DIRECTORY,permits,note,status="degraded" if partial or stale else "ok",
         latest_issued_date=latest.isoformat(),report_period_end=max(end_dates).isoformat())
 
+def _as_text(value):
+    return value.decode("utf-8", errors="replace") if isinstance(value, bytes) else (value or "")
+
+
+def _acquisition_failure(error):
+    timed_out = isinstance(error, subprocess.TimeoutExpired)
+    reason = "public archive browser exceeded its timeout" if timed_out else "public archive browser step did not complete"
+    last = _as_text(error.stderr).strip().splitlines()
+    if last and last[-1].startswith("RuntimeError: "):
+        message = last[-1].removeprefix("RuntimeError: ")
+        for allowed in ACQUISITION_REASONS:
+            if message == allowed or (allowed.endswith(": ") and message.startswith(allowed)
+                                       and re.fullmatch(r"(?:[1-5]\d\d|robots)(?:,(?:[1-5]\d\d|robots))*", message[len(allowed):])):
+                reason = message
+                break
+
+    summaries = []
+    for line in _as_text(error.stdout).splitlines():
+        if not line.startswith('{"eagle_discovery":') or len(line) > 500:
+            continue
+        try:
+            item = json.loads(line).get("eagle_discovery")
+        except ValueError:
+            continue
+        if not isinstance(item, dict):
+            continue
+        phase, directory = item.get("phase"), item.get("directory_id")
+        links, reports, ready = item.get("links"), item.get("dated_reports"), item.get("ready")
+        if (not isinstance(phase, str) or not DISCOVERY_PHASE.fullmatch(phase)
+                or (directory is not None and (not isinstance(directory, str) or not re.fullmatch(r"\d{1,12}", directory)))
+                or any(type(value) is not int or not 0 <= value <= 100_000 for value in (links, reports))
+                or type(ready) is not bool or reports > links):
+            continue
+        summaries.append(f"{phase}/{directory or 'root'}: {links} links, {reports} dated, {'ready' if ready else 'waiting'}")
+    return reason + ("; discovery " + " | ".join(summaries[-4:]) if summaries else "")
+
+
 def collect_reports():
     with tempfile.TemporaryDirectory(prefix="eagle-official-") as tmp:
         out=Path(tmp)/"reports.json"
         try:
-            result=subprocess.run([sys.executable,str(SCRIPT),"--output",str(out)],timeout=180,
-                                  capture_output=True,text=True,check=True)
+            subprocess.run([sys.executable,str(SCRIPT),"--output",str(out)],timeout=180,
+                           capture_output=True,text=True,check=True)
             if not out.is_file() or out.stat().st_size>2_000_000:
                 raise ValueError("missing or oversized verified report output")
             return parse_batch(json.loads(out.read_text(encoding="utf-8")))
-        except subprocess.CalledProcessError as e:
-            # Bounded diagnostics, no row data or owner details.
-            err=(e.stderr or "").strip().splitlines()
-            raise RuntimeError("Eagle public report acquisition failed: "+(err[-1][:260] if err else "unknown")) from e
-        except (subprocess.TimeoutExpired,OSError,ValueError,KeyError,TypeError) as e:
+        except (subprocess.CalledProcessError,subprocess.TimeoutExpired) as e:
+            raise RuntimeError("Eagle public report acquisition failed: "+_acquisition_failure(e)) from e
+        except (OSError,ValueError,KeyError,TypeError) as e:
             raise RuntimeError("Eagle public report acquisition failed: "+str(e)[:260]) from e
