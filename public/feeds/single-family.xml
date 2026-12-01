@@ -6,7 +6,7 @@
     <description>Idaho Single Family</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 01 Dec 2026 01:12:29 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 06:55:28 +0000</lastBuildDate>
     <item>
       <title>[20] Boise: 7-17 Barnwood #3 — 7207 S CHINOOK AVE, Boise ID 83709</title>
       <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00UMB&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
@@ -30,6 +30,24 @@
       <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00W8O&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
       <description>Issued | SINGLE_FAMILY | COREY BARTON HOMES INC | 169,990</description>
       <guid isPermaLink="false">ID:BOISE:BLD26-03216</guid>
+    </item>
+    <item>
+      <title>[20] Nampa: NEW SFD LT11 BLK14 Spring Shores #4 — 7170 E Alpine Springs Dr Nampa ID 83687</title>
+      <link>https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/42465b01-0157-4b55-9d03-820b78bfd86c</link>
+      <description>Issued | SINGLE_FAMILY | CBH Homes Inc | Valuation not reported</description>
+      <guid isPermaLink="false">ID:NAMPA:RES-19072-2026</guid>
+    </item>
+    <item>
+      <title>[20] Nampa: NEW SFD LT04 BLK12 Spring Shores #4 — 7249 E Alpine Springs Dr Nampa ID 83687</title>
+      <link>https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/7c1c7217-36c9-410c-8bea-fd0d1b28da79</link>
+      <description>Issued | SINGLE_FAMILY | CBH Homes Inc | Valuation not reported</description>
+      <guid isPermaLink="false">ID:NAMPA:RES-19078-2026</guid>
+    </item>
+    <item>
+      <title>[20] Nampa: NEW SFD LT20 BLK02 CHISUM ESTATES #1 — 4610 E La Grande St Nampa ID 83687</title>
+      <link>https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/9587e3d8-d27b-4ee3-8f1d-997a0fc00266</link>
+      <description>Issued | SINGLE_FAMILY | Tresidio Homes DBA TH Construction | Valuation not reported</description>
+      <guid isPermaLink="false">ID:NAMPA:RES-19145-2026</guid>
     </item>
     <item>
       <title>[25] Kootenai County: NEW SFR | Wood Residence — 20998 S Watson Rd</title>
@@ -1189,24 +1207,6 @@
       <link>https://gis.postfalls.gov/server/rest/services/Building_Permits/FeatureServer/17</link>
       <description>Issued | SINGLE_FAMILY | Contractor unknown | 198,801</description>
       <guid isPermaLink="false">ID:POST FALLS:BLDR-26-855</guid>
-    </item>
-    <item>
-      <title>[25] Kootenai County: NEW SFR w/ATTACHED GARAGE | Timbered Ridge — 23826 N Eclipse Rd [TEMP]</title>
-      <link>https://kcgov.us/Archive/ViewFile/Item/3605</link>
-      <description>Issued | SINGLE_FAMILY | TIMBERED RIDGE HOMES LLC | 603,124</description>
-      <guid isPermaLink="false">ID:KOOTENAI COUNTY:RES26-1786</guid>
-    </item>
-    <item>
-      <title>[25] Kootenai County: NEW SFR w/ATTACHED GARAGE | JHL LLC — 29660 [TEMP] N Sylvan Road</title>
-      <link>https://kcgov.us/Archive/ViewFile/Item/3605</link>
-      <description>Issued | SINGLE_FAMILY | REDTECH LLC | 569,353</description>
-      <guid isPermaLink="false">ID:KOOTENAI COUNTY:RES26-1475</guid>
-    </item>
-    <item>
-      <title>[20] Kootenai County: NEW SFR w/ATTACHED GARAGE |  Frank — 1041 [TEMP] E Yellow Pine</title>
-      <link>https://kcgov.us/Archive/ViewFile/Item/3605</link>
-      <description>Issued | SINGLE_FAMILY | Contractor unknown | 713,115</description>
-      <guid isPermaLink="false">ID:KOOTENAI COUNTY:RES26-0925</guid>
     </item>
   </channel>
 </rss>

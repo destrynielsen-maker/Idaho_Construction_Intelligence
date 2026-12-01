@@ -6,7 +6,7 @@
     <description>Idaho Multifamily</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 01 Dec 2026 01:12:29 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 06:55:28 +0000</lastBuildDate>
     <item>
       <title>[45] Boise: Tresidio Homes HH 10-01 — 4439 E HAYSTACK ST, Boise ID 83716</title>
       <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00WI9&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
@@ -30,6 +30,12 @@
       <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00WID&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
       <description>Issued | MULTIFAMILY | TH CONSTRUCTION LLC DBA TRESIDIO HOMES | 286,000</description>
       <guid isPermaLink="false">ID:BOISE:BLD26-03242</guid>
+    </item>
+    <item>
+      <title>[45] Nampa: New SFD-Duplex LT48 BLK44 Nampa Original — 1604 4th St S Nampa ID 83651</title>
+      <link>https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/4e5a6e74-69ac-4e70-8b9d-51f20b078233</link>
+      <description>Issued | MULTIFAMILY | Matson Home Builders | Valuation not reported</description>
+      <guid isPermaLink="false">ID:NAMPA:RES-15758-2024</guid>
     </item>
     <item>
       <title>[45] Eagle: New Townhome — 7050 W AMAZON DR</title>

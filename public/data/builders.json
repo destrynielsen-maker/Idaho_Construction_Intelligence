@@ -3,7 +3,7 @@
     "contractor": "COREY BARTON HOMES INC",
     "count": 86,
     "score_total": 1882,
-    "valuation_total": 14707573.76
+    "valuation_total": 14707573.759999998
   },
   {
     "contractor": "BLACKROCK HOMES LLC",
@@ -576,6 +576,12 @@
     "valuation_total": 360000.0
   },
   {
+    "contractor": "Matson Home Builders",
+    "count": 1,
+    "score_total": 45,
+    "valuation_total": 0
+  },
+  {
     "contractor": "THE EWING COMPANY INC",
     "count": 1,
     "score_total": 42,
@@ -856,6 +862,12 @@
     "count": 2,
     "score_total": 40,
     "valuation_total": 551572.6
+  },
+  {
+    "contractor": "CBH Homes Inc",
+    "count": 2,
+    "score_total": 40,
+    "valuation_total": 0
   },
   {
     "contractor": "RRC CONTRACTORS INC",
@@ -2338,5 +2350,11 @@
     "count": 1,
     "score_total": 20,
     "valuation_total": 494594.01
+  },
+  {
+    "contractor": "Tresidio Homes DBA TH Construction",
+    "count": 1,
+    "score_total": 20,
+    "valuation_total": 0
   }
 ]
