@@ -6,7 +6,31 @@
     <description>Idaho Single Family</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 30 Nov 2026 18:43:14 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 01:12:29 +0000</lastBuildDate>
+    <item>
+      <title>[20] Boise: 7-17 Barnwood #3 — 7207 S CHINOOK AVE, Boise ID 83709</title>
+      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00UMB&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
+      <description>Issued | SINGLE_FAMILY | COREY BARTON HOMES INC | 146,990</description>
+      <guid isPermaLink="false">ID:BOISE:BLD26-03010</guid>
+    </item>
+    <item>
+      <title>[20] Boise: 8-17 Barnwood #3 — 7201 S CHINOOK AVE, Boise ID 83709</title>
+      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00UMI&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
+      <description>Issued | SINGLE_FAMILY | COREY BARTON HOMES INC | 157,990</description>
+      <guid isPermaLink="false">ID:BOISE:BLD26-03011</guid>
+    </item>
+    <item>
+      <title>[20] Boise: 12-15 Barnwood #3 — 7244 W STEADING ST, Boise ID 83709</title>
+      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00W7L&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
+      <description>Issued | SINGLE_FAMILY | COREY BARTON HOMES INC | 169,490</description>
+      <guid isPermaLink="false">ID:BOISE:BLD26-03212</guid>
+    </item>
+    <item>
+      <title>[20] Boise: 13-15 Barnwood #3 — 7222 W STEADING ST, Boise ID 83709</title>
+      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00W8O&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
+      <description>Issued | SINGLE_FAMILY | COREY BARTON HOMES INC | 169,990</description>
+      <guid isPermaLink="false">ID:BOISE:BLD26-03216</guid>
+    </item>
     <item>
       <title>[25] Kootenai County: NEW SFR | Wood Residence — 20998 S Watson Rd</title>
       <link>https://kcgov.us/Archive/ViewFile/Item/3630</link>
@@ -1183,30 +1207,6 @@
       <link>https://kcgov.us/Archive/ViewFile/Item/3605</link>
       <description>Issued | SINGLE_FAMILY | Contractor unknown | 713,115</description>
       <guid isPermaLink="false">ID:KOOTENAI COUNTY:RES26-0925</guid>
-    </item>
-    <item>
-      <title>[20] Eagle: New Home — 8349 Maclachlan Dr</title>
-      <link>https://portal.iworq.net/EAGLE/permit/600/29862989</link>
-      <description>Stage unknown | SINGLE_FAMILY | AVIMOR DEVELOPMENT LLC | 0</description>
-      <guid isPermaLink="false">ID:EAGLE:268705</guid>
-    </item>
-    <item>
-      <title>[20] Eagle: New Home — 7008 W CRISTOBAL DR</title>
-      <link>https://portal.iworq.net/EAGLE/permit/600/29842729</link>
-      <description>Stage unknown | SINGLE_FAMILY | Toll Bros, Inc | 0</description>
-      <guid isPermaLink="false">ID:EAGLE:268693</guid>
-    </item>
-    <item>
-      <title>[20] Eagle: New Home — 2431 E MONHEGAN DR</title>
-      <link>https://portal.iworq.net/EAGLE/permit/600/29842555</link>
-      <description>Stage unknown | SINGLE_FAMILY | STERLING HOMES INC | 0</description>
-      <guid isPermaLink="false">ID:EAGLE:268691</guid>
-    </item>
-    <item>
-      <title>[20] Eagle: New Home — 2409 E MONHEGAN DR</title>
-      <link>https://portal.iworq.net/EAGLE/permit/600/29842535</link>
-      <description>Stage unknown | SINGLE_FAMILY | STERLING HOMES INC | 0</description>
-      <guid isPermaLink="false">ID:EAGLE:268690</guid>
     </item>
   </channel>
 </rss>

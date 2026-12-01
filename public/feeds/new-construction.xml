@@ -6,7 +6,55 @@
     <description>Idaho New Construction</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 30 Nov 2026 18:43:14 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 01:12:29 +0000</lastBuildDate>
+    <item>
+      <title>[45] Boise: Tresidio Homes HH 10-01 — 4439 E HAYSTACK ST, Boise ID 83716</title>
+      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00WI9&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
+      <description>Issued | MULTIFAMILY | TH CONSTRUCTION LLC DBA TRESIDIO HOMES | 286,000</description>
+      <guid isPermaLink="false">ID:BOISE:BLD26-03239</guid>
+    </item>
+    <item>
+      <title>[45] Boise: Tresidio Homes HH 09-01 — 4427 E HAYSTACK ST, Boise ID 83716</title>
+      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00WIB&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
+      <description>Issued | MULTIFAMILY | TH CONSTRUCTION LLC DBA TRESIDIO HOMES | 286,000</description>
+      <guid isPermaLink="false">ID:BOISE:BLD26-03240</guid>
+    </item>
+    <item>
+      <title>[45] Boise: Tresidio Homes HH 08-01 — 4413 E HAYSTACK ST, Boise ID 83716</title>
+      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00WIC&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
+      <description>Issued | MULTIFAMILY | TH CONSTRUCTION LLC DBA TRESIDIO HOMES | 286,000</description>
+      <guid isPermaLink="false">ID:BOISE:BLD26-03241</guid>
+    </item>
+    <item>
+      <title>[45] Boise: Tresidio Homes HH 07-01 — 4405 E HAYSTACK ST, Boise ID 83716</title>
+      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00WID&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
+      <description>Issued | MULTIFAMILY | TH CONSTRUCTION LLC DBA TRESIDIO HOMES | 286,000</description>
+      <guid isPermaLink="false">ID:BOISE:BLD26-03242</guid>
+    </item>
+    <item>
+      <title>[20] Boise: 7-17 Barnwood #3 — 7207 S CHINOOK AVE, Boise ID 83709</title>
+      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00UMB&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
+      <description>Issued | SINGLE_FAMILY | COREY BARTON HOMES INC | 146,990</description>
+      <guid isPermaLink="false">ID:BOISE:BLD26-03010</guid>
+    </item>
+    <item>
+      <title>[20] Boise: 8-17 Barnwood #3 — 7201 S CHINOOK AVE, Boise ID 83709</title>
+      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00UMI&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
+      <description>Issued | SINGLE_FAMILY | COREY BARTON HOMES INC | 157,990</description>
+      <guid isPermaLink="false">ID:BOISE:BLD26-03011</guid>
+    </item>
+    <item>
+      <title>[20] Boise: 12-15 Barnwood #3 — 7244 W STEADING ST, Boise ID 83709</title>
+      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00W7L&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
+      <description>Issued | SINGLE_FAMILY | COREY BARTON HOMES INC | 169,490</description>
+      <guid isPermaLink="false">ID:BOISE:BLD26-03212</guid>
+    </item>
+    <item>
+      <title>[20] Boise: 13-15 Barnwood #3 — 7222 W STEADING ST, Boise ID 83709</title>
+      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00W8O&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
+      <description>Issued | SINGLE_FAMILY | COREY BARTON HOMES INC | 169,990</description>
+      <guid isPermaLink="false">ID:BOISE:BLD26-03216</guid>
+    </item>
     <item>
       <title>[25] Kootenai County: NEW SFR | Wood Residence — 20998 S Watson Rd</title>
       <link>https://kcgov.us/Archive/ViewFile/Item/3630</link>
@@ -1159,54 +1207,6 @@
       <link>https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf</link>
       <description>Stage unknown | MULTIFAMILY | River valley framing llc | 170,139</description>
       <guid isPermaLink="false">ID:MERIDIAN:R-NEW-2026-0937</guid>
-    </item>
-    <item>
-      <title>[45] Meridian: New single-family townhome unit to be built in Pioma subdivision. — 3973 E DITMARS DR</title>
-      <link>https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf</link>
-      <description>Stage unknown | MULTIFAMILY | River valley framing llc | 170,535</description>
-      <guid isPermaLink="false">ID:MERIDIAN:R-NEW-2026-0935</guid>
-    </item>
-    <item>
-      <title>[20] Meridian: New Single Family Residential New — 3085 E MARDIA ST</title>
-      <link>https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf</link>
-      <description>Stage unknown | SINGLE_FAMILY | HHS CONSTRUCTION LLC | 385,009</description>
-      <guid isPermaLink="false">ID:MERIDIAN:R-NEW-2026-0988</guid>
-    </item>
-    <item>
-      <title>[20] Meridian: New Single Family Residential — 2661 E DARCY CT</title>
-      <link>https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf</link>
-      <description>Stage unknown | SINGLE_FAMILY | HIGHLAND HOMES LLC | 394,354</description>
-      <guid isPermaLink="false">ID:MERIDIAN:R-NEW-2026-0866</guid>
-    </item>
-    <item>
-      <title>[20] Boise: 3-17 Barnwood #3 — 7027 W STEADING ST, Boise ID 83709</title>
-      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00U5R&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
-      <description>Issued | SINGLE_FAMILY | COREY BARTON HOMES INC | 155,990</description>
-      <guid isPermaLink="false">ID:BOISE:BLD26-02970</guid>
-    </item>
-    <item>
-      <title>[20] Boise: 5416 W TARGEE — 5416 W TARGEE ST, Boise ID 83705</title>
-      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00F7L&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
-      <description>Issued | SINGLE_FAMILY | RETRO HOMES INC | 325,000</description>
-      <guid isPermaLink="false">ID:BOISE:BLD26-01448</guid>
-    </item>
-    <item>
-      <title>[15] Post Falls: New Single Family Residential — 3563 N SEGAR LOOP, POST FALLS ID 83854</title>
-      <link>https://gis.postfalls.gov/server/rest/services/Building_Permits/FeatureServer/17</link>
-      <description>Issued | SINGLE_FAMILY | Contractor unknown | 266,555</description>
-      <guid isPermaLink="false">ID:POST FALLS:BLDR-26-879</guid>
-    </item>
-    <item>
-      <title>[15] Post Falls: New Single Family Residential — 2090 N SKAGIT DR, POST FALLS ID 83854</title>
-      <link>https://gis.postfalls.gov/server/rest/services/Building_Permits/FeatureServer/17</link>
-      <description>Issued | SINGLE_FAMILY | Contractor unknown | 386,753</description>
-      <guid isPermaLink="false">ID:POST FALLS:BLDR-26-878</guid>
-    </item>
-    <item>
-      <title>[15] Hailey: New single-family building — 192 San Badger Dr.</title>
-      <link>https://haileycityhall.org/wp-content/uploads/2026/11/10-October-Detailed-Month_Year-End-Final.pdf#page=1</link>
-      <description>Issued | SINGLE_FAMILY | Contractor unknown | 320,112</description>
-      <guid isPermaLink="false">ID:HAILEY:26-201</guid>
     </item>
   </channel>
 </rss>
