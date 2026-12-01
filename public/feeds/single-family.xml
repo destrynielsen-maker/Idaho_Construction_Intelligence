@@ -6,7 +6,7 @@
     <description>Idaho Single Family</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 01 Dec 2026 12:50:38 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 18:47:16 +0000</lastBuildDate>
     <item>
       <title>[20] Boise: 7-17 Barnwood #3 — 7207 S CHINOOK AVE, Boise ID 83709</title>
       <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00UMB&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
@@ -68,6 +68,12 @@
       <guid isPermaLink="false">ID:KOOTENAI COUNTY:RES26-1902</guid>
     </item>
     <item>
+      <title>[20] Canyon County: NEW SFR ONLY — 0 LEWIS LN, Nampa   0</title>
+      <link>https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1</link>
+      <description>Building review approved, issuance not recorded | SINGLE_FAMILY | JUDD JORDAN | 0</description>
+      <guid isPermaLink="false">ID:CANYON COUNTY:BP2026-0894</guid>
+    </item>
+    <item>
       <title>[25] Kootenai County: NEW SFR w/ATTACHED GARAGE | Clagstone Country — 34070 (TEMP) N WANDERING</title>
       <link>https://kcgov.us/Archive/ViewFile/Item/3630</link>
       <description>Issued | SINGLE_FAMILY | MOUNTAIN HIGH HOME BUILDERS | 854,312</description>
@@ -124,7 +130,7 @@
     <item>
       <title>[20] Canyon County: NEW SFR W/ ATTACHED GARAGE — 3617 E LEWIS LN, Nampa</title>
       <link>https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1</link>
-      <description>Application under review | SINGLE_FAMILY | REINHART GERRY | 0</description>
+      <description>Building review approved, issuance not recorded | SINGLE_FAMILY | REINHART GERRY | 0</description>
       <guid isPermaLink="false">ID:CANYON COUNTY:BP2026-0885</guid>
     </item>
     <item>
@@ -1201,12 +1207,6 @@
       <link>https://gis.postfalls.gov/server/rest/services/Building_Permits/FeatureServer/17</link>
       <description>Issued | SINGLE_FAMILY | Contractor unknown | 287,730</description>
       <guid isPermaLink="false">ID:POST FALLS:BLDR-26-856</guid>
-    </item>
-    <item>
-      <title>[15] Post Falls: New Single Family Residential — 5287 E EARLY DAWN AVE, POST FALLS ID 83854</title>
-      <link>https://gis.postfalls.gov/server/rest/services/Building_Permits/FeatureServer/17</link>
-      <description>Issued | SINGLE_FAMILY | Contractor unknown | 198,801</description>
-      <guid isPermaLink="false">ID:POST FALLS:BLDR-26-855</guid>
     </item>
   </channel>
 </rss>

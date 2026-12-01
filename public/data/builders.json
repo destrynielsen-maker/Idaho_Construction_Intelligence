@@ -870,6 +870,12 @@
     "valuation_total": 0
   },
   {
+    "contractor": "CANNON FARMHOUSE",
+    "count": 2,
+    "score_total": 40,
+    "valuation_total": 522312.0
+  },
+  {
     "contractor": "RRC CONTRACTORS INC",
     "count": 1,
     "score_total": 40,
@@ -1722,12 +1728,6 @@
     "valuation_total": 327337.68
   },
   {
-    "contractor": "CANNON FARMHOUSE",
-    "count": 1,
-    "score_total": 20,
-    "valuation_total": 264368.04
-  },
-  {
     "contractor": "INMAN DARIN R",
     "count": 1,
     "score_total": 20,
@@ -2353,6 +2353,12 @@
   },
   {
     "contractor": "Tresidio Homes DBA TH Construction",
+    "count": 1,
+    "score_total": 20,
+    "valuation_total": 0
+  },
+  {
+    "contractor": "JUDD JORDAN",
     "count": 1,
     "score_total": 20,
     "valuation_total": 0

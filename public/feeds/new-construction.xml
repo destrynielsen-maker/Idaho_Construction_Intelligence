@@ -6,7 +6,7 @@
     <description>Idaho New Construction</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 01 Dec 2026 12:50:38 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 18:47:16 +0000</lastBuildDate>
     <item>
       <title>[45] Boise: Tresidio Homes HH 10-01 — 4439 E HAYSTACK ST, Boise ID 83716</title>
       <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00WI9&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
@@ -98,6 +98,12 @@
       <guid isPermaLink="false">ID:KOOTENAI COUNTY:RES26-1902</guid>
     </item>
     <item>
+      <title>[20] Canyon County: NEW SFR ONLY — 0 LEWIS LN, Nampa   0</title>
+      <link>https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1</link>
+      <description>Building review approved, issuance not recorded | SINGLE_FAMILY | JUDD JORDAN | 0</description>
+      <guid isPermaLink="false">ID:CANYON COUNTY:BP2026-0894</guid>
+    </item>
+    <item>
       <title>[25] Kootenai County: NEW SFR w/ATTACHED GARAGE | Clagstone Country — 34070 (TEMP) N WANDERING</title>
       <link>https://kcgov.us/Archive/ViewFile/Item/3630</link>
       <description>Issued | SINGLE_FAMILY | MOUNTAIN HIGH HOME BUILDERS | 854,312</description>
@@ -154,7 +160,7 @@
     <item>
       <title>[20] Canyon County: NEW SFR W/ ATTACHED GARAGE — 3617 E LEWIS LN, Nampa</title>
       <link>https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1</link>
-      <description>Application under review | SINGLE_FAMILY | REINHART GERRY | 0</description>
+      <description>Building review approved, issuance not recorded | SINGLE_FAMILY | REINHART GERRY | 0</description>
       <guid isPermaLink="false">ID:CANYON COUNTY:BP2026-0885</guid>
     </item>
     <item>
@@ -1201,12 +1207,6 @@
       <link>https://about.meridiancity.org/media/2supipdx/weekly-reports-1122026-1182026.pdf</link>
       <description>Stage unknown | SINGLE_FAMILY | BLACKROCK HOMES LLC | 149,727</description>
       <guid isPermaLink="false">ID:MERIDIAN:R-NEW-2026-0948</guid>
-    </item>
-    <item>
-      <title>[20] Meridian: NEW SINGLE FAMILY RESIDENTIAL C ITY OF M ERIDIAN 7 P AGE # BUILDING PERMITS FOR THE WEEK (48) — 1983 W SMOKEY LAKE DR</title>
-      <link>https://about.meridiancity.org/media/2supipdx/weekly-reports-1122026-1182026.pdf</link>
-      <description>Stage unknown | SINGLE_FAMILY | TH CONSTRUCTION LLC | 289,861</description>
-      <guid isPermaLink="false">ID:MERIDIAN:R-NEW-2026-0885</guid>
     </item>
   </channel>
 </rss>
