@@ -6,7 +6,31 @@
     <description>Idaho New Construction</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 01 Dec 2026 18:47:16 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 01:07:44 +0000</lastBuildDate>
+    <item>
+      <title>[20] Boise: Sycamore Residence — 3801 W CATALPA DR, Boise ID 83703</title>
+      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00KFL&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
+      <description>Issued | SINGLE_FAMILY | WILLBECK LLC | 360,000</description>
+      <guid isPermaLink="false">ID:BOISE:BLD26-01933</guid>
+    </item>
+    <item>
+      <title>[20] Nampa: NEW SFD LT10 BLK01 La Paloma Blanca #1 — 4620 E Patricia Ct Nampa ID 83687</title>
+      <link>https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/9f23ac87-031f-47ad-b6e8-3be4eecbbf18</link>
+      <description>Issued | SINGLE_FAMILY | IPF Construction LLC | Valuation not reported</description>
+      <guid isPermaLink="false">ID:NAMPA:RES-18754-2026</guid>
+    </item>
+    <item>
+      <title>[20] Nampa: NEW SFD LT07 BLK02 CAYUSE RIDGE — 950 W Galloper St Nampa ID 83686</title>
+      <link>https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/7a63e8ea-fecc-45ad-b46e-910972b0a6eb</link>
+      <description>Issued | SINGLE_FAMILY | Hayden Homes Idaho LLC | Valuation not reported</description>
+      <guid isPermaLink="false">ID:NAMPA:RES-19113-2026</guid>
+    </item>
+    <item>
+      <title>[20] Nampa: NEW SFD LT28 BLK08 CHERRY GROVE #5 — 7688 E Myrtle Beach Dr Nampa ID 83687</title>
+      <link>https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/1103ae98-9a3b-4a71-afdb-aa272fa2aa3c</link>
+      <description>Issued | SINGLE_FAMILY | KB Home Idaho LLC | Valuation not reported</description>
+      <guid isPermaLink="false">ID:NAMPA:RES-19159-2026</guid>
+    </item>
     <item>
       <title>[45] Boise: Tresidio Homes HH 10-01 — 4439 E HAYSTACK ST, Boise ID 83716</title>
       <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00WI9&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
@@ -1183,30 +1207,6 @@
       <link>https://about.meridiancity.org/media/2supipdx/weekly-reports-1122026-1182026.pdf</link>
       <description>Stage unknown | SINGLE_FAMILY | BLACKROCK HOMES LLC | 155,566</description>
       <guid isPermaLink="false">ID:MERIDIAN:R-NEW-2026-0952</guid>
-    </item>
-    <item>
-      <title>[20] Meridian: New single family dwelling — 1703 E OVERT DR</title>
-      <link>https://about.meridiancity.org/media/2supipdx/weekly-reports-1122026-1182026.pdf</link>
-      <description>Stage unknown | SINGLE_FAMILY | BLACKROCK HOMES LLC | 154,908</description>
-      <guid isPermaLink="false">ID:MERIDIAN:R-NEW-2026-0951</guid>
-    </item>
-    <item>
-      <title>[20] Meridian: New single family dwelling — 1695 E OVERT DR</title>
-      <link>https://about.meridiancity.org/media/2supipdx/weekly-reports-1122026-1182026.pdf</link>
-      <description>Stage unknown | SINGLE_FAMILY | BLACKROCK HOMES LLC | 149,727</description>
-      <guid isPermaLink="false">ID:MERIDIAN:R-NEW-2026-0950</guid>
-    </item>
-    <item>
-      <title>[20] Meridian: New single family dwelling — 1681 E OVERT DR</title>
-      <link>https://about.meridiancity.org/media/2supipdx/weekly-reports-1122026-1182026.pdf</link>
-      <description>Stage unknown | SINGLE_FAMILY | BLACKROCK HOMES LLC | 155,566</description>
-      <guid isPermaLink="false">ID:MERIDIAN:R-NEW-2026-0949</guid>
-    </item>
-    <item>
-      <title>[20] Meridian: New single family dwelling — 1673 E OVERT DR</title>
-      <link>https://about.meridiancity.org/media/2supipdx/weekly-reports-1122026-1182026.pdf</link>
-      <description>Stage unknown | SINGLE_FAMILY | BLACKROCK HOMES LLC | 149,727</description>
-      <guid isPermaLink="false">ID:MERIDIAN:R-NEW-2026-0948</guid>
     </item>
   </channel>
 </rss>

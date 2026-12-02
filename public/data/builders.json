@@ -114,6 +114,12 @@
     "valuation_total": 1549000.0
   },
   {
+    "contractor": "Hayden Homes Idaho LLC",
+    "count": 12,
+    "score_total": 240,
+    "valuation_total": 2634674.5799999996
+  },
+  {
     "contractor": "COOK BROTHERS CONSTRUCTION INC",
     "count": 8,
     "score_total": 240,
@@ -136,12 +142,6 @@
     "count": 11,
     "score_total": 220,
     "valuation_total": 0
-  },
-  {
-    "contractor": "Hayden Homes Idaho LLC",
-    "count": 11,
-    "score_total": 220,
-    "valuation_total": 2634674.5799999996
   },
   {
     "contractor": "WOLVERTON HOMES LLC",
@@ -2362,5 +2362,23 @@
     "count": 1,
     "score_total": 20,
     "valuation_total": 0
+  },
+  {
+    "contractor": "IPF Construction LLC",
+    "count": 1,
+    "score_total": 20,
+    "valuation_total": 0
+  },
+  {
+    "contractor": "KB Home Idaho LLC",
+    "count": 1,
+    "score_total": 20,
+    "valuation_total": 0
+  },
+  {
+    "contractor": "WILLBECK LLC",
+    "count": 1,
+    "score_total": 20,
+    "valuation_total": 360000.0
   }
 ]

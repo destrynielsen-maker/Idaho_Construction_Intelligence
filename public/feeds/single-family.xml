@@ -6,7 +6,31 @@
     <description>Idaho Single Family</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 01 Dec 2026 18:47:16 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 01:07:44 +0000</lastBuildDate>
+    <item>
+      <title>[20] Boise: Sycamore Residence — 3801 W CATALPA DR, Boise ID 83703</title>
+      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00KFL&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
+      <description>Issued | SINGLE_FAMILY | WILLBECK LLC | 360,000</description>
+      <guid isPermaLink="false">ID:BOISE:BLD26-01933</guid>
+    </item>
+    <item>
+      <title>[20] Nampa: NEW SFD LT10 BLK01 La Paloma Blanca #1 — 4620 E Patricia Ct Nampa ID 83687</title>
+      <link>https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/9f23ac87-031f-47ad-b6e8-3be4eecbbf18</link>
+      <description>Issued | SINGLE_FAMILY | IPF Construction LLC | Valuation not reported</description>
+      <guid isPermaLink="false">ID:NAMPA:RES-18754-2026</guid>
+    </item>
+    <item>
+      <title>[20] Nampa: NEW SFD LT07 BLK02 CAYUSE RIDGE — 950 W Galloper St Nampa ID 83686</title>
+      <link>https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/7a63e8ea-fecc-45ad-b46e-910972b0a6eb</link>
+      <description>Issued | SINGLE_FAMILY | Hayden Homes Idaho LLC | Valuation not reported</description>
+      <guid isPermaLink="false">ID:NAMPA:RES-19113-2026</guid>
+    </item>
+    <item>
+      <title>[20] Nampa: NEW SFD LT28 BLK08 CHERRY GROVE #5 — 7688 E Myrtle Beach Dr Nampa ID 83687</title>
+      <link>https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/1103ae98-9a3b-4a71-afdb-aa272fa2aa3c</link>
+      <description>Issued | SINGLE_FAMILY | KB Home Idaho LLC | Valuation not reported</description>
+      <guid isPermaLink="false">ID:NAMPA:RES-19159-2026</guid>
+    </item>
     <item>
       <title>[20] Boise: 7-17 Barnwood #3 — 7207 S CHINOOK AVE, Boise ID 83709</title>
       <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00UMB&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
@@ -1183,30 +1207,6 @@
       <link>https://www.tfid.org/Archive/ViewFile/Item/3493#page=6</link>
       <description>Issued | SINGLE_FAMILY | R &amp; N Faught | 331,839</description>
       <guid isPermaLink="false">ID:TWIN FALLS:26-3003</guid>
-    </item>
-    <item>
-      <title>[15] Post Falls: New Single Family Residential — 3614 N MAY ELLA LN, POST FALLS ID 83854</title>
-      <link>https://gis.postfalls.gov/server/rest/services/Building_Permits/FeatureServer/17</link>
-      <description>Issued | SINGLE_FAMILY | Contractor unknown | 409,351</description>
-      <guid isPermaLink="false">ID:POST FALLS:BLDR-26-882</guid>
-    </item>
-    <item>
-      <title>[15] Post Falls: New Single Family Residential — 5239 E EARLY DAWN AVE, POST FALLS ID 83854</title>
-      <link>https://gis.postfalls.gov/server/rest/services/Building_Permits/FeatureServer/17</link>
-      <description>Issued | SINGLE_FAMILY | Contractor unknown | 160,912</description>
-      <guid isPermaLink="false">ID:POST FALLS:BLDR-26-866</guid>
-    </item>
-    <item>
-      <title>[15] Post Falls: New Single Family Residential — 5255 E EARLY DAWN AVE, POST FALLS ID 83854</title>
-      <link>https://gis.postfalls.gov/server/rest/services/Building_Permits/FeatureServer/17</link>
-      <description>Issued | SINGLE_FAMILY | Contractor unknown | 198,801</description>
-      <guid isPermaLink="false">ID:POST FALLS:BLDR-26-857</guid>
-    </item>
-    <item>
-      <title>[15] Post Falls: New Single Family Residential — 3570 N SEGAR LOOP, POST FALLS ID 83854</title>
-      <link>https://gis.postfalls.gov/server/rest/services/Building_Permits/FeatureServer/17</link>
-      <description>Issued | SINGLE_FAMILY | Contractor unknown | 287,730</description>
-      <guid isPermaLink="false">ID:POST FALLS:BLDR-26-856</guid>
     </item>
   </channel>
 </rss>
