@@ -636,12 +636,6 @@
     "valuation_total": 1697391
   },
   {
-    "contractor": "BRADSHAW CUSTOM HOMES",
-    "count": 2,
-    "score_total": 40,
-    "valuation_total": 296644.32
-  },
-  {
     "contractor": "Sunlite Homes",
     "count": 2,
     "score_total": 40,
@@ -874,6 +868,12 @@
     "count": 2,
     "score_total": 40,
     "valuation_total": 522312.0
+  },
+  {
+    "contractor": "SQUAW BUTTE HOMES LLC",
+    "count": 2,
+    "score_total": 40,
+    "valuation_total": 379852.8
   },
   {
     "contractor": "RRC CONTRACTORS INC",
@@ -1270,6 +1270,12 @@
     "count": 1,
     "score_total": 25,
     "valuation_total": 560843.3
+  },
+  {
+    "contractor": "BRADSHAW CUSTOM HOMES",
+    "count": 1,
+    "score_total": 20,
+    "valuation_total": 296644.32
   },
   {
     "contractor": "Stetson Homes Inc",
@@ -2238,12 +2244,6 @@
     "valuation_total": 370284.36
   },
   {
-    "contractor": "SQUAW BUTTE HOMES LLC",
-    "count": 1,
-    "score_total": 20,
-    "valuation_total": 379852.8
-  },
-  {
     "contractor": "JONES BRET",
     "count": 1,
     "score_total": 20,
@@ -2334,12 +2334,6 @@
     "valuation_total": 352936.5
   },
   {
-    "contractor": "MORRISON JOSHUA",
-    "count": 1,
-    "score_total": 20,
-    "valuation_total": 0
-  },
-  {
     "contractor": "REINHART GERRY",
     "count": 1,
     "score_total": 20,
@@ -2380,5 +2374,17 @@
     "count": 1,
     "score_total": 20,
     "valuation_total": 360000.0
+  },
+  {
+    "contractor": "BOEPPLE SHANNON",
+    "count": 1,
+    "score_total": 20,
+    "valuation_total": 0
+  },
+  {
+    "contractor": "GINGRICH HOMES LLC.",
+    "count": 1,
+    "score_total": 20,
+    "valuation_total": 0
   }
 ]

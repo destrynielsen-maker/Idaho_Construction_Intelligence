@@ -6,7 +6,7 @@
     <description>Idaho Single Family</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 02 Dec 2026 12:51:11 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 18:49:47 +0000</lastBuildDate>
     <item>
       <title>[20] Boise: Sycamore Residence — 3801 W CATALPA DR, Boise ID 83703</title>
       <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00KFL&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
@@ -30,6 +30,24 @@
       <link>https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/1103ae98-9a3b-4a71-afdb-aa272fa2aa3c</link>
       <description>Issued | SINGLE_FAMILY | KB Home Idaho LLC | Valuation not reported</description>
       <guid isPermaLink="false">ID:NAMPA:RES-19159-2026</guid>
+    </item>
+    <item>
+      <title>[20] Canyon County: NEW SFR W/ ATTACHED GARAGE — 7060 E CHICKEN HAWK LOOP, Nampa   836860000</title>
+      <link>https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1</link>
+      <description>Building review approved, issuance not recorded | SINGLE_FAMILY | GINGRICH HOMES LLC. | 0</description>
+      <guid isPermaLink="false">ID:CANYON COUNTY:BP2026-0901</guid>
+    </item>
+    <item>
+      <title>[20] Canyon County: NEW SFR W/ ATTACHED GARAGE — 0 BOWMONT RD, Nampa   836860000</title>
+      <link>https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1</link>
+      <description>Building review approved, issuance not recorded | SINGLE_FAMILY | BOEPPLE SHANNON | 0</description>
+      <guid isPermaLink="false">ID:CANYON COUNTY:BP2026-0903</guid>
+    </item>
+    <item>
+      <title>[20] Canyon County: NEW SFR W/ ATTACHED GARAGE — 0 FARGO RD, Wilder   836760000</title>
+      <link>https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1</link>
+      <description>Building review approved, issuance not recorded | SINGLE_FAMILY | SQUAW BUTTE HOMES LLC | 0</description>
+      <guid isPermaLink="false">ID:CANYON COUNTY:BP2026-0905</guid>
     </item>
     <item>
       <title>[20] Boise: 7-17 Barnwood #3 — 7207 S CHINOOK AVE, Boise ID 83709</title>
@@ -158,12 +176,6 @@
       <guid isPermaLink="false">ID:CANYON COUNTY:BP2026-0885</guid>
     </item>
     <item>
-      <title>[20] Canyon County: NEW SFR W/ ATTACHED GARAGE — 0 HWY 20 26, Parma   836600000</title>
-      <link>https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1</link>
-      <description>Building review approved, issuance not recorded | SINGLE_FAMILY | MORRISON JOSHUA | 0</description>
-      <guid isPermaLink="false">ID:CANYON COUNTY:BP2026-0889</guid>
-    </item>
-    <item>
       <title>[25] Kootenai County: NEW SFR w/ATTACHED GARAGE | DeLanoy — 32608 [TEMP] N LEONARD</title>
       <link>https://kcgov.us/Archive/ViewFile/Item/3630</link>
       <description>Issued | SINGLE_FAMILY | SAFEHAVEN HOMES &amp; DESIGN LLC | 765,563</description>
@@ -282,12 +294,6 @@
       <link>https://portal.iworq.net/EAGLE/permit/600/29962964</link>
       <description>Stage unknown | SINGLE_FAMILY | AVIMOR DEVELOPMENT LLC | 0</description>
       <guid isPermaLink="false">ID:EAGLE:269503</guid>
-    </item>
-    <item>
-      <title>[20] Canyon County: NEW SFR W/ ATTACHED GARAGE — 27261 IRON HORSE DR, Caldwell   836070000</title>
-      <link>https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1</link>
-      <description>Building review approved, issuance not recorded | SINGLE_FAMILY | BRADSHAW CUSTOM HOMES | 0</description>
-      <guid isPermaLink="false">ID:CANYON COUNTY:BP2026-0879</guid>
     </item>
     <item>
       <title>[20] Boise: 32-5 Barnwood #3 — 7080 W SANDGROUSE ST, Boise ID 83709</title>
@@ -773,7 +779,7 @@
     <item>
       <title>[20] Canyon County: NEW SFR W/ ATTACHED GARAGE AND RV BAY — 14301 RED RIVER AVE, Nampa   836510000</title>
       <link>https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1</link>
-      <description>Building review approved, issuance not recorded | SINGLE_FAMILY | ZZ CONSTRUCTION | 366,714</description>
+      <description>Issued | SINGLE_FAMILY | ZZ CONSTRUCTION | 366,714</description>
       <guid isPermaLink="false">ID:CANYON COUNTY:BP2026-0848</guid>
     </item>
     <item>
@@ -1145,7 +1151,7 @@
     <item>
       <title>[20] Canyon County: NEW SFR W/ ATTACHED GARAGE — 27246 IRON HORSE DR, Caldwell   836070000</title>
       <link>https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1</link>
-      <description>Building review approved, issuance not recorded | SINGLE_FAMILY | BRADSHAW CUSTOM HOMES | 296,644</description>
+      <description>Issued | SINGLE_FAMILY | BRADSHAW CUSTOM HOMES | 296,644</description>
       <guid isPermaLink="false">ID:CANYON COUNTY:BP2026-0814</guid>
     </item>
     <item>
@@ -1201,12 +1207,6 @@
       <link>https://www.tfid.org/Archive/ViewFile/Item/3493#page=6</link>
       <description>Issued | SINGLE_FAMILY | Western Sky Homes | 352,936</description>
       <guid isPermaLink="false">ID:TWIN FALLS:26-2908</guid>
-    </item>
-    <item>
-      <title>[20] Twin Falls: New single-family building — 3148 Scorpio Lane</title>
-      <link>https://www.tfid.org/Archive/ViewFile/Item/3493#page=6</link>
-      <description>Issued | SINGLE_FAMILY | R &amp; N Faught | 331,839</description>
-      <guid isPermaLink="false">ID:TWIN FALLS:26-3003</guid>
     </item>
   </channel>
 </rss>
