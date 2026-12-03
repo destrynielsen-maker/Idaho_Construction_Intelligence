@@ -342,6 +342,12 @@
     "valuation_total": 1295181.24
   },
   {
+    "contractor": "ANTHEM PACIFIC HOMES LLC",
+    "count": 4,
+    "score_total": 80,
+    "valuation_total": 1734233.1400000001
+  },
+  {
     "contractor": "BENWAY QUALITY HOMES INC",
     "count": 3,
     "score_total": 75,
@@ -460,6 +466,12 @@
     "count": 3,
     "score_total": 60,
     "valuation_total": 1061741.1600000001
+  },
+  {
+    "contractor": "RAINEY DESIGN GROUP LLC",
+    "count": 3,
+    "score_total": 60,
+    "valuation_total": 785587.95
   },
   {
     "contractor": "SCHWEITZER ENGINEERING LABORATORIES INC",
@@ -832,18 +844,6 @@
     "count": 2,
     "score_total": 40,
     "valuation_total": 904940.78
-  },
-  {
-    "contractor": "ANTHEM PACIFIC HOMES LLC",
-    "count": 2,
-    "score_total": 40,
-    "valuation_total": 895060.44
-  },
-  {
-    "contractor": "RAINEY DESIGN GROUP LLC",
-    "count": 2,
-    "score_total": 40,
-    "valuation_total": 441630.32999999996
   },
   {
     "contractor": "Josh Ruf Custom Homes LLC",
@@ -2383,6 +2383,18 @@
   },
   {
     "contractor": "GINGRICH HOMES LLC.",
+    "count": 1,
+    "score_total": 20,
+    "valuation_total": 0
+  },
+  {
+    "contractor": "FAIN JORDAN",
+    "count": 1,
+    "score_total": 20,
+    "valuation_total": 333421.44
+  },
+  {
+    "contractor": "MORRISON JOSHUA",
     "count": 1,
     "score_total": 20,
     "valuation_total": 0

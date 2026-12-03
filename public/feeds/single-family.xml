@@ -6,7 +6,7 @@
     <description>Idaho Single Family</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 03 Dec 2026 12:51:11 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 18:44:42 +0000</lastBuildDate>
     <item>
       <title>[20] Nampa: NEW SFD LT13 BLK07 Chisum Estates #01 — 4558 E Troubadour Dr Nampa ID 83687</title>
       <link>https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/33ade781-e3dc-4dd6-ab82-5e3ad2b30b10</link>
@@ -116,7 +116,7 @@
       <guid isPermaLink="false">ID:KOOTENAI COUNTY:RES26-1902</guid>
     </item>
     <item>
-      <title>[20] Canyon County: NEW SFR ONLY — 0 LEWIS LN, Nampa   0</title>
+      <title>[20] Canyon County: NEW SFR ONLY — 14278 LEWIS LN, Nampa   0</title>
       <link>https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1</link>
       <description>Building review approved, issuance not recorded | SINGLE_FAMILY | JUDD JORDAN | 0</description>
       <guid isPermaLink="false">ID:CANYON COUNTY:BP2026-0894</guid>
@@ -180,6 +180,12 @@
       <link>https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1</link>
       <description>Building review approved, issuance not recorded | SINGLE_FAMILY | REINHART GERRY | 0</description>
       <guid isPermaLink="false">ID:CANYON COUNTY:BP2026-0885</guid>
+    </item>
+    <item>
+      <title>[20] Canyon County: NEW SFR W/ ATTACHED GARAGE — 0 HWY 20 26, Parma   836600000</title>
+      <link>https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1</link>
+      <description>Building review approved, issuance not recorded | SINGLE_FAMILY | MORRISON JOSHUA | 0</description>
+      <guid isPermaLink="false">ID:CANYON COUNTY:BP2026-0889</guid>
     </item>
     <item>
       <title>[25] Kootenai County: NEW SFR w/ATTACHED GARAGE | DeLanoy — 32608 [TEMP] N LEONARD</title>
@@ -441,7 +447,7 @@
     </item>
     <item>
       <title>[20] Canyon County: NEW SFR W/ ATTACHED GARAGE (Parade Home)&#13;
-***SUB DOCS NEED ADDED TO ONBASE*** — 0 SALADO CREEK AVE, Nampa   836510000</title>
+***SUB DOCS NEED ADDED TO ONBASE*** — 14188 SALADO CREEK AVE, Nampa   836510000</title>
       <link>https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1</link>
       <description>Building review approved, issuance not recorded | SINGLE_FAMILY | PROMINENT HOMES LLC | 0</description>
       <guid isPermaLink="false">ID:CANYON COUNTY:BP2026-0871</guid>
@@ -523,6 +529,12 @@
       <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00V74&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
       <description>Issued | SINGLE_FAMILY | COREY BARTON HOMES INC | 139,990</description>
       <guid isPermaLink="false">ID:BOISE:BLD26-03073</guid>
+    </item>
+    <item>
+      <title>[20] Hayden: SINGLE FAMILY RESIDENCE — 489 E SANDMYRTLE AVE</title>
+      <link>https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued11-2026.pdf?t=202612030754240#page=2</link>
+      <description>Issued | SINGLE_FAMILY | ANTHEM PACIFIC HOMES LLC | 440,130</description>
+      <guid isPermaLink="false">ID:HAYDEN:PB26-0509</guid>
     </item>
     <item>
       <title>[27] Kootenai County: SFR w/ATTACHED GARAGE | Olsen Residence — 32475 [TEMP] N</title>
@@ -849,6 +861,12 @@
       <guid isPermaLink="false">ID:EAGLE:268828</guid>
     </item>
     <item>
+      <title>[20] Hayden: SINGLE FAMILY RESIDENCE — 471 E SANDMYRTLE AVE</title>
+      <link>https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued11-2026.pdf?t=202612030754240#page=2</link>
+      <description>Issued | SINGLE_FAMILY | ANTHEM PACIFIC HOMES LLC | 399,042</description>
+      <guid isPermaLink="false">ID:HAYDEN:PB26-0494</guid>
+    </item>
+    <item>
       <title>[25] Kootenai County: NEW SFR w/ATTACHED GARAGE | Grossman — 17042 [TEMP] S LAZURITE DR</title>
       <link>https://kcgov.us/Archive/ViewFile/Item/3616</link>
       <description>Issued | SINGLE_FAMILY | PATAP CONSTRUCTION LLC | 768,657</description>
@@ -871,6 +889,12 @@
       <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00U60&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
       <description>Issued | SINGLE_FAMILY | COREY BARTON HOMES INC | 259,990</description>
       <guid isPermaLink="false">ID:BOISE:BLD26-02971</guid>
+    </item>
+    <item>
+      <title>[20] Hayden: SINGLE FAMILY RESIDENCE — 288 E GROSBEAK AVE</title>
+      <link>https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued11-2026.pdf?t=202612030754240#page=2</link>
+      <description>Issued | SINGLE_FAMILY | RAINEY DESIGN GROUP LLC | 343,958</description>
+      <guid isPermaLink="false">ID:HAYDEN:PB26-0478</guid>
     </item>
     <item>
       <title>[25] Kootenai County: NEW SFR w/ATTACHED GARAGE | Copper Basin — 30211 N ARCHER RD</title>
@@ -1183,30 +1207,6 @@
       <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00U5O&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
       <description>Issued | SINGLE_FAMILY | COREY BARTON HOMES INC | 168,990</description>
       <guid isPermaLink="false">ID:BOISE:BLD26-02969</guid>
-    </item>
-    <item>
-      <title>[20] Boise: Pats Cottages — 5460 N PIERCE PARK LN, Boise ID 83714</title>
-      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=006WX&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
-      <description>Issued | SINGLE_FAMILY | MBH LLC | 167,000</description>
-      <guid isPermaLink="false">ID:BOISE:BLD26-00628</guid>
-    </item>
-    <item>
-      <title>[20] Boise: Pat's Cottages — 5472 N PIERCE PARK LN, Boise ID 83714</title>
-      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=006WW&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
-      <description>Issued | SINGLE_FAMILY | MBH LLC | 167,000</description>
-      <guid isPermaLink="false">ID:BOISE:BLD26-00627</guid>
-    </item>
-    <item>
-      <title>[20] Boise: Pat's Cottages — 5476 N PIERCE PARK LN, Boise ID 83714</title>
-      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=006WU&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
-      <description>Issued | SINGLE_FAMILY | MBH LLC | 380,000</description>
-      <guid isPermaLink="false">ID:BOISE:BLD26-00625</guid>
-    </item>
-    <item>
-      <title>[20] Boise: Pats Cottages — 5468 N PIERCE PARK LN, Boise ID 83714</title>
-      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=006WT&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
-      <description>Issued | SINGLE_FAMILY | MBH LLC | 167,000</description>
-      <guid isPermaLink="false">ID:BOISE:BLD26-00624</guid>
     </item>
   </channel>
 </rss>
