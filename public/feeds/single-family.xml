@@ -6,7 +6,13 @@
     <description>Idaho Single Family</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 02 Dec 2026 18:49:47 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 01:09:20 +0000</lastBuildDate>
+    <item>
+      <title>[20] Nampa: NEW SFD LT13 BLK07 Chisum Estates #01 — 4558 E Troubadour Dr Nampa ID 83687</title>
+      <link>https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/33ade781-e3dc-4dd6-ab82-5e3ad2b30b10</link>
+      <description>Issued | SINGLE_FAMILY | Tresidio Homes DBA TH Construction | Valuation not reported</description>
+      <guid isPermaLink="false">ID:NAMPA:RES-19139-2026</guid>
+    </item>
     <item>
       <title>[20] Boise: Sycamore Residence — 3801 W CATALPA DR, Boise ID 83703</title>
       <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00KFL&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
@@ -939,6 +945,12 @@
       <guid isPermaLink="false">ID:POST FALLS:BLDR-26-863</guid>
     </item>
     <item>
+      <title>[15] Hailey: New single-family building — 190 Sand Badger Dr.</title>
+      <link>https://haileycityhall.org/wp-content/uploads/2026/12/11-November-Detailed-Month_Year-End-Final.pdf#page=1</link>
+      <description>Issued | SINGLE_FAMILY | Contractor unknown | 320,112</description>
+      <guid isPermaLink="false">ID:HAILEY:26-200</guid>
+    </item>
+    <item>
       <title>[20] Meridian: New Single Family Residential New — 3085 E MARDIA ST</title>
       <link>https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf</link>
       <description>Stage unknown | SINGLE_FAMILY | HHS CONSTRUCTION LLC | 385,009</description>
@@ -1195,18 +1207,6 @@
       <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=006WT&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
       <description>Issued | SINGLE_FAMILY | MBH LLC | 167,000</description>
       <guid isPermaLink="false">ID:BOISE:BLD26-00624</guid>
-    </item>
-    <item>
-      <title>[20] Boise: Pats  Cottages — 5464 N PIERCE PARK LN, Boise ID 83714</title>
-      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=006WS&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
-      <description>Issued | SINGLE_FAMILY | MBH LLC | 167,000</description>
-      <guid isPermaLink="false">ID:BOISE:BLD26-00623</guid>
-    </item>
-    <item>
-      <title>[20] Twin Falls: New single-family building — 995 Siphon St</title>
-      <link>https://www.tfid.org/Archive/ViewFile/Item/3493#page=6</link>
-      <description>Issued | SINGLE_FAMILY | Western Sky Homes | 352,936</description>
-      <guid isPermaLink="false">ID:TWIN FALLS:26-2908</guid>
     </item>
   </channel>
 </rss>
