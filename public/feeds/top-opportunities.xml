@@ -6,7 +6,7 @@
     <description>Idaho Top Opportunities</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 03 Dec 2026 18:44:42 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 01:50:34 +0000</lastBuildDate>
     <item>
       <title>[62] Boise: Building H (Type 5) — 2215 W VICTORY RD, Boise ID 83705</title>
       <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00G5F&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
@@ -1193,22 +1193,22 @@ Changed contact to Property Owner/Contractor that was originally the architect (
       <guid isPermaLink="false">ID:JEROME:BLD-26-00112</guid>
     </item>
     <item>
+      <title>[35] Boise: Lander Street WRF Phase 2 Improvements — 790 N LANDER ST, Boise ID 83703</title>
+      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=008WG&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
+      <description>Issued | COMMERCIAL | MCALVAIN CONSTRUCTION, INC | 1</description>
+      <guid isPermaLink="false">ID:BOISE:BLD26-00838</guid>
+    </item>
+    <item>
+      <title>[35] Boise: Lander Street WRF Phase 2 Improvements — 790 N LANDER ST, Boise ID 83703</title>
+      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=008WI&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
+      <description>Issued | COMMERCIAL | MCALVAIN CONSTRUCTION, INC | 1</description>
+      <guid isPermaLink="false">ID:BOISE:BLD26-00839</guid>
+    </item>
+    <item>
       <title>[35] Eagle: Mailbox structure for Mailboxes and Parcels — S050832540</title>
       <link>https://portal.iworq.net/EAGLE/permit/600/29902824</link>
       <description>Stage unknown | COMMERCIAL | Conger Management Group | 0</description>
       <guid isPermaLink="false">ID:EAGLE:269049</guid>
-    </item>
-    <item>
-      <title>[35] Hayden: CARRINGTON STORAGE BLDG 9, PHASE 2 — 10200 N CARRINGTON ST</title>
-      <link>https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=1</link>
-      <description>Issued | COMMERCIAL | VIKING CONSTRUCTION INC - ID | 147,200</description>
-      <guid isPermaLink="false">ID:HAYDEN:PB26-0441</guid>
-    </item>
-    <item>
-      <title>[35] Hayden: CARRINGTON STORAGE BLDG 10, PHASE 2 — 10200 N CARRINGTON ST</title>
-      <link>https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=1</link>
-      <description>Issued | COMMERCIAL | VIKING CONSTRUCTION INC - ID | 220,800</description>
-      <guid isPermaLink="false">ID:HAYDEN:PB26-0442</guid>
     </item>
   </channel>
 </rss>
