@@ -1,4 +1,5 @@
 import csv
+from html import unescape
 import json
 from pathlib import Path
 from tempfile import TemporaryDirectory
@@ -86,6 +87,32 @@ class ProgressExportsTests(unittest.TestCase):
         self.assertEqual((self.data / 'permit-progress.json').read_bytes(), b'{"compatibility":"preserve legacy dashboard"}')
         for path in self.data.iterdir():
             self.assertNotIn('private specimen', path.read_text(encoding='utf-8'))
+
+    def test_scout_exports_small_matching_issued_records_and_reader_views(self):
+        issued = record('Boise', 'BLD-A', issued_flag=True, issue_date='2026-11-21',
+                        project_name='A & B <division>')
+        self.export([
+            issued,
+            record('Boise', 'OLD', issued_flag=True, issue_date='2026-08-01'),
+            record('Boise', 'INTAKE', issued_flag=False, received_date='2026-11-21'),
+            record('Boise', 'PLAN', record_kind='planning', issued_flag=True, issue_date='2026-11-21'),
+            record('Eagle', 'SAME-DATE', issued_flag=True, issue_date='2026-11-21'),
+        ])
+
+        payload = self.read_json('scout-boise.json')
+        json_row, = payload['permits']
+        csv_row, = self.read_csv('scout-boise.csv')
+        self.assertEqual(json_row['key'], issued['key'])
+        for field in ('record_kind', 'issue_date', 'issuer', 'permit_id', 'project_name', 'source_url'):
+            self.assertEqual(json_row[field], csv_row[field])
+        reader = (self.data / 'scout-boise.csv.html').read_text(encoding='utf-8')
+        self.assertIn('A &amp; B &lt;division&gt;', reader)
+        self.assertEqual(unescape(reader.split('<pre>', 1)[1].split('</pre>', 1)[0]),
+                         (self.data / 'scout-boise.csv').read_text(encoding='utf-8'))
+        health = (self.data / 'source-health.csv.html').read_text(encoding='utf-8')
+        self.assertEqual(unescape(health.split('<pre>', 1)[1].split('</pre>', 1)[0]),
+                         (self.data / 'source-health.csv').read_text(encoding='utf-8'))
+        self.assertIn('scout-boise.json', (self.data / 'scout-index.html').read_text(encoding='utf-8'))
 
     def test_only_verified_building_transitions_receive_standalone_events(self):
         permit = record('Canyon County', 'T-1')

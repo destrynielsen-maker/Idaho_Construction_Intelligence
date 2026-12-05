@@ -167,7 +167,16 @@ def reporting_report(statuses, observations, permits, original_ids, previous, no
         retained=len(retained_rows)
         if progress_only:
             retained = status.get('progress_retained_records', old.get('retained_records'))
-        retained_date=max((d for p in retained_rows.values() if (d:=authoritative_date(name,p,today))),default=None) if name=='Post Falls' else None
+        retained_date = None
+        if name in {'Eagle', 'Post Falls'}:
+            retained_dates = [d for p in retained_rows.values() if (d := authoritative_date(name, p, today))]
+            if name == 'Eagle':
+                # An incomplete official PDF may establish a date without
+                # establishing a fully successful collection or a qualifying lead.
+                for field in ('latest_authoritative_date', 'retained_latest_authoritative_date'):
+                    if prior_date := validated(old.get(field), today):
+                        retained_dates.append(prior_date)
+            retained_date = max(retained_dates, default=None)
         dates=[d for p in observed.values() if (d:=authoritative_date(name,p,today))]
         if report_date:
             dates.append(report_date)

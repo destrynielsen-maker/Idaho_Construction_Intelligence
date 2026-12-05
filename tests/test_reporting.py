@@ -7,6 +7,7 @@ from idaho_permits.collectors.base import CollectorResult
 from idaho_permits.models import Permit
 from idaho_permits.pipeline import run
 from idaho_permits.reporting import reporting_report
+from idaho_permits.progress_exports import _source_health
 
 def permit(num, day, source='Eagle iWorQ Permit Portal', jur='Eagle', **raw):
     return Permit('ID',jur,num,day,'Building Residential','123 Fictional Way',source,'https://example.test',building_use='Single Family Dwelling',raw=raw)
@@ -60,6 +61,26 @@ class ReportingTests(unittest.TestCase):
         self.assertEqual(r['retained_records'],len(eagle_history))
         self.assertEqual(r['observed_records'],1)
         self.assertIsNone(r['new_since_previous_success'])
+
+    def test_eagle_failure_preserves_verified_dates_without_advancing_success(self):
+        verified = permit('E1', '2026-11-19', 'City of Eagle weekly building permit report',
+                          issue_date_verified=True)
+        intake = permit('E2', '2026-11-24')
+        now = '2026-12-05T18:20:25Z'
+        failed = [dict(source='Eagle', status='error')]
+        retained = [verified, intake]
+        report = reporting_report(failed, {}, retained, {p.key for p in retained}, {}, now)
+        health = _source_health([], failed, report, now)[0]
+        self.assertEqual(health['status'], 'failed')
+        self.assertEqual(health['last_attempt_at'], now)
+        self.assertIsNone(health['last_successful_refresh'])
+        self.assertEqual(health['latest_official_record_date'], '2026-11-19')
+
+        prior = {'eagle': dict(latest_authoritative_date='2026-11-25')}
+        report = reporting_report(failed, {}, retained, {p.key for p in retained}, prior, now)
+        health = _source_health([], failed, report, now)[0]
+        self.assertEqual(health['latest_official_record_date'], '2026-11-25')
+        self.assertIsNone(health['last_successful_refresh'])
 
     def test_partial_keeps_comparable_checkpoint_and_does_not_carry_partial_date(self):
         report='Meridian'

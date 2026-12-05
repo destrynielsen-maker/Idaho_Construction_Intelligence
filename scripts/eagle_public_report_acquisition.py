@@ -9,7 +9,7 @@ import re
 import tempfile
 from pathlib import Path
 from time import monotonic
-from urllib.parse import urlsplit, urljoin, parse_qs
+from urllib.parse import urlsplit, parse_qs
 from datetime import datetime, timedelta
 from zoneinfo import ZoneInfo
 from urllib.robotparser import RobotFileParser
@@ -197,7 +197,7 @@ def verify_pdf(path):
 
 
 def main():
-    from playwright.sync_api import sync_playwright, TimeoutError as PlaywrightTimeout
+    from playwright.sync_api import Error as PlaywrightError, sync_playwright, TimeoutError as PlaywrightTimeout
 
     args=argparse.ArgumentParser()
     args.add_argument('--output',type=Path,help='Temporary collector input, not a public export')
@@ -239,19 +239,6 @@ def main():
                         continue
                     if RESTRICT.search(body):
                         raise RuntimeError("public archive requires verification or authentication")
-        def entries():
-            found = []
-            for fr in page.frames:
-                for item in fr.locator("a, button, [role=link], [role=row], [role=treeitem]").all()[:300]:
-                    try:
-                        if not item.is_visible():
-                            continue
-                        label = " ".join(item.inner_text(timeout=1000).split())
-                        if label and len(label) <= 180 and REPORT.search(label):
-                            found.append((label,item))
-                    except PlaywrightTimeout:
-                        continue
-            return found
         try:
             discovered = discover_reports(page, guard, robots)
             print(json.dumps({"discovered_reports":[{"date":d.isoformat(),"title":l,"url":u} for d,l,u,f in discovered]}),flush=True)
@@ -270,13 +257,16 @@ def main():
                 for viewer in context.pages:
                     if viewer!=page: viewer.close()
                 _directory(page, report_folder, "report-link", guard, robots,
-                           lambda links: any(label == report_title and _document_id(href) == _document_id(report_href)
-                                             and public_href(href, robots, "DocView") for label, href in links))
-                selected=[(label,item) for label,item in entries() if label==report_title and urljoin(page.url,item.get_attribute("href") or "")==report_href and public_href(report_href,robots,"DocView")]
-                if len(selected)!=1:
-                    raise RuntimeError("discovered report is not a unique visible document link")
+                           lambda links: (report_title, report_href) in links)
                 downloads.clear(); pdf_responses.clear()
-                selected[0][1].click(timeout=5000)
+                # Open the exact visible public link. This also works when WebLink
+                # intercepts the directory row's click to open a separate viewer.
+                try:
+                    page.goto(report_href, wait_until="domcontentloaded", timeout=15000)
+                except PlaywrightError as error:
+                    guard()
+                    if not (downloads or pdf_responses):
+                        raise RuntimeError("public report viewer navigation failed") from error
                 for _ in range(16):
                     page.wait_for_timeout(1000)
                     guard()
