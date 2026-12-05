@@ -113,6 +113,15 @@ class ProgressExportsTests(unittest.TestCase):
         self.assertEqual(unescape(health.split('<pre>', 1)[1].split('</pre>', 1)[0]),
                          (self.data / 'source-health.csv').read_text(encoding='utf-8'))
         self.assertIn('scout-boise.json', (self.data / 'scout-index.html').read_text(encoding='utf-8'))
+        identity = self.read_json('scout-boise-issue-ids.json')
+        self.assertEqual(identity['issuer'], 'Boise')
+        identity_row, = identity['rows']
+        identity_csv, = self.read_csv('scout-boise-issue-ids.csv')
+        self.assertEqual(dict(zip(identity['fields'], identity_row)), identity_csv)
+        self.assertEqual(identity_csv, {field: json_row[field] for field in identity['fields']})
+        identity_reader = (self.data / 'scout-boise-issue-ids.csv.html').read_text(encoding='utf-8')
+        self.assertEqual(unescape(identity_reader.split('<pre>', 1)[1].split('</pre>', 1)[0]),
+                         (self.data / 'scout-boise-issue-ids.csv').read_text(encoding='utf-8'))
 
     def test_only_verified_building_transitions_receive_standalone_events(self):
         permit = record('Canyon County', 'T-1')

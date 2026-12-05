@@ -4,8 +4,9 @@ import csv
 import io
 import json
 import re
-from datetime import date, timedelta
+from datetime import datetime, timedelta
 from html import escape
+from zoneinfo import ZoneInfo
 
 from .progress import _evidence, _iso_date, _replace, _source_url, _timestamp
 from .reporting import SOURCES
@@ -179,7 +180,7 @@ def _scout_csv_page(title, filename, content, generated_at):
 def _scout_exports(building_rows, health_csv, metadata):
     """Provide small, static issued-building exports for readers with fetch limits."""
     generated_at = metadata['generated_at']
-    end = date.fromisoformat(generated_at[:10])
+    end = datetime.fromisoformat(generated_at).astimezone(ZoneInfo('America/Boise')).date()
     start = (end - timedelta(days=89)).isoformat()
     end = end.isoformat()
     by_issuer = {}
@@ -211,9 +212,23 @@ def _scout_exports(building_rows, health_csv, metadata):
         exports[csv_name + '.html'] = _scout_csv_page(
             f'{issuer} verified issued building permits', csv_name, csv_content, generated_at,
         )
+        identity_fields = ('permit_id', 'record_kind', 'issue_date')
+        identity_json = slug + '-issue-ids.json'
+        identity_csv = slug + '-issue-ids.csv'
+        identity = {
+            **metadata, 'issuer': issuer, 'issue_date_start': start, 'issue_date_end': end,
+            'fields': identity_fields, 'rows': [[row[field] for field in identity_fields] for row in rows],
+        }
+        exports[identity_json] = (json.dumps(identity, separators=(',', ':'), ensure_ascii=False) + '\n').encode('utf-8')
+        identity_content = _csv_bytes(identity_fields, rows)
+        exports[identity_csv] = identity_content
+        exports[identity_csv + '.html'] = _scout_csv_page(
+            f'{issuer} issued building permit IDs', identity_csv, identity_content, generated_at,
+        )
         links.append(
             f'<li>{escape(issuer)} ({len(rows)}) <a href="{name}">JSON</a> '
-            f'<a href="{csv_name}">CSV</a> <a href="{csv_name}.html">CSV reader</a></li>'
+            f'<a href="{csv_name}">CSV</a> <a href="{csv_name}.html">CSV reader</a> '
+            f'<a href="{identity_json}">Issue IDs JSON</a> <a href="{identity_csv}.html">Issue IDs CSV reader</a></li>'
         )
     exports['scout-index.html'] = (
         '<!doctype html><html lang="en"><meta charset="utf-8">'
