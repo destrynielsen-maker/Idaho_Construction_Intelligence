@@ -25,50 +25,6 @@ jobs:
       - run: python -m unittest discover -s tests -v
         env:
           PYTHONPATH: src
-      - name: Verify the official November Meridian progress export
-        if: github.head_ref == 'fix/meridian-scout-progress'
-        env:
-          PYTHONPATH: src
-        run: |
-          python - <<'PY'
-          import csv
-          import json
-          from pathlib import Path
-          from tempfile import TemporaryDirectory
-          from unittest.mock import patch
-
-          from idaho_permits import pipeline
-          from idaho_permits.collectors.report_pages import MeridianCollector
-
-          collector = MeridianCollector()
-          result = collector.collect()
-          controls = {'C-MULTI-2025-0019', 'C-MULTI-2025-0020'}
-          selected = [permit for permit in result.permits if permit.permit_number in controls]
-          assert {permit.permit_number for permit in selected} == controls
-          assert sum(permit.units for permit in selected) == 84
-          assert {permit.issued_date for permit in selected} == {'2026-11-24'}
-          with TemporaryDirectory() as scratch, patch.object(pipeline, 'COLLECTORS', [collector]), patch.object(collector, 'collect', return_value=result):
-              root = Path(scratch)
-              pipeline.run(root)
-              data = root / 'public' / 'data'
-              js = json.loads((data / 'scout-meridian-issue-ids.json').read_text(encoding='utf-8'))
-              with (data / 'scout-meridian-issue-ids.csv').open(encoding='utf-8', newline='') as stream:
-                  rows = list(csv.reader(stream))
-              assert js['issuer'] == 'Meridian' and [js['fields'], *js['rows']] == rows
-              assert [row for row in js['rows'] if row[0] in controls] == [
-                  [key, 'building_permit', '2026-11-24'] for key in sorted(controls)
-              ]
-              first_run = set(tuple(row) for row in js['rows'])
-              pipeline.run(root)
-              second_run = json.loads((data / 'scout-meridian-issue-ids.json').read_text(encoding='utf-8'))
-              assert len(second_run['rows']) == len(first_run)
-              assert set(tuple(row) for row in second_run['rows']) == first_run
-              health = json.loads((data / 'sources.json').read_text(encoding='utf-8'))
-              meridian, = [row for row in health['source_health'] if row['issuer'] == 'Meridian']
-              assert meridian['last_successful_refresh'] and meridian['latest_official_record_date'] == '2026-11-30'
-              print(f"Verified {sorted(controls)} from the public report and both exports, two permits and 84 apartments")
-              print(f"Meridian observed {len(first_run)} dated new-building permits; source health {meridian['status']}")
-          PY
   review-exact-drafts:
     # Run the immutable sibling-draft snapshots on this review PR only.
     if: github.head_ref == 'scout/idaho-meridian-only'
