@@ -1,9 +1,9 @@
 [
   {
     "contractor": "COREY BARTON HOMES INC",
-    "count": 86,
-    "score_total": 1882,
-    "valuation_total": 14707573.759999998
+    "count": 95,
+    "score_total": 2062,
+    "valuation_total": 15821993.759999998
   },
   {
     "contractor": "BLACKROCK HOMES LLC",
@@ -162,6 +162,12 @@
     "valuation_total": 0
   },
   {
+    "contractor": "TEAL POINT CUSTOM HOMES LLC",
+    "count": 10,
+    "score_total": 200,
+    "valuation_total": 0
+  },
+  {
     "contractor": "DAUM CONSTRUCTION",
     "count": 5,
     "score_total": 195,
@@ -178,12 +184,6 @@
     "count": 9,
     "score_total": 180,
     "valuation_total": 2965585.3099999996
-  },
-  {
-    "contractor": "TEAL POINT CUSTOM HOMES LLC",
-    "count": 9,
-    "score_total": 180,
-    "valuation_total": 0
   },
   {
     "contractor": "TH CONSTRUCTION LLC DBA TRESIDIO HOMES",
@@ -652,6 +652,12 @@
     "count": 1,
     "score_total": 42,
     "valuation_total": 1697391
+  },
+  {
+    "contractor": "ANDERSEN CONSTRUCTION COMPANY OF IDAHO LLC",
+    "count": 1,
+    "score_total": 42,
+    "valuation_total": 1703267.0
   },
   {
     "contractor": "Sunlite Homes",
