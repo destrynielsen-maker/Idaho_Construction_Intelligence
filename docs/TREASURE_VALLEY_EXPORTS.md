@@ -13,7 +13,7 @@ The Idaho dashboard publishes the following files under its `data/` path. They d
 
 ## Direct reader access
 
-Open the [Scout issuer index](https://destrynielsen-maker.github.io/Idaho_Construction_Intelligence/data/scout-index.html) when a reader cannot retrieve the full exports. Each issuer has a smaller JSON and CSV with verified building issue dates from the most recent 90 days. Use the smaller JSON and CSV to perform the same date and identity checks as in the statewide files. The CSV reader link serves the same CSV text in static HTML, including for source health. The index and JSON show the generated snapshot and date limits.
+Open the [Scout issuer index](https://destrynielsen-maker.github.io/Idaho_Construction_Intelligence/data/scout-index.html) when a reader cannot retrieve the full exports. Each issuer has a smaller JSON and CSV with verified building issue dates from the most recent 90 days. Use the smaller JSON and CSV to perform the same date and identity checks as in the statewide files. The CSV reader link serves the same CSV text in static HTML, including for source health. The index and JSON show the generated snapshot and date limits. Use the Issue IDs links for exact set comparisons in readers that truncate the full issuer files. The compact JSON identifies the issuer and lists its CSV field order. Each row contains the official permit ID, record kind, and issue date.
 
 ## Records and event evidence
 
