@@ -25,9 +25,9 @@
   },
   {
     "contractor": "TH CONSTRUCTION LLC",
-    "count": 20,
-    "score_total": 650,
-    "valuation_total": 5645022.17
+    "count": 21,
+    "score_total": 670,
+    "valuation_total": 5906735.54
   },
   {
     "contractor": "Toll Bros, Inc",
@@ -42,6 +42,18 @@
     "valuation_total": 2248900.0
   },
   {
+    "contractor": "BRIGHTON HOMES IDAHO INC",
+    "count": 21,
+    "score_total": 420,
+    "valuation_total": 4400903.3
+  },
+  {
+    "contractor": "HUBBLE HOMES",
+    "count": 12,
+    "score_total": 415,
+    "valuation_total": 2399323.0399999996
+  },
+  {
     "contractor": "Brownstone Construction Management LLC",
     "count": 9,
     "score_total": 405,
@@ -52,18 +64,6 @@
     "count": 16,
     "score_total": 400,
     "valuation_total": 11520206.039999997
-  },
-  {
-    "contractor": "HUBBLE HOMES",
-    "count": 11,
-    "score_total": 395,
-    "valuation_total": 2157962.0999999996
-  },
-  {
-    "contractor": "BRIGHTON HOMES IDAHO INC",
-    "count": 19,
-    "score_total": 380,
-    "valuation_total": 4100860.7
   },
   {
     "contractor": "CHAMNESS CONSTRUCTION AND DESIGN, LLC",
@@ -172,6 +172,12 @@
     "count": 5,
     "score_total": 195,
     "valuation_total": 2606878.3
+  },
+  {
+    "contractor": "PERRYMAN CONSTRUCTION MANAGEMENT INC",
+    "count": 3,
+    "score_total": 182,
+    "valuation_total": 19870603.0
   },
   {
     "contractor": "BILTMORE CO LLC",
@@ -306,12 +312,6 @@
     "valuation_total": 3656600.0
   },
   {
-    "contractor": "CLAYTON PROPERTIES GROUP",
-    "count": 4,
-    "score_total": 80,
-    "valuation_total": 625114.24
-  },
-  {
     "contractor": "COPPER CANYON HOMES LLC",
     "count": 4,
     "score_total": 80,
@@ -346,6 +346,12 @@
     "count": 4,
     "score_total": 80,
     "valuation_total": 1734233.14
+  },
+  {
+    "contractor": "CLAYTON PROPERTIES GROUP INC",
+    "count": 4,
+    "score_total": 80,
+    "valuation_total": 625114.24
   },
   {
     "contractor": "BENWAY QUALITY HOMES INC",
@@ -490,12 +496,6 @@
     "count": 2,
     "score_total": 52,
     "valuation_total": 1790325.33
-  },
-  {
-    "contractor": "PERRYMAN CONSTRUCTION MANAGEMENT INC",
-    "count": 1,
-    "score_total": 52,
-    "valuation_total": 3283462.0
   },
   {
     "contractor": "TRAILHEAD STRUCTURES | WENGER",
@@ -658,6 +658,12 @@
     "count": 1,
     "score_total": 42,
     "valuation_total": 1703267.0
+  },
+  {
+    "contractor": "HALL & HILL CONSTRUCTION",
+    "count": 1,
+    "score_total": 42,
+    "valuation_total": 2885925.0
   },
   {
     "contractor": "Sunlite Homes",

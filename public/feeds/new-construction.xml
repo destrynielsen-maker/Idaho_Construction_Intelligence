@@ -6,7 +6,7 @@
     <description>Idaho New Construction</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sat, 05 Dec 2026 18:37:29 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 21:42:30 +0000</lastBuildDate>
     <item>
       <title>[42] Boise: MICRON ID1 B170A Well #9 Wellhouse — 8000 S FEDERAL WAY, Boise ID 83716</title>
       <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00TID&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
@@ -236,6 +236,36 @@
       <guid isPermaLink="false">ID:CANYON COUNTY:BP2026-0894</guid>
     </item>
     <item>
+      <title>[20] Meridian: New Single Family Residential/VP12001035 1310 Viera Lane A — 6335 S APEX AVE</title>
+      <link>https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf</link>
+      <description>Issued | SINGLE_FAMILY | BRIGHTON HOMES IDAHO INC | 142,488</description>
+      <guid isPermaLink="false">ID:MERIDIAN:R-NEW-2026-1014</guid>
+    </item>
+    <item>
+      <title>[20] Meridian: New Single Family Residential/VP12001036 1470 Viera Lane A New — 6331 S APEX AVE</title>
+      <link>https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf</link>
+      <description>Issued | SINGLE_FAMILY | BRIGHTON HOMES IDAHO INC | 157,554</description>
+      <guid isPermaLink="false">ID:MERIDIAN:R-NEW-2026-1015</guid>
+    </item>
+    <item>
+      <title>[65] Meridian: Outerbanks Flats Building D aka Building F 2 — 3445 W ARETE LN</title>
+      <link>https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf</link>
+      <description>Issued | MULTIFAMILY | PERRYMAN CONSTRUCTION MANAGEMENT INC | 8,178,141</description>
+      <guid isPermaLink="false">ID:MERIDIAN:C-MULTI-2025-0019</guid>
+    </item>
+    <item>
+      <title>[65] Meridian: Outerbanks Flats Building F aka Building F 3 — 3436 W ARETE LN</title>
+      <link>https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf</link>
+      <description>Issued | MULTIFAMILY | PERRYMAN CONSTRUCTION MANAGEMENT INC | 8,409,000</description>
+      <guid isPermaLink="false">ID:MERIDIAN:C-MULTI-2025-0020</guid>
+    </item>
+    <item>
+      <title>[42] Meridian: Kiddie Academy of Meridian #2 - New 860 sq. ft Daycare Facility on a 1.33 acre site. S.Z. - To construct a new one-story, 8,640 sqft, commercial building to be used for child daycare. The proposed functions of space will include daycare rooms, flex gym, nursery, kitchen area, office, storage, and restrooms. New — 6513 N LEVI AVE</title>
+      <link>https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf</link>
+      <description>Issued | COMMERCIAL | HALL &amp; HILL CONSTRUCTION | 2,885,925</description>
+      <guid isPermaLink="false">ID:MERIDIAN:C-NEW-2026-0053</guid>
+    </item>
+    <item>
       <title>[25] Kootenai County: NEW SFR w/ATTACHED GARAGE | Clagstone Country — 34070 (TEMP) N WANDERING</title>
       <link>https://kcgov.us/Archive/ViewFile/Item/3630</link>
       <description>Issued | SINGLE_FAMILY | MOUNTAIN HIGH HOME BUILDERS | 854,312</description>
@@ -300,6 +330,12 @@
       <link>https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1</link>
       <description>Building review approved, issuance not recorded | SINGLE_FAMILY | MORRISON JOSHUA | 0</description>
       <guid isPermaLink="false">ID:CANYON COUNTY:BP2026-0889</guid>
+    </item>
+    <item>
+      <title>[20] Meridian: New Single Family Home — 3735 S INTERNATIONAL WAY</title>
+      <link>https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf</link>
+      <description>Issued | SINGLE_FAMILY | TH CONSTRUCTION LLC | 261,713</description>
+      <guid isPermaLink="false">ID:MERIDIAN:R-NEW-2026-0990</guid>
     </item>
     <item>
       <title>[45] Eagle: New Townhome — 7050 W AMAZON DR</title>
@@ -372,6 +408,12 @@
       <link>https://kcgov.us/Archive/ViewFile/Item/3630</link>
       <description>Issued | SINGLE_FAMILY | Contractor unknown | 815,094</description>
       <guid isPermaLink="false">ID:KOOTENAI COUNTY:RES26-1819</guid>
+    </item>
+    <item>
+      <title>[20] Meridian: NEW 2345 SQ FT SINGLE FAMILY DWELLING WITH 464 SQ FT ATTACHED GARAGE — 5523 W LOST RAPIDS ST</title>
+      <link>https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf</link>
+      <description>Issued | SINGLE_FAMILY | HUBBLE HOMES | 241,361</description>
+      <guid isPermaLink="false">ID:MERIDIAN:R-NEW-2026-0964</guid>
     </item>
     <item>
       <title>[15] Nampa: NEW SFD LT06 BLK01 Stoddard Crossing — 3723 S Anise Ave Nampa ID 83686</title>
@@ -476,21 +518,21 @@
       <guid isPermaLink="false">ID:BOISE:BLD26-03076</guid>
     </item>
     <item>
-      <title>[20] Meridian: JR 10-03 New SFD New — 1926 W SMOKEY LAKE DR</title>
-      <link>https://about.meridiancity.org/media/0v2dk25y/weekly-reports-11162026-11222026.pdf</link>
-      <description>Stage unknown | SINGLE_FAMILY | TH CONSTRUCTION LLC | 343,770</description>
+      <title>[20] Meridian: JR 10-03 New SFD — 1926 W SMOKEY LAKE DR</title>
+      <link>https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf</link>
+      <description>Issued | SINGLE_FAMILY | TH CONSTRUCTION LLC | 343,770</description>
       <guid isPermaLink="false">ID:MERIDIAN:R-NEW-2026-1003</guid>
     </item>
     <item>
       <title>[20] Meridian: New Single Family Residential/VP12001037 1470 Viera Lane B — 6327 S APEX AVE</title>
-      <link>https://about.meridiancity.org/media/0v2dk25y/weekly-reports-11162026-11222026.pdf</link>
-      <description>Stage unknown | SINGLE_FAMILY | BRIGHTON HOMES IDAHO INC | 158,610</description>
+      <link>https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf</link>
+      <description>Issued | SINGLE_FAMILY | BRIGHTON HOMES IDAHO INC | 158,610</description>
       <guid isPermaLink="false">ID:MERIDIAN:R-NEW-2026-0928</guid>
     </item>
     <item>
       <title>[20] Meridian: New Single Family Residential/VP12001038 1470 Viera Lane A — 6323 S APEX AVE</title>
-      <link>https://about.meridiancity.org/media/0v2dk25y/weekly-reports-11162026-11222026.pdf</link>
-      <description>Stage unknown | SINGLE_FAMILY | BRIGHTON HOMES IDAHO INC | 157,698</description>
+      <link>https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf</link>
+      <description>Issued | SINGLE_FAMILY | BRIGHTON HOMES IDAHO INC | 157,698</description>
       <guid isPermaLink="false">ID:MERIDIAN:R-NEW-2026-0927</guid>
     </item>
     <item>
@@ -531,14 +573,14 @@
     </item>
     <item>
       <title>[20] Meridian: single family dwelling — 2210 E DEEP PURPLE LN</title>
-      <link>https://about.meridiancity.org/media/0v2dk25y/weekly-reports-11162026-11222026.pdf</link>
-      <description>Stage unknown | SINGLE_FAMILY | CLAYTON PROPERTIES GROUP | 146,219</description>
+      <link>https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf</link>
+      <description>Issued | SINGLE_FAMILY | CLAYTON PROPERTIES GROUP INC | 146,219</description>
       <guid isPermaLink="false">ID:MERIDIAN:R-NEW-2026-0908</guid>
     </item>
     <item>
-      <title>[20] Meridian: single family dwelling — 2200 E DEEP PURPLE LN</title>
-      <link>https://about.meridiancity.org/media/0v2dk25y/weekly-reports-11162026-11222026.pdf</link>
-      <description>Stage unknown | SINGLE_FAMILY | CLAYTON PROPERTIES GROUP | 166,010</description>
+      <title>[20] Meridian: single family dwelling C ITY OF M ERIDIAN 17 P AGE # BUILDING PERMITS FOR THE WEEK (141) — 2200 E DEEP PURPLE LN</title>
+      <link>https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf</link>
+      <description>Issued | SINGLE_FAMILY | CLAYTON PROPERTIES GROUP INC | 166,010</description>
       <guid isPermaLink="false">ID:MERIDIAN:R-NEW-2026-0907</guid>
     </item>
     <item>
@@ -585,8 +627,8 @@
     </item>
     <item>
       <title>[20] Meridian: NEW 2077 SQ FT SINGLE FAMILY DWELLING WITH ATTACHED GARAGE — 5507 W LOST RAPIDS ST</title>
-      <link>https://about.meridiancity.org/media/0v2dk25y/weekly-reports-11162026-11222026.pdf</link>
-      <description>Stage unknown | SINGLE_FAMILY | HUBBLE HOMES | 212,969</description>
+      <link>https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf</link>
+      <description>Issued | SINGLE_FAMILY | HUBBLE HOMES | 212,969</description>
       <guid isPermaLink="false">ID:MERIDIAN:R-NEW-2026-0966</guid>
     </item>
     <item>
@@ -724,8 +766,8 @@
     </item>
     <item>
       <title>[20] Meridian: Residential New Construction Single Family Dwelling — 105 W GLEASON ST</title>
-      <link>https://about.meridiancity.org/media/dh5iko1f/weekly-reports-1192026-11152026.pdf</link>
-      <description>Stage unknown | SINGLE_FAMILY | Hayden Homes Idaho LLC | 293,924</description>
+      <link>https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf</link>
+      <description>Issued | SINGLE_FAMILY | Hayden Homes Idaho LLC | 293,924</description>
       <guid isPermaLink="false">ID:MERIDIAN:R-NEW-2026-0894</guid>
     </item>
     <item>
@@ -765,27 +807,27 @@
       <guid isPermaLink="false">ID:KOOTENAI COUNTY:RES26-1698</guid>
     </item>
     <item>
-      <title>[20] Meridian: New SFR - Two-Story, 5 Bedroom, 3.5 Bathroom, 2-Car Garage + Boat Bay, Covered Entry and Covered Patio New — 6070 N ARCTIC FOX WAY</title>
-      <link>https://about.meridiancity.org/media/dh5iko1f/weekly-reports-1192026-11152026.pdf</link>
-      <description>Stage unknown | SINGLE_FAMILY | BOISE PLH, LLC | 255,860</description>
+      <title>[20] Meridian: New SFR - Two-Story, 5 Bedroom, 3.5 Bathroom, 2-Car Garage + Boat Bay, Covered Entry and Covered Patio — 6070 N ARCTIC FOX WAY</title>
+      <link>https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf</link>
+      <description>Issued | SINGLE_FAMILY | BOISE PLH, LLC | 255,860</description>
       <guid isPermaLink="false">ID:MERIDIAN:R-NEW-2026-0997</guid>
     </item>
     <item>
       <title>[20] Meridian: NEW SFD HORSE MEADOWS #3 LOT 6 BLK 7 — 796 N BILTMORE AVE</title>
-      <link>https://about.meridiancity.org/media/dh5iko1f/weekly-reports-1192026-11152026.pdf</link>
-      <description>Stage unknown | SINGLE_FAMILY | KB HOME IDAHO LLC | 196,929</description>
+      <link>https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf</link>
+      <description>Issued | SINGLE_FAMILY | KB HOME IDAHO LLC | 196,929</description>
       <guid isPermaLink="false">ID:MERIDIAN:R-NEW-2026-0987</guid>
     </item>
     <item>
-      <title>[20] Meridian: Brighton Homes Idaho, Inc - TOWN New Single Family Residential/VP12001045 1460 Viera TH B P2 C ITY OF M ERIDIAN 5 P AGE # BUILDING PERMITS FOR THE WEEK (33) — 6387 S APEX AVE</title>
-      <link>https://about.meridiancity.org/media/dh5iko1f/weekly-reports-1192026-11152026.pdf</link>
-      <description>Stage unknown | SINGLE_FAMILY | BRIGHTON HOMES IDAHO INC | 157,270</description>
+      <title>[20] Meridian: Brighton Homes Idaho, Inc - TOWN New Single Family Residential/VP12001045 1460 Viera TH B P2 — 6387 S APEX AVE</title>
+      <link>https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf</link>
+      <description>Issued | SINGLE_FAMILY | BRIGHTON HOMES IDAHO INC | 157,270</description>
       <guid isPermaLink="false">ID:MERIDIAN:R-NEW-2026-0959</guid>
     </item>
     <item>
       <title>[20] Meridian: Brighton Homes Idaho, Inc - TOWN New Single Family Residential/VP12001046 1460 Viera TH B P1 — 6389 S APEX AVE</title>
-      <link>https://about.meridiancity.org/media/dh5iko1f/weekly-reports-1192026-11152026.pdf</link>
-      <description>Stage unknown | SINGLE_FAMILY | BRIGHTON HOMES IDAHO INC | 157,286</description>
+      <link>https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf</link>
+      <description>Issued | SINGLE_FAMILY | BRIGHTON HOMES IDAHO INC | 157,286</description>
       <guid isPermaLink="false">ID:MERIDIAN:R-NEW-2026-0958</guid>
     </item>
     <item>
@@ -814,8 +856,8 @@
     </item>
     <item>
       <title>[20] Meridian: New SFR - Two-Story, 5 Bedroom, 3.5 Bathroom, 4-Car Tandem Garage, Covered Entry and Covered Patio — 6138 N ARCTIC FOX WAY</title>
-      <link>https://about.meridiancity.org/media/dh5iko1f/weekly-reports-1192026-11152026.pdf</link>
-      <description>Stage unknown | SINGLE_FAMILY | BOISE PLH, LLC | 304,775</description>
+      <link>https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf</link>
+      <description>Issued | SINGLE_FAMILY | BOISE PLH, LLC | 304,775</description>
       <guid isPermaLink="false">ID:MERIDIAN:R-NEW-2026-0994</guid>
     </item>
     <item>
@@ -862,20 +904,20 @@
     </item>
     <item>
       <title>[45] Meridian: NEW 1984 SQ FT TOWNHOME WITH 523 SQ FT ATTACHED GARAGE — 5622 W WILDFIRE DR</title>
-      <link>https://about.meridiancity.org/media/dh5iko1f/weekly-reports-1192026-11152026.pdf</link>
-      <description>Stage unknown | MULTIFAMILY | HUBBLE HOMES | 206,751</description>
+      <link>https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf</link>
+      <description>Issued | MULTIFAMILY | HUBBLE HOMES | 206,751</description>
       <guid isPermaLink="false">ID:MERIDIAN:R-NEW-2026-0963</guid>
     </item>
     <item>
       <title>[45] Meridian: NEW 1984 SQ FT TOWNHOME WITH 523 SQ FT ATTACHED GARAGE — 5636 W WILDFIRE DR</title>
-      <link>https://about.meridiancity.org/media/dh5iko1f/weekly-reports-1192026-11152026.pdf</link>
-      <description>Stage unknown | MULTIFAMILY | HUBBLE HOMES | 206,751</description>
+      <link>https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf</link>
+      <description>Issued | MULTIFAMILY | HUBBLE HOMES | 206,751</description>
       <guid isPermaLink="false">ID:MERIDIAN:R-NEW-2026-0962</guid>
     </item>
     <item>
       <title>[45] Meridian: NEW 1984 SQ FT TOWNHOME WITH 523 SQ FT ATTACHED GARAGE — 5660 W WILDFIRE DR</title>
-      <link>https://about.meridiancity.org/media/dh5iko1f/weekly-reports-1192026-11152026.pdf</link>
-      <description>Stage unknown | MULTIFAMILY | HUBBLE HOMES | 206,751</description>
+      <link>https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf</link>
+      <description>Issued | MULTIFAMILY | HUBBLE HOMES | 206,751</description>
       <guid isPermaLink="false">ID:MERIDIAN:R-NEW-2026-0960</guid>
     </item>
     <item>
@@ -904,8 +946,8 @@
     </item>
     <item>
       <title>[20] Meridian: NEW 1984 SQ FT SINGLE FAMILY DWELLING WITH 523 SQ FT ATTACHED GARAGE — 5648 W WILDFIRE DR</title>
-      <link>https://about.meridiancity.org/media/dh5iko1f/weekly-reports-1192026-11152026.pdf</link>
-      <description>Stage unknown | SINGLE_FAMILY | HUBBLE HOMES | 206,751</description>
+      <link>https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf</link>
+      <description>Issued | SINGLE_FAMILY | HUBBLE HOMES | 206,751</description>
       <guid isPermaLink="false">ID:MERIDIAN:R-NEW-2026-0961</guid>
     </item>
     <item>
@@ -1035,9 +1077,9 @@
       <guid isPermaLink="false">ID:KOOTENAI COUNTY:RES26-1853</guid>
     </item>
     <item>
-      <title>[20] Meridian: New Single Family Home New — 3135 E MARDIA ST</title>
-      <link>https://about.meridiancity.org/media/2supipdx/weekly-reports-1122026-1182026.pdf</link>
-      <description>Stage unknown | SINGLE_FAMILY | HHS CONSTRUCTION LLC | 365,386</description>
+      <title>[20] Meridian: New Single Family Home — 3135 E MARDIA ST</title>
+      <link>https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf</link>
+      <description>Issued | SINGLE_FAMILY | HHS CONSTRUCTION LLC | 365,386</description>
       <guid isPermaLink="false">ID:MERIDIAN:R-NEW-2026-0989</guid>
     </item>
     <item>
@@ -1065,9 +1107,9 @@
       <guid isPermaLink="false">ID:BOISE:BLD26-02556</guid>
     </item>
     <item>
-      <title>[20] Meridian: Building of a new single family home C ITY OF M ERIDIAN 9 P AGE # BUILDING PERMITS FOR THE WEEK (48) — 4694 N BRANDY CREEK AVE</title>
-      <link>https://about.meridiancity.org/media/2supipdx/weekly-reports-1122026-1182026.pdf</link>
-      <description>Stage unknown | SINGLE_FAMILY | BILTMORE CO LLC | 299,384</description>
+      <title>[20] Meridian: Building of a new single family home — 4694 N BRANDY CREEK AVE</title>
+      <link>https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf</link>
+      <description>Issued | SINGLE_FAMILY | BILTMORE CO LLC | 299,384</description>
       <guid isPermaLink="false">ID:MERIDIAN:R-NEW-2026-0955</guid>
     </item>
     <item>
@@ -1132,8 +1174,8 @@
     </item>
     <item>
       <title>[45] Meridian: New single family dwelling town home unit — 3949 E DITMARS DR</title>
-      <link>https://about.meridiancity.org/media/2supipdx/weekly-reports-1122026-1182026.pdf</link>
-      <description>Stage unknown | MULTIFAMILY | River valley framing llc | 170,767</description>
+      <link>https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf</link>
+      <description>Issued | MULTIFAMILY | River valley framing llc | 170,767</description>
       <guid isPermaLink="false">ID:MERIDIAN:R-NEW-2026-0938</guid>
     </item>
     <item>
@@ -1150,8 +1192,8 @@
     </item>
     <item>
       <title>[20] Meridian: NEW SFD HORSE MEADOWS #3 LOT 8 BLK 7 — 788 N BILTMORE AVE</title>
-      <link>https://about.meridiancity.org/media/2supipdx/weekly-reports-1122026-1182026.pdf</link>
-      <description>Stage unknown | SINGLE_FAMILY | KB HOME IDAHO LLC | 215,071</description>
+      <link>https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf</link>
+      <description>Issued | SINGLE_FAMILY | KB HOME IDAHO LLC | 215,071</description>
       <guid isPermaLink="false">ID:MERIDIAN:R-NEW-2026-0965</guid>
     </item>
     <item>
@@ -1165,48 +1207,6 @@
       <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00U60&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
       <description>Issued | SINGLE_FAMILY | COREY BARTON HOMES INC | 259,990</description>
       <guid isPermaLink="false">ID:BOISE:BLD26-02971</guid>
-    </item>
-    <item>
-      <title>[20] Hayden: SINGLE FAMILY RESIDENCE — 288 E GROSBEAK AVE</title>
-      <link>https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued11-2026.pdf?t=202612030754240#page=2</link>
-      <description>Issued | SINGLE_FAMILY | RAINEY DESIGN GROUP LLC | 343,958</description>
-      <guid isPermaLink="false">ID:HAYDEN:PB26-0478</guid>
-    </item>
-    <item>
-      <title>[62] Boise: Building P (Type 1) — 2237 W VICTORY RD, Boise ID 83705</title>
-      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00FDL&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
-      <description>Issued | MULTIFAMILY | ROUNDHOUSE CONSTRUCTION, LLC | 2,050,000</description>
-      <guid isPermaLink="false">ID:BOISE:BLD26-01470</guid>
-    </item>
-    <item>
-      <title>[62] Boise: Building O (Type 1) — 2229 W VICTORY RD, Boise ID 83705</title>
-      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00FDK&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
-      <description>Issued | MULTIFAMILY | ROUNDHOUSE CONSTRUCTION, LLC | 4,000,000</description>
-      <guid isPermaLink="false">ID:BOISE:BLD26-01469</guid>
-    </item>
-    <item>
-      <title>[62] Boise: Building N (Type 1) — 2223 W VICTORY RD, Boise ID 83705</title>
-      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00FDJ&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
-      <description>Issued | MULTIFAMILY | ROUNDHOUSE CONSTRUCTION, LLC | 2,500,000</description>
-      <guid isPermaLink="false">ID:BOISE:BLD26-01468</guid>
-    </item>
-    <item>
-      <title>[62] Boise: Building L (Type 1) — 2373 W VICTORY RD, Boise ID 83705</title>
-      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00FDI&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
-      <description>Issued | MULTIFAMILY | ROUNDHOUSE CONSTRUCTION, LLC | 4,000,000</description>
-      <guid isPermaLink="false">ID:BOISE:BLD26-01467</guid>
-    </item>
-    <item>
-      <title>[62] Boise: Building J (Type 1) — 2393 W VICTORY RD, Boise ID 83705</title>
-      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00FDG&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
-      <description>Issued | MULTIFAMILY | ROUNDHOUSE CONSTRUCTION, LLC | 2,050,000</description>
-      <guid isPermaLink="false">ID:BOISE:BLD26-01466</guid>
-    </item>
-    <item>
-      <title>[62] Boise: Building F (Type 1)- APTS # 101-108,201-208,301-308 — 2267 W VICTORY RD, Boise ID 83705</title>
-      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00FDE&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
-      <description>Issued | MULTIFAMILY | ROUNDHOUSE CONSTRUCTION, LLC | 4,000,000</description>
-      <guid isPermaLink="false">ID:BOISE:BLD26-01465</guid>
     </item>
   </channel>
 </rss>

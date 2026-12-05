@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-05T21:25:30+00:00",
+  "issuer": "Hailey",
+  "issue_date_start": "2026-09-07",
+  "issue_date_end": "2026-12-05",
+  "permits": [
+    {
+      "key": "ID:HAILEY:26-193",
+      "state": "ID",
+      "issuer": "Hailey",
+      "permit_id": "26-193",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-22",
+      "project_name": null,
+      "source_url": "https://haileycityhall.org/wp-content/uploads/2026/11/10-October-Detailed-Month_Year-End-Final.pdf#page=1",
+      "named_parties": []
+    },
+    {
+      "key": "ID:HAILEY:26-200",
+      "state": "ID",
+      "issuer": "Hailey",
+      "permit_id": "26-200",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-11-02",
+      "project_name": null,
+      "source_url": "https://haileycityhall.org/wp-content/uploads/2026/12/11-November-Detailed-Month_Year-End-Final.pdf#page=1",
+      "named_parties": []
+    },
+    {
+      "key": "ID:HAILEY:26-201",
+      "state": "ID",
+      "issuer": "Hailey",
+      "permit_id": "26-201",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-30",
+      "project_name": null,
+      "source_url": "https://haileycityhall.org/wp-content/uploads/2026/11/10-October-Detailed-Month_Year-End-Final.pdf#page=1",
+      "named_parties": []
+    }
+  ]
+}
