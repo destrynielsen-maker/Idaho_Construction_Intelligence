@@ -146,6 +146,13 @@ Outerbanks Flats Building F3 - New multifamily building with mechanical, electri
             rows=[classify_permit(p) for p in result.permits]
             self.assertEqual({p.permit_number for p in rows},{'C-MULTI-2025-0019','C-MULTI-2025-0020'})
             self.assertEqual(sum(p.units for p in rows),84)
+            self.assertEqual({row['permit_id'] for row in result.progress},
+                             {'C-MULTI-2025-0019', 'C-MULTI-2025-0020'})
+            for record in result.progress:
+                self.assertEqual((record['issuer'], record['record_kind'], record['stage'],
+                                  record['issued_flag'], record['issue_date'], record['source_url']),
+                                 ('Meridian', 'building_permit', 'issued', True, '2026-11-24', asset))
+                self.assertEqual(record['named_parties'][0]['role'], 'contractor')
             for permit in rows:
                 self.assertEqual((permit.issued_date,permit.status,permit.classification,permit.qualifies),
                                  ('2026-11-24','Issued','MULTIFAMILY',True))

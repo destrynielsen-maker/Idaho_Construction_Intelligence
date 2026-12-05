@@ -108,6 +108,9 @@ def _health_row(issuer, source_name, status, report, progress_source, generated_
     kind = ('planning' if metadata[2] == 'planning' else 'building_permit') if metadata else None
     last_success = (progress_source.get('last_successful_refresh') if progress_source
                     else report.get('last_success_at') or status.get('progress_success_at'))
+    if collector_name == 'Meridian' and last_success is None:
+        # The reporting layer verifies and timestamps successful PDF retrieval even during partial discovery.
+        last_success = report.get('last_success_at')
     return dict(
         state=progress_source.get('state', 'ID'), issuer=issuer, source_name=source_name,
         source_url=progress_source.get('source_url') or status.get('source_url') or report.get('source_url') or None,

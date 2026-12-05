@@ -58,6 +58,7 @@ SCOPED_PROGRESS_SOURCES = {
     'Canyon County': ('Canyon County', 'Canyon County DSD Building Permit Tracker'),
     'Boise': ('Boise', 'Boise Development Tracker (planning cases)'),
     'Boise Issued Building Permits': ('Boise', 'Boise Accela (issued new buildings, 45-day window)'),
+    'Meridian': ('Meridian', 'Meridian permit report'),
 }
 
 
