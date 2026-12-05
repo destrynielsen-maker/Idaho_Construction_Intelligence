@@ -38,6 +38,8 @@ class MeridianDirectCollector:
         ('2026-11-09 through 2026-11-15','https://about.meridiancity.org/media/dh5iko1f/weekly-reports-1192026-11152026.pdf'),
         ('2026-11-02 through 2026-11-08','https://about.meridiancity.org/media/2supipdx/weekly-reports-1122026-1182026.pdf'),
         ('October 2026 detailed monthly','https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf'),
+        # Published as Full Report, with the calendar period confirmed by the City's November summary.
+        ('2026-11-01 through 2026-11-30','https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf'),
     )
 
     @staticmethod
@@ -221,11 +223,18 @@ def parse_meridian(text,jurisdiction,url):
         if 'new' not in subtype_lower and 'shell' not in subtype_lower:
             continue
 
-        def after(label):
+        def after(label, *, wrap_organization=False):
             target=label.lower()
             for pos,value in enumerate(block[:-1]):
-                if value.lower()==target:
-                    return block[pos+1].strip()
+                if value.lower()!=target:
+                    continue
+                result=block[pos+1]
+                continuation=block[pos+2] if pos+2 < len(block) else ''
+                if wrap_organization and re.fullmatch(
+                    r"(?:[A-Z][A-Z .&'-]* )?(?:INC\.?|LLC|CORP\.?|LTD\.?|LP|LLP)", continuation
+                ):
+                    result=f'{result} {continuation}'
+                return result
             return ''
 
         issued_raw=after('Issued:')
@@ -242,7 +251,7 @@ def parse_meridian(text,jurisdiction,url):
             try: valuation=float(value_raw.replace('$','').replace(',','').strip())
             except ValueError: valuation=None
 
-        contractor=after('Contractor:') or None
+        contractor=after('Contractor:', wrap_organization=True) or None
         if contractor and (re.search(r'^property owner|^(?:to be determined|tbd|unknown|none|owner.builder|homeowner)$',contractor,re.I)
                            or contractor.endswith(':')):
             contractor=None
@@ -270,7 +279,17 @@ def parse_meridian(text,jurisdiction,url):
                 if next_value.isdigit(): units=int(next_value)
                 break
 
-        if category=='RESIDENTIAL' and 'new' in subtype_lower:
+        building_use=project
+        raw={'section':f'{category} {subtype}'.strip(),
+             'issue_date_label':'Issued:',
+             'contractor_role':'City report Contractor field; GC unverified' if contractor else None}
+        if category=='COMMERCIAL' and subtype_lower=='new' and re.fullmatch(r'C-MULTI-20\d{2}-\d+',pno,re.I):
+            # The City's permit code and report section identify new multifamily work.
+            # The full scope includes ancillary trades that should stay as evidence.
+            permit_type=building_use='New Multifamily'
+            raw['project_description']=project
+            project=project.split(' - ',1)[0] if project else None
+        elif category=='RESIDENTIAL' and 'new' in subtype_lower:
             permit_type='New Residential'
         elif 'shell' in subtype_lower:
             permit_type='Commercial Shell Building'
@@ -280,9 +299,8 @@ def parse_meridian(text,jurisdiction,url):
         out.append(Permit(
             state='ID',jurisdiction=jurisdiction,permit_number=pno,issued_date=issued,
             permit_type=permit_type,address=address,source_name=f'{jurisdiction} permit report',
-            source_url=url,project_name=project,building_use=project,units=units,
-            valuation=valuation,contractor=contractor,
-            raw={'section':f'{category} {subtype}'.strip(),'contractor_role':'City report Contractor field; GC unverified' if contractor else None},
+            source_url=url,project_name=project,building_use=building_use,units=units,
+            valuation=valuation,contractor=contractor,status='Issued',raw=raw,
         ))
     return out
 

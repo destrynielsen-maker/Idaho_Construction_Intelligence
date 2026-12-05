@@ -3,6 +3,9 @@
 import csv
 import io
 import json
+import re
+from datetime import date, timedelta
+from html import escape
 
 from .progress import _evidence, _iso_date, _replace, _source_url, _timestamp
 from .reporting import SOURCES
@@ -114,7 +117,9 @@ def _health_row(issuer, source_name, status, report, progress_source, generated_
         last_successful_refresh=last_success,
         latest_official_record_date=(progress_source.get('latest_official_record_date')
                                      or status.get('latest_official_record_date')
-                                     or report.get('latest_authoritative_date')),
+                                     or report.get('latest_authoritative_date')
+                                     or (report.get('retained_latest_authoritative_date')
+                                         if collector_name == 'Eagle' else None)),
         coverage_start=progress_source.get('coverage_start'), coverage_end=progress_source.get('coverage_end'),
         limitation=status.get('progress_error') or status.get('note') or report.get('coverage') or None,
     )
@@ -155,6 +160,77 @@ def _source_health(progress_sources, statuses, reporting, generated_at):
     return sorted(rows, key=lambda row: (row['state'], row['issuer'] or '', row['source_name']))
 
 
+
+SCOUT_ISSUE_FIELDS = (
+    'key', 'state', 'issuer', 'permit_id', 'record_kind', 'stage', 'issued_flag',
+    'issue_date', 'project_name', 'source_url', 'named_parties',
+)
+
+
+def _scout_csv_page(title, filename, content, generated_at):
+    return (
+        '<!doctype html><html lang="en"><meta charset="utf-8">'
+        f'<title>{escape(title)}</title><h1>{escape(title)}</h1>'
+        f'<p>Generated {escape(generated_at)}. <a href="{escape(filename)}">Download CSV</a></p>'
+        f'<pre>{escape(content.decode("utf-8"), quote=False)}</pre></html>\n'
+    ).encode('utf-8')
+
+
+def _scout_exports(building_rows, health_csv, metadata):
+    """Provide small, static issued-building exports for readers with fetch limits."""
+    generated_at = metadata['generated_at']
+    end = date.fromisoformat(generated_at[:10])
+    start = (end - timedelta(days=89)).isoformat()
+    end = end.isoformat()
+    by_issuer = {}
+    for row in building_rows:
+        rows = by_issuer.setdefault(row['issuer'], [])
+        issue_date = _iso_date(row.get('issue_date'))
+        if row.get('issued_flag') is True and issue_date and start <= issue_date <= end:
+            record = _record(row)
+            rows.append({field: record[field] for field in SCOUT_ISSUE_FIELDS})
+
+    exports = {
+        'source-health.csv.html': _scout_csv_page(
+            'Idaho source health', 'source-health.csv', health_csv, generated_at,
+        ),
+    }
+    links = []
+    for issuer, rows in sorted(by_issuer.items()):
+        slug = 'scout-' + re.sub(r'[^a-z0-9]+', '-', issuer.lower()).strip('-')
+        name = slug + '.json'
+        if name in exports:
+            raise ValueError(f'Scout exports have conflicting issuer names: {issuer}')
+        exports[name] = _json_bytes({
+            **metadata, 'issuer': issuer, 'issue_date_start': start, 'issue_date_end': end,
+            'permits': rows,
+        })
+        csv_name = slug + '.csv'
+        csv_content = _csv_bytes(SCOUT_ISSUE_FIELDS, rows)
+        exports[csv_name] = csv_content
+        exports[csv_name + '.html'] = _scout_csv_page(
+            f'{issuer} verified issued building permits', csv_name, csv_content, generated_at,
+        )
+        links.append(
+            f'<li>{escape(issuer)} ({len(rows)}) <a href="{name}">JSON</a> '
+            f'<a href="{csv_name}">CSV</a> <a href="{csv_name}.html">CSV reader</a></li>'
+        )
+    exports['scout-index.html'] = (
+        '<!doctype html><html lang="en"><meta charset="utf-8">'
+        '<title>Idaho issued building permits for Scout</title>'
+        '<h1>Idaho issued building permits for Scout</h1>'
+        f'<p>Generated {escape(generated_at)}. Official issue dates {start} through {end}.</p>'
+        '<p>Each issuer file contains building permits with an explicit issuance flag and date. '
+        'Read source health to verify issuer scope and refresh status.</p>'
+        '<p><a href="sources.json">Source health JSON</a> '
+        '<a href="source-health.csv">Source health CSV</a> '
+        '<a href="source-health.csv.html">Source health CSV reader</a> '
+        '<a href="permit-progress.json">Full progress JSON</a> '
+        '<a href="permit-progress.csv">Full building CSV</a></p><ul>'
+        + ''.join(links) + '</ul></html>\n'
+    ).encode('utf-8')
+    return exports
+
 def write_progress_exports(public_dir, progress, statuses, reporting, generated_at):
     """Publish additive views after the legacy dashboard and progress JSON have been written."""
     data_dir = public_dir / 'data'
@@ -180,5 +256,6 @@ def write_progress_exports(public_dir, progress, statuses, reporting, generated_
         'source-health.csv': _csv_bytes(HEALTH_FIELDS, health),
         'sources.json': _json_bytes(sources),
     }
+    exports.update(_scout_exports(building_rows, exports['source-health.csv'], metadata))
     for name, content in exports.items():
         _replace(data_dir / name, content)

@@ -35,7 +35,7 @@ ACQUISITION_REASONS = (
     "Public report directory has ambiguous year links",
     "Public year folders did not expose two recent weekly reports",
     "Public report directory has ambiguous documents for a selected date",
-    "discovered report is not a unique visible document link",
+    "public report viewer navigation failed",
     "public report viewer did not deliver a PDF",
     "document period does not match directory label",
     "two distinct reports required",
@@ -43,6 +43,7 @@ ACQUISITION_REASONS = (
 KINDS={
     ("Building Residenti","New Home-","New Home"):"New single-family dwelling",
     ("Building Residential","New Home Single","New Home"):"New single-family dwelling",
+    ("Building Residential","New Home- Single","New Home"):"New single-family dwelling",
     ("Building Commercial","New Commerci","New Commercial"):"New commercial construction",
     ("Building Commercial","New Commerci","Core & shell construction"):"New commercial construction",
     ("Building Residenti","New Home-","New Townhome"):"New townhome",

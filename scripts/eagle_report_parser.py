@@ -9,6 +9,7 @@ import pdfplumber
 
 HEADER = ('Parcel #','Permit #','Issue Date','Parcel Address','Subdivision','Living Area','Contractor','Owner Name','Value of Improve','Description','Permit Type2','Use Class')
 COLS = (0,1,2,4,7,8,13,14,15,16,17,18)
+CLIPPED_NUMERIC_HEADER = (*HEADER[:5], 'Livin g', *HEADER[6:8], 'Value of Improvemen', *HEADER[9:])
 
 def clean(s):
     return ' '.join((s or '').split())
@@ -37,6 +38,7 @@ def parse_report(path):
         lo, hi = map(dt,m.groups())
         if lo > hi or (datetime.fromisoformat(hi)-datetime.fromisoformat(lo)).days > 7:
             raise ValueError('unexpected reporting period')
+        clipped_numeric_header = False
         for n, pg in enumerate(doc.pages,1):
             footer=re.findall(r'Page:\s*(\d+)\s+of\s+(\d+)',pg.extract_text() or '',re.I)
             if len(footer)!=1 or tuple(map(int,footer[0]))!=(n,len(doc.pages)):
@@ -46,10 +48,16 @@ def parse_report(path):
                 raise ValueError('unexpected ruled table layout')
             if n==1:
                 actual=tuple(clean(table[0][i]).replace('Descriptio n','Description') for i in COLS)
-                if actual!=HEADER:
+                if actual not in (HEADER, CLIPPED_NUMERIC_HEADER):
                     raise ValueError('unexpected issue report columns: '+repr(actual))
-            for r in table:
+                clipped_numeric_header = actual == CLIPPED_NUMERIC_HEADER
+            for row_number, r in enumerate(table):
                 r=[clean(x) for x in r]
+                if n == 1 and row_number == 1 and clipped_numeric_header:
+                    # The last line of these two headings can spill into the
+                    # first data row in the city's compact PDF layout.
+                    r[8] = r[8].removeprefix('A ')
+                    r[15] = r[15].removeprefix('t ')
                 if r[1]=='Permit #':
                     continue
                 if not any(r):
@@ -65,7 +73,11 @@ def parse_report(path):
                 ids.add(permit_id)
                 description,ptype,use=r[16:19]
                 kind=None
-                if (ptype,use) in {('Building Residenti','New Home-'),('Building Residential','New Home Single')}:
+                if (ptype,use) in {
+                    ('Building Residenti','New Home-'),
+                    ('Building Residential','New Home Single'),
+                    ('Building Residential','New Home- Single'),
+                }:
                     if description=='New Home': kind='New single-family dwelling'
                     elif description=='New Townhome' and use=='New Home-': kind='New townhome'
                 elif (ptype,use) in {('Building Commer','New Commerc'),('Building Commercial','New Commerci')}:
