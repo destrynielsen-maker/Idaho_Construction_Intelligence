@@ -6,7 +6,7 @@
     <description>Idaho Single Family</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sat, 05 Dec 2026 22:36:22 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 22:57:05 +0000</lastBuildDate>
     <item>
       <title>[20] Boise: TE-L16 — 3940 E BARBER DR, Boise ID 83716</title>
       <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00TCO&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
@@ -436,7 +436,7 @@
     <item>
       <title>[25] Eagle: New Home — 7080 W BUCKLAND DR</title>
       <link>https://lf.cityofeagle.org/WebLink/DocView.aspx?id=816425&amp;dbid=0&amp;repo=CityofEagle</link>
-      <description>Stage unknown | SINGLE_FAMILY | Schaffner Homes LLC | 902,144</description>
+      <description>Issued | SINGLE_FAMILY | Schaffner Homes LLC | 902,144</description>
       <guid isPermaLink="false">ID:EAGLE:265230</guid>
     </item>
     <item>
@@ -917,7 +917,7 @@
     <item>
       <title>[20] Eagle: New Home — 8351 Maclachlan Dr</title>
       <link>https://portal.iworq.net/EAGLE/permit/600/29901270</link>
-      <description>Stage unknown | SINGLE_FAMILY | AVIMOR DEVELOPMENT LLC | 0</description>
+      <description>Issued | SINGLE_FAMILY | AVIMOR DEVELOPMENT LLC | 0</description>
       <guid isPermaLink="false">ID:EAGLE:269029</guid>
     </item>
     <item>
@@ -1037,7 +1037,7 @@
     <item>
       <title>[20] Eagle: New Home — 3830 N TEMPLETON PL</title>
       <link>https://portal.iworq.net/EAGLE/permit/600/29892463</link>
-      <description>Stage unknown | SINGLE_FAMILY | COPPER CANYON HOMES LLC | 0</description>
+      <description>Issued | SINGLE_FAMILY | COPPER CANYON HOMES LLC | 0</description>
       <guid isPermaLink="false">ID:EAGLE:268949</guid>
     </item>
     <item>
@@ -1127,13 +1127,13 @@
     <item>
       <title>[20] Eagle: New Home — 6480 W DANES DR</title>
       <link>https://portal.iworq.net/EAGLE/permit/600/29887548</link>
-      <description>Stage unknown | SINGLE_FAMILY | BOISE PLH, LLC | 0</description>
+      <description>Issued | SINGLE_FAMILY | BOISE PLH, LLC | 0</description>
       <guid isPermaLink="false">ID:EAGLE:268874</guid>
     </item>
     <item>
       <title>[20] Eagle: New Home — 6328 W LARGO DR</title>
       <link>https://portal.iworq.net/EAGLE/permit/600/29886664</link>
-      <description>Stage unknown | SINGLE_FAMILY | Solitude Homes Inc | 0</description>
+      <description>Issued | SINGLE_FAMILY | Solitude Homes Inc | 0</description>
       <guid isPermaLink="false">ID:EAGLE:268866</guid>
     </item>
     <item>

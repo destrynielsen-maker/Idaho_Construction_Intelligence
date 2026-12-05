@@ -6,7 +6,7 @@
     <description>Idaho New Construction</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sat, 05 Dec 2026 22:36:22 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 22:57:05 +0000</lastBuildDate>
     <item>
       <title>[42] Boise: MICRON ID1 B170A Well #9 Wellhouse — 8000 S FEDERAL WAY, Boise ID 83716</title>
       <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00TID&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
@@ -478,13 +478,13 @@
     <item>
       <title>[42] Eagle: New Commercial — 166 N 2ND ST</title>
       <link>https://lf.cityofeagle.org/WebLink/DocView.aspx?id=816425&amp;dbid=0&amp;repo=CityofEagle</link>
-      <description>Stage unknown | COMMERCIAL | BLACK PLATINUM | 3,200,000</description>
+      <description>Issued | COMMERCIAL | BLACK PLATINUM | 3,200,000</description>
       <guid isPermaLink="false">ID:EAGLE:253773</guid>
     </item>
     <item>
       <title>[42] Eagle: Core &amp; shell construction — 9361 N HORSESHOE</title>
       <link>https://lf.cityofeagle.org/WebLink/DocView.aspx?id=816425&amp;dbid=0&amp;repo=CityofEagle</link>
-      <description>Stage unknown | COMMERCIAL | LZL Ventutures LLC/Chad | 1,697,391</description>
+      <description>Issued | COMMERCIAL | LZL Ventutures LLC/Chad | 1,697,391</description>
       <guid isPermaLink="false">ID:EAGLE:266611</guid>
     </item>
     <item>
@@ -568,7 +568,7 @@
     <item>
       <title>[25] Eagle: New Home — 7080 W BUCKLAND DR</title>
       <link>https://lf.cityofeagle.org/WebLink/DocView.aspx?id=816425&amp;dbid=0&amp;repo=CityofEagle</link>
-      <description>Stage unknown | SINGLE_FAMILY | Schaffner Homes LLC | 902,144</description>
+      <description>Issued | SINGLE_FAMILY | Schaffner Homes LLC | 902,144</description>
       <guid isPermaLink="false">ID:EAGLE:265230</guid>
     </item>
     <item>
@@ -1115,7 +1115,7 @@
     <item>
       <title>[20] Eagle: New Home — 8351 Maclachlan Dr</title>
       <link>https://portal.iworq.net/EAGLE/permit/600/29901270</link>
-      <description>Stage unknown | SINGLE_FAMILY | AVIMOR DEVELOPMENT LLC | 0</description>
+      <description>Issued | SINGLE_FAMILY | AVIMOR DEVELOPMENT LLC | 0</description>
       <guid isPermaLink="false">ID:EAGLE:269029</guid>
     </item>
     <item>
