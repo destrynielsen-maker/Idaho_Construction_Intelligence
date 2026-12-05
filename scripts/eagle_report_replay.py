@@ -36,7 +36,7 @@ def feed_items(path):
     assert len(result)==len(rows) and all(result)
     return result
 
-def compare_outputs(root, expected):
+def compare_outputs(root, expected, verified_issued):
     old=builders(Path('public/data/builders.json'))
     prior_rank=list(old)
     prior_scores={k:(v['score_total'],v['count']) for k,v in old.items()}
@@ -58,7 +58,14 @@ def compare_outputs(root, expected):
         added=set(b)-set(a); removed=set(a)-set(b)
         assert added<=set(expected) and len(removed)<=len(added)
         if removed: assert len(b)==200
-        assert all(a[k]==b[k] for k in set(a)&set(b))
+        for key in set(a) & set(b):
+            if a[key] == b[key]:
+                continue
+            prior = ET.fromstring(a[key])
+            expected = prior.find('description')
+            assert key in verified_issued and expected.text.startswith('Stage unknown | '), (path.name, key)
+            expected.text = expected.text.replace('Stage unknown | ', 'Issued | ', 1)
+            assert ET.tostring(prior, encoding='unicode') == b[key], (path.name, key)
         assert [k for k in a if k in b]==[k for k in b if k in a]
 
 def main(source):
@@ -90,7 +97,7 @@ def main(source):
             first=pipeline.run(root)
             after=ledger(root/"data/permits.json")
             published=public(root/"public/data/permits.json")
-            compare_outputs(root,expected)
+            compare_outputs(root,expected,{p.key for p in result.permits})
             data = root / "public" / "data"
             progress = json.loads((data / "scout-eagle-issue-ids.json").read_text(encoding="utf-8"))
             expected_progress = {(p.permit_number, "building_permit", p.issued_date) for p in result.permits}
