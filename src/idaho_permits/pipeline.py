@@ -12,6 +12,7 @@ from .collectors.caldwell import CaldwellCompassCollector
 from .collectors.canyon_county import CanyonCountyPermitCollector
 from .collectors.coeur_dalene import CoeurDAleneCollector
 from .collectors.eagle import EaglePermitCollector
+from .collectors.eagle_reports import DIRECTORY as EAGLE_REPORT_DIRECTORY, SOURCE as EAGLE_REPORT_SOURCE
 from .collectors.emmett import EmmettApprovalCollector
 from .collectors.garden_city import GardenCityPermitCollector
 from .collectors.hailey import HaileyPermitCollector
@@ -190,6 +191,8 @@ def run(root: Path):
             failure = {'source':c.name,'status':'error','records_seen':0,'qualifying_records':0,'source_url':getattr(c,'pdf_url',getattr(c,'landing_url','')),'note':f'{type(e).__name__}: {e}'}
             if c.name in SCOPED_PROGRESS_SOURCES:
                 failure['progress_issuer'], failure['progress_source_name'] = SCOPED_PROGRESS_SOURCES[c.name]
+            elif c.name == 'Eagle' and failure['source_url'] == EAGLE_REPORT_DIRECTORY:
+                failure['progress_issuer'], failure['progress_source_name'] = 'Eagle', EAGLE_REPORT_SOURCE
             elif c.name == 'Nampa':
                 failure['progress_issuer'] = 'Nampa'
             if progress_only:

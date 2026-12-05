@@ -18,7 +18,7 @@ jobs:
   acquire:
     if: >-
       github.head_ref == 'independent/eagle-official-report-acquisition' ||
-      ((github.head_ref == 'eagle-official-source-recovery' || github.head_ref == 'fix/meridian-eagle-scout-access') &&
+      ((github.head_ref == 'eagle-official-source-recovery' || github.head_ref == 'fix/meridian-eagle-scout-access' || github.head_ref == 'fix/eagle-scout-progress') &&
        github.event.pull_request.head.repo.full_name == github.repository)
     runs-on: ubuntu-latest
     timeout-minutes: 7

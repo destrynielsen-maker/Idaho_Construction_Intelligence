@@ -16,6 +16,7 @@ from zoneinfo import ZoneInfo
 from datetime import datetime, timedelta
 
 from .base import CollectorResult
+from .issued_progress import issued_progress
 from ..models import Permit
 from ..classify import classify_permit
 
@@ -124,8 +125,16 @@ def parse_batch(payload,today=None):
           "Existing identities preserved; no inferred missing records.")
     if partial: note+=" Missing or mismatched control total: partial report coverage."
     if stale: note+=" Source older than 14 days."
-    return CollectorResult("Eagle",DIRECTORY,permits,note,status="degraded" if partial or stale else "ok",
-        latest_issued_date=latest.isoformat(),report_period_end=max(end_dates).isoformat())
+    progress = []
+    for permit in permits:
+        row = issued_progress(permit, evidence_version="eagle-weekly-report-v1",
+                              party_role="contractor", source_role="City report Contractor field")
+        row.update(issued_flag=True, source_evidence={"pdf_sha256": permit.raw["report_sha256"],
+                                                     "pdf_page": str(permit.raw["source_page"])})
+        progress.append(row)
+    return CollectorResult("Eagle", DIRECTORY, permits, note, status="degraded" if partial or stale else "ok",
+        latest_issued_date=latest.isoformat(), report_period_end=max(end_dates).isoformat(),
+        progress=progress, progress_complete=not partial, progress_source_name=SOURCE)
 
 def _as_text(value):
     return value.decode("utf-8", errors="replace") if isinstance(value, bytes) else (value or "")

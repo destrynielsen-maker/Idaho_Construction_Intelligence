@@ -1,4 +1,5 @@
 """Read-only replay of actual downloaded Eagle reports on a copy of current-main data."""
+import csv
 import json
 from pathlib import Path
 import shutil
@@ -90,10 +91,33 @@ def main(source):
             after=ledger(root/"data/permits.json")
             published=public(root/"public/data/permits.json")
             compare_outputs(root,expected)
+            data = root / "public" / "data"
+            progress = json.loads((data / "scout-eagle-issue-ids.json").read_text(encoding="utf-8"))
+            expected_progress = {(p.permit_number, "building_permit", p.issued_date) for p in result.permits}
+            actual_progress = set(map(tuple, progress["rows"]))
+            assert expected_progress <= actual_progress and len(actual_progress) == len(progress["rows"])
+            with (data / "scout-eagle-issue-ids.csv").open(encoding="utf-8", newline="") as stream:
+                assert list(csv.reader(stream)) == [progress["fields"], *progress["rows"]]
+            health = json.loads((data / "sources.json").read_text(encoding="utf-8"))
+            eagle, = [row for row in health["source_health"] if row["issuer"] == "Eagle"]
+            assert eagle["latest_official_record_date"] == result.latest_issued_date
+            if not result.progress_complete:
+                assert eagle["status"] == "partial"
             first_feeds={p.name:feed_items(p) for p in (root/"public/feeds").glob("*.xml")}
             second=pipeline.run(root)
             assert first_feeds=={p.name:feed_items(p) for p in (root/"public/feeds").glob("*.xml")}
             repeated=ledger(root/"data/permits.json")
+            repeat_progress = json.loads((data / "scout-eagle-issue-ids.json").read_text(encoding="utf-8"))
+            assert repeat_progress["rows"] == progress["rows"]
+        with patch.dict("os.environ", {"EAGLE_REPORT_FALLBACK": "1"}), patch.object(
+                pipeline, "COLLECTORS", [EaglePermitCollector()]), patch(
+                "idaho_permits.collectors.eagle_reports.collect_reports", side_effect=RuntimeError("simulated failure")):
+            pipeline.run(root)
+            retained = json.loads((data / "scout-eagle-issue-ids.json").read_text(encoding="utf-8"))
+            failed_health = json.loads((data / "sources.json").read_text(encoding="utf-8"))
+            failed, = [row for row in failed_health["source_health"] if row["issuer"] == "Eagle"]
+            assert retained["rows"] == progress["rows"] and failed["status"] == "failed"
+            assert failed["latest_official_record_date"] == result.latest_issued_date
         assert before.keys()<=after.keys()
         assert set(after)-set(before)==set(expected)
         assert set(published)==set(oldpub)|set(expected)
@@ -103,6 +127,6 @@ def main(source):
         assert len(after)==len(repeated)
         assert first["sources"][0]["latest_issued_date"]==result.latest_issued_date
         assert all(published[k]["source_url"]==v["source_url"] and published[k]["issued_date"]==v["issued_date"] for k,v in expected.items())
-        print(json.dumps({"history_before":len(before),"history_after":len(after),"published_before":len(oldpub),"published_after":len(published),"added":len(expected),"qualifying_by_type":dict(Counter(v["classification"] for v in expected.values())),"new_valuation":sum(v["valuation"] for v in expected.values()),"already_existing":len(result.permits)-len(expected),"latest_issued":result.latest_issued_date,"status":result.status,"preserved":len(before),"repeat_no_duplicate":True,"production_writes":0}))
+        print(json.dumps({"history_before":len(before),"history_after":len(after),"published_before":len(oldpub),"published_after":len(published),"added":len(expected),"qualifying_by_type":dict(Counter(v["classification"] for v in expected.values())),"new_valuation":sum(v["valuation"] for v in expected.values()),"already_existing":len(result.permits)-len(expected),"latest_issued":result.latest_issued_date,"status":result.status,"preserved":len(before),"repeat_no_duplicate":True,"eagle_progress_controls":len(expected_progress),"failed_progress_retained":True,"production_writes":0}))
 if __name__=="__main__":
     main(sys.argv[1])

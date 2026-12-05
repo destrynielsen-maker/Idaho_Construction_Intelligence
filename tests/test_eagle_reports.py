@@ -26,6 +26,14 @@ class EagleReportAdapterTests(unittest.TestCase):
         self.assertEqual(r.status,'ok')
         self.assertEqual(len(r.permits),2)
         self.assertEqual(r.latest_issued_date,'2026-11-20')
+        self.assertTrue(r.progress_complete)
+        self.assertEqual([(row['permit_id'], row['issue_date']) for row in r.progress],
+                         [('100001', '2026-11-16'), ('100002', '2026-11-20')])
+        for row, source in zip(r.progress, self.payload, strict=True):
+            self.assertTrue(row['issued_flag'])
+            self.assertEqual((row['record_kind'], row['stage']), ('building_permit', 'issued'))
+            self.assertEqual(row['source_url'], source['document_url'])
+            self.assertEqual(row['source_evidence'], {'pdf_page': '1', 'pdf_sha256': source['sha256']})
     def test_observed_alternate_city_labels(self):
         row=self.payload[0]['records'][0]
         row.update(report_type='Building Residential',use_class='New Home Single')
@@ -41,6 +49,8 @@ class EagleReportAdapterTests(unittest.TestCase):
         r=parse_batch(self.payload,TODAY)
         self.assertEqual(r.status,'degraded')
         self.assertIsNone(r.permits[0].raw['report_printed_total'])
+        self.assertFalse(r.progress_complete)
+        self.assertEqual(len(r.progress), 2)
     def test_total_mismatch_is_partial(self):
         self.payload[0].update(printed_total=2,complete=False)
         self.assertEqual(parse_batch(self.payload,TODAY).status,'degraded')
