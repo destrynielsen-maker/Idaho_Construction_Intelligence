@@ -1,0 +1,2742 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-05T22:18:34+00:00",
+  "issuer": "Meridian",
+  "issue_date_start": "2026-09-07",
+  "issue_date_end": "2026-12-05",
+  "permits": [
+    {
+      "key": "ID:MERIDIAN:C-MULTI-2025-0019",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "C-MULTI-2025-0019",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-11-24",
+      "project_name": "Outerbanks Flats Building D aka Building F 2",
+      "source_url": "https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "PERRYMAN CONSTRUCTION MANAGEMENT INC",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:MERIDIAN:C-MULTI-2025-0020",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "C-MULTI-2025-0020",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-11-24",
+      "project_name": "Outerbanks Flats Building F aka Building F 3",
+      "source_url": "https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "PERRYMAN CONSTRUCTION MANAGEMENT INC",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:MERIDIAN:C-NEW-2026-0041",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "C-NEW-2026-0041",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-13",
+      "project_name": "Taco Bell - Construction of a new 2,124 SF Taco Bell Restaurant with drive-through. Scope to include construction of the building and trash enclosure with site work to include: sidewalks, parking lot, drive-through, and landscaping. OCT 202",
+      "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "DEACON CONSTRUCTION LLC",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:MERIDIAN:C-NEW-2026-0042",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "C-NEW-2026-0042",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-11-09",
+      "project_name": "Les Schwab Tire Center - The Overall Project consists of the construction of a Les Schwab Tire Store, specializing in automotive tire sales, brakes, alignment and shocks. The one-story building is a linear prototype store including retail s",
+      "source_url": "https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf",
+      "named_parties": []
+    },
+    {
+      "key": "ID:MERIDIAN:C-NEW-2026-0053",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "C-NEW-2026-0053",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-11-24",
+      "project_name": "Kiddie Academy of Meridian #2 - New 860 sq. ft Daycare Facility on a 1.33 acre site. S.Z. - To construct a new one-story, 8,640 sqft, commercial building to be used for child daycare. The proposed functions of space will include daycare roo",
+      "source_url": "https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "HALL & HILL CONSTRUCTION",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:MERIDIAN:C-SHELL-2026-0023",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "C-SHELL-2026-0023",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-05",
+      "project_name": "Bountiful Commons East Commercial - Approximately 8400 sq. ft. multi-tenant professional office space. The building's shell and core delivery includes a completed structural envelope, roof, exterior finishes, and core building systems (mech",
+      "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "HALL & HILL CONSTRUCTION",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-0088",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-0088",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-21",
+      "project_name": "Construct a new wood-framed single-family residence per submitted architectural and structural plans. Work includes foundation, framing, roofing, utilities, and full MEP rough-in and finishes in compliance with current IRC and local amendme",
+      "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "Midas Corp",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-0091",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-0091",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-21",
+      "project_name": "Construct a new wood-framed single-family residence per submitted architectural and structural plans. Work includes foundation, framing, roofing, utilities, and full MEP rough-in and finishes in compliance with current IRC and local amendme",
+      "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "Midas Corp",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-0144",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-0144",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-21",
+      "project_name": "Construct a new wood-framed single-family residence per submitted architectural and structural plans. Work includes foundation, framing, roofing, utilities, and full MEP rough-in and finishes in compliance with current IRC and local amendme",
+      "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "Midas Corp",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-0546",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-0546",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-13",
+      "project_name": "New Single Family Residential/VP12001040 1470 Viera Lane A",
+      "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "BRIGHTON HOMES IDAHO INC",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-0547",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-0547",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-13",
+      "project_name": "New Single Family Residential/VP12001039 1470 Viera Lane B",
+      "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "BRIGHTON HOMES IDAHO INC",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-0739",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-0739",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-01",
+      "project_name": "New single family dwelling",
+      "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "BLACKROCK HOMES LLC",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-0740",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-0740",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-01",
+      "project_name": "New single family dwelling",
+      "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "BLACKROCK HOMES LLC",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-0753",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-0753",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-08",
+      "project_name": "New single family dwelling",
+      "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "BLACKROCK HOMES LLC",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-0754",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-0754",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-13",
+      "project_name": "Resubmitted plans for expired permit at lot 16 block 2 of Sagarra Subdivision #1.",
+      "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "GRANDVIEW COMMUNITIES LLC",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-0776",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-0776",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-08",
+      "project_name": "New single family dwelling",
+      "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "BLACKROCK HOMES LLC",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-0777",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-0777",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-08",
+      "project_name": "New single family dwelling",
+      "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "BLACKROCK HOMES LLC",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-0778",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-0778",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-08",
+      "project_name": "New single family dwelling",
+      "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "BLACKROCK HOMES LLC",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-0779",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-0779",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-08",
+      "project_name": "New single family dwelling",
+      "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "BLACKROCK HOMES LLC",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-0781",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-0781",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-01",
+      "project_name": "New single family dwelling",
+      "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "BLACKROCK HOMES LLC",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-0782",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-0782",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-01",
+      "project_name": "New single family dwelling",
+      "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "BLACKROCK HOMES LLC",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-0783",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-0783",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-01",
+      "project_name": "New single family dwelling",
+      "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "BLACKROCK HOMES LLC",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-0784",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-0784",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-01",
+      "project_name": "New single family dwelling",
+      "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "BLACKROCK HOMES LLC",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-0789",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-0789",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-07",
+      "project_name": "New Residential Home OCT 2026 C ITY OF M ERIDIAN 27 P AGE # BUILDING PERMITS FOR THE MONTH (260)",
+      "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "SOLITUDE HOMES INC",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-0798",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-0798",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-01",
+      "project_name": "New single family dwelling",
+      "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "BLACKROCK HOMES LLC",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-0853",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-0853",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-06",
+      "project_name": "New Single Family Residential/PN09009022 Scotchman B",
+      "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "BRIGHTON HOMES IDAHO INC",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-0857",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-0857",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-13",
+      "project_name": "New single family dwelling",
+      "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "BLACKROCK HOMES LLC",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-0858",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-0858",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-13",
+      "project_name": "New single family dwelling",
+      "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "BLACKROCK HOMES LLC",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-0863",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-0863",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-07",
+      "project_name": "NEW SFD HORSE MEADOWS #3 LOT 9 BLK 6",
+      "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "KB HOME IDAHO LLC",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-0865",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-0865",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-13",
+      "project_name": "New Single Family Residential/PN11017025 Weston B",
+      "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "BRIGHTON HOMES IDAHO INC",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-0866",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-0866",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-30",
+      "project_name": "New Single Family Residential",
+      "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "HIGHLAND HOMES LLC",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-0869",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-0869",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-07",
+      "project_name": "NEW SFD HORSE MEADOWS #3 LOT 10 BLK 6",
+      "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "KB HOME IDAHO LLC",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-0870",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-0870",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-20",
+      "project_name": "New Single Family Residential/WA01002041 Chester A",
+      "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "BRIGHTON HOMES IDAHO INC",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-0871",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-0871",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-08",
+      "project_name": "NEW 2089 SQ FT SINGLE FAMILY DWELLING WITH 477 SQ FT ATTACHED GARAGE",
+      "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "HUBBLE HOMES LLC",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-0874",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-0874",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-06",
+      "project_name": "This wood-framed single-family residence offers 2,410 square feet of thoughtfully designed living space, featuring 3 bedrooms, 3 bathrooms, a dedicated office, a tech room, and a versatile bonus room to accommodate work, study, and entertai",
+      "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "Maddyn Homes LLC",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-0875",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-0875",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-13",
+      "project_name": "New single family dwelling",
+      "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "BLACKROCK HOMES LLC",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-0876",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-0876",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-13",
+      "project_name": "New single family dwelling",
+      "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "BLACKROCK HOMES LLC",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-0877",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-0877",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-13",
+      "project_name": "New single family dwelling",
+      "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "BLACKROCK HOMES LLC",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-0878",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-0878",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-13",
+      "project_name": "New single family dwelling",
+      "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "BLACKROCK HOMES LLC",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-0879",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-0879",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-13",
+      "project_name": "New single family dwelling.",
+      "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "BLACKROCK HOMES LLC",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-0880",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-0880",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-13",
+      "project_name": "New single family dwelling",
+      "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "BLACKROCK HOMES LLC",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-0881",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-0881",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-06",
+      "project_name": "single family dwelling",
+      "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "CLAYTON PROPERTIES GROUP INC",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-0882",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-0882",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-06",
+      "project_name": "single family dwelling",
+      "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "CLAYTON PROPERTIES GROUP INC",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-0883",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-0883",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-08",
+      "project_name": "NEW 1618 SQ FT SINGLE FAMILY DWELLING WITH 475 SQ FT ATTACHED GARAGE",
+      "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "HUBBLE HOMES LLC",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-0884",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-0884",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-02",
+      "project_name": "New Single Family Dwelling",
+      "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "ALTURAS CONSTRUCTION LLC",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-0885",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-0885",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-11-02",
+      "project_name": "NEW SINGLE FAMILY RESIDENTIAL",
+      "source_url": "https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "TH CONSTRUCTION LLC",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-0886",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-0886",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-05",
+      "project_name": "NEW SINGLE-FAMILY HOME",
+      "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "TH CONSTRUCTION LLC",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-0887",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-0887",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-06",
+      "project_name": "New Single-Family Home",
+      "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "TH CONSTRUCTION LLC",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-0888",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-0888",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-05",
+      "project_name": "New build single family residential",
+      "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "TH CONSTRUCTION LLC",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-0889",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-0889",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-02",
+      "project_name": "New build single family residential",
+      "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "TH CONSTRUCTION LLC",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-0890",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-0890",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-14",
+      "project_name": "New build",
+      "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "TH CONSTRUCTION LLC",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-0892",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-0892",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-20",
+      "project_name": "New Single Family Residential/PN11017023 Bayview B",
+      "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "BRIGHTON HOMES IDAHO INC",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-0893",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-0893",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-02",
+      "project_name": "Single family new construction This plan is the same as submitted for Lot 3 Block 1 Matador We are relocating this from Lot 3 to Lot 10",
+      "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "Busalacchi Custom Homes",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-0894",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-0894",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-11-12",
+      "project_name": "Residential New Construction Single Family Dwelling",
+      "source_url": "https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "Hayden Homes Idaho LLC",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-0895",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-0895",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-06",
+      "project_name": "New SFR - Two-Story, 4 Bedroom, 3.5 Bathroom, 3-Car Tandem Garage (4Car), Covered Entry and Covered Patio",
+      "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "BOISE PLH, LLC",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-0896",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-0896",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-07",
+      "project_name": "New Single Family Residential",
+      "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "COREY BARTON HOMES INC",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-0897",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-0897",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-16",
+      "project_name": "New build",
+      "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "TH CONSTRUCTION LLC",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-0898",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-0898",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-20",
+      "project_name": "NEW SFD HORSE MEADOWS #3 LOT 12 BLK 6",
+      "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "KB HOME IDAHO LLC",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-0899",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-0899",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-12",
+      "project_name": "NEW SFD HORSE MEADOWS #3 LOT 8 BLK 6",
+      "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "KB HOME IDAHO LLC",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-0900",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-0900",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-12",
+      "project_name": "single family home",
+      "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "CLYDE DEVELOPMENT INC",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-0901",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-0901",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-12",
+      "project_name": "single family home",
+      "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "CLYDE DEVELOPMENT INC",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-0902",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-0902",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-08",
+      "project_name": "New SFR - Two-Story, 5 Bedroom, 3.5 Bathroom, 2-Car Tandem Garage (3 car) + Boat Bay, Covered Entry and Covered Patio",
+      "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "BOISE PLH, LLC",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-0903",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-0903",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-13",
+      "project_name": "New single family dwelling",
+      "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "BLACKROCK HOMES LLC",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-0904",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-0904",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-13",
+      "project_name": "New single family dwelling",
+      "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "BLACKROCK HOMES LLC",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-0906",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-0906",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-14",
+      "project_name": "Building of a new single family home.",
+      "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "BILTMORE CO LLC",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-0907",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-0907",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-11-17",
+      "project_name": "single family dwelling C ITY OF M ERIDIAN 17 P AGE # BUILDING PERMITS FOR THE WEEK (141)",
+      "source_url": "https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "CLAYTON PROPERTIES GROUP INC",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-0908",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-0908",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-11-17",
+      "project_name": "single family dwelling",
+      "source_url": "https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "CLAYTON PROPERTIES GROUP INC",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-0909",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-0909",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-13",
+      "project_name": "New Single Family Detached Home",
+      "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "Osprey Homes Inc",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-0910",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-0910",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-19",
+      "project_name": "New Single Family Dwelling",
+      "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "ALTURAS CONSTRUCTION LLC",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-0912",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-0912",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-12",
+      "project_name": "single family home OCT 2026 C ITY OF M ERIDIAN 35 P AGE # BUILDING PERMITS FOR THE MONTH (260)",
+      "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "CLYDE DEVELOPMENT INC",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-0913",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-0913",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-26",
+      "project_name": "New Single Family Residential/VP12001043 1700 Viera TH B",
+      "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "BRIGHTON HOMES IDAHO INC",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-0914",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-0914",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-26",
+      "project_name": "New Single Family Residential/VP12001044 1700 Viera TH B",
+      "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "BRIGHTON HOMES IDAHO INC",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-0916",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-0916",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-29",
+      "project_name": "New single Family residential construction",
+      "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "Blast Properties INC",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-0917",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-0917",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-21",
+      "project_name": "NEW 1684 SQ FT TOWNHOME WITH 481 SQ FT ATTACHED GARAGE",
+      "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "HUBBLE HOMES",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-0918",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-0918",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-21",
+      "project_name": "NEW 1654 SQ FT TOWNHOME WITH 477 SQ FT ATTACHED GARAGE",
+      "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "HUBBLE HOMES",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-0919",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-0919",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-21",
+      "project_name": "NEW 1640 SQ FT TOWNHOME WITH 477 SQ FT ATTACHED GARAGE",
+      "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "HUBBLE HOMES",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-0920",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-0920",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-21",
+      "project_name": "NEW 1684 SQ FT TOWNHOME WITH 481 SQ FT ATTACHED GARAGE",
+      "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "HUBBLE HOMES",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-0921",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-0921",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-21",
+      "project_name": "NEW 2345 SQ FT SINGLE FAMILY DWELLING WITH 464 SQ FT ATTACHED GARAGE",
+      "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "HUBBLE HOMES",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-0922",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-0922",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-28",
+      "project_name": "New build single family residential",
+      "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "TH CONSTRUCTION LLC",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-0923",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-0923",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-21",
+      "project_name": "NEW 1633 SQ FT SINGLE FAMILY DWELLING WITH 460 SQ FT ATTACHED GARAGE",
+      "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "HUBBLE HOMES",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-0924",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-0924",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-26",
+      "project_name": "NEW SFD HORSE MEADOWS #3 LOT 26 BLK 6 OCT 2026 C ITY OF M ERIDIAN 37 P AGE # BUILDING PERMITS FOR THE MONTH (260)",
+      "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "KB HOME IDAHO LLC",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-0925",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-0925",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-12",
+      "project_name": "single family home",
+      "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "CLYDE DEVELOPMENT INC",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-0926",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-0926",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-14",
+      "project_name": "New Single Family Dwelling",
+      "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "ALTURAS CONSTRUCTION LLC",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-0927",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-0927",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-11-18",
+      "project_name": "New Single Family Residential/VP12001038 1470 Viera Lane A",
+      "source_url": "https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "BRIGHTON HOMES IDAHO INC",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-0928",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-0928",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-11-18",
+      "project_name": "New Single Family Residential/VP12001037 1470 Viera Lane B",
+      "source_url": "https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "BRIGHTON HOMES IDAHO INC",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-0929",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-0929",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-21",
+      "project_name": "new sfd",
+      "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "TH CONSTRUCTION LLC",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-0930",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-0930",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-14",
+      "project_name": "New Single Family Dwelling",
+      "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "ALTURAS CONSTRUCTION LLC",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-0931",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-0931",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-21",
+      "project_name": "New single family dwelling",
+      "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "BLACKROCK HOMES LLC",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-0932",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-0932",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-21",
+      "project_name": "New single family dwelling",
+      "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "BLACKROCK HOMES LLC",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-0933",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-0933",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-21",
+      "project_name": "New single family dwelling",
+      "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "BLACKROCK HOMES LLC",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-0934",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-0934",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-21",
+      "project_name": "New single family dwelling",
+      "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "BLACKROCK HOMES LLC",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-0935",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-0935",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-30",
+      "project_name": "New single-family townhome unit to be built in Pioma subdivision.",
+      "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "River valley framing llc",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-0936",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-0936",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-11-02",
+      "project_name": "New single-family townhome unit",
+      "source_url": "https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "River valley framing llc",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-0937",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-0937",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-30",
+      "project_name": "New single-family townhome being built in the Poima subdivision",
+      "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "River valley framing llc",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-0938",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-0938",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-11-03",
+      "project_name": "New single family dwelling town home unit",
+      "source_url": "https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "River valley framing llc",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-0939",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-0939",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-15",
+      "project_name": "Building of a new single family home OCT 2026 C ITY OF M ERIDIAN 39 P AGE # BUILDING PERMITS FOR THE MONTH (260)",
+      "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "BILTMORE CO LLC",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-0940",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-0940",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-11-02",
+      "project_name": "New single-family townhome unit",
+      "source_url": "https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "River valley framing llc",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-0941",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-0941",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-19",
+      "project_name": "NEW SINGLE FAMILY RESIDENTIAL",
+      "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "HHS CONSTRUCTION LLC",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-0942",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-0942",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-19",
+      "project_name": "New Single Family Dwelling",
+      "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "ALTURAS CONSTRUCTION LLC",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-0947",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-0947",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-19",
+      "project_name": "New Single Family Dwelling",
+      "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "ALTURAS CONSTRUCTION LLC",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-0948",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-0948",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-11-02",
+      "project_name": "New single family dwelling",
+      "source_url": "https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "BLACKROCK HOMES LLC",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-0949",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-0949",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-11-02",
+      "project_name": "New single family dwelling",
+      "source_url": "https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "BLACKROCK HOMES LLC",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-0950",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-0950",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-11-02",
+      "project_name": "New single family dwelling",
+      "source_url": "https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "BLACKROCK HOMES LLC",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-0951",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-0951",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-11-02",
+      "project_name": "New single family dwelling",
+      "source_url": "https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "BLACKROCK HOMES LLC",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-0952",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-0952",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-11-02",
+      "project_name": "New single family dwelling",
+      "source_url": "https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "BLACKROCK HOMES LLC",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-0953",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-0953",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-11-02",
+      "project_name": "New single family dwelling",
+      "source_url": "https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "BLACKROCK HOMES LLC",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-0954",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-0954",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-11-02",
+      "project_name": "New single family dwelling",
+      "source_url": "https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "BLACKROCK HOMES LLC",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-0955",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-0955",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-11-04",
+      "project_name": "Building of a new single family home",
+      "source_url": "https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "BILTMORE CO LLC",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-0957",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-0957",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-21",
+      "project_name": "single family home",
+      "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "CLYDE DEVELOPMENT INC",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-0958",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-0958",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-11-11",
+      "project_name": "Brighton Homes Idaho, Inc - TOWN New Single Family Residential/VP12001046 1460 Viera TH B P1",
+      "source_url": "https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "BRIGHTON HOMES IDAHO INC",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-0959",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-0959",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-11-11",
+      "project_name": "Brighton Homes Idaho, Inc - TOWN New Single Family Residential/VP12001045 1460 Viera TH B P2",
+      "source_url": "https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "BRIGHTON HOMES IDAHO INC",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-0960",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-0960",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-11-09",
+      "project_name": "NEW 1984 SQ FT TOWNHOME WITH 523 SQ FT ATTACHED GARAGE",
+      "source_url": "https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "HUBBLE HOMES",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-0961",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-0961",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-11-09",
+      "project_name": "NEW 1984 SQ FT SINGLE FAMILY DWELLING WITH 523 SQ FT ATTACHED GARAGE",
+      "source_url": "https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "HUBBLE HOMES",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-0962",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-0962",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-11-09",
+      "project_name": "NEW 1984 SQ FT TOWNHOME WITH 523 SQ FT ATTACHED GARAGE",
+      "source_url": "https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "HUBBLE HOMES",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-0963",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-0963",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-11-09",
+      "project_name": "NEW 1984 SQ FT TOWNHOME WITH 523 SQ FT ATTACHED GARAGE",
+      "source_url": "https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "HUBBLE HOMES",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-0964",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-0964",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-11-23",
+      "project_name": "NEW 2345 SQ FT SINGLE FAMILY DWELLING WITH 464 SQ FT ATTACHED GARAGE",
+      "source_url": "https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "HUBBLE HOMES",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-0965",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-0965",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-11-03",
+      "project_name": "NEW SFD HORSE MEADOWS #3 LOT 8 BLK 7",
+      "source_url": "https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "KB HOME IDAHO LLC",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-0966",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-0966",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-11-16",
+      "project_name": "NEW 2077 SQ FT SINGLE FAMILY DWELLING WITH ATTACHED GARAGE",
+      "source_url": "https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "HUBBLE HOMES",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-0987",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-0987",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-11-11",
+      "project_name": "NEW SFD HORSE MEADOWS #3 LOT 6 BLK 7",
+      "source_url": "https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "KB HOME IDAHO LLC",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-0988",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-0988",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-30",
+      "project_name": "New Single Family Residential New",
+      "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "HHS CONSTRUCTION LLC",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-0989",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-0989",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-11-05",
+      "project_name": "New Single Family Home",
+      "source_url": "https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "HHS CONSTRUCTION LLC",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-0990",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-0990",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-11-24",
+      "project_name": "New Single Family Home",
+      "source_url": "https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "TH CONSTRUCTION LLC",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-0994",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-0994",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-11-10",
+      "project_name": "New SFR - Two-Story, 5 Bedroom, 3.5 Bathroom, 4-Car Tandem Garage, Covered Entry and Covered Patio",
+      "source_url": "https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "BOISE PLH, LLC",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-0997",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-0997",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-11-11",
+      "project_name": "New SFR - Two-Story, 5 Bedroom, 3.5 Bathroom, 2-Car Garage + Boat Bay, Covered Entry and Covered Patio",
+      "source_url": "https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "BOISE PLH, LLC",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-1003",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-1003",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-11-18",
+      "project_name": "JR 10-03 New SFD",
+      "source_url": "https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "TH CONSTRUCTION LLC",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-1014",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-1014",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-11-25",
+      "project_name": "New Single Family Residential/VP12001035 1310 Viera Lane A",
+      "source_url": "https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "BRIGHTON HOMES IDAHO INC",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-1015",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-1015",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-11-25",
+      "project_name": "New Single Family Residential/VP12001036 1470 Viera Lane A New",
+      "source_url": "https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "BRIGHTON HOMES IDAHO INC",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:MERIDIAN:R-PATIO-2026-0116",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-PATIO-2026-0116",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-02",
+      "project_name": "Construct a 11' x 25' Patio Cover",
+      "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "SHADEWORKS INC",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:MERIDIAN:R-PATIO-2026-0117",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-PATIO-2026-0117",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-02",
+      "project_name": "Construct a 11'x22' patio cover.",
+      "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "SHADEWORKS INC",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:MERIDIAN:R-PATIO-2026-0118",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-PATIO-2026-0118",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-06",
+      "project_name": "New build patio cover attached to existing home and new addition of home.",
+      "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "C4 Structures",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:MERIDIAN:R-PATIO-2026-0119",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-PATIO-2026-0119",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-12",
+      "project_name": "Construct a 13'x22' patio cover. OCT 2026 C ITY OF M ERIDIAN 41 P AGE # BUILDING PERMITS FOR THE MONTH (260)",
+      "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "SHADEWORKS INC",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:MERIDIAN:R-PATIO-2026-0120",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-PATIO-2026-0120",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-05",
+      "project_name": "12 x 16 Insulated Roof Cover - Roof Mount",
+      "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "PATIO COVERS UNLIMITED OF IDAHO LLC",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:MERIDIAN:R-PATIO-2026-0121",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-PATIO-2026-0121",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-09",
+      "project_name": "14 x 11 Insulated Roof Cover - Roof Moun",
+      "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "PATIO COVERS UNLIMITED OF IDAHO LLC",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:MERIDIAN:R-PATIO-2026-0123",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-PATIO-2026-0123",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-29",
+      "project_name": "11 x 32 Solid Cover - Roof Mount",
+      "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "PATIO COVERS UNLIMITED OF IDAHO LLC",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:MERIDIAN:R-PATIO-2026-0126",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-PATIO-2026-0126",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-28",
+      "project_name": "Construct a 11'x18' patio cover.",
+      "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "SHADEWORKS INC",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:MERIDIAN:R-PATIO-2026-0127",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-PATIO-2026-0127",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-15",
+      "project_name": "Add a new 7'x15' covered patio OCT 2026 C ITY OF M ERIDIAN 42 P AGE # BUILDING PERMITS FOR THE MONTH (260)",
+      "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "Powers Building Group",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:MERIDIAN:R-PATIO-2026-0128",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-PATIO-2026-0128",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-27",
+      "project_name": "Duralum aluminum pergola patio cover installed over existing concrete patio. Patio Covers",
+      "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+      "named_parties": [
+        {
+          "name": "COVERTECH INDUSTRIES INC",
+          "role": "contractor",
+          "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    }
+  ]
+}
