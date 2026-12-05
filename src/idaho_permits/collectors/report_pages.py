@@ -6,6 +6,7 @@ from urllib.parse import urljoin,urlparse
 import requests
 from bs4 import BeautifulSoup
 from .base import CollectorResult
+from .issued_progress import issued_progress
 from .common import discover_links,get,pdf_text
 from ..models import Permit
 
@@ -169,8 +170,15 @@ class MeridianDirectCollector:
         if status=='stale':note+=f' WARNING: latest verified issue date is older than {self.seed_freshness_days} days.'
         if rejected:note+=' Index link skipped: '+', '.join(rejected)+'.'
         if failures:note+=' Unavailable/invalid assets: '+', '.join(failures[:4])+'.'
-        return CollectorResult(self.name,source_url,list(unique.values()),note,status=status,
-                               latest_issued_date=newest.isoformat(),report_period_end=period_end.isoformat() if period_end else None)
+        permits = list(unique.values())
+        progress = [issued_progress(permit, evidence_version='meridian-issued-report-v1',
+                                    party_role='contractor', source_role='City report Contractor field')
+                    for permit in permits]
+        return CollectorResult(self.name, source_url, permits, note, status=status,
+                               latest_issued_date=newest.isoformat(),
+                               report_period_end=period_end.isoformat() if period_end else None,
+                               progress=progress, progress_complete=status == 'ok',
+                               progress_source_name='Meridian permit report')
 
 def parse_meridian(text,jurisdiction,url):
     """Parse Meridian's tokenized PDF extraction by permit block.
