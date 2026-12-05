@@ -70,7 +70,7 @@ class ReportingTests(unittest.TestCase):
         failed = [dict(source='Eagle', status='error')]
         retained = [verified, intake]
         report = reporting_report(failed, {}, retained, {p.key for p in retained}, {}, now)
-        health = _source_health([], failed, report, now)[0]
+        health = next(row for row in _source_health([], failed, report, now) if row['issuer'] == 'Eagle')
         self.assertEqual(health['status'], 'failed')
         self.assertEqual(health['last_attempt_at'], now)
         self.assertIsNone(health['last_successful_refresh'])
@@ -78,7 +78,7 @@ class ReportingTests(unittest.TestCase):
 
         prior = {'eagle': dict(latest_authoritative_date='2026-11-25')}
         report = reporting_report(failed, {}, retained, {p.key for p in retained}, prior, now)
-        health = _source_health([], failed, report, now)[0]
+        health = next(row for row in _source_health([], failed, report, now) if row['issuer'] == 'Eagle')
         self.assertEqual(health['latest_official_record_date'], '2026-11-25')
         self.assertIsNone(health['last_successful_refresh'])
 
