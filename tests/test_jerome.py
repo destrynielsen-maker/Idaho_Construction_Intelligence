@@ -10,10 +10,12 @@ from idaho_permits.collectors.jerome import JeromePermitCollector
 
 OCTOBER = date(2026, 10, 1)
 SEPTEMBER = date(2026, 9, 1)
+NOVEMBER = date(2026, 11, 1)
 TODAY = date(2026, 11, 28)
 ROOT = 'https://ci.jerome.id.us'
 OCTOBER_PATH = '/DocumentCenter/View/1810/October-2026-Permit-Report'
 SEPTEMBER_PATH = '/DocumentCenter/View/1799/September-2026-Issued-Permits'
+NOVEMBER_PATH = '/DocumentCenter/View/1817/November-2026-Issued-permits'
 HEADER = ['Permit number', 'Municipal address', 'Work type', 'Category', 'Work target', 'Owner',
           'Main Sq Ft:', 'Garage Sq Ft', 'Total Sq Ft', 'Issued date', 'Estimated\nProject Value:',
           'Permit fees total']
@@ -84,6 +86,28 @@ class JeromeTests(unittest.TestCase):
         self.assertTrue(permit.raw['issue_date_verified'])
         self.assertIsNone(permit.owner)
         self.assertIsNone(permit.contractor)
+
+    def test_accepts_november_floor_header_and_new_single_family_scope(self):
+        url = ROOT + NOVEMBER_PATH
+        header = [*HEADER[:6], 'Main Floor Sq Ft:', *HEADER[7:]]
+        data = [
+            row('BLD-27-00007', 'Residential', 'Single-family dwelling', issued='11/4/26'),
+            row('BLD-27-00011', 'Residential', 'Single-family dwelling', work='Fire Repair', issued='11/12/26'),
+            row('BLD-27-00019', 'Accessory', 'Shed', issued='11/19/26'),
+            row('BLD-27-00017', 'Residential', 'Single-family dwelling', issued='11/23/26'),
+            row('BLD-26-00039', 'Commercial', 'Office Building', work='Remodel', issued='11/30/26'),
+            row('ROW-27-00007', 'Right of way', 'ROW', issued='11/19/26'),
+        ]
+        self.assertEqual(self.collector.report_month('November 2026 Issued permits', url), NOVEMBER)
+        with patch('pdfplumber.open', return_value=document(data, header=header)):
+            permits, observed = self.collector.parse_report(b'%PDF-1.4', NOVEMBER, date(2026, 12, 5), url)
+        self.assertEqual(
+            [(permit.key, permit.issued_date) for permit in permits],
+            [('ID:JEROME:BLD-27-00007', '2026-11-04'), ('ID:JEROME:BLD-27-00017', '2026-11-23')],
+        )
+        self.assertTrue(all(permit.raw['issue_date_verified'] for permit in permits))
+        self.assertEqual(set(observed), {item[0] for item in data if item[0].startswith('BLD-')})
+        self.assertEqual(max(observed.values()), date(2026, 11, 30))
 
     def test_rejects_changed_columns_lost_rows_duplicates_and_wrong_periods(self):
         valid = row('BLD-26-00003', 'Industrial building', 'Storage Building')

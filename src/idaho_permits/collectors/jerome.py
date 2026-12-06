@@ -18,6 +18,7 @@ FIELDS = (
     'main sq ft', 'garage sq ft', 'total sq ft', 'issued date', 'estimated project value',
     'permit fees total',
 )
+ALTERNATE_FIELDS = (*FIELDS[:6], 'main floor sq ft', *FIELDS[7:])
 NEW_NONRESIDENTIAL = {'commercial building': 'New commercial building', 'industrial building': 'New industrial building'}
 NON_PRIMARY = re.compile(
     r'\b(?:foundation(?: work)? only|footings? only|tenant improvements?|build[ -]?out|'
@@ -29,7 +30,7 @@ def _project_type(work, category, target):
     if work.casefold() != 'new':
         return None
     category, target = category.casefold(), target.casefold()
-    if category == 'residential building' and target == 'single-family dwelling':
+    if category in {'residential building', 'residential'} and target == 'single-family dwelling':
         return 'New single-family building'
     if target not in {'', '-', 'n/a', 'other', 'foundation', 'footing'} and not NON_PRIMARY.search(target):
         return NEW_NONRESIDENTIAL.get(category)
@@ -81,7 +82,7 @@ class JeromePermitCollector(MonthlyReportCollector):
                     raise ValueError('Jerome report did not contain an identifiable permit table')
                 header, *rows = tables[0]
                 columns = tuple(' '.join((cell or '').split()).rstrip(':').casefold() for cell in header)
-                if columns != FIELDS:
+                if columns not in {FIELDS, ALTERNATE_FIELDS}:
                     raise ValueError('Unrecognized Jerome issued-permit columns')
                 if not rows or any(len(row) != len(FIELDS) for row in rows):
                     raise ValueError('Jerome permit rows do not match the recognized columns')
