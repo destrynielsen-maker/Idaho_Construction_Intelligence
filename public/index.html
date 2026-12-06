@@ -560,9 +560,10 @@ const sourceProfiles={
   'Blackfoot':['blackfoot','Blackfoot','Issued building permits','City of Blackfoot issued detached new homes'],
   'Moscow':['moscow','Moscow','Issued building permits','City of Moscow issued new single-family and commercial buildings'],
   'Bannock County':['bannock-county','Bannock County','Issued building permits','Bannock County issued new single-family dwellings'],
+  'Idaho Falls':['idaho-falls-issued','City of Idaho Falls','Issued building permits','City of Idaho Falls rolling 30-day Cityworks issued new buildings'],
 };
 const sourceGapProfiles={
-  'eastern-idaho-issued-gap':['Eastern Idaho coverage gaps','City-issued permits not collected','Idaho Falls, Rexburg and Pocatello city-issued permits'],
+  'eastern-idaho-issued-gap':['Eastern Idaho coverage gaps','City-issued permits not collected','Rexburg and Pocatello city-issued permits'],
 };
 function safeDate(d){return typeof d==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(d)}
 function safeTimestamp(d){return d&&Number.isFinite(new Date(d).getTime())?mt(d):'Unknown'}

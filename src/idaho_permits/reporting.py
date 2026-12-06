@@ -3,6 +3,7 @@ import json
 from datetime import date
 from pathlib import Path
 from .collectors.canyon_progress import LAYER_URL as CANYON_TRACKER, canyon_utc_civil
+from .collectors.idaho_falls import SOURCE as IDAHO_FALLS_SOURCE
 
 SOURCES = {
     'Boise': ('boise-planning', 'Boise Development Tracker', 'planning', {'Boise Development Tracker'}),
@@ -28,6 +29,7 @@ SOURCES = {
     'Emmett': ('emmett-approvals', 'City of Emmett', 'approval', set()),
     'Jefferson County': ('jefferson-county-applications', 'Jefferson County', 'application', set()),
     'Victor': ('victor-planning', 'City of Victor', 'planning', set()),
+    'Idaho Falls': ('idaho-falls-issued', 'City of Idaho Falls', 'issued', {IDAHO_FALLS_SOURCE}),
 }
 
 COVERAGE = {
@@ -54,12 +56,13 @@ COVERAGE = {
     'Emmett': 'City of Emmett · monthly new-home building review approvals in Permit Progress',
     'Jefferson County': 'Jefferson County · county-administered structural building applications in Permit Progress',
     'Victor': 'City of Victor · published land-use and subdivision case status in Permit Progress',
+    'Idaho Falls': 'City of Idaho Falls · 30-day Cityworks issued new buildings',
 }
 EASTERN_GAPS = (
     ('eastern-idaho-issued-gap', 'Eastern Idaho coverage gaps', 'uncovered',
-     'Idaho Falls, Rexburg and Pocatello city-issued permits not collected here'),
+     'Rexburg and Pocatello city-issued permits not collected here'),
 )
-EXPLICIT_REPORT_DATES = {'Meridian','Nampa','Post Falls','Eagle','Garden City','Hailey','Blackfoot','Moscow','Bannock County','Hayden','Twin Falls','Jerome','Bingham County'}
+EXPLICIT_REPORT_DATES = {'Meridian','Nampa','Post Falls','Eagle','Garden City','Hailey','Blackfoot','Moscow','Bannock County','Hayden','Twin Falls','Jerome','Bingham County','Idaho Falls'}
 
 def prior_status(path: Path):
     try:
@@ -140,7 +143,7 @@ def reporting_report(statuses, observations, permits, original_ids, previous, no
         state=str(status.get('status','error')).lower()
         report_date=validated(status.get('latest_issued_date'),today) if name in EXPLICIT_REPORT_DATES else None
         progress_only = status.get('progress_only') is True
-        has_evidence=bool(observed or report_date)
+        has_evidence=bool(observed or report_date or (name == 'Idaho Falls' and status.get('progress_success_at')))
         partial=state in {'degraded','stale'} and has_evidence
         succeeded=state=='ok' and has_evidence
         if progress_only:
@@ -168,7 +171,7 @@ def reporting_report(statuses, observations, permits, original_ids, previous, no
         if progress_only:
             retained = status.get('progress_retained_records', old.get('retained_records'))
         retained_date = None
-        if name in {'Eagle', 'Post Falls'}:
+        if name in {'Eagle', 'Post Falls', 'Idaho Falls'}:
             retained_dates = [d for p in retained_rows.values() if (d := authoritative_date(name, p, today))]
             if name == 'Eagle':
                 # An incomplete official PDF may establish a date without
@@ -185,7 +188,7 @@ def reporting_report(statuses, observations, permits, original_ids, previous, no
         last_success_date=max((d for d in (prior_success_date,current if data_success else None) if d),default=None)
         latest=max((d for d in (current,prior_success_date) if d),default=None)
         comparable=not progress_only and succeeded and bool(old.get('last_success_at')) and old.get('comparable_success_baseline') is True and original_ids is not None
-        observed_count = len(observed) if observed else None
+        observed_count = len(observed) if observed or (name == 'Idaho Falls' and succeeded) else None
         if progress_only:
             observed_count = status.get('records_seen')
         rows.append(dict(id=ident,label=label,mode='automatic',coverage=COVERAGE[name],
@@ -198,7 +201,7 @@ def reporting_report(statuses, observations, permits, original_ids, previous, no
             last_successful_authoritative_date=last_success_date.isoformat() if last_success_date else None,
             comparable_success_baseline=not progress_only and (succeeded or (not partial and original_ids is not None and old.get('comparable_success_baseline') is True)),
             source_age_days=(today-latest).days if latest else None,
-            freshness_status=('stale' if state=='stale' or (name in {'Post Falls','Eagle'} and current and (today-current).days>14) else None),
+            freshness_status=('stale' if state=='stale' or (name in {'Post Falls','Eagle','Idaho Falls'} and current and (today-current).days>14) else None),
             new_since_previous_success=len(observed.keys()-original_ids) if comparable else None,
             retained_records=retained,observed_records=observed_count if succeeded or partial else None,
             availability=availability,collection_outcome=outcome))

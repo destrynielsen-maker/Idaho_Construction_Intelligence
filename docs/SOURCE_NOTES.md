@@ -9,7 +9,7 @@
 - Kootenai County: official weekly building permit archive and report PDFs.
 
 ## Expansion queue
-Canyon County is the next Treasure Valley target. Caldwell, Star, Middleton, Post Falls, Twin Falls, Pocatello and Idaho Falls remain in the public source directory and are intentionally not scraped until an unattended collection path is verified.
+Canyon County is the next Treasure Valley target. Caldwell, Star, Middleton, Post Falls, Twin Falls and Pocatello remain in the public source directory and are intentionally not scraped until an unattended collection path is verified.
 
 ## Prospecting rules
 Keep: new single-family, duplex/fourplex/townhome, multifamily/apartments, commercial new construction, shells, warehouse/industrial, hotel/hospitality, mixed-use.
@@ -37,3 +37,5 @@ deduplicate by permit key. Recovery is fixture-tested, not live-confirmed.
 ### Eagle and Nampa collector scope
 - Eagle: ingest new identities only from the official iWorQ listing/detail path and only with an explicitly labeled issue date, never a generic listing or application date. Keep existing Eagle rows in their existing history and publication paths even if a new detail response disagrees. Any correction/removal of historical leads is separate. An unavailable portal is not evidence of zero permits.
 - Nampa: use City Permit Activity Type PDFs with matching issue-report periods and in-period dates. A City-linked fallback can still be stale. Contractor organization requires a single explicit registered-building-contractor/Associated Company pairing, not the applicant or owner or independent GC verification. Permit history and first-seen timestamps are retained.
+
+Idaho Falls uses the city's public Cityworks GIS layer for a rolling 30-day window of issued residential and commercial new-construction permits. Dates come from the explicit issue timestamp in Mountain time, and each record links to its official case. Residential records without a verified housing subtype appear in Permit Progress. Source coverage follows the city issuing authority.

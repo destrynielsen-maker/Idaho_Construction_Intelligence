@@ -17,6 +17,7 @@ from .collectors.emmett import EmmettApprovalCollector
 from .collectors.garden_city import GardenCityPermitCollector
 from .collectors.hailey import HaileyPermitCollector
 from .collectors.hayden import HaydenPermitCollector
+from .collectors.idaho_falls import IdahoFallsPermitCollector, SOURCE as IDAHO_FALLS_SOURCE
 from .collectors.jefferson_county import JeffersonCountyApplicationCollector
 from .collectors.jerome import JeromePermitCollector
 from .collectors.kootenai_county import KootenaiCountyCollector
@@ -60,6 +61,7 @@ SCOPED_PROGRESS_SOURCES = {
     'Boise': ('Boise', 'Boise Development Tracker (planning cases)'),
     'Boise Issued Building Permits': ('Boise', 'Boise Accela (issued new buildings, 45-day window)'),
     'Meridian': ('Meridian', 'Meridian permit report'),
+    'Idaho Falls': ('Idaho Falls', IDAHO_FALLS_SOURCE),
 }
 
 
@@ -104,7 +106,7 @@ def _verify_progress_only(issuer, result, kind):
     return latest_date
 
 
-COLLECTORS=[BoiseDevelopmentCollector(),BoiseIssuedPermitCollector(),EaglePermitCollector(),CanyonCountyPermitCollector(),CaldwellCompassCollector(),CoeurDAleneCollector(),KootenaiCountyCollector(),PostFallsPermitCollector(),MeridianCollector(),NampaPermitCollector(),GardenCityPermitCollector(),HaileyPermitCollector(),BlackfootPermitCollector(),MoscowPermitCollector(),BannockCountyPermitCollector(),HaydenPermitCollector(),AdaCountyApplicationCollector(),TwinFallsCityPermitCollector(),JeromePermitCollector(),BinghamCountyPermitCollector(),EmmettApprovalCollector(),JeffersonCountyApplicationCollector(),VictorPlanningCollector()]
+COLLECTORS=[BoiseDevelopmentCollector(),BoiseIssuedPermitCollector(),EaglePermitCollector(),CanyonCountyPermitCollector(),CaldwellCompassCollector(),CoeurDAleneCollector(),KootenaiCountyCollector(),PostFallsPermitCollector(),MeridianCollector(),NampaPermitCollector(),GardenCityPermitCollector(),HaileyPermitCollector(),BlackfootPermitCollector(),MoscowPermitCollector(),BannockCountyPermitCollector(),HaydenPermitCollector(),AdaCountyApplicationCollector(),TwinFallsCityPermitCollector(),JeromePermitCollector(),BinghamCountyPermitCollector(),EmmettApprovalCollector(),JeffersonCountyApplicationCollector(),VictorPlanningCollector(),IdahoFallsPermitCollector()]
 
 def _site_base_url():
     x=os.getenv('SITE_BASE_URL','').strip()
