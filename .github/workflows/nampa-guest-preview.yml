@@ -11,7 +11,9 @@ permissions:
   contents: read
 jobs:
   preview:
-    if: github.head_ref == 'scout/nampa-civic-access-guest-preview'
+    if: >-
+      github.event.pull_request.head.repo.full_name == github.repository &&
+      (github.head_ref == 'scout/nampa-civic-access-guest-preview' || github.head_ref == 'fix/nampa-guest-pagination')
     runs-on: ubuntu-latest
     timeout-minutes: 9
     steps:
@@ -38,6 +40,7 @@ jobs:
             npx --no-install playwright install --with-deps chromium --only-shell
           fi
       - name: Check bounded public search against both known periods
+        if: github.head_ref == 'scout/nampa-civic-access-guest-preview'
         run: |
           set -euo pipefail
           for period in october november; do
@@ -50,10 +53,12 @@ jobs:
           done
           node scripts/nampa_guest_preview/accept.cjs "$RUNNER_TEMP/october.json" "$RUNNER_TEMP/november.json"
       - name: Verify isolated live-data integration and repeat
+        if: github.head_ref == 'scout/nampa-civic-access-guest-preview'
         env:
           PYTHONPATH: src:tests
         run: python scripts/nampa_guest_preview/replay_integration.py . "$RUNNER_TEMP/november.json"
       - name: Verify the actual rolling fallback entry point
+        if: github.head_ref == 'scout/nampa-civic-access-guest-preview'
         env:
           PYTHONPATH: src:tests
         run: |
@@ -65,4 +70,32 @@ jobs:
           got={p.permit_number:(p.issued_date,p.contractor) for p in actual.permits}
           assert {k:got[k] for k in EXPECTED} == EXPECTED and actual.status == 'degraded'
           print("Verified rolling seven-day input; known November permits:",len(EXPECTED))
+          PY
+      - name: Verify December residential pagination against the actual collector
+        if: github.head_ref == 'fix/nampa-guest-pagination'
+        env:
+          PYTHONPATH: src
+        run: |
+          python - <<'PY'
+          from datetime import date
+          from idaho_permits.collectors.nampa_css import collect_css
+          result = collect_css(date(2026, 12, 6))
+          expected_by_day = {
+              '2026-11-30': ('RES-15758-2024', 'RES-19145-2026', 'RES-19072-2026', 'RES-19078-2026'),
+              '2026-12-01': ('RES-18754-2026', 'RES-19113-2026', 'RES-19159-2026'),
+              '2026-12-02': ('RES-19139-2026',),
+              '2026-12-04': ('RES-19149-2026', 'RES-19163-2026', 'RES-19136-2026', 'RES-19123-2026',
+                             'RES-19150-2026', 'RES-19154-2026', 'RES-19153-2026', 'RES-19156-2026',
+                             'RES-19151-2026', 'RES-19164-2026'),
+          }
+          expected = {key: day for day, keys in expected_by_day.items() for key in keys}
+          actual = {permit.permit_number: permit.issued_date for permit in result.permits}
+          assert actual == expected, 'The bounded official result did not reconcile to the accepted IDs and dates'
+          assert len(result.progress) == len(expected) and result.progress_complete
+          assert result.status == 'degraded' and result.latest_issued_date == '2026-12-04'
+          assert {permit.permit_type for permit in result.permits} == {'New single-family dwelling'}
+          assert all(row['record_kind'] == 'building_permit' and row['stage'] == 'issued'
+                     and row['issued_flag'] is True and row['issue_date'] == expected[row['permit_id']]
+                     for row in result.progress)
+          print(f'18 of 18 verified official residential results through {result.latest_issued_date}; city scope partial.')
           PY
