@@ -1,3 +1,5 @@
+from .collectors.idaho_falls import LAYER_URL as IDAHO_FALLS_LAYER
+
 SOURCES = [
  {'market':'Meridian','grade':'A+','mode':'automated-report','url':'https://about.meridiancity.org/community-development/building/construction-reports/','use':'Weekly construction reports'},
  {'market':'Nampa','grade':'A+','mode':'automated-report','url':'https://www.cityofnampa.us/427/Permit-Reports','use':'Weekly permit activity and commercial review status'},
@@ -22,6 +24,7 @@ SOURCES = [
  {'market':'Jerome','grade':'A','mode':'automated-pdf','url':'https://ci.jerome.id.us/353/Permit-Reports','use':'City monthly issued permit reports for explicit new single-family dwellings and full commercial or industrial buildings'},
  {'market':'Pocatello','grade':'B+','mode':'rep-research','url':'https://poca.csqrcloud.com/community-etrakit/','use':'Permit/project/contractor/map search'},
  {'market':'Idaho Falls','grade':'B','mode':'rep-research','url':'https://cw.idahofalls.gov/','use':'Cityworks permit/project research'},
+ {'market':'Idaho Falls Issued Building Permits','grade':'A','mode':'automated-gis','url':IDAHO_FALLS_LAYER,'use':'City-issued residential and commercial new-building permits with official issue dates; subtype evidence controls housing feed classification'},
  {'market':'Garden City','grade':'A','mode':'automated-report','url':'https://gardencityidaho.org/departments/development-services/activity-reports/','use':'Issued CSV records for explicit new commercial and single-family construction'},
  {'market':'Hailey','grade':'A','mode':'automated-pdf','url':'https://haileycityhall.org/community-development/building-services/building-inspections-permit-reports/','use':'Detailed monthly reports with explicit issue date and new-building permit type'},
  {'market':'Blackfoot','grade':'A','mode':'automated-pdf','url':'https://www.cityofblackfoot.org/461/Monthly-Building-Permit-Reports','use':'Explicit detached new homes from city-issued reports; twin-home and accessory records require review'},

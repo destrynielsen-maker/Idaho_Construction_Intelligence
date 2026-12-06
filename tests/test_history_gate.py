@@ -22,7 +22,7 @@ EXPECTED_COLLECTORS = (
     'Boise', 'Boise Issued Building Permits', 'Eagle', 'Canyon County', 'Caldwell',
     "Coeur d'Alene", 'Kootenai County', 'Post Falls', 'Meridian', 'Nampa',
     'Garden City', 'Hailey', 'Blackfoot', 'Moscow', 'Bannock County', 'Hayden', 'Ada County', 'Twin Falls', 'Jerome',
-    'Bingham County', 'Emmett', 'Jefferson County', 'Victor',
+    'Bingham County', 'Emmett', 'Jefferson County', 'Victor', 'Idaho Falls',
 )
 
 def keyed(rows):
