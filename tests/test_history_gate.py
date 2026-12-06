@@ -12,6 +12,7 @@ import xml.etree.ElementTree as ET
 
 from idaho_permits import pipeline
 from idaho_permits.collectors.base import CollectorResult
+from idaho_permits.feeds import ISSUED_FEED
 from idaho_permits.models import Permit
 from idaho_permits.reporting import SOURCES
 from idaho_permits.storage import load_permits
@@ -63,6 +64,10 @@ class HistoryGateTest(unittest.TestCase):
     def replay(self, work, omitted=(), failed=()):
         (work/'data').mkdir(parents=True)
         (work/'data/permits.json').write_bytes(FROZEN.read_bytes())
+        for name in ('permit-progress.json', 'rss-publications.json'):
+            source = WORKTREE/'data'/name
+            if source.exists():
+                shutil.copy2(source, work/'data'/name)
         # Reproduce the real refresh against the exact served feed order.
         shutil.copytree(WORKTREE/'public/feeds',work/'public/feeds')
         (work/'public/data').mkdir(parents=True)
@@ -93,9 +98,11 @@ class HistoryGateTest(unittest.TestCase):
             self.assertEqual(set(leads),expected_public)
             self.assertEqual(set(leads),set(full_leads))
             self.assertEqual(set(leads),set(prior_leads))
-            self.assertEqual(len(full_feeds),5)
+            self.assertEqual(len(full_feeds), 6)
             self.assertEqual(feeds,full_feeds)
-            self.assertEqual(feeds,prior_feeds)
+            for name, prior_guids in prior_feeds.items():
+                self.assertEqual(feeds[name], prior_guids, name)
+            self.assertTrue(feeds[ISSUED_FEED])
             self.assertEqual(builders,full_builders)
             self.assertEqual([b['contractor'] for b in builders],[b['contractor'] for b in prior_builders])
             for actual,prior in zip(builders,prior_builders):
