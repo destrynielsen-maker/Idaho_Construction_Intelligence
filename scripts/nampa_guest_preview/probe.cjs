@@ -104,7 +104,10 @@ async function run(from,to) {
     if(count>10)await page.getByRole('combobox',{name:'Page size selection'}).selectOption({label:'25'});
     const expected=new RegExp('^1\\s*-\\s*'+count+' of '+count+'$');
     await page.getByText(expected).waitFor({state:'visible'});
-    const rows=await page.getByRole('link',{name:ID}).evaluateAll(anchors=>anchors.map(a=>{
+    // The pager can update before the permit links repaint for the new page size.
+    const links = page.getByRole('link', {name: ID});
+    await links.nth(count - 1).waitFor({state: 'visible'});
+    const rows=await links.evaluateAll(anchors=>anchors.map(a=>{
       let p=a.parentElement;
       for(let depth=0; p&&depth<8; depth++,p=p.parentElement) {
         const text=p.innerText;
