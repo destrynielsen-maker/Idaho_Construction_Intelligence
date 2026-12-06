@@ -6,7 +6,7 @@
     <description>Idaho Single Family</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 06 Dec 2026 01:42:16 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 02:05:31 +0000</lastBuildDate>
     <item>
       <title>[20] Boise: TE-L16 — 3940 E BARBER DR, Boise ID 83716</title>
       <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00TCO&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
@@ -212,6 +212,12 @@
       <guid isPermaLink="false">ID:NAMPA:RES-19145-2026</guid>
     </item>
     <item>
+      <title>[15] Blackfoot: New single-family building — 995 Harris Cove Loop</title>
+      <link>https://www.cityofblackfoot.org/DocumentCenter/View/2360/Building-Permit-Report-November-2026#page=1</link>
+      <description>Issued | SINGLE_FAMILY | Contractor unknown | 0</description>
+      <guid isPermaLink="false">ID:BLACKFOOT:RES-26-50</guid>
+    </item>
+    <item>
       <title>[25] Kootenai County: NEW SFR | Wood Residence — 20998 S Watson Rd</title>
       <link>https://kcgov.us/Archive/ViewFile/Item/3630</link>
       <description>Issued | SINGLE_FAMILY | ELA CONSTRUCTION LLC | 542,597</description>
@@ -384,6 +390,12 @@
       <link>https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/5aa0cea8-7b01-41b0-81a4-a52075ea4307</link>
       <description>Issued | SINGLE_FAMILY | Contractor unknown | Valuation not reported</description>
       <guid isPermaLink="false">ID:NAMPA:RES-19090-2026</guid>
+    </item>
+    <item>
+      <title>[15] Jerome: Single-family dwelling — 926 23RD AVE E</title>
+      <link>https://ci.jerome.id.us/DocumentCenter/View/1817/November-2026-Issued-permits#page=1</link>
+      <description>Issued | SINGLE_FAMILY | Contractor unknown | 300,000</description>
+      <guid isPermaLink="false">ID:JEROME:BLD-27-00017</guid>
     </item>
     <item>
       <title>[25] Kootenai County: NEW SFR w/ATTACHED GARAGE | Childress — 32411 [TEMP] N Leonard Loop</title>
@@ -613,6 +625,12 @@
       <link>https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1</link>
       <description>Building review approved, issuance not recorded | SINGLE_FAMILY | PROMINENT HOMES LLC | 0</description>
       <guid isPermaLink="false">ID:CANYON COUNTY:BP2026-0871</guid>
+    </item>
+    <item>
+      <title>[15] Jerome: Single-family dwelling — 810 23RD AVE E</title>
+      <link>https://ci.jerome.id.us/DocumentCenter/View/1817/November-2026-Issued-permits#page=1</link>
+      <description>Issued | SINGLE_FAMILY | Contractor unknown | 324,457</description>
+      <guid isPermaLink="false">ID:JEROME:BLD-27-00012</guid>
     </item>
     <item>
       <title>[20] Eagle: New Home — 334 N BOULDER RIDGE WAY</title>
@@ -1065,6 +1083,12 @@
       <guid isPermaLink="false">ID:HAYDEN:PB26-0494</guid>
     </item>
     <item>
+      <title>[15] Jerome: Single-family dwelling — 923 E AVE E,</title>
+      <link>https://ci.jerome.id.us/DocumentCenter/View/1817/November-2026-Issued-permits#page=1</link>
+      <description>Issued | SINGLE_FAMILY | Contractor unknown | 391,459</description>
+      <guid isPermaLink="false">ID:JEROME:BLD-27-00007</guid>
+    </item>
+    <item>
       <title>[25] Kootenai County: NEW SFR w/ATTACHED GARAGE | Grossman — 17042 [TEMP] S LAZURITE DR</title>
       <link>https://kcgov.us/Archive/ViewFile/Item/3616</link>
       <description>Issued | SINGLE_FAMILY | PATAP CONSTRUCTION LLC | 768,657</description>
@@ -1183,30 +1207,6 @@
       <link>https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf</link>
       <description>Issued | SINGLE_FAMILY | HIGHLAND HOMES LLC | 394,354</description>
       <guid isPermaLink="false">ID:MERIDIAN:R-NEW-2026-0866</guid>
-    </item>
-    <item>
-      <title>[20] Boise: 3-17 Barnwood #3 — 7027 W STEADING ST, Boise ID 83709</title>
-      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00U5R&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
-      <description>Issued | SINGLE_FAMILY | COREY BARTON HOMES INC | 155,990</description>
-      <guid isPermaLink="false">ID:BOISE:BLD26-02970</guid>
-    </item>
-    <item>
-      <title>[20] Boise: 5416 W TARGEE — 5416 W TARGEE ST, Boise ID 83705</title>
-      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00F7L&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
-      <description>Issued | SINGLE_FAMILY | RETRO HOMES INC | 325,000</description>
-      <guid isPermaLink="false">ID:BOISE:BLD26-01448</guid>
-    </item>
-    <item>
-      <title>[15] Post Falls: New Single Family Residential — 3563 N SEGAR LOOP, POST FALLS ID 83854</title>
-      <link>https://gis.postfalls.gov/server/rest/services/Building_Permits/FeatureServer/17</link>
-      <description>Issued | SINGLE_FAMILY | Contractor unknown | 266,555</description>
-      <guid isPermaLink="false">ID:POST FALLS:BLDR-26-879</guid>
-    </item>
-    <item>
-      <title>[15] Post Falls: New Single Family Residential — 2090 N SKAGIT DR, POST FALLS ID 83854</title>
-      <link>https://gis.postfalls.gov/server/rest/services/Building_Permits/FeatureServer/17</link>
-      <description>Issued | SINGLE_FAMILY | Contractor unknown | 386,753</description>
-      <guid isPermaLink="false">ID:POST FALLS:BLDR-26-878</guid>
     </item>
   </channel>
 </rss>

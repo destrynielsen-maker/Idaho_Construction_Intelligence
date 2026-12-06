@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T01:22:40+00:00",
+  "generated_at": "2026-12-06T01:44:57+00:00",
   "issuer": "Jerome",
   "issue_date_start": "2026-09-07",
   "issue_date_end": "2026-12-05",
@@ -224,6 +224,45 @@
       "issue_date": "2026-09-29",
       "project_name": null,
       "source_url": "https://ci.jerome.id.us/DocumentCenter/View/1799/September-2026-Issued-Permits#page=1",
+      "named_parties": []
+    },
+    {
+      "key": "ID:JEROME:BLD-27-00007",
+      "state": "ID",
+      "issuer": "Jerome",
+      "permit_id": "BLD-27-00007",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-11-04",
+      "project_name": null,
+      "source_url": "https://ci.jerome.id.us/DocumentCenter/View/1817/November-2026-Issued-permits#page=1",
+      "named_parties": []
+    },
+    {
+      "key": "ID:JEROME:BLD-27-00012",
+      "state": "ID",
+      "issuer": "Jerome",
+      "permit_id": "BLD-27-00012",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-11-16",
+      "project_name": null,
+      "source_url": "https://ci.jerome.id.us/DocumentCenter/View/1817/November-2026-Issued-permits#page=1",
+      "named_parties": []
+    },
+    {
+      "key": "ID:JEROME:BLD-27-00017",
+      "state": "ID",
+      "issuer": "Jerome",
+      "permit_id": "BLD-27-00017",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-11-23",
+      "project_name": null,
+      "source_url": "https://ci.jerome.id.us/DocumentCenter/View/1817/November-2026-Issued-permits#page=1",
       "named_parties": []
     }
   ]
