@@ -35,6 +35,17 @@ class SnapshotTest(unittest.TestCase):
         self.assertEqual(gate.verify_archive(self.bundle,self.public)['assets']['index.html'],
                          gate.sha(b'index.html'))
 
+    def test_release_requires_verified_issued_feed(self):
+        self.bundle_with(self.files.items())
+        with self.assertRaisesRegex(ValueError, 'Missing required'):
+            gate.verify_archive(self.bundle, self.public, require_issued_feed=True)
+        feed = self.public / gate.ISSUED_FEED
+        feed.write_bytes(b'issued permit feed')
+        self.files[gate.ISSUED_FEED] = feed.read_bytes()
+        self.bundle_with(self.files.items())
+        accepted = gate.verify_archive(self.bundle, self.public, require_issued_feed=True)
+        self.assertEqual(accepted['assets'][gate.ISSUED_FEED], gate.sha(feed.read_bytes()))
+
     def test_tampered_archive(self):
         self.bundle_with((k,b if k!='index.html' else b'old') for k,b in self.files.items())
         with self.assertRaisesRegex(ValueError,'exactly match'):

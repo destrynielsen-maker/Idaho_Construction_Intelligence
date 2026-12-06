@@ -22,6 +22,7 @@ The dashboard also carries direct research links for Boise, Eagle, Canyon County
 - `public/feeds/single-family.xml`
 - `public/feeds/commercial.xml`
 - `public/feeds/top-opportunities.xml`
+- `public/feeds/verified-issued.xml` carries only building permits with verified issuance and an official issue date.
 - `public/data/permits.json`
 - `public/data/builders.json`
 - `public/data/sources.json`

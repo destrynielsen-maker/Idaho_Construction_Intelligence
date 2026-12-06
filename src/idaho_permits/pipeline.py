@@ -209,5 +209,6 @@ def run(root: Path):
     write_public_data(root/'public',permits,statuses,now,reporting)
     progress.save(progress_store, root/'public'/'data'/'permit-progress.json')
     write_progress_exports(root/'public', progress, statuses, reporting, now)
-    write_all_feeds(root/'public'/'feeds', permits, _site_base_url(), progress=progress.permits)
+    write_all_feeds(root/'public'/'feeds', permits, _site_base_url(), progress=progress.permits,
+                    publication_path=root/'data'/'rss-publications.json', generated_at=now)
     return {'generated_at':now,'total_collected_this_run':total,'total_stored':len(permits),'qualifying_stored':sum(p.qualifies for p in permits),'sources':statuses}
