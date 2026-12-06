@@ -8,9 +8,11 @@ from .monthly_reports import MonthlyReportCollector, is_same_report_redirect, mo
 
 NUMBER = re.compile(r'(?:RES|COMM|MFG)-\d{2}-\d+')
 DATE = re.compile(r'\d{1,2}/\d{1,2}/20\d{2}')
-DETACHED = re.compile(r'\bstick[ -]built house\b|\bnew single[ -]family\b', re.I)
+DETACHED = re.compile(r'\bstick[ -]built (?:house|home)\b|\bnew single[ -]family\b', re.I)
 EXCLUDED = re.compile(r'\b(?:existing|addition|remodel\w*|alter\w*|replacement|relocat\w*|accessory|'
                       r'detached garage|twin[ -]home|duplex|manufactured|mobile home)\b', re.I)
+ISSUED_DATE_HEADER = ('Record #', 'Record Type', 'Applicant Name', 'Address',
+                      'Issued Date', 'Description', 'Sq. Ft.')
 
 
 class BlackfootPermitCollector(MonthlyReportCollector):
@@ -43,9 +45,11 @@ class BlackfootPermitCollector(MonthlyReportCollector):
             lines = page.splitlines()
             header = next((line for line in lines if all(token in line for token in
                            ('Record #', 'Record Type', 'Applicant Name', 'Address', 'Description'))), '')
-            if not header or not any('Permit Issued' in line for line in lines[:5]):
+            dated_header = tuple(re.split(r' {2,}', header.strip())) == ISSUED_DATE_HEADER
+            if not header or (not dated_header and not any('Permit Issued' in line for line in lines[:5])):
                 raise ValueError('Unrecognized Blackfoot permit issue/report headers')
-            date_before_description = 'Permit Issued' in header
+            date_before_description = dated_header or 'Permit Issued' in header
+            expected_issue_column = 4 if date_before_description else 6
             description_start = header.index('Description') - 5
             continued = []
             for line in lines[lines.index(header) + 1:]:
@@ -63,11 +67,13 @@ class BlackfootPermitCollector(MonthlyReportCollector):
                 if len(dates) != 1 or number in observed:
                     raise ValueError('Unrecognized Blackfoot issued row or duplicate identity')
                 issue_column = dates[0]
+                residential = (number.startswith('RES-') and len(columns) == 7
+                               and columns[1] == 'Residential Building Permit')
+                if (dated_header or residential) and (len(columns) != 7 or issue_column != expected_issue_column):
+                    raise ValueError('Blackfoot issue date is in an unexpected table column')
                 issued = report_date(columns[issue_column], period, today)
                 observed[number] = issued
-                if number.startswith('RES-') and len(columns) == 7 and columns[1] == 'Residential Building Permit':
-                    if issue_column != (4 if date_before_description else 6):
-                        raise ValueError('Blackfoot issue date is in an unexpected table column')
+                if residential:
                     description = ' '.join([*continued, columns[5 if date_before_description else 4]])
                     size = columns[6 if date_before_description else 5].replace(',', '')
                     if DETACHED.search(description) and not EXCLUDED.search(description) and columns[3]:
