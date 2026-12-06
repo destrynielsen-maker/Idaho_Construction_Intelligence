@@ -1,470 +1,547 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0">
   <channel>
-    <title>Idaho Commercial</title>
-    <link>https://destrynielsen-maker.github.io/Idaho_Construction_Intelligence/</link>
-    <description>Idaho Commercial</description>
+    <title>Idaho Commercial - Mixed Stages</title>
+    <link>https://destrynielsen-maker.github.io/Idaho_Construction_Intelligence/feeds/commercial.xml</link>
+    <description>Mixed-stage construction opportunities. Items may include issued permits, applications, planning cases, and records with an unknown stage.</description>
+    <atom:link href="https://destrynielsen-maker.github.io/Idaho_Construction_Intelligence/feeds/commercial.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 06 Dec 2026 18:38:45 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 20:02:07 +0000</lastBuildDate>
     <item>
       <title>[42] Boise: MICRON ID1 B170A Well #9 Wellhouse — 8000 S FEDERAL WAY, Boise ID 83716</title>
       <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00TID&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
-      <description>Issued | COMMERCIAL | ANDERSEN CONSTRUCTION COMPANY OF IDAHO LLC | 1,703,267</description>
+      <description>Issued | COMMERCIAL | ANDERSEN CONSTRUCTION COMPANY OF IDAHO LLC | 1,703,267 | Official issue date: 2026-12-04</description>
       <guid isPermaLink="false">ID:BOISE:BLD26-02894</guid>
+      <pubDate>Sat, 05 Dec 2026 00:38:17 +0000</pubDate>
     </item>
     <item>
       <title>[35] Boise: Lander Street WRF Phase 2 Improvements — 790 N LANDER ST, Boise ID 83703</title>
       <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=008WG&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
-      <description>Issued | COMMERCIAL | MCALVAIN CONSTRUCTION, INC | 1</description>
+      <description>Issued | COMMERCIAL | MCALVAIN CONSTRUCTION, INC | 1 | Official issue date: 2026-12-03</description>
       <guid isPermaLink="false">ID:BOISE:BLD26-00838</guid>
+      <pubDate>Fri, 04 Dec 2026 01:05:45 +0000</pubDate>
     </item>
     <item>
       <title>[35] Boise: Lander Street WRF Phase 2 Improvements — 790 N LANDER ST, Boise ID 83703</title>
       <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=008WI&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
-      <description>Issued | COMMERCIAL | MCALVAIN CONSTRUCTION, INC | 1</description>
+      <description>Issued | COMMERCIAL | MCALVAIN CONSTRUCTION, INC | 1 | Official issue date: 2026-12-03</description>
       <guid isPermaLink="false">ID:BOISE:BLD26-00839</guid>
+      <pubDate>Fri, 04 Dec 2026 01:05:45 +0000</pubDate>
     </item>
     <item>
       <title>[30] Boise: 5494 N EAGLE RD — 5494 N EAGLE RD</title>
       <link>https://permits.cityofboise.org/CitizenAccess/Cap/GlobalSearchResults.aspx?QueryText=PLN26-00659</link>
       <description>Planning case | COMMERCIAL | Contractor unknown | 0</description>
       <guid isPermaLink="false">ID:BOISE:PLN26-00659</guid>
+      <pubDate>Fri, 04 Dec 2026 18:23:04 +0000</pubDate>
     </item>
     <item>
       <title>[42] Meridian: Kiddie Academy of Meridian #2 - New 860 sq. ft Daycare Facility on a 1.33 acre site. S.Z. - To construct a new one-story, 8,640 sqft, commercial building to be used for child daycare. The proposed functions of space will include daycare rooms, flex gym, nursery, kitchen area, office, storage, and restrooms. New — 6513 N LEVI AVE</title>
       <link>https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf</link>
-      <description>Issued | COMMERCIAL | HALL &amp; HILL CONSTRUCTION | 2,885,925</description>
+      <description>Issued | COMMERCIAL | HALL &amp; HILL CONSTRUCTION | 2,885,925 | Official issue date: 2026-11-24</description>
       <guid isPermaLink="false">ID:MERIDIAN:C-NEW-2026-0053</guid>
+      <pubDate>Sat, 05 Dec 2026 21:25:30 +0000</pubDate>
     </item>
     <item>
       <title>[30] Eagle: Mailbox structure for Mailboxes and Parcels — W Yellowstone St</title>
       <link>https://portal.iworq.net/EAGLE/permit/600/29969866</link>
       <description>Stage unknown | COMMERCIAL | Contractor unknown | 0</description>
       <guid isPermaLink="false">ID:EAGLE:269593</guid>
+      <pubDate>Tue, 24 Nov 2026 00:35:47 +0000</pubDate>
     </item>
     <item>
       <title>[30] Idaho Falls: Com New Construction Permit — 745 E 25th St</title>
       <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27COM26-00092%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
-      <description>Issued | COMMERCIAL | Contractor unknown | 0</description>
+      <description>Issued | COMMERCIAL | Contractor unknown | 0 | Official issue date: 2026-11-23</description>
       <guid isPermaLink="false">ID:IDAHO FALLS:COM26-00092</guid>
+      <pubDate>Sun, 06 Dec 2026 01:03:03 +0000</pubDate>
     </item>
     <item>
       <title>[42] Eagle: New Commercial — 166 N 2ND ST</title>
       <link>https://lf.cityofeagle.org/WebLink/DocView.aspx?id=816425&amp;dbid=0&amp;repo=CityofEagle</link>
-      <description>Issued | COMMERCIAL | BLACK PLATINUM | 3,200,000</description>
+      <description>Issued | COMMERCIAL | BLACK PLATINUM | 3,200,000 | Official issue date: 2026-11-19</description>
       <guid isPermaLink="false">ID:EAGLE:253773</guid>
+      <pubDate>Sat, 28 Nov 2026 05:38:45 +0000</pubDate>
     </item>
     <item>
       <title>[42] Eagle: Core &amp; shell construction — 9361 N HORSESHOE</title>
       <link>https://lf.cityofeagle.org/WebLink/DocView.aspx?id=816425&amp;dbid=0&amp;repo=CityofEagle</link>
-      <description>Issued | COMMERCIAL | LZL Ventutures LLC/Chad | 1,697,391</description>
+      <description>Issued | COMMERCIAL | LZL Ventutures LLC/Chad | 1,697,391 | Official issue date: 2026-11-19</description>
       <guid isPermaLink="false">ID:EAGLE:266611</guid>
+      <pubDate>Sat, 28 Nov 2026 05:38:45 +0000</pubDate>
     </item>
     <item>
       <title>[30] Idaho Falls: Com New Construction Permit — 620 Northgate Mile</title>
       <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27COM26-00115%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
-      <description>Issued | COMMERCIAL | Contractor unknown | 0</description>
+      <description>Issued | COMMERCIAL | Contractor unknown | 0 | Official issue date: 2026-11-18</description>
       <guid isPermaLink="false">ID:IDAHO FALLS:COM26-00115</guid>
+      <pubDate>Sun, 06 Dec 2026 01:03:03 +0000</pubDate>
     </item>
     <item>
       <title>[30] Idaho Falls: Com New Construction Permit — 2865 N 15th E</title>
       <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27COM26-00123%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
-      <description>Issued | COMMERCIAL | Contractor unknown | 0</description>
+      <description>Issued | COMMERCIAL | Contractor unknown | 0 | Official issue date: 2026-11-16</description>
       <guid isPermaLink="false">ID:IDAHO FALLS:COM26-00123</guid>
+      <pubDate>Sun, 06 Dec 2026 01:03:03 +0000</pubDate>
     </item>
     <item>
       <title>[30] Idaho Falls: Com New Construction Permit — 220 S Woodruff Ave</title>
       <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27COM26-00119%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
-      <description>Issued | COMMERCIAL | Contractor unknown | 0</description>
+      <description>Issued | COMMERCIAL | Contractor unknown | 0 | Official issue date: 2026-11-12</description>
       <guid isPermaLink="false">ID:IDAHO FALLS:COM26-00119</guid>
+      <pubDate>Sun, 06 Dec 2026 01:03:03 +0000</pubDate>
     </item>
     <item>
       <title>[42] Boise: Veolia Bethel Well — 7180 W BETHEL ST, Boise ID 83704</title>
       <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=003BB&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
-      <description>Issued | COMMERCIAL | THE EWING COMPANY INC | 4,854,138</description>
+      <description>Issued | COMMERCIAL | THE EWING COMPANY INC | 4,854,138 | Official issue date: 2026-11-06</description>
       <guid isPermaLink="false">ID:BOISE:BLD26-00280</guid>
+      <pubDate>Sat, 07 Nov 2026 05:55:36 +0000</pubDate>
     </item>
     <item>
       <title>[35] Eagle: Mailbox structure for Mailboxes and Parcels — S050832540</title>
       <link>https://portal.iworq.net/EAGLE/permit/600/29902824</link>
       <description>Stage unknown | COMMERCIAL | Conger Management Group | 0</description>
       <guid isPermaLink="false">ID:EAGLE:269049</guid>
+      <pubDate>Thu, 05 Nov 2026 19:55:01 +0000</pubDate>
     </item>
     <item>
       <title>[42] Boise: Homewood Suites Boise - Whitewater Village — 3274 W MAIN ST, Boise ID 83702</title>
       <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00M7D&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
-      <description>Issued | COMMERCIAL | ENGINEERED STRUCTURES, INC. | 1,400,000</description>
+      <description>Issued | COMMERCIAL | ENGINEERED STRUCTURES, INC. | 1,400,000 | Official issue date: 2026-11-03</description>
       <guid isPermaLink="false">ID:BOISE:BLD26-02077</guid>
+      <pubDate>Tue, 03 Nov 2026 23:20:26 +0000</pubDate>
     </item>
     <item>
       <title>[40] Boise: Take 5 Milwaukee St — 1255 N MILWAUKEE ST, Boise ID 83704</title>
       <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00DDB&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
-      <description>Issued | COMMERCIAL | RRC CONTRACTORS INC | 650,000</description>
+      <description>Issued | COMMERCIAL | RRC CONTRACTORS INC | 650,000 | Official issue date: 2026-10-26</description>
       <guid isPermaLink="false">ID:BOISE:BLD26-01281</guid>
+      <pubDate>Mon, 26 Oct 2026 22:38:25 +0000</pubDate>
     </item>
     <item>
       <title>[37] Post Falls: New Commercial Building — 3334 E MULLAN AVE, POST FALLS ID 83854</title>
       <link>https://gis.postfalls.gov/server/rest/services/Building_Permits/FeatureServer/17</link>
-      <description>Issued | COMMERCIAL | Contractor unknown | 1,800,000</description>
+      <description>Issued | COMMERCIAL | Contractor unknown | 1,800,000 | Official issue date: 2026-10-22</description>
       <guid isPermaLink="false">ID:POST FALLS:BLDC-26-85</guid>
+      <pubDate>Tue, 03 Nov 2026 23:20:26 +0000</pubDate>
     </item>
     <item>
       <title>[35] Hayden: CARRINGTON STORAGE BLDG 9, PHASE 2 — 10200 N CARRINGTON ST</title>
       <link>https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=1</link>
-      <description>Issued | COMMERCIAL | VIKING CONSTRUCTION INC - ID | 147,200</description>
+      <description>Issued | COMMERCIAL | VIKING CONSTRUCTION INC - ID | 147,200 | Official issue date: 2026-10-22</description>
       <guid isPermaLink="false">ID:HAYDEN:PB26-0441</guid>
+      <pubDate>Sat, 28 Nov 2026 08:02:55 +0000</pubDate>
     </item>
     <item>
       <title>[35] Hayden: CARRINGTON STORAGE BLDG 10, PHASE 2 — 10200 N CARRINGTON ST</title>
       <link>https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=1</link>
-      <description>Issued | COMMERCIAL | VIKING CONSTRUCTION INC - ID | 220,800</description>
+      <description>Issued | COMMERCIAL | VIKING CONSTRUCTION INC - ID | 220,800 | Official issue date: 2026-10-22</description>
       <guid isPermaLink="false">ID:HAYDEN:PB26-0442</guid>
+      <pubDate>Sat, 28 Nov 2026 08:02:55 +0000</pubDate>
     </item>
     <item>
       <title>[35] Hayden: CARRINGTON STORAGE BLDG 11, PHASE 2 — 10200 N CARRINGTON ST</title>
       <link>https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=1</link>
-      <description>Issued | COMMERCIAL | VIKING CONSTRUCTION INC - ID | 110,400</description>
+      <description>Issued | COMMERCIAL | VIKING CONSTRUCTION INC - ID | 110,400 | Official issue date: 2026-10-22</description>
       <guid isPermaLink="false">ID:HAYDEN:PB26-0443</guid>
+      <pubDate>Sat, 28 Nov 2026 08:02:55 +0000</pubDate>
     </item>
     <item>
       <title>[35] Hayden: CARRINGTON STORAGE BLDG 12, PHASE 2 — 10200 N CARRINGTON ST</title>
       <link>https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=1</link>
-      <description>Issued | COMMERCIAL | VIKING CONSTRUCTION INC - ID | 198,700</description>
+      <description>Issued | COMMERCIAL | VIKING CONSTRUCTION INC - ID | 198,700 | Official issue date: 2026-10-22</description>
       <guid isPermaLink="false">ID:HAYDEN:PB26-0444</guid>
+      <pubDate>Sat, 28 Nov 2026 08:02:55 +0000</pubDate>
     </item>
     <item>
       <title>[35] Hayden: CARRINGTON STORAGE BLDG 13, PHASE 2 — 10200 N CARRINGTON ST</title>
       <link>https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=1</link>
-      <description>Issued | COMMERCIAL | VIKING CONSTRUCTION INC - ID | 110,400</description>
+      <description>Issued | COMMERCIAL | VIKING CONSTRUCTION INC - ID | 110,400 | Official issue date: 2026-10-22</description>
       <guid isPermaLink="false">ID:HAYDEN:PB26-0445</guid>
+      <pubDate>Sat, 28 Nov 2026 08:02:55 +0000</pubDate>
     </item>
     <item>
       <title>[35] Hayden: CARRINGTON STORAGE BLDG 14, PHASE 2 — 10200 N CARRINGTON ST</title>
       <link>https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=1</link>
-      <description>Issued | COMMERCIAL | VIKING CONSTRUCTION INC - ID | 147,200</description>
+      <description>Issued | COMMERCIAL | VIKING CONSTRUCTION INC - ID | 147,200 | Official issue date: 2026-10-22</description>
       <guid isPermaLink="false">ID:HAYDEN:PB26-0446</guid>
+      <pubDate>Sat, 28 Nov 2026 08:02:55 +0000</pubDate>
     </item>
     <item>
       <title>[35] Hayden: CARRINGTON STORAGE BLDG 15, PHASE 2 — 10200 N CARRINGTON ST</title>
       <link>https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=1</link>
-      <description>Issued | COMMERCIAL | VIKING CONSTRUCTION INC - ID | 73,600</description>
+      <description>Issued | COMMERCIAL | VIKING CONSTRUCTION INC - ID | 73,600 | Official issue date: 2026-10-22</description>
       <guid isPermaLink="false">ID:HAYDEN:PB26-0447</guid>
+      <pubDate>Sat, 28 Nov 2026 08:02:55 +0000</pubDate>
     </item>
     <item>
       <title>[35] Hayden: CARRINGTON STORAGE BLDG 16, PHASE 3 — 10200 N CARRINGTON ST</title>
       <link>https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=1</link>
-      <description>Issued | COMMERCIAL | VIKING CONSTRUCTION INC - ID | 255,300</description>
+      <description>Issued | COMMERCIAL | VIKING CONSTRUCTION INC - ID | 255,300 | Official issue date: 2026-10-22</description>
       <guid isPermaLink="false">ID:HAYDEN:PB26-0448</guid>
+      <pubDate>Sat, 28 Nov 2026 08:02:55 +0000</pubDate>
     </item>
     <item>
       <title>[35] Hayden: CARRINGTON STORAGE BLDG 17, PHASE 3 — 10200 N CARRINGTON ST</title>
       <link>https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=1</link>
-      <description>Issued | COMMERCIAL | VIKING CONSTRUCTION INC - ID | 218,800</description>
+      <description>Issued | COMMERCIAL | VIKING CONSTRUCTION INC - ID | 218,800 | Official issue date: 2026-10-22</description>
       <guid isPermaLink="false">ID:HAYDEN:PB26-0449</guid>
+      <pubDate>Sat, 28 Nov 2026 08:02:55 +0000</pubDate>
     </item>
     <item>
       <title>[35] Hayden: CARRINGTON STORAGE BLDG 18, PHASE 3 — 10200 N CARRINGTON ST</title>
       <link>https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=1</link>
-      <description>Issued | COMMERCIAL | VIKING CONSTRUCTION INC - ID | 255,300</description>
+      <description>Issued | COMMERCIAL | VIKING CONSTRUCTION INC - ID | 255,300 | Official issue date: 2026-10-22</description>
       <guid isPermaLink="false">ID:HAYDEN:PB26-0450</guid>
+      <pubDate>Sat, 28 Nov 2026 08:02:55 +0000</pubDate>
     </item>
     <item>
       <title>[35] Hayden: CARRINGTON STORAGE BLDG 19, PHASE 3 — 10200 N CARRINGTON ST</title>
       <link>https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=1</link>
-      <description>Issued | COMMERCIAL | VIKING CONSTRUCTION INC - ID | 145,900</description>
+      <description>Issued | COMMERCIAL | VIKING CONSTRUCTION INC - ID | 145,900 | Official issue date: 2026-10-22</description>
       <guid isPermaLink="false">ID:HAYDEN:PB26-0451</guid>
+      <pubDate>Sat, 28 Nov 2026 08:02:55 +0000</pubDate>
     </item>
     <item>
       <title>[35] Hayden: CARRINGTON STORAGE BLDG 20, PHASE 2 — 10200 N CARRINGTON ST</title>
       <link>https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=1</link>
-      <description>Issued | COMMERCIAL | VIKING CONSTRUCTION INC - ID | 73,600</description>
+      <description>Issued | COMMERCIAL | VIKING CONSTRUCTION INC - ID | 73,600 | Official issue date: 2026-10-22</description>
       <guid isPermaLink="false">ID:HAYDEN:PB26-0452</guid>
+      <pubDate>Sat, 28 Nov 2026 08:02:55 +0000</pubDate>
     </item>
     <item>
       <title>[35] Hayden: CARRINGTON STORAGE BLDG 21, PHASE 3 — 10200 N CARRINGTON ST</title>
       <link>https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=1</link>
-      <description>Issued | COMMERCIAL | VIKING CONSTRUCTION INC - ID | 109,400</description>
+      <description>Issued | COMMERCIAL | VIKING CONSTRUCTION INC - ID | 109,400 | Official issue date: 2026-10-22</description>
       <guid isPermaLink="false">ID:HAYDEN:PB26-0453</guid>
+      <pubDate>Sat, 28 Nov 2026 08:02:55 +0000</pubDate>
     </item>
     <item>
       <title>[35] Hayden: CARRINGTON STORAGE BLDG 22, PHASE 3 — 10200 N CARRINGTON ST</title>
       <link>https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=1</link>
-      <description>Issued | COMMERCIAL | VIKING CONSTRUCTION INC - ID | 109,400</description>
+      <description>Issued | COMMERCIAL | VIKING CONSTRUCTION INC - ID | 109,400 | Official issue date: 2026-10-22</description>
       <guid isPermaLink="false">ID:HAYDEN:PB26-0454</guid>
+      <pubDate>Sat, 28 Nov 2026 08:02:55 +0000</pubDate>
     </item>
     <item>
       <title>[35] Hayden: CARRINGTON STORAGE BLDG 23, PHASE 3 — 10200 N CARRINGTON ST</title>
       <link>https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=1</link>
-      <description>Issued | COMMERCIAL | VIKING CONSTRUCTION INC - ID | 72,900</description>
+      <description>Issued | COMMERCIAL | VIKING CONSTRUCTION INC - ID | 72,900 | Official issue date: 2026-10-22</description>
       <guid isPermaLink="false">ID:HAYDEN:PB26-0455</guid>
+      <pubDate>Sat, 28 Nov 2026 08:02:55 +0000</pubDate>
     </item>
     <item>
       <title>[30] Post Falls: New Commercial Building — 6335 W INTEGRITY WAY, POST FALLS ID 83854</title>
       <link>https://gis.postfalls.gov/server/rest/services/Building_Permits/FeatureServer/17</link>
-      <description>Issued | COMMERCIAL | Contractor unknown | 358,272</description>
+      <description>Issued | COMMERCIAL | Contractor unknown | 358,272 | Official issue date: 2026-10-22</description>
       <guid isPermaLink="false">ID:POST FALLS:BLDC-26-125</guid>
+      <pubDate>Tue, 03 Nov 2026 23:20:26 +0000</pubDate>
     </item>
     <item>
       <title>[30] Post Falls: New Commercial Building — 3334 E MULLAN AVE, POST FALLS ID 83854</title>
       <link>https://gis.postfalls.gov/server/rest/services/Building_Permits/FeatureServer/17</link>
-      <description>Issued | COMMERCIAL | Contractor unknown | 30,000</description>
+      <description>Issued | COMMERCIAL | Contractor unknown | 30,000 | Official issue date: 2026-10-22</description>
       <guid isPermaLink="false">ID:POST FALLS:BLDC-26-123</guid>
+      <pubDate>Tue, 03 Nov 2026 23:20:26 +0000</pubDate>
     </item>
     <item>
       <title>[47] Moscow: New Commercial Building — 2137 BLOOM AVE</title>
       <link>https://www.ci.moscow.id.us/ArchiveCenter/ViewFile/Item/558</link>
-      <description>Issued | COMMERCIAL | BLUM CONSTRUCTION LLC | 2,159,826</description>
+      <description>Issued | COMMERCIAL | BLUM CONSTRUCTION LLC | 2,159,826 | Official issue date: 2026-10-21</description>
       <guid isPermaLink="false">ID:MOSCOW:BLD2026-1026</guid>
+      <pubDate>Sat, 28 Nov 2026 06:20:03 +0000</pubDate>
     </item>
     <item>
       <title>[30] Garden City: New commercial building — 6515 W STATE ST.</title>
       <link>https://storage.googleapis.com/juniper-media-library/464/2026/11/October 2026.csv</link>
-      <description>Issued | COMMERCIAL | Contractor unknown | 205,000</description>
+      <description>Issued | COMMERCIAL | Contractor unknown | 205,000 | Official issue date: 2026-10-15</description>
       <guid isPermaLink="false">ID:GARDEN CITY:BLDFY2026-0072</guid>
+      <pubDate>Sat, 28 Nov 2026 06:20:03 +0000</pubDate>
     </item>
     <item>
       <title>[35] Jerome: Storage Building — 300 S. JOSHUA STREET</title>
       <link>https://ci.jerome.id.us/DocumentCenter/View/1810/October-2026-Permit-Report#page=1</link>
-      <description>Issued | COMMERCIAL | Contractor unknown | 666,500</description>
+      <description>Issued | COMMERCIAL | Contractor unknown | 666,500 | Official issue date: 2026-10-14</description>
       <guid isPermaLink="false">ID:JEROME:BLD-26-00148</guid>
+      <pubDate>Sat, 28 Nov 2026 11:48:24 +0000</pubDate>
     </item>
     <item>
       <title>[37] Post Falls: New Commercial Building — 1147 N INNOVATION WAY, POST FALLS ID 83854</title>
       <link>https://gis.postfalls.gov/server/rest/services/Building_Permits/FeatureServer/17</link>
-      <description>Issued | COMMERCIAL | Contractor unknown | 1,500,000</description>
+      <description>Issued | COMMERCIAL | Contractor unknown | 1,500,000 | Official issue date: 2026-10-12</description>
       <guid isPermaLink="false">ID:POST FALLS:BLDC-26-84</guid>
+      <pubDate>Tue, 03 Nov 2026 23:20:26 +0000</pubDate>
     </item>
     <item>
       <title>[37] Garden City: New commercial building — 202 E 34TH ST</title>
       <link>https://storage.googleapis.com/juniper-media-library/464/2026/11/October 2026.csv</link>
-      <description>Issued | COMMERCIAL | Contractor unknown | 1,100,000</description>
+      <description>Issued | COMMERCIAL | Contractor unknown | 1,100,000 | Official issue date: 2026-10-07</description>
       <guid isPermaLink="false">ID:GARDEN CITY:BLDFY2026-0049</guid>
+      <pubDate>Sat, 28 Nov 2026 06:20:03 +0000</pubDate>
     </item>
     <item>
       <title>[37] Post Falls: New Commercial Building — 4899 W RIVERBEND AVE, POST FALLS ID 83854</title>
       <link>https://gis.postfalls.gov/server/rest/services/Building_Permits/FeatureServer/17</link>
-      <description>Issued | COMMERCIAL | Contractor unknown | 1,000,000</description>
+      <description>Issued | COMMERCIAL | Contractor unknown | 1,000,000 | Official issue date: 2026-09-30</description>
       <guid isPermaLink="false">ID:POST FALLS:BLDC-26-104</guid>
+      <pubDate>Wed, 28 Oct 2026 22:32:45 +0000</pubDate>
     </item>
     <item>
       <title>[37] Post Falls: New Commercial Building — 4895 W RIVERBEND AVE, POST FALLS ID 83854</title>
       <link>https://gis.postfalls.gov/server/rest/services/Building_Permits/FeatureServer/17</link>
-      <description>Issued | COMMERCIAL | Contractor unknown | 2,000,000</description>
+      <description>Issued | COMMERCIAL | Contractor unknown | 2,000,000 | Official issue date: 2026-09-30</description>
       <guid isPermaLink="false">ID:POST FALLS:BLDC-26-103</guid>
+      <pubDate>Wed, 28 Oct 2026 22:32:45 +0000</pubDate>
     </item>
     <item>
       <title>[37] Post Falls: New Commercial Building — 2294 N HIGHWAY 41, POST FALLS ID 83854</title>
       <link>https://gis.postfalls.gov/server/rest/services/Building_Permits/FeatureServer/17</link>
-      <description>Issued | COMMERCIAL | Contractor unknown | 2,309,000</description>
+      <description>Issued | COMMERCIAL | Contractor unknown | 2,309,000 | Official issue date: 2026-09-30</description>
       <guid isPermaLink="false">ID:POST FALLS:BLDC-25-75</guid>
+      <pubDate>Wed, 28 Oct 2026 22:32:45 +0000</pubDate>
     </item>
     <item>
       <title>[40] Hayden: COMMERCIAL WAREHOUSE &amp; OFFICE — 10126 N TARYNE ST</title>
       <link>https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued09-2026.pdf?t=202610061042560#page=1</link>
-      <description>Issued | COMMERCIAL | ELA CONSTRUCTION LLC | 745,463</description>
+      <description>Issued | COMMERCIAL | ELA CONSTRUCTION LLC | 745,463 | Official issue date: 2026-09-28</description>
       <guid isPermaLink="false">ID:HAYDEN:PB26-0240</guid>
+      <pubDate>Sat, 28 Nov 2026 08:02:55 +0000</pubDate>
     </item>
     <item>
       <title>[47] Moscow: New Commercial Building — 2143 BLOOM AVE</title>
       <link>https://www.ci.moscow.id.us/ArchiveCenter/ViewFile/Item/556</link>
-      <description>Issued | COMMERCIAL | BLUM CONSTRUCTION LLC | 2,459,017</description>
+      <description>Issued | COMMERCIAL | BLUM CONSTRUCTION LLC | 2,459,017 | Official issue date: 2026-09-23</description>
       <guid isPermaLink="false">ID:MOSCOW:BLD2026-0930</guid>
+      <pubDate>Sat, 28 Nov 2026 06:20:03 +0000</pubDate>
     </item>
     <item>
       <title>[42] Kootenai County: NEW OFFICE BLDG W/SHOP | KGG PARTNERSHIP | — 9374 N MCGUIRE RD</title>
       <link>https://kcgov.us/Archive/ViewFile/Item/3580</link>
       <description>Issued | COMMERCIAL | Pro Builders General Contractors, | 2,747,248</description>
       <guid isPermaLink="false">ID:KOOTENAI COUNTY:COM26-0036</guid>
+      <pubDate>Mon, 28 Sep 2026 23:15:14 +0000</pubDate>
     </item>
     <item>
       <title>[30] Eagle: Terra View #5 Pump House — N BELLROCK AVE</title>
       <link>https://portal.iworq.net/EAGLE/permit/600/29730464</link>
       <description>Stage unknown | COMMERCIAL | Contractor unknown | 0</description>
       <guid isPermaLink="false">ID:EAGLE:267748</guid>
+      <pubDate>Tue, 22 Sep 2026 16:56:19 +0000</pubDate>
     </item>
     <item>
       <title>[37] Post Falls: New Commercial Building — 1706 N NICHOLSON CENTER ST, POST FALLS ID 83854</title>
       <link>https://gis.postfalls.gov/server/rest/services/Building_Permits/FeatureServer/17</link>
-      <description>Issued | COMMERCIAL | Contractor unknown | 2,500,000</description>
+      <description>Issued | COMMERCIAL | Contractor unknown | 2,500,000 | Official issue date: 2026-09-21</description>
       <guid isPermaLink="false">ID:POST FALLS:BLDC-26-23</guid>
+      <pubDate>Wed, 28 Oct 2026 22:32:45 +0000</pubDate>
     </item>
     <item>
       <title>[30] Eagle: New Commercial — 3893 W. Johnny Ln</title>
       <link>https://portal.iworq.net/EAGLE/permit/600/29725787</link>
       <description>Stage unknown | COMMERCIAL | Contractor unknown | 0</description>
       <guid isPermaLink="false">ID:EAGLE:267688</guid>
+      <pubDate>Mon, 21 Sep 2026 21:57:45 +0000</pubDate>
     </item>
     <item>
       <title>[35] Eagle: New Commercial — 3893 W. Johnny Ln</title>
       <link>https://portal.iworq.net/EAGLE/permit/600/29716591</link>
       <description>Stage unknown | COMMERCIAL | Kahler Management | 0</description>
       <guid isPermaLink="false">ID:EAGLE:267577</guid>
+      <pubDate>Wed, 16 Sep 2026 21:16:45 +0000</pubDate>
     </item>
     <item>
       <title>[30] Eagle: Core &amp; Shell-Building I - Construct a 14,250 sqft Metal storage building with 12 individual condo units. All construction is type V-B — 9361 N HORSESHOE BEND RD - BLDG I</title>
       <link>https://portal.iworq.net/EAGLE/permit/600/29716705</link>
       <description>Stage unknown | COMMERCIAL | Contractor unknown | 0</description>
       <guid isPermaLink="false">ID:EAGLE:267586</guid>
+      <pubDate>Wed, 16 Sep 2026 21:16:45 +0000</pubDate>
     </item>
     <item>
       <title>[30] Eagle: Core &amp; Shell Building H - Construct a 26,000 sqft Metal storage building with 22 individual condo units. All construction is type V-B — 9361 N HORSESHOE BEND RD, BLDG H</title>
       <link>https://portal.iworq.net/EAGLE/permit/600/29716691</link>
       <description>Stage unknown | COMMERCIAL | Contractor unknown | 0</description>
       <guid isPermaLink="false">ID:EAGLE:267585</guid>
+      <pubDate>Wed, 16 Sep 2026 21:16:45 +0000</pubDate>
     </item>
     <item>
       <title>[30] Eagle: Building G - Construct a 26,000 sqft Metal storage building with 22 individual condo units. All construction is type V-B — 9361 N HORSESHOE BEND RD, BLDG G</title>
       <link>https://portal.iworq.net/EAGLE/permit/600/29716686</link>
       <description>Stage unknown | COMMERCIAL | Contractor unknown | 0</description>
       <guid isPermaLink="false">ID:EAGLE:267584</guid>
+      <pubDate>Wed, 16 Sep 2026 21:16:45 +0000</pubDate>
     </item>
     <item>
       <title>[30] Eagle: Core &amp; shell Building F - Construct a 26,000 sqft Metal storage building with 22 individual condo units. All construction is type V-B — 9361 N HORSESHOE BEND RD, BLDG F</title>
       <link>https://portal.iworq.net/EAGLE/permit/600/29716678</link>
       <description>Stage unknown | COMMERCIAL | Contractor unknown | 0</description>
       <guid isPermaLink="false">ID:EAGLE:267582</guid>
+      <pubDate>Wed, 16 Sep 2026 21:16:45 +0000</pubDate>
     </item>
     <item>
       <title>[30] Eagle: Core &amp; Shell -Building E - Construct a 26,000 sqft Metal storage building with 22 individual condo units. All construction is type V-B — 9361 N HORSESHOE BEND RD, BLDG E</title>
       <link>https://portal.iworq.net/EAGLE/permit/600/29716670</link>
       <description>Stage unknown | COMMERCIAL | Contractor unknown | 0</description>
       <guid isPermaLink="false">ID:EAGLE:267581</guid>
+      <pubDate>Wed, 16 Sep 2026 21:16:45 +0000</pubDate>
     </item>
     <item>
       <title>[30] Eagle: Core &amp; shell construction of Building D in Phase II of Peak Condo Storage. The Building has a total of 26,000 sqft consisting of 22 individual condos. construction is a Type V-B — 9361 N HORSESHOE BEND RD, BLDG D</title>
       <link>https://portal.iworq.net/EAGLE/permit/600/29716653</link>
       <description>Stage unknown | COMMERCIAL | Contractor unknown | 0</description>
       <guid isPermaLink="false">ID:EAGLE:267579</guid>
+      <pubDate>Wed, 16 Sep 2026 21:16:45 +0000</pubDate>
     </item>
     <item>
       <title>[42] Coeur d'Alene: COMMERCIAL SHELL BUILDING - DELORES DEPOT — 1570 W TILFORD LN</title>
       <link>https://building.cdaid.org/Reports/IssuedPermits</link>
       <description>Stage unknown | COMMERCIAL | WOOD BOAT BUILDERS LLC | 1,500,000</description>
       <guid isPermaLink="false">ID:COEUR D'ALENE:151974-B</guid>
+      <pubDate>Tue, 15 Sep 2026 04:52:31 +0000</pubDate>
     </item>
     <item>
       <title>[37] Hayden: SHELL BUILDING DIVIDED INTO 5 SUITES — 12480 N WARREN ST</title>
       <link>https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued09-2026.pdf?t=202610061042560#page=1</link>
-      <description>Issued | COMMERCIAL | Contractor unknown | 1,382,022</description>
+      <description>Issued | COMMERCIAL | Contractor unknown | 1,382,022 | Official issue date: 2026-09-09</description>
       <guid isPermaLink="false">ID:HAYDEN:PB26-0348</guid>
+      <pubDate>Sat, 28 Nov 2026 08:02:55 +0000</pubDate>
     </item>
     <item>
       <title>[55] Moscow: New Commercial Building — 2737 REISENAUER RD</title>
       <link>https://www.ci.moscow.id.us/ArchiveCenter/ViewFile/Item/556</link>
-      <description>Issued | COMMERCIAL | SCHWEITZER ENGINEERING LABORATORIES INC | 58,935,180</description>
+      <description>Issued | COMMERCIAL | SCHWEITZER ENGINEERING LABORATORIES INC | 58,935,180 | Official issue date: 2026-09-04</description>
       <guid isPermaLink="false">ID:MOSCOW:BLD2026-0343</guid>
+      <pubDate>Sat, 28 Nov 2026 06:20:03 +0000</pubDate>
     </item>
     <item>
       <title>[30] Nampa: Intermountain West Homes No. 2 — 993 S Almond St Nampa, Id 83686</title>
       <link>https://www.cityofnampa.us/DocumentCenter/View/20813/Weekly-Permit-Activity-Report-08-31-2026---09-04-2026</link>
       <description>Stage unknown | COMMERCIAL | Contractor unknown | 400,000</description>
       <guid isPermaLink="false">ID:NAMPA:COM-05510-2026</guid>
+      <pubDate>Fri, 11 Sep 2026 20:10:33 +0000</pubDate>
     </item>
     <item>
       <title>[37] Jerome: Coffee Shop — 2708 S LINCOLN AVE</title>
       <link>https://ci.jerome.id.us/DocumentCenter/View/1799/September-2026-Issued-Permits#page=1</link>
-      <description>Issued | COMMERCIAL | Contractor unknown | 1,371,426</description>
+      <description>Issued | COMMERCIAL | Contractor unknown | 1,371,426 | Official issue date: 2026-09-03</description>
       <guid isPermaLink="false">ID:JEROME:BLD-26-00112</guid>
+      <pubDate>Sat, 28 Nov 2026 11:48:24 +0000</pubDate>
     </item>
     <item>
       <title>[30] Eagle: New production facility — 4952 N Gooder John Ln</title>
       <link>https://portal.iworq.net/EAGLE/permit/600/29641560</link>
       <description>Stage unknown | COMMERCIAL | Contractor unknown | 0</description>
       <guid isPermaLink="false">ID:EAGLE:267038</guid>
+      <pubDate>Mon, 31 Aug 2026 22:49:10 +0000</pubDate>
     </item>
     <item>
       <title>[40] Canyon County: NEW COMMERCIAL STORAGE 75X150 — 20872 GRAPE LN, Caldwell   836070000</title>
       <link>https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1</link>
-      <description>Issued | COMMERCIAL | PEARMAN CONTRACTING LLC | 621,000</description>
+      <description>Issued | COMMERCIAL | PEARMAN CONTRACTING LLC | 621,000 | Official issue date: 2026-09-22</description>
       <guid isPermaLink="false">ID:CANYON COUNTY:BP2026-0661</guid>
+      <pubDate>Wed, 26 Aug 2026 19:07:33 +0000</pubDate>
     </item>
     <item>
       <title>[42] Meridian: Dr. Astin - Endodontist Office - The proposed office building will be an Endodontist Office for Dr. Astin. The building will be all new construction, 2,547 square foot single story structure on a 0.98-acre infill lot. C ITY OF M ERIDIAN 3 P AGE # BUILDING PERMITS FOR THE WEEK (76) — 1788 W MCMILLAN RD</title>
       <link>https://data.meridiancity.org/media/uhklc3xc/weekly-reports-8172026-8232026.pdf</link>
       <description>Stage unknown | COMMERCIAL | MCCARTER MOORHOUSE LLC | 1,033,963</description>
       <guid isPermaLink="false">ID:MERIDIAN:C-NEW-2026-0035</guid>
+      <pubDate>Fri, 11 Sep 2026 19:43:14 +0000</pubDate>
     </item>
     <item>
       <title>[30] Boise: 5893 S VISIONARY AVE — 5893 S VISIONARY AVE</title>
       <link>https://permits.cityofboise.org/CitizenAccess/Cap/GlobalSearchResults.aspx?QueryText=PLN26-00706</link>
       <description>Planning case | COMMERCIAL | Contractor unknown | 0</description>
       <guid isPermaLink="false">ID:BOISE:PLN26-00706</guid>
+      <pubDate>Mon, 24 Aug 2026 21:55:56 +0000</pubDate>
     </item>
     <item>
       <title>[42] Meridian: Steiner Family Dental Shell - New office for a dental clinic. The project is submitted as a shell because the owner will be constructing a small tenant lease space on one side of the building. The site work is also incorporating Parcels A and B. Parcel A will contain the dental clinic, and parcel be will be left as a blank building pad for construction of a future property owner. New — 39 S WAYFINDER AVE</title>
       <link>https://data.meridiancity.org/media/0jycsh0b/weekly-reports-8102026-8162026.pdf</link>
       <description>Stage unknown | COMMERCIAL | HAWKLINE BUILDERS LLC | 1,374,000</description>
       <guid isPermaLink="false">ID:MERIDIAN:C-SHELL-2026-0015</guid>
+      <pubDate>Mon, 24 Aug 2026 18:09:54 +0000</pubDate>
     </item>
     <item>
       <title>[35] Kootenai County: NEW OFFICE BUILDING | HAYDEN NORTH LLC — 18208 N Pope Rd</title>
       <link>https://kcgov.us/Archive/ViewFile/Item/3542</link>
       <description>Issued | COMMERCIAL | DONOHOE CONSTRUCTION LLC | 156,199</description>
       <guid isPermaLink="false">ID:KOOTENAI COUNTY:COM26-0049</guid>
+      <pubDate>Fri, 11 Sep 2026 20:10:33 +0000</pubDate>
     </item>
     <item>
       <title>[40] Canyon County: NEW SINGLE-STORY SPECIAL EVENT VENUE BUILDING WITH NPFA 13 FIRE SPRINKLER SYSTEM THROUGHOUT.
 &#13; BUILDING INCLUDES LARGE GATHERING SPACE WITH RESTROOMS, STORAGE AND CATERING STAGING AREA.&#13;
 Changed contact to Property Owner/Contractor that was originally the architect (See OB for Documentation) 10/14/26  MG — 22782 CALLA LILY LN, Middleton   836440000</title>
       <link>https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1</link>
-      <description>Issued | COMMERCIAL | DAVIS JOSH | 650,000</description>
+      <description>Issued | COMMERCIAL | DAVIS JOSH | 650,000 | Official issue date: 2026-09-30</description>
       <guid isPermaLink="false">ID:CANYON COUNTY:BP2026-0597</guid>
+      <pubDate>Mon, 24 Aug 2026 23:58:20 +0000</pubDate>
     </item>
     <item>
       <title>[42] Boise: Trux Parking — 4600 S APPLE ST, BLDG 1, Boise ID 83716</title>
       <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00EW8&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
       <description>Issued | COMMERCIAL | MATEO ECHEVERRIA | 1,250,000</description>
       <guid isPermaLink="false">ID:BOISE:BLD26-01423</guid>
+      <pubDate>Wed, 26 Aug 2026 04:55:02 +0000</pubDate>
     </item>
     <item>
       <title>[55] Boise: MICRON - ID1 B111F Opal Dewatering Building — 8000 S FEDERAL WAY, Boise ID 83716</title>
       <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=005L7&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
       <description>Issued | COMMERCIAL | ENGINEERED STRUCTURES, INC. | 64,481,344</description>
       <guid isPermaLink="false">ID:BOISE:BLD26-00463</guid>
+      <pubDate>Wed, 26 Aug 2026 04:55:02 +0000</pubDate>
     </item>
     <item>
       <title>[30] Caldwell: Highline Industrial Park Subdivision — Caldwell, ID</title>
       <link>https://www.cityofcaldwell.org/files/assets/city/v/1/planning-amp-zoning/documents/current-cases/fullapplicationpacket_highline-industrial.pdf</link>
       <description>Planning case | COMMERCIAL | Contractor unknown | 0</description>
       <guid isPermaLink="false">ID:CALDWELL:COMPASS-202607-F756CD3A</guid>
+      <pubDate>Tue, 25 Aug 2026 01:22:02 +0000</pubDate>
     </item>
     <item>
       <title>[35] Canyon County: COMMERCIAL - INSTALLING NEW MODULAR BUILDING ON STANDARD SET - Work/Office Space, Conference Room, Kitchen, and Locker Room (DP2026-0018) — 24783 BOISE RIVER RD, Parma   836600000</title>
       <link>https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1</link>
-      <description>Building review approved, issuance not recorded | COMMERCIAL | CONSOR | 300,000</description>
+      <description>Building review approved, issuance not recorded | COMMERCIAL | CONSOR | 300,000 | Official building review date: 2026-06-17</description>
       <guid isPermaLink="false">ID:CANYON COUNTY:BP2026-0500</guid>
+      <pubDate>Mon, 24 Aug 2026 23:58:20 +0000</pubDate>
     </item>
     <item>
       <title>[30] Boise: 5917 W CLINTON ST — 5917 W CLINTON ST</title>
       <link>https://permits.cityofboise.org/CitizenAccess/Cap/GlobalSearchResults.aspx?QueryText=PLN26-00407</link>
       <description>Planning case | COMMERCIAL | Contractor unknown | 0</description>
       <guid isPermaLink="false">ID:BOISE:PLN26-00407</guid>
+      <pubDate>Mon, 24 Aug 2026 21:55:56 +0000</pubDate>
     </item>
     <item>
       <title>[30] Caldwell: KCID Commercial Subdivision — Caldwell, ID</title>
       <link>https://www.cityofcaldwell.org/files/assets/city/v/1/planning-amp-zoning/documents/current-cases/fullapplicationpacket_kcid-commercial.pdf</link>
       <description>Planning case | COMMERCIAL | Contractor unknown | 0</description>
       <guid isPermaLink="false">ID:CALDWELL:COMPASS-202605-8746FF23</guid>
+      <pubDate>Tue, 25 Aug 2026 01:22:02 +0000</pubDate>
     </item>
     <item>
       <title>[42] Canyon County: NEW DRY COMMERCIAL MATERIAL BUILDING  Address: 19014 Metal Ln — 20334 PINTO RD, Caldwell</title>
       <link>https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1</link>
-      <description>Issued | COMMERCIAL | DALE BINNING ARCHITECT | 1,500,000</description>
+      <description>Issued | COMMERCIAL | DALE BINNING ARCHITECT | 1,500,000 | Official issue date: 2026-06-15</description>
       <guid isPermaLink="false">ID:CANYON COUNTY:BP2026-0219</guid>
+      <pubDate>Mon, 24 Aug 2026 23:58:20 +0000</pubDate>
     </item>
     <item>
       <title>[35] Canyon County: NEW CELL TOWER — 353 HWY 45, Melba   83641</title>
       <link>https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1</link>
-      <description>Issued | COMMERCIAL | WHITE CLOUD COMMUNICATIONS INC | 65,000</description>
+      <description>Issued | COMMERCIAL | WHITE CLOUD COMMUNICATIONS INC | 65,000 | Official issue date: 2026-05-13</description>
       <guid isPermaLink="false">ID:CANYON COUNTY:BP2026-0109</guid>
+      <pubDate>Mon, 24 Aug 2026 23:58:20 +0000</pubDate>
     </item>
     <item>
       <title>[35] Canyon County: 45X80 COMMERCIAL TRUCK STORAGE SHOP  This permit was orig an addition but they changed it to a brand new building to avoid fire sprinkler reqs *Truck storage only*&#13;
 11/3/26: Owner has decided to withdraw this permit. BO made his representative aware of the $633.75 plan review still owed. LO *Permit withdrawn and fees paid for plan check in office 11/19/26 HB* — 16151 TEN LN, Nampa   0</title>
       <link>https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1</link>
-      <description>Closed | COMMERCIAL | GUTIERREZ ERIKA | 80,000</description>
+      <description>Closed | COMMERCIAL | GUTIERREZ ERIKA | 80,000 | Official closure date: 2026-12-02</description>
       <guid isPermaLink="false">ID:CANYON COUNTY:BP2025-0296</guid>
+      <pubDate>Mon, 24 Aug 2026 23:58:20 +0000</pubDate>
     </item>
   </channel>
 </rss>

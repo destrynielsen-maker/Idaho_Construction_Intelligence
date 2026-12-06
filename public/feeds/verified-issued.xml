@@ -1,0 +1,1412 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0">
+  <channel>
+    <title>Idaho New Construction - Verified Issued Permits</title>
+    <link>https://destrynielsen-maker.github.io/Idaho_Construction_Intelligence/feeds/verified-issued.xml</link>
+    <description>Building permits with a verified issued stage and an official issue date.</description>
+    <atom:link href="https://destrynielsen-maker.github.io/Idaho_Construction_Intelligence/feeds/verified-issued.xml" rel="self"/>
+    <docs>http://www.rssboard.org/rss-specification</docs>
+    <generator>python-feedgen</generator>
+    <lastBuildDate>Sun, 06 Dec 2026 20:02:07 +0000</lastBuildDate>
+    <item>
+      <title>[42] Boise: MICRON ID1 B170A Well #9 Wellhouse — 8000 S FEDERAL WAY, Boise ID 83716</title>
+      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00TID&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
+      <description>Issued | COMMERCIAL | ANDERSEN CONSTRUCTION COMPANY OF IDAHO LLC | 1,703,267 | Official issue date: 2026-12-04</description>
+      <guid isPermaLink="false">ID:BOISE:BLD26-02894</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[40] Idaho Falls: Res New Construction Permit — 425 East River Ln</title>
+      <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27RES26-00349%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | MULTIFAMILY | Contractor unknown | 0 | Official issue date: 2026-12-04</description>
+      <guid isPermaLink="false">ID:IDAHO FALLS:RES26-00349</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Boise: TE-L16 — 3940 E BARBER DR, Boise ID 83716</title>
+      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00TCO&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
+      <description>Issued | SINGLE_FAMILY | TEAL POINT CUSTOM HOMES LLC | 0 | Official issue date: 2026-12-04</description>
+      <guid isPermaLink="false">ID:BOISE:BLD26-02880</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Boise: 37-5 Barnwood #3 — 7030 W SANDGROUSE ST, Boise ID 83709</title>
+      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00VLR&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
+      <description>Issued | SINGLE_FAMILY | COREY BARTON HOMES INC | 129,990 | Official issue date: 2026-12-04</description>
+      <guid isPermaLink="false">ID:BOISE:BLD26-03132</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Boise: 36-5 Barnwood #3 — 7038 W SANDGROUSE ST, Boise ID 83709</title>
+      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00W3S&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
+      <description>Issued | SINGLE_FAMILY | COREY BARTON HOMES INC | 129,990 | Official issue date: 2026-12-04</description>
+      <guid isPermaLink="false">ID:BOISE:BLD26-03198</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Boise: 15-15 Barnwood #3 — 7184 W STEADING ST, Boise ID 83709</title>
+      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00W8R&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
+      <description>Issued | SINGLE_FAMILY | COREY BARTON HOMES INC | 135,990 | Official issue date: 2026-12-04</description>
+      <guid isPermaLink="false">ID:BOISE:BLD26-03218</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Boise: 16-15 Barnwood #3 — 7160 W STEADING ST, Boise ID 83709</title>
+      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00Y0U&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
+      <description>Issued | SINGLE_FAMILY | COREY BARTON HOMES INC | 146,990 | Official issue date: 2026-12-04</description>
+      <guid isPermaLink="false">ID:BOISE:BLD26-03403</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Boise: 17-15 Barnwood #3 — 7148 W STEADING ST, Boise ID 83709</title>
+      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00Y0X&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
+      <description>Issued | SINGLE_FAMILY | COREY BARTON HOMES INC | 139,990 | Official issue date: 2026-12-04</description>
+      <guid isPermaLink="false">ID:BOISE:BLD26-03404</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Boise: 18-15 Barnwood #3 — 7132 W STEADING ST, Boise ID 83709</title>
+      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00Y0Z&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
+      <description>Issued | SINGLE_FAMILY | COREY BARTON HOMES INC | 127,990 | Official issue date: 2026-12-04</description>
+      <guid isPermaLink="false">ID:BOISE:BLD26-03406</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Boise: 4-16 Barnwood #3 — 7185 W STEADING ST, Boise ID 83709</title>
+      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00Y11&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
+      <description>Issued | SINGLE_FAMILY | COREY BARTON HOMES INC | 175,490 | Official issue date: 2026-12-04</description>
+      <guid isPermaLink="false">ID:BOISE:BLD26-03407</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Boise: 6-16 Barnwood #3 — 7253 W STEADING ST, Boise ID 83709</title>
+      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00Y2B&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
+      <description>Issued | SINGLE_FAMILY | COREY BARTON HOMES INC | 127,990 | Official issue date: 2026-12-04</description>
+      <guid isPermaLink="false">ID:BOISE:BLD26-03414</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Boise: 5-16 Barnwood #3 — 7207 W STEADING ST, Boise ID 83709</title>
+      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00Y2D&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
+      <description>Issued | SINGLE_FAMILY | COREY BARTON HOMES INC | 0 | Official issue date: 2026-12-04</description>
+      <guid isPermaLink="false">ID:BOISE:BLD26-03415</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[15] Idaho Falls: Res New Construction Permit — 6533 Glen Abby Ln</title>
+      <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27RES26-00655%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | SINGLE_FAMILY | Contractor unknown | 0 | Official issue date: 2026-12-04</description>
+      <guid isPermaLink="false">ID:IDAHO FALLS:RES26-00655</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[15] Idaho Falls: Res New Construction Permit — 6559 Glen Abby Ln</title>
+      <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27RES26-00656%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | SINGLE_FAMILY | Contractor unknown | 0 | Official issue date: 2026-12-04</description>
+      <guid isPermaLink="false">ID:IDAHO FALLS:RES26-00656</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[15] Idaho Falls: Res New Construction Permit — 6585 Glen Abby Ln</title>
+      <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27RES26-00657%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | SINGLE_FAMILY | Contractor unknown | 0 | Official issue date: 2026-12-04</description>
+      <guid isPermaLink="false">ID:IDAHO FALLS:RES26-00657</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[15] Idaho Falls: Res New Construction Permit — 6613 Glen Abby Ln</title>
+      <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27RES26-00658%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | SINGLE_FAMILY | Contractor unknown | 0 | Official issue date: 2026-12-04</description>
+      <guid isPermaLink="false">ID:IDAHO FALLS:RES26-00658</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[15] Idaho Falls: Res New Construction Permit — 6635 Glen Abby Ln</title>
+      <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27RES26-00659%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | SINGLE_FAMILY | Contractor unknown | 0 | Official issue date: 2026-12-04</description>
+      <guid isPermaLink="false">ID:IDAHO FALLS:RES26-00659</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[15] Idaho Falls: Res New Construction Permit — 245 Tempe Dr</title>
+      <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27RES26-00660%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | SINGLE_FAMILY | Contractor unknown | 0 | Official issue date: 2026-12-04</description>
+      <guid isPermaLink="false">ID:IDAHO FALLS:RES26-00660</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[15] Idaho Falls: Res New Construction Permit — 209 Tempe Dr</title>
+      <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27RES26-00673%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | SINGLE_FAMILY | Contractor unknown | 0 | Official issue date: 2026-12-04</description>
+      <guid isPermaLink="false">ID:IDAHO FALLS:RES26-00673</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[40] Idaho Falls: Com New Construction Permit — 1895 Woodruff Cir</title>
+      <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27COM26-00002%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | MULTIFAMILY | Contractor unknown | 0 | Official issue date: 2026-12-03</description>
+      <guid isPermaLink="false">ID:IDAHO FALLS:COM26-00002</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[35] Boise: Lander Street WRF Phase 2 Improvements — 790 N LANDER ST, Boise ID 83703</title>
+      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=008WG&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
+      <description>Issued | COMMERCIAL | MCALVAIN CONSTRUCTION, INC | 1 | Official issue date: 2026-12-03</description>
+      <guid isPermaLink="false">ID:BOISE:BLD26-00838</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[35] Boise: Lander Street WRF Phase 2 Improvements — 790 N LANDER ST, Boise ID 83703</title>
+      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=008WI&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
+      <description>Issued | COMMERCIAL | MCALVAIN CONSTRUCTION, INC | 1 | Official issue date: 2026-12-03</description>
+      <guid isPermaLink="false">ID:BOISE:BLD26-00839</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[15] Idaho Falls: Res New Construction Permit — 1024 Walsh St</title>
+      <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27RES26-00621%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | SINGLE_FAMILY | Contractor unknown | 0 | Official issue date: 2026-12-03</description>
+      <guid isPermaLink="false">ID:IDAHO FALLS:RES26-00621</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Nampa: NEW SFD LT13 BLK07 Chisum Estates #01 — 4558 E Troubadour Dr Nampa ID 83687</title>
+      <link>https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/33ade781-e3dc-4dd6-ab82-5e3ad2b30b10</link>
+      <description>Issued | SINGLE_FAMILY | Tresidio Homes DBA TH Construction | Valuation not reported | Official issue date: 2026-12-02</description>
+      <guid isPermaLink="false">ID:NAMPA:RES-19139-2026</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[15] Idaho Falls: Res New Construction Permit — 5471 Boardwalk Rd</title>
+      <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27RES26-00317%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | SINGLE_FAMILY | Contractor unknown | 0 | Official issue date: 2026-12-02</description>
+      <guid isPermaLink="false">ID:IDAHO FALLS:RES26-00317</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Boise: Sycamore Residence — 3801 W CATALPA DR, Boise ID 83703</title>
+      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00KFL&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
+      <description>Issued | SINGLE_FAMILY | WILLBECK LLC | 360,000 | Official issue date: 2026-12-01</description>
+      <guid isPermaLink="false">ID:BOISE:BLD26-01933</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Canyon County: NEW SFR W/ ATTACHED GARAGE — 27246 IRON HORSE DR, Caldwell   836070000</title>
+      <link>https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0814%27&amp;outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | SINGLE_FAMILY | BRADSHAW CUSTOM HOMES | 296,644 | Official issue date: 2026-12-01</description>
+      <guid isPermaLink="false">ID:CANYON COUNTY:BP2026-0814</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Canyon County: NEW SFR W/ ATTACHED GARAGE AND RV BAY — 14301 RED RIVER AVE, Nampa   836510000</title>
+      <link>https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0848%27&amp;outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | SINGLE_FAMILY | ZZ CONSTRUCTION | 366,714 | Official issue date: 2026-12-01</description>
+      <guid isPermaLink="false">ID:CANYON COUNTY:BP2026-0848</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Nampa: NEW SFD LT10 BLK01 La Paloma Blanca #1 — 4620 E Patricia Ct Nampa ID 83687</title>
+      <link>https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/9f23ac87-031f-47ad-b6e8-3be4eecbbf18</link>
+      <description>Issued | SINGLE_FAMILY | IPF Construction LLC | Valuation not reported | Official issue date: 2026-12-01</description>
+      <guid isPermaLink="false">ID:NAMPA:RES-18754-2026</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Nampa: NEW SFD LT07 BLK02 CAYUSE RIDGE — 950 W Galloper St Nampa ID 83686</title>
+      <link>https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/7a63e8ea-fecc-45ad-b46e-910972b0a6eb</link>
+      <description>Issued | SINGLE_FAMILY | Hayden Homes Idaho LLC | Valuation not reported | Official issue date: 2026-12-01</description>
+      <guid isPermaLink="false">ID:NAMPA:RES-19113-2026</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Nampa: NEW SFD LT28 BLK08 CHERRY GROVE #5 — 7688 E Myrtle Beach Dr Nampa ID 83687</title>
+      <link>https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/1103ae98-9a3b-4a71-afdb-aa272fa2aa3c</link>
+      <description>Issued | SINGLE_FAMILY | KB Home Idaho LLC | Valuation not reported | Official issue date: 2026-12-01</description>
+      <guid isPermaLink="false">ID:NAMPA:RES-19159-2026</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[45] Boise: Tresidio Homes HH 10-01 — 4439 E HAYSTACK ST, Boise ID 83716</title>
+      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00WI9&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
+      <description>Issued | MULTIFAMILY | TH CONSTRUCTION LLC DBA TRESIDIO HOMES | 286,000 | Official issue date: 2026-11-30</description>
+      <guid isPermaLink="false">ID:BOISE:BLD26-03239</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[45] Boise: Tresidio Homes HH 09-01 — 4427 E HAYSTACK ST, Boise ID 83716</title>
+      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00WIB&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
+      <description>Issued | MULTIFAMILY | TH CONSTRUCTION LLC DBA TRESIDIO HOMES | 286,000 | Official issue date: 2026-11-30</description>
+      <guid isPermaLink="false">ID:BOISE:BLD26-03240</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[45] Boise: Tresidio Homes HH 08-01 — 4413 E HAYSTACK ST, Boise ID 83716</title>
+      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00WIC&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
+      <description>Issued | MULTIFAMILY | TH CONSTRUCTION LLC DBA TRESIDIO HOMES | 286,000 | Official issue date: 2026-11-30</description>
+      <guid isPermaLink="false">ID:BOISE:BLD26-03241</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[45] Boise: Tresidio Homes HH 07-01 — 4405 E HAYSTACK ST, Boise ID 83716</title>
+      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00WID&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
+      <description>Issued | MULTIFAMILY | TH CONSTRUCTION LLC DBA TRESIDIO HOMES | 286,000 | Official issue date: 2026-11-30</description>
+      <guid isPermaLink="false">ID:BOISE:BLD26-03242</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[45] Nampa: New SFD-Duplex LT48 BLK44 Nampa Original — 1604 4th St S Nampa ID 83651</title>
+      <link>https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/4e5a6e74-69ac-4e70-8b9d-51f20b078233</link>
+      <description>Issued | MULTIFAMILY | Matson Home Builders | Valuation not reported | Official issue date: 2026-11-30</description>
+      <guid isPermaLink="false">ID:NAMPA:RES-15758-2024</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[40] Idaho Falls: Res New Construction Permit — 1527 Cassiopeia St, #2</title>
+      <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27RES26-00360%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | MULTIFAMILY | Contractor unknown | 0 | Official issue date: 2026-11-30</description>
+      <guid isPermaLink="false">ID:IDAHO FALLS:RES26-00360</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[40] Idaho Falls: Res New Construction Permit — 1527 Cassiopeia St, #4</title>
+      <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27RES26-00365%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | MULTIFAMILY | Contractor unknown | 0 | Official issue date: 2026-11-30</description>
+      <guid isPermaLink="false">ID:IDAHO FALLS:RES26-00365</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[40] Idaho Falls: Res New Construction Permit — 1527 Cassiopeia St, #5</title>
+      <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27RES26-00366%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | MULTIFAMILY | Contractor unknown | 0 | Official issue date: 2026-11-30</description>
+      <guid isPermaLink="false">ID:IDAHO FALLS:RES26-00366</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[40] Idaho Falls: Res New Construction Permit — 1543 Cassiopeia St, #4</title>
+      <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27RES26-00390%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | MULTIFAMILY | Contractor unknown | 0 | Official issue date: 2026-11-30</description>
+      <guid isPermaLink="false">ID:IDAHO FALLS:RES26-00390</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[40] Idaho Falls: Res New Construction Permit — 1543 Cassiopeia St, #5</title>
+      <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27RES26-00391%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | MULTIFAMILY | Contractor unknown | 0 | Official issue date: 2026-11-30</description>
+      <guid isPermaLink="false">ID:IDAHO FALLS:RES26-00391</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[40] Idaho Falls: Res New Construction Permit — 1543 Cassiopeia St, #6</title>
+      <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27RES26-00392%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | MULTIFAMILY | Contractor unknown | 0 | Official issue date: 2026-11-30</description>
+      <guid isPermaLink="false">ID:IDAHO FALLS:RES26-00392</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[40] Idaho Falls: Res New Construction Permit — 1544 Lola St, #1</title>
+      <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27RES26-00393%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | MULTIFAMILY | Contractor unknown | 0 | Official issue date: 2026-11-30</description>
+      <guid isPermaLink="false">ID:IDAHO FALLS:RES26-00393</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[40] Idaho Falls: Res New Construction Permit — 1544 Lola St, #2</title>
+      <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27RES26-00394%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | MULTIFAMILY | Contractor unknown | 0 | Official issue date: 2026-11-30</description>
+      <guid isPermaLink="false">ID:IDAHO FALLS:RES26-00394</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[40] Idaho Falls: Res New Construction Permit — 1544 Lola St, #3</title>
+      <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27RES26-00395%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | MULTIFAMILY | Contractor unknown | 0 | Official issue date: 2026-11-30</description>
+      <guid isPermaLink="false">ID:IDAHO FALLS:RES26-00395</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Boise: 7-17 Barnwood #3 — 7207 S CHINOOK AVE, Boise ID 83709</title>
+      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00UMB&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
+      <description>Issued | SINGLE_FAMILY | COREY BARTON HOMES INC | 146,990 | Official issue date: 2026-11-30</description>
+      <guid isPermaLink="false">ID:BOISE:BLD26-03010</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Boise: 8-17 Barnwood #3 — 7201 S CHINOOK AVE, Boise ID 83709</title>
+      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00UMI&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
+      <description>Issued | SINGLE_FAMILY | COREY BARTON HOMES INC | 157,990 | Official issue date: 2026-11-30</description>
+      <guid isPermaLink="false">ID:BOISE:BLD26-03011</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Boise: 12-15 Barnwood #3 — 7244 W STEADING ST, Boise ID 83709</title>
+      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00W7L&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
+      <description>Issued | SINGLE_FAMILY | COREY BARTON HOMES INC | 169,490 | Official issue date: 2026-11-30</description>
+      <guid isPermaLink="false">ID:BOISE:BLD26-03212</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Boise: 13-15 Barnwood #3 — 7222 W STEADING ST, Boise ID 83709</title>
+      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00W8O&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
+      <description>Issued | SINGLE_FAMILY | COREY BARTON HOMES INC | 169,990 | Official issue date: 2026-11-30</description>
+      <guid isPermaLink="false">ID:BOISE:BLD26-03216</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Nampa: NEW SFD LT11 BLK14 Spring Shores #4 — 7170 E Alpine Springs Dr Nampa ID 83687</title>
+      <link>https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/42465b01-0157-4b55-9d03-820b78bfd86c</link>
+      <description>Issued | SINGLE_FAMILY | CBH Homes Inc | Valuation not reported | Official issue date: 2026-11-30</description>
+      <guid isPermaLink="false">ID:NAMPA:RES-19072-2026</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Nampa: NEW SFD LT04 BLK12 Spring Shores #4 — 7249 E Alpine Springs Dr Nampa ID 83687</title>
+      <link>https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/7c1c7217-36c9-410c-8bea-fd0d1b28da79</link>
+      <description>Issued | SINGLE_FAMILY | CBH Homes Inc | Valuation not reported | Official issue date: 2026-11-30</description>
+      <guid isPermaLink="false">ID:NAMPA:RES-19078-2026</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Nampa: NEW SFD LT20 BLK02 CHISUM ESTATES #1 — 4610 E La Grande St Nampa ID 83687</title>
+      <link>https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/9587e3d8-d27b-4ee3-8f1d-997a0fc00266</link>
+      <description>Issued | SINGLE_FAMILY | Tresidio Homes DBA TH Construction | Valuation not reported | Official issue date: 2026-11-30</description>
+      <guid isPermaLink="false">ID:NAMPA:RES-19145-2026</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[15] Blackfoot: New single-family building — 995 Harris Cove Loop</title>
+      <link>https://www.cityofblackfoot.org/DocumentCenter/View/2360/Building-Permit-Report-November-2026#page=1</link>
+      <description>Issued | SINGLE_FAMILY | Contractor unknown | 0 | Official issue date: 2026-11-30</description>
+      <guid isPermaLink="false">ID:BLACKFOOT:RES-26-50</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[25] Kootenai County: NEW SFR | Wood Residence — 20998 S Watson Rd</title>
+      <link>https://kcgov.us/Archive/ViewFile/Item/3630</link>
+      <description>Issued | SINGLE_FAMILY | ELA CONSTRUCTION LLC | 542,597 | Official issue date: 2026-11-25</description>
+      <guid isPermaLink="false">ID:KOOTENAI COUNTY:RES26-1489</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[25] Kootenai County: NEW SFR w/ATTACHED GARAGE | Groth Residence — 2957 [TEMP] E Sundown Drive</title>
+      <link>https://kcgov.us/Archive/ViewFile/Item/3630</link>
+      <description>Issued | SINGLE_FAMILY | TRUE NORTH HOMES LLC DBA | 560,321 | Official issue date: 2026-11-25</description>
+      <guid isPermaLink="false">ID:KOOTENAI COUNTY:RES26-1634</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Eagle: New Home — 7097 W TOLLAND ST</title>
+      <link>https://lf.cityofeagle.org/WebLink/DocView.aspx?id=817286&amp;dbid=0&amp;repo=CityofEagle</link>
+      <description>Issued | SINGLE_FAMILY | TRESIDIO HOMES | 0 | Official issue date: 2026-11-25</description>
+      <guid isPermaLink="false">ID:EAGLE:268629</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Kootenai County: NEW SFR w/ATTACHED GARAGE | Townsend — 4833 (TEMP) W HIGHLAND</title>
+      <link>https://kcgov.us/Archive/ViewFile/Item/3630</link>
+      <description>Issued | SINGLE_FAMILY | SILVERLEAF BUILDERS LLC | 494,594 | Official issue date: 2026-11-25</description>
+      <guid isPermaLink="false">ID:KOOTENAI COUNTY:RES26-1902</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Meridian: New Single Family Residential/VP12001035 1310 Viera Lane A — 6335 S APEX AVE</title>
+      <link>https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf</link>
+      <description>Issued | SINGLE_FAMILY | BRIGHTON HOMES IDAHO INC | 142,488 | Official issue date: 2026-11-25</description>
+      <guid isPermaLink="false">ID:MERIDIAN:R-NEW-2026-1014</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Meridian: New Single Family Residential/VP12001036 1470 Viera Lane A New — 6331 S APEX AVE</title>
+      <link>https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf</link>
+      <description>Issued | SINGLE_FAMILY | BRIGHTON HOMES IDAHO INC | 157,554 | Official issue date: 2026-11-25</description>
+      <guid isPermaLink="false">ID:MERIDIAN:R-NEW-2026-1015</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[15] Idaho Falls: Res New Construction Permit — 943 Walsh St</title>
+      <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27RES26-00579%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | SINGLE_FAMILY | Contractor unknown | 0 | Official issue date: 2026-11-25</description>
+      <guid isPermaLink="false">ID:IDAHO FALLS:RES26-00579</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[65] Meridian: Outerbanks Flats Building D aka Building F 2 — 3445 W ARETE LN</title>
+      <link>https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf</link>
+      <description>Issued | MULTIFAMILY | PERRYMAN CONSTRUCTION MANAGEMENT INC | 8,178,141 | Official issue date: 2026-11-24</description>
+      <guid isPermaLink="false">ID:MERIDIAN:C-MULTI-2025-0019</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[65] Meridian: Outerbanks Flats Building F aka Building F 3 — 3436 W ARETE LN</title>
+      <link>https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf</link>
+      <description>Issued | MULTIFAMILY | PERRYMAN CONSTRUCTION MANAGEMENT INC | 8,409,000 | Official issue date: 2026-11-24</description>
+      <guid isPermaLink="false">ID:MERIDIAN:C-MULTI-2025-0020</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[42] Meridian: Kiddie Academy of Meridian #2 - New 860 sq. ft Daycare Facility on a 1.33 acre site. S.Z. - To construct a new one-story, 8,640 sqft, commercial building to be used for child daycare. The proposed functions of space will include daycare rooms, flex gym, nursery, kitchen area, office, storage, and restrooms. New — 6513 N LEVI AVE</title>
+      <link>https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf</link>
+      <description>Issued | COMMERCIAL | HALL &amp; HILL CONSTRUCTION | 2,885,925 | Official issue date: 2026-11-24</description>
+      <guid isPermaLink="false">ID:MERIDIAN:C-NEW-2026-0053</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[40] Idaho Falls: Res New Construction Permit — 1527 Cassiopeia St, #1</title>
+      <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27RES26-00356%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | MULTIFAMILY | Contractor unknown | 0 | Official issue date: 2026-11-24</description>
+      <guid isPermaLink="false">ID:IDAHO FALLS:RES26-00356</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[40] Idaho Falls: Res New Construction Permit — 1528 Lola St, #1</title>
+      <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27RES26-00375%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | MULTIFAMILY | Contractor unknown | 0 | Official issue date: 2026-11-24</description>
+      <guid isPermaLink="false">ID:IDAHO FALLS:RES26-00375</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[40] Idaho Falls: Res New Construction Permit — 1528 Lola St, #2</title>
+      <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27RES26-00376%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | MULTIFAMILY | Contractor unknown | 0 | Official issue date: 2026-11-24</description>
+      <guid isPermaLink="false">ID:IDAHO FALLS:RES26-00376</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[40] Idaho Falls: Res New Construction Permit — 1528 Lola St, #3</title>
+      <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27RES26-00377%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | MULTIFAMILY | Contractor unknown | 0 | Official issue date: 2026-11-24</description>
+      <guid isPermaLink="false">ID:IDAHO FALLS:RES26-00377</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[40] Idaho Falls: Res New Construction Permit — 1528 Lola St, #4</title>
+      <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27RES26-00378%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | MULTIFAMILY | Contractor unknown | 0 | Official issue date: 2026-11-24</description>
+      <guid isPermaLink="false">ID:IDAHO FALLS:RES26-00378</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[40] Idaho Falls: Res New Construction Permit — 1528 Lola St, #5</title>
+      <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27RES26-00379%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | MULTIFAMILY | Contractor unknown | 0 | Official issue date: 2026-11-24</description>
+      <guid isPermaLink="false">ID:IDAHO FALLS:RES26-00379</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[40] Idaho Falls: Res New Construction Permit — 1539 Cassiopeia St, #1</title>
+      <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27RES26-00381%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | MULTIFAMILY | Contractor unknown | 0 | Official issue date: 2026-11-24</description>
+      <guid isPermaLink="false">ID:IDAHO FALLS:RES26-00381</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[40] Idaho Falls: Res New Construction Permit — 1539 Cassiopeia St, #2</title>
+      <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27RES26-00382%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | MULTIFAMILY | Contractor unknown | 0 | Official issue date: 2026-11-24</description>
+      <guid isPermaLink="false">ID:IDAHO FALLS:RES26-00382</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[40] Idaho Falls: Res New Construction Permit — 1539 Cassiopeia St, #3</title>
+      <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27RES26-00383%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | MULTIFAMILY | Contractor unknown | 0 | Official issue date: 2026-11-24</description>
+      <guid isPermaLink="false">ID:IDAHO FALLS:RES26-00383</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[40] Idaho Falls: Res New Construction Permit — 1539 Cassiopeia St, #4</title>
+      <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27RES26-00384%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | MULTIFAMILY | Contractor unknown | 0 | Official issue date: 2026-11-24</description>
+      <guid isPermaLink="false">ID:IDAHO FALLS:RES26-00384</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[40] Idaho Falls: Res New Construction Permit — 1539 Cassiopeia St, #5</title>
+      <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27RES26-00385%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | MULTIFAMILY | Contractor unknown | 0 | Official issue date: 2026-11-24</description>
+      <guid isPermaLink="false">ID:IDAHO FALLS:RES26-00385</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[40] Idaho Falls: Res New Construction Permit — 1539 Cassiopeia St, #6</title>
+      <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27RES26-00386%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | MULTIFAMILY | Contractor unknown | 0 | Official issue date: 2026-11-24</description>
+      <guid isPermaLink="false">ID:IDAHO FALLS:RES26-00386</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[40] Idaho Falls: Res New Construction Permit — 1543 Cassiopeia St, #1</title>
+      <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27RES26-00387%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | MULTIFAMILY | Contractor unknown | 0 | Official issue date: 2026-11-24</description>
+      <guid isPermaLink="false">ID:IDAHO FALLS:RES26-00387</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[40] Idaho Falls: Res New Construction Permit — 1543 Cassiopeia St, #2</title>
+      <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27RES26-00388%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | MULTIFAMILY | Contractor unknown | 0 | Official issue date: 2026-11-24</description>
+      <guid isPermaLink="false">ID:IDAHO FALLS:RES26-00388</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[40] Idaho Falls: Res New Construction Permit — 1543 Cassiopeia St, #3</title>
+      <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27RES26-00389%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | MULTIFAMILY | Contractor unknown | 0 | Official issue date: 2026-11-24</description>
+      <guid isPermaLink="false">ID:IDAHO FALLS:RES26-00389</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[25] Kootenai County: NEW SFR w/ATTACHED GARAGE | Clagstone Country — 34070 (TEMP) N WANDERING</title>
+      <link>https://kcgov.us/Archive/ViewFile/Item/3630</link>
+      <description>Issued | SINGLE_FAMILY | MOUNTAIN HIGH HOME BUILDERS | 854,312 | Official issue date: 2026-11-24</description>
+      <guid isPermaLink="false">ID:KOOTENAI COUNTY:RES26-1665</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Boise: BV.L35.B01 — 3529 E ETERNAL LN, Boise ID 83716</title>
+      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00RI2&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
+      <description>Issued | SINGLE_FAMILY | BILTMORE CO LLC | 154,500 | Official issue date: 2026-11-24</description>
+      <guid isPermaLink="false">ID:BOISE:BLD26-02659</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Boise: BV.L36.B01 — 3523 E ETERNAL LN, Boise ID 83716</title>
+      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00RIE&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
+      <description>Issued | SINGLE_FAMILY | BILTMORE CO LLC | 150,900 | Official issue date: 2026-11-24</description>
+      <guid isPermaLink="false">ID:BOISE:BLD26-02662</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Eagle: New Home — 5552 W SATINWOOD LN</title>
+      <link>https://lf.cityofeagle.org/WebLink/DocView.aspx?id=817286&amp;dbid=0&amp;repo=CityofEagle</link>
+      <description>Issued | SINGLE_FAMILY | Alturas Construction, LLC | 0 | Official issue date: 2026-11-24</description>
+      <guid isPermaLink="false">ID:EAGLE:268341</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Eagle: New Home — 7571 W STARWOOD CT</title>
+      <link>https://lf.cityofeagle.org/WebLink/DocView.aspx?id=817286&amp;dbid=0&amp;repo=CityofEagle</link>
+      <description>Issued | SINGLE_FAMILY | COPPER CANYON HOMES LLC | 0 | Official issue date: 2026-11-24</description>
+      <guid isPermaLink="false">ID:EAGLE:268352</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Eagle: New Home — 2137 N HONALEE AVE</title>
+      <link>https://lf.cityofeagle.org/WebLink/DocView.aspx?id=817286&amp;dbid=0&amp;repo=CityofEagle</link>
+      <description>Issued | SINGLE_FAMILY | Toll Bros, Inc | 0 | Official issue date: 2026-11-24</description>
+      <guid isPermaLink="false">ID:EAGLE:268697</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Eagle: New Home — 3830 N TEMPLETON PL</title>
+      <link>https://lf.cityofeagle.org/WebLink/DocView.aspx?id=817286&amp;dbid=0&amp;repo=CityofEagle</link>
+      <description>Issued | SINGLE_FAMILY | COPPER CANYON HOMES LLC | 0 | Official issue date: 2026-11-24</description>
+      <guid isPermaLink="false">ID:EAGLE:268949</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Meridian: New Single Family Home — 3735 S INTERNATIONAL WAY</title>
+      <link>https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf</link>
+      <description>Issued | SINGLE_FAMILY | TH CONSTRUCTION LLC | 261,713 | Official issue date: 2026-11-24</description>
+      <guid isPermaLink="false">ID:MERIDIAN:R-NEW-2026-0990</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Nampa: NEW SFD LT76 BLK07 HARVEST CREEK PH #5 — 3940 S Harvest Creek Way Nampa ID 83686</title>
+      <link>https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/70b13c7c-1197-4113-950a-130607ab3e48</link>
+      <description>Issued | SINGLE_FAMILY | Hayden Homes Idaho LLC | Valuation not reported | Official issue date: 2026-11-24</description>
+      <guid isPermaLink="false">ID:NAMPA:RES-18985-2026</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Nampa: NEW SFD LT28 BLK03 HARVEST CREEK PH #5 — 3941 S Harvest Creek Way Nampa ID 83686</title>
+      <link>https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/7a973f22-2a10-4117-8604-1d101f9ff860</link>
+      <description>Issued | SINGLE_FAMILY | Hayden Homes Idaho LLC | Valuation not reported | Official issue date: 2026-11-24</description>
+      <guid isPermaLink="false">ID:NAMPA:RES-18986-2026</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Nampa: NEW SFD LT21 BLK14 FRANKLIN VILLAGE NORTH #5 — 7387 E Fritz St Nampa ID 83687</title>
+      <link>https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/97e0b2b2-5812-403c-be6d-1f6ef037dabb</link>
+      <description>Issued | SINGLE_FAMILY | Richmond American Homes of Idaho INC | Valuation not reported | Official issue date: 2026-11-24</description>
+      <guid isPermaLink="false">ID:NAMPA:RES-19089-2026</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Nampa: NEW SFD LT14 BLK01 STODDARD CROSSING — 3527 S Anise Ave Nampa ID 83686</title>
+      <link>https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/67c45e8c-0403-4a93-b806-7c66d943b526</link>
+      <description>Issued | SINGLE_FAMILY | Richmond American Homes of Idaho INC | Valuation not reported | Official issue date: 2026-11-24</description>
+      <guid isPermaLink="false">ID:NAMPA:RES-19147-2026</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[30] Idaho Falls: Com New Construction Permit — 745 E 25th St</title>
+      <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27COM26-00092%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | COMMERCIAL | Contractor unknown | 0 | Official issue date: 2026-11-23</description>
+      <guid isPermaLink="false">ID:IDAHO FALLS:COM26-00092</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[25] Kootenai County: NEW SFR w/ATTACHED GARAGE | DeLanoy — 32608 [TEMP] N LEONARD</title>
+      <link>https://kcgov.us/Archive/ViewFile/Item/3630</link>
+      <description>Issued | SINGLE_FAMILY | SAFEHAVEN HOMES &amp; DESIGN LLC | 765,563 | Official issue date: 2026-11-23</description>
+      <guid isPermaLink="false">ID:KOOTENAI COUNTY:RES26-1799</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[25] Kootenai County: NEW SFR w/ATTACHED GARAGE | Timbered Ridge — 24270 [TEMP] N CEYLON RD</title>
+      <link>https://kcgov.us/Archive/ViewFile/Item/3630</link>
+      <description>Issued | SINGLE_FAMILY | TIMBERED RIDGE HOMES LLC | 830,910 | Official issue date: 2026-11-23</description>
+      <guid isPermaLink="false">ID:KOOTENAI COUNTY:RES26-1912</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Kootenai County: NEW SFR w/ATTACHED GARAGE | Renko Homes LLC — 26920 [TEMP] N Asulkan</title>
+      <link>https://kcgov.us/Archive/ViewFile/Item/3630</link>
+      <description>Issued | SINGLE_FAMILY | Contractor unknown | 815,094 | Official issue date: 2026-11-23</description>
+      <guid isPermaLink="false">ID:KOOTENAI COUNTY:RES26-1819</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Meridian: NEW 2345 SQ FT SINGLE FAMILY DWELLING WITH 464 SQ FT ATTACHED GARAGE — 5523 W LOST RAPIDS ST</title>
+      <link>https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf</link>
+      <description>Issued | SINGLE_FAMILY | HUBBLE HOMES | 241,361 | Official issue date: 2026-11-23</description>
+      <guid isPermaLink="false">ID:MERIDIAN:R-NEW-2026-0964</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Nampa: NEW SFD LT13 BLK01 STODDARD CROSSING — 3555 S Anise Ave Nampa ID 83686</title>
+      <link>https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/3f08615c-eead-4e40-b0ff-e9b9bf538cc8</link>
+      <description>Issued | SINGLE_FAMILY | Richmond American Homes of Idaho INC | Valuation not reported | Official issue date: 2026-11-23</description>
+      <guid isPermaLink="false">ID:NAMPA:RES-19105-2026</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Nampa: NEW SFD LT28 BLK11 FRANKLIN VILLAGE NORTH #4 — 17151 N Sancho Way Nampa ID 83687</title>
+      <link>https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/aebe387d-f242-4aaf-8453-b45edb1964f0</link>
+      <description>Issued | SINGLE_FAMILY | Hubble Homes LLC | Valuation not reported | Official issue date: 2026-11-23</description>
+      <guid isPermaLink="false">ID:NAMPA:RES-19111-2026</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[15] Jerome: Single-family dwelling — 926 23RD AVE E</title>
+      <link>https://ci.jerome.id.us/DocumentCenter/View/1817/November-2026-Issued-permits#page=1</link>
+      <description>Issued | SINGLE_FAMILY | Contractor unknown | 300,000 | Official issue date: 2026-11-23</description>
+      <guid isPermaLink="false">ID:JEROME:BLD-27-00017</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[15] Nampa: NEW SFD LT06 BLK01 Stoddard Crossing — 3723 S Anise Ave Nampa ID 83686</title>
+      <link>https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/5aa0cea8-7b01-41b0-81a4-a52075ea4307</link>
+      <description>Issued | SINGLE_FAMILY | Contractor unknown | Valuation not reported | Official issue date: 2026-11-23</description>
+      <guid isPermaLink="false">ID:NAMPA:RES-19090-2026</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[25] Kootenai County: NEW SFR w/ATTACHED GARAGE | Minkie LLC — 1378 [TEMP] E Burma Road</title>
+      <link>https://kcgov.us/Archive/ViewFile/Item/3625</link>
+      <description>Issued | SINGLE_FAMILY | HAROLD SAND CONSTRUCTION DBA | 939,713 | Official issue date: 2026-11-20</description>
+      <guid isPermaLink="false">ID:KOOTENAI COUNTY:RES26-1421</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[25] Kootenai County: NEW SFR w/ATTACHED GARAGE | Childress — 32411 [TEMP] N Leonard Loop</title>
+      <link>https://kcgov.us/Archive/ViewFile/Item/3625</link>
+      <description>Issued | SINGLE_FAMILY | SAFEHAVEN HOMES &amp; DESIGN LLC | 917,009 | Official issue date: 2026-11-20</description>
+      <guid isPermaLink="false">ID:KOOTENAI COUNTY:RES26-1568</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Boise: Monitor Way/Syringa Springs — 10079 W MALAD ST, Boise ID 83709</title>
+      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00UJF&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
+      <description>Issued | SINGLE_FAMILY | Thomas Lufkin | 455,000 | Official issue date: 2026-11-20</description>
+      <guid isPermaLink="false">ID:BOISE:BLD26-02999</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Boise: Monitor Way/Syringa Springs — 10074 W MALAD ST, Boise ID 83709</title>
+      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00UJG&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
+      <description>Issued | SINGLE_FAMILY | Thomas Lufkin | 357,083 | Official issue date: 2026-11-20</description>
+      <guid isPermaLink="false">ID:BOISE:BLD26-03000</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Eagle: New Home — 6938 W CAVENDALE ST</title>
+      <link>https://lf.cityofeagle.org/WebLink/DocView.aspx?id=816425&amp;dbid=0&amp;repo=CityofEagle</link>
+      <description>Issued | SINGLE_FAMILY | TRESIDIO HOMES | 0 | Official issue date: 2026-11-20</description>
+      <guid isPermaLink="false">ID:EAGLE:268583</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Kootenai County: NEW SFR w/ ATTACHED GARAGE | Conwell — 32558 [TEMP] N Tahoe Drive</title>
+      <link>https://kcgov.us/Archive/ViewFile/Item/3625</link>
+      <description>Issued | SINGLE_FAMILY | Contractor unknown | 633,439 | Official issue date: 2026-11-20</description>
+      <guid isPermaLink="false">ID:KOOTENAI COUNTY:RES26-1734</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[15] Kootenai County: NEW SFR | Steele — 26337 [TEMP] S Farup Road</title>
+      <link>https://kcgov.us/Archive/ViewFile/Item/3625</link>
+      <description>Issued | SINGLE_FAMILY | Contractor unknown | 211,414 | Official issue date: 2026-11-20</description>
+      <guid isPermaLink="false">ID:KOOTENAI COUNTY:RES26-1668</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[45] Eagle: New Townhome — 7108 W AMAZON DR</title>
+      <link>https://lf.cityofeagle.org/WebLink/DocView.aspx?id=816425&amp;dbid=0&amp;repo=CityofEagle</link>
+      <description>Issued | MULTIFAMILY | TRESIDIO HOMES | 0 | Official issue date: 2026-11-19</description>
+      <guid isPermaLink="false">ID:EAGLE:267765</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[42] Eagle: New Commercial — 166 N 2ND ST</title>
+      <link>https://lf.cityofeagle.org/WebLink/DocView.aspx?id=816425&amp;dbid=0&amp;repo=CityofEagle</link>
+      <description>Issued | COMMERCIAL | BLACK PLATINUM | 3,200,000 | Official issue date: 2026-11-19</description>
+      <guid isPermaLink="false">ID:EAGLE:253773</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[42] Eagle: Core &amp; shell construction — 9361 N HORSESHOE</title>
+      <link>https://lf.cityofeagle.org/WebLink/DocView.aspx?id=816425&amp;dbid=0&amp;repo=CityofEagle</link>
+      <description>Issued | COMMERCIAL | LZL Ventutures LLC/Chad | 1,697,391 | Official issue date: 2026-11-19</description>
+      <guid isPermaLink="false">ID:EAGLE:266611</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[27] Kootenai County: NEW SFR w/ ATTACHED GARAGE| Knopp Residence — 13606 [TEMP] N Hauser Lake</title>
+      <link>https://kcgov.us/Archive/ViewFile/Item/3625</link>
+      <description>Issued | SINGLE_FAMILY | MVR HOMES LLC | 1,292,746 | Official issue date: 2026-11-19</description>
+      <guid isPermaLink="false">ID:KOOTENAI COUNTY:RES26-1571</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[25] Kootenai County: NEW SFR w/ATTACHED GARAGE | Tru Homes LLC | — 11055 temp E Highway 54</title>
+      <link>https://kcgov.us/Archive/ViewFile/Item/3625</link>
+      <description>Issued | SINGLE_FAMILY | TRU HOMES LLC | 759,645 | Official issue date: 2026-11-19</description>
+      <guid isPermaLink="false">ID:KOOTENAI COUNTY:RES26-1846</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Boise: 32-5 Barnwood #3 — 7080 W SANDGROUSE ST, Boise ID 83709</title>
+      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00V7B&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
+      <description>Issued | SINGLE_FAMILY | COREY BARTON HOMES INC | 146,990 | Official issue date: 2026-11-19</description>
+      <guid isPermaLink="false">ID:BOISE:BLD26-03076</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Eagle: New Home — 7310 N Hillswick Way</title>
+      <link>https://lf.cityofeagle.org/WebLink/DocView.aspx?id=816425&amp;dbid=0&amp;repo=CityofEagle</link>
+      <description>Issued | SINGLE_FAMILY | Hallmark Enterprises dba Hallmark Homes | 0 | Official issue date: 2026-11-19</description>
+      <guid isPermaLink="false">ID:EAGLE:268314</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Eagle: New Home — 6652 W VELINO CT</title>
+      <link>https://lf.cityofeagle.org/WebLink/DocView.aspx?id=816425&amp;dbid=0&amp;repo=CityofEagle</link>
+      <description>Issued | SINGLE_FAMILY | Toll Bros, Inc | 0 | Official issue date: 2026-11-19</description>
+      <guid isPermaLink="false">ID:EAGLE:268499</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Eagle: New Home — 7679 W STARWOOD CT</title>
+      <link>https://lf.cityofeagle.org/WebLink/DocView.aspx?id=816425&amp;dbid=0&amp;repo=CityofEagle</link>
+      <description>Issued | SINGLE_FAMILY | SUNRISE DEVELOPMENT LLC | 0 | Official issue date: 2026-11-19</description>
+      <guid isPermaLink="false">ID:EAGLE:268588</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[30] Idaho Falls: Com New Construction Permit — 620 Northgate Mile</title>
+      <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27COM26-00115%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | COMMERCIAL | Contractor unknown | 0 | Official issue date: 2026-11-18</description>
+      <guid isPermaLink="false">ID:IDAHO FALLS:COM26-00115</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Canyon County: NEW SFR W/ ATTACHED GARAGE — 18339 BOW LN, Wilder   836760000</title>
+      <link>https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0701%27&amp;outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | SINGLE_FAMILY | LEXAR HOMES (STILETTO CONSTRUCTION) | 228,608 | Official issue date: 2026-11-18</description>
+      <guid isPermaLink="false">ID:CANYON COUNTY:BP2026-0701</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Eagle: New Home — 6235 W Largo Ct</title>
+      <link>https://lf.cityofeagle.org/WebLink/DocView.aspx?id=816425&amp;dbid=0&amp;repo=CityofEagle</link>
+      <description>Issued | SINGLE_FAMILY | Core Building Co | 0 | Official issue date: 2026-11-18</description>
+      <guid isPermaLink="false">ID:EAGLE:268200</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Eagle: New Home — 6583 W DANES CT</title>
+      <link>https://lf.cityofeagle.org/WebLink/DocView.aspx?id=816425&amp;dbid=0&amp;repo=CityofEagle</link>
+      <description>Issued | SINGLE_FAMILY | Highland Homes LLC | 0 | Official issue date: 2026-11-18</description>
+      <guid isPermaLink="false">ID:EAGLE:268215</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Eagle: New Home — 6739 W Danes Ct</title>
+      <link>https://lf.cityofeagle.org/WebLink/DocView.aspx?id=816425&amp;dbid=0&amp;repo=CityofEagle</link>
+      <description>Issued | SINGLE_FAMILY | Core Building Co | 0 | Official issue date: 2026-11-18</description>
+      <guid isPermaLink="false">ID:EAGLE:268476</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Eagle: New Home — 6204 W DANES CT</title>
+      <link>https://lf.cityofeagle.org/WebLink/DocView.aspx?id=816425&amp;dbid=0&amp;repo=CityofEagle</link>
+      <description>Issued | SINGLE_FAMILY | Core Building Co | 0 | Official issue date: 2026-11-18</description>
+      <guid isPermaLink="false">ID:EAGLE:268477</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Eagle: New Home — 6480 W DANES DR</title>
+      <link>https://lf.cityofeagle.org/WebLink/DocView.aspx?id=816425&amp;dbid=0&amp;repo=CityofEagle</link>
+      <description>Issued | SINGLE_FAMILY | BOISE PLH, LLC | 0 | Official issue date: 2026-11-18</description>
+      <guid isPermaLink="false">ID:EAGLE:268874</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Meridian: New Single Family Residential/VP12001038 1470 Viera Lane A — 6323 S APEX AVE</title>
+      <link>https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf</link>
+      <description>Issued | SINGLE_FAMILY | BRIGHTON HOMES IDAHO INC | 157,698 | Official issue date: 2026-11-18</description>
+      <guid isPermaLink="false">ID:MERIDIAN:R-NEW-2026-0927</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Meridian: New Single Family Residential/VP12001037 1470 Viera Lane B — 6327 S APEX AVE</title>
+      <link>https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf</link>
+      <description>Issued | SINGLE_FAMILY | BRIGHTON HOMES IDAHO INC | 158,610 | Official issue date: 2026-11-18</description>
+      <guid isPermaLink="false">ID:MERIDIAN:R-NEW-2026-0928</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Meridian: JR 10-03 New SFD — 1926 W SMOKEY LAKE DR</title>
+      <link>https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf</link>
+      <description>Issued | SINGLE_FAMILY | TH CONSTRUCTION LLC | 343,770 | Official issue date: 2026-11-18</description>
+      <guid isPermaLink="false">ID:MERIDIAN:R-NEW-2026-1003</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[15] Idaho Falls: Res New Construction Permit — 5360 Rye Dr</title>
+      <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27RES26-00452%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | SINGLE_FAMILY | Contractor unknown | 0 | Official issue date: 2026-11-18</description>
+      <guid isPermaLink="false">ID:IDAHO FALLS:RES26-00452</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[15] Idaho Falls: Res New Construction Permit — 5323 Rye Dr</title>
+      <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27RES26-00453%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | SINGLE_FAMILY | Contractor unknown | 0 | Official issue date: 2026-11-18</description>
+      <guid isPermaLink="false">ID:IDAHO FALLS:RES26-00453</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[15] Idaho Falls: Res New Construction Permit — 5455 Kelly Ann Dr</title>
+      <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27RES26-00454%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | SINGLE_FAMILY | Contractor unknown | 0 | Official issue date: 2026-11-18</description>
+      <guid isPermaLink="false">ID:IDAHO FALLS:RES26-00454</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[45] Boise: Milwaukee Single family home — 2966 N MILWAUKEE ST, Boise ID 83704</title>
+      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00VHQ&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
+      <description>Issued | MULTIFAMILY | TRINITY HOMES LLC | 400,000 | Official issue date: 2026-11-17</description>
+      <guid isPermaLink="false">ID:BOISE:BLD26-03107</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[25] Eagle: New Home — 7080 W BUCKLAND DR</title>
+      <link>https://lf.cityofeagle.org/WebLink/DocView.aspx?id=816425&amp;dbid=0&amp;repo=CityofEagle</link>
+      <description>Issued | SINGLE_FAMILY | Schaffner Homes LLC | 902,144 | Official issue date: 2026-11-17</description>
+      <guid isPermaLink="false">ID:EAGLE:265230</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[25] Kootenai County: NEW SFR | Tesky — 8979 [TEMP] E Morning Glory</title>
+      <link>https://kcgov.us/Archive/ViewFile/Item/3625</link>
+      <description>Issued | SINGLE_FAMILY | TRAILHEAD STRUCTURES | WENGER | 805,196 | Official issue date: 2026-11-17</description>
+      <guid isPermaLink="false">ID:KOOTENAI COUNTY:RES26-1693</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Eagle: New Home — 6638 N TORYGLEN WAY</title>
+      <link>https://lf.cityofeagle.org/WebLink/DocView.aspx?id=816425&amp;dbid=0&amp;repo=CityofEagle</link>
+      <description>Issued | SINGLE_FAMILY | Solitude Homes Inc | 0 | Official issue date: 2026-11-17</description>
+      <guid isPermaLink="false">ID:EAGLE:268221</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Eagle: New Home — 1908 N CAWOOD WAY</title>
+      <link>https://lf.cityofeagle.org/WebLink/DocView.aspx?id=816425&amp;dbid=0&amp;repo=CityofEagle</link>
+      <description>Issued | SINGLE_FAMILY | Toll Bros, Inc | 0 | Official issue date: 2026-11-17</description>
+      <guid isPermaLink="false">ID:EAGLE:268355</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Eagle: New Home — 8353 Maclachlan Dr</title>
+      <link>https://lf.cityofeagle.org/WebLink/DocView.aspx?id=816425&amp;dbid=0&amp;repo=CityofEagle</link>
+      <description>Issued | SINGLE_FAMILY | AVIMOR DEVELOPMENT LLC | 0 | Official issue date: 2026-11-17</description>
+      <guid isPermaLink="false">ID:EAGLE:268757</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Eagle: New Home — 6328 W LARGO DR</title>
+      <link>https://lf.cityofeagle.org/WebLink/DocView.aspx?id=816425&amp;dbid=0&amp;repo=CityofEagle</link>
+      <description>Issued | SINGLE_FAMILY | Solitude Homes Inc | 0 | Official issue date: 2026-11-17</description>
+      <guid isPermaLink="false">ID:EAGLE:268866</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Eagle: New Home — 8351 Maclachlan Dr</title>
+      <link>https://lf.cityofeagle.org/WebLink/DocView.aspx?id=816425&amp;dbid=0&amp;repo=CityofEagle</link>
+      <description>Issued | SINGLE_FAMILY | AVIMOR DEVELOPMENT LLC | 0 | Official issue date: 2026-11-17</description>
+      <guid isPermaLink="false">ID:EAGLE:269029</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Kootenai County: NEW SFR w/ATTACHED GARAGE | Wendt — 2546 [TEMP] E Sundown Dr</title>
+      <link>https://kcgov.us/Archive/ViewFile/Item/3625</link>
+      <description>Issued | SINGLE_FAMILY | PINNACLE GENERAL CONTRACTING | 271,040 | Official issue date: 2026-11-17</description>
+      <guid isPermaLink="false">ID:KOOTENAI COUNTY:RES26-1241</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Kootenai County: NEW SFR | Sauther residence — 5773 S Lakeside Dr</title>
+      <link>https://kcgov.us/Archive/ViewFile/Item/3625</link>
+      <description>Issued | SINGLE_FAMILY | Highline Construction Co. LLC | 497,352 | Official issue date: 2026-11-17</description>
+      <guid isPermaLink="false">ID:KOOTENAI COUNTY:RES26-1572</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Kootenai County: NEW SFR w/  ATTACHED GARAGE|  Indigo Delta — 5759 S Lakeside Dr</title>
+      <link>https://kcgov.us/Archive/ViewFile/Item/3625</link>
+      <description>Issued | SINGLE_FAMILY | Highline Construction Co. LLC | 318,759 | Official issue date: 2026-11-17</description>
+      <guid isPermaLink="false">ID:KOOTENAI COUNTY:RES26-1573</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Kootenai County: NEW SFR | Cox — 6813 [TEMP] E Yellowbank</title>
+      <link>https://kcgov.us/Archive/ViewFile/Item/3625</link>
+      <description>Issued | SINGLE_FAMILY | Contractor unknown | 802,468 | Official issue date: 2026-11-17</description>
+      <guid isPermaLink="false">ID:KOOTENAI COUNTY:RES26-1595</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Meridian: single family dwelling C ITY OF M ERIDIAN 17 P AGE # BUILDING PERMITS FOR THE WEEK (141) — 2200 E DEEP PURPLE LN</title>
+      <link>https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf</link>
+      <description>Issued | SINGLE_FAMILY | CLAYTON PROPERTIES GROUP INC | 166,010 | Official issue date: 2026-11-17</description>
+      <guid isPermaLink="false">ID:MERIDIAN:R-NEW-2026-0907</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Meridian: single family dwelling — 2210 E DEEP PURPLE LN</title>
+      <link>https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf</link>
+      <description>Issued | SINGLE_FAMILY | CLAYTON PROPERTIES GROUP INC | 146,219 | Official issue date: 2026-11-17</description>
+      <guid isPermaLink="false">ID:MERIDIAN:R-NEW-2026-0908</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[30] Idaho Falls: Com New Construction Permit — 2865 N 15th E</title>
+      <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27COM26-00123%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | COMMERCIAL | Contractor unknown | 0 | Official issue date: 2026-11-16</description>
+      <guid isPermaLink="false">ID:IDAHO FALLS:COM26-00123</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[27] Boise: HR 18-01 — 6103 E PROMINENCE CT, Boise ID 83716</title>
+      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00OK6&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
+      <description>Issued | SINGLE_FAMILY | HHS CONSTRUCTION LLC | 1,024,600 | Official issue date: 2026-11-16</description>
+      <guid isPermaLink="false">ID:BOISE:BLD26-02298</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Canyon County: NEW SFR W/ ATTACHED GARAGE — 20572 TRUE LN, Caldwell   836070000</title>
+      <link>https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0723%27&amp;outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | SINGLE_FAMILY | RHC LLC | 152,453 | Official issue date: 2026-11-16</description>
+      <guid isPermaLink="false">ID:CANYON COUNTY:BP2026-0723</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Eagle: New Home — 6358 W DANES CT</title>
+      <link>https://lf.cityofeagle.org/WebLink/DocView.aspx?id=816425&amp;dbid=0&amp;repo=CityofEagle</link>
+      <description>Issued | SINGLE_FAMILY | ABC &amp; MHK INC DBA BROOKSTONE CUSTOM HOMES | 0 | Official issue date: 2026-11-16</description>
+      <guid isPermaLink="false">ID:EAGLE:268440</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Eagle: New Home — 6228 W DANES CT</title>
+      <link>https://lf.cityofeagle.org/WebLink/DocView.aspx?id=816425&amp;dbid=0&amp;repo=CityofEagle</link>
+      <description>Issued | SINGLE_FAMILY | ABC &amp; MHK INC DBA BROOKSTONE CUSTOM HOMES | 0 | Official issue date: 2026-11-16</description>
+      <guid isPermaLink="false">ID:EAGLE:268443</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Eagle: New Home — 6490 W LARGO DR</title>
+      <link>https://lf.cityofeagle.org/WebLink/DocView.aspx?id=816425&amp;dbid=0&amp;repo=CityofEagle</link>
+      <description>Issued | SINGLE_FAMILY | BOISE PLH, LLC | 0 | Official issue date: 2026-11-16</description>
+      <guid isPermaLink="false">ID:EAGLE:268801</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Kootenai County: NEW SFR w/ATTACHED GARAGE | Howard Residence — 18179 W Rice Ave</title>
+      <link>https://kcgov.us/Archive/ViewFile/Item/3625</link>
+      <description>Issued | SINGLE_FAMILY | Contractor unknown | 594,737 | Official issue date: 2026-11-16</description>
+      <guid isPermaLink="false">ID:KOOTENAI COUNTY:RES26-1343</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Meridian: NEW 2077 SQ FT SINGLE FAMILY DWELLING WITH ATTACHED GARAGE — 5507 W LOST RAPIDS ST</title>
+      <link>https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf</link>
+      <description>Issued | SINGLE_FAMILY | HUBBLE HOMES | 212,969 | Official issue date: 2026-11-16</description>
+      <guid isPermaLink="false">ID:MERIDIAN:R-NEW-2026-0966</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[15] Jerome: Single-family dwelling — 810 23RD AVE E</title>
+      <link>https://ci.jerome.id.us/DocumentCenter/View/1817/November-2026-Issued-permits#page=1</link>
+      <description>Issued | SINGLE_FAMILY | Contractor unknown | 324,457 | Official issue date: 2026-11-16</description>
+      <guid isPermaLink="false">ID:JEROME:BLD-27-00012</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Boise: 28-5 Barnwood #3 — 7134 W SANDGROUSE ST, Boise ID 83709</title>
+      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00V74&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
+      <description>Issued | SINGLE_FAMILY | COREY BARTON HOMES INC | 139,990 | Official issue date: 2026-11-13</description>
+      <guid isPermaLink="false">ID:BOISE:BLD26-03073</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Boise: 34-5 Barnwood #3 — 7052 W SANDGROUSE ST, Boise ID 83709</title>
+      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00V7G&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
+      <description>Issued | SINGLE_FAMILY | COREY BARTON HOMES INC | 0 | Official issue date: 2026-11-13</description>
+      <guid isPermaLink="false">ID:BOISE:BLD26-03077</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Boise: 33-5 Barnwood #3 — 7064 W SANDGROUSE ST, Boise ID 83709</title>
+      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00VC2&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
+      <description>Issued | SINGLE_FAMILY | COREY BARTON HOMES INC | 135,990 | Official issue date: 2026-11-13</description>
+      <guid isPermaLink="false">ID:BOISE:BLD26-03093</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Boise: 1-15 Barnwood #3 — 7131 W SANDGROUSE ST, Boise ID 83709</title>
+      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00VLZ&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
+      <description>Issued | SINGLE_FAMILY | COREY BARTON HOMES INC | 159,490 | Official issue date: 2026-11-13</description>
+      <guid isPermaLink="false">ID:BOISE:BLD26-03135</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Boise: 11-17 Barnwood #3 — 7150 S KANARA AVE, Boise ID 83709</title>
+      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00VMA&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
+      <description>Issued | SINGLE_FAMILY | COREY BARTON HOMES INC | 168,990 | Official issue date: 2026-11-13</description>
+      <guid isPermaLink="false">ID:BOISE:BLD26-03138</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Hayden: SINGLE FAMILY RESIDENCE — 489 E SANDMYRTLE AVE</title>
+      <link>https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued11-2026.pdf?t=202612030754240#page=2</link>
+      <description>Issued | SINGLE_FAMILY | ANTHEM PACIFIC HOMES LLC | 440,130 | Official issue date: 2026-11-13</description>
+      <guid isPermaLink="false">ID:HAYDEN:PB26-0509</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[30] Idaho Falls: Com New Construction Permit — 220 S Woodruff Ave</title>
+      <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27COM26-00119%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | COMMERCIAL | Contractor unknown | 0 | Official issue date: 2026-11-12</description>
+      <guid isPermaLink="false">ID:IDAHO FALLS:COM26-00119</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[27] Kootenai County: SFR w/ATTACHED GARAGE | Olsen Residence — 32475 [TEMP] N</title>
+      <link>https://kcgov.us/Archive/ViewFile/Item/3620</link>
+      <description>Issued | SINGLE_FAMILY | BENTON DEVELOPMENT INC | 1,012,215 | Official issue date: 2026-11-12</description>
+      <guid isPermaLink="false">ID:KOOTENAI COUNTY:RES26-1705</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[25] Kootenai County: NEW SFR w/ATTACHED GARAGE | Quality Diamond — 26597 N Asulkan St [TEMP]</title>
+      <link>https://kcgov.us/Archive/ViewFile/Item/3620</link>
+      <description>Issued | SINGLE_FAMILY | QUALITY DIAMOND CONSTRUCTION | 652,226 | Official issue date: 2026-11-12</description>
+      <guid isPermaLink="false">ID:KOOTENAI COUNTY:RES26-1519</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Canyon County: NEW SFR W/ ATTACHED GARAGE AND RV BAY — 13340 ROUND ROCK CT, Nampa   836510000</title>
+      <link>https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0809%27&amp;outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | SINGLE_FAMILY | TAMARACK CONSTRUCTION | 392,449 | Official issue date: 2026-11-12</description>
+      <guid isPermaLink="false">ID:CANYON COUNTY:BP2026-0809</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Canyon County: NEW SFR W/ ATTACHED GARAGE — 14328 SALADO CREEK AVE, Nampa   836510000</title>
+      <link>https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0839%27&amp;outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | SINGLE_FAMILY | BROOKSTONE CUSTOM HOMES | 440,886 | Official issue date: 2026-11-12</description>
+      <guid isPermaLink="false">ID:CANYON COUNTY:BP2026-0839</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Kootenai County: NEW SFR w/ UNFINISHED BASEMENT| Cartwright — 5187 [TEMP] S Melick Road</title>
+      <link>https://kcgov.us/Archive/ViewFile/Item/3620</link>
+      <description>Issued | SINGLE_FAMILY | IRON RIDGE CUSTOM HOMES LLC | | 330,696 | Official issue date: 2026-11-12</description>
+      <guid isPermaLink="false">ID:KOOTENAI COUNTY:RES26-1473</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Meridian: Residential New Construction Single Family Dwelling — 105 W GLEASON ST</title>
+      <link>https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf</link>
+      <description>Issued | SINGLE_FAMILY | Hayden Homes Idaho LLC | 293,924 | Official issue date: 2026-11-12</description>
+      <guid isPermaLink="false">ID:MERIDIAN:R-NEW-2026-0894</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[15] Idaho Falls: Res New Construction Permit — 5381 Rye Dr</title>
+      <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27RES26-00648%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | SINGLE_FAMILY | Contractor unknown | 0 | Official issue date: 2026-11-12</description>
+      <guid isPermaLink="false">ID:IDAHO FALLS:RES26-00648</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[15] Kootenai County: SFR Cadar Residence — 16243 [TEMP]</title>
+      <link>https://kcgov.us/Archive/ViewFile/Item/3620</link>
+      <description>Issued | SINGLE_FAMILY | Contractor unknown | 0 | Official issue date: 2026-11-12</description>
+      <guid isPermaLink="false">ID:KOOTENAI COUNTY:RES26-1698</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Meridian: Brighton Homes Idaho, Inc - TOWN New Single Family Residential/VP12001046 1460 Viera TH B P1 — 6389 S APEX AVE</title>
+      <link>https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf</link>
+      <description>Issued | SINGLE_FAMILY | BRIGHTON HOMES IDAHO INC | 157,286 | Official issue date: 2026-11-11</description>
+      <guid isPermaLink="false">ID:MERIDIAN:R-NEW-2026-0958</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Meridian: Brighton Homes Idaho, Inc - TOWN New Single Family Residential/VP12001045 1460 Viera TH B P2 — 6387 S APEX AVE</title>
+      <link>https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf</link>
+      <description>Issued | SINGLE_FAMILY | BRIGHTON HOMES IDAHO INC | 157,270 | Official issue date: 2026-11-11</description>
+      <guid isPermaLink="false">ID:MERIDIAN:R-NEW-2026-0959</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Meridian: NEW SFD HORSE MEADOWS #3 LOT 6 BLK 7 — 796 N BILTMORE AVE</title>
+      <link>https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf</link>
+      <description>Issued | SINGLE_FAMILY | KB HOME IDAHO LLC | 196,929 | Official issue date: 2026-11-11</description>
+      <guid isPermaLink="false">ID:MERIDIAN:R-NEW-2026-0987</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Meridian: New SFR - Two-Story, 5 Bedroom, 3.5 Bathroom, 2-Car Garage + Boat Bay, Covered Entry and Covered Patio — 6070 N ARCTIC FOX WAY</title>
+      <link>https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf</link>
+      <description>Issued | SINGLE_FAMILY | BOISE PLH, LLC | 255,860 | Official issue date: 2026-11-11</description>
+      <guid isPermaLink="false">ID:MERIDIAN:R-NEW-2026-0997</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[25] Kootenai County: NEW SFR W/ATTACHED GARAGE | Jordan residence — 2840 [TEMP] S Silver Beach</title>
+      <link>https://kcgov.us/Archive/ViewFile/Item/3620</link>
+      <description>Issued | SINGLE_FAMILY | MONARCH CUSTOM HOMES | 781,996 | Official issue date: 2026-11-10</description>
+      <guid isPermaLink="false">ID:KOOTENAI COUNTY:RES25-1609</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[25] Kootenai County: NEW SFR w/ATTACHED GARAGE | Atlas Building — 11729 [TEMP] N Fox Hole</title>
+      <link>https://kcgov.us/Archive/ViewFile/Item/3620</link>
+      <description>Issued | SINGLE_FAMILY | ATLAS BUILDING GROUP LLC | 899,114 | Official issue date: 2026-11-10</description>
+      <guid isPermaLink="false">ID:KOOTENAI COUNTY:RES26-1680</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[25] Kootenai County: NEW SFR w/ATTACHED GARAGE | Monarch — 15529 [TEMP] N Mountain</title>
+      <link>https://kcgov.us/Archive/ViewFile/Item/3620</link>
+      <description>Issued | SINGLE_FAMILY | MONARCH CUSTOM HOMES | 872,525 | Official issue date: 2026-11-10</description>
+      <guid isPermaLink="false">ID:KOOTENAI COUNTY:RES26-1776</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Boise: MAIN HOME Euclid — 1808 S EUCLID AVE, Boise ID 83706</title>
+      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00TMD&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
+      <description>Issued | SINGLE_FAMILY | COOK BROTHERS CONSTRUCTION INC | 250,000 | Official issue date: 2026-11-10</description>
+      <guid isPermaLink="false">ID:BOISE:BLD26-02910</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Boise: 1810 Euclid — 1810 S EUCLID AVE, Boise ID 83706</title>
+      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00TMI&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
+      <description>Issued | SINGLE_FAMILY | COOK BROTHERS CONSTRUCTION INC | 250,000 | Official issue date: 2026-11-10</description>
+      <guid isPermaLink="false">ID:BOISE:BLD26-02913</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Boise: 6-17 Barnwood #3 — 7229 S CHINOOK AVE, Boise ID 83709</title>
+      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00UM6&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
+      <description>Issued | SINGLE_FAMILY | COREY BARTON HOMES INC | 169,490 | Official issue date: 2026-11-10</description>
+      <guid isPermaLink="false">ID:BOISE:BLD26-03009</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Boise: 9-17 Barnwood #3 — 7173 S CHINOOK AVE, Boise ID 83709</title>
+      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00V7Z&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
+      <description>Issued | SINGLE_FAMILY | COREY BARTON HOMES INC | 164,990 | Official issue date: 2026-11-10</description>
+      <guid isPermaLink="false">ID:BOISE:BLD26-03083</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Boise: 10-17 Barnwood #3 — 7155 S CHINOOK AVE, Boise ID 83709</title>
+      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00V83&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
+      <description>Issued | SINGLE_FAMILY | COREY BARTON HOMES INC | 139,990 | Official issue date: 2026-11-10</description>
+      <guid isPermaLink="false">ID:BOISE:BLD26-03086</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Canyon County: NEW SFR W/ ATTACHED GARAGE — 13349 PROMINENCE RIDGE LN, Caldwell   836070000</title>
+      <link>https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0801%27&amp;outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | SINGLE_FAMILY | ALDER RIDGE CUSTOM HOMES | 372,793 | Official issue date: 2026-11-10</description>
+      <guid isPermaLink="false">ID:CANYON COUNTY:BP2026-0801</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Canyon County: NEW SFR W/ ATTACHED GARAGE — 8822 KEMP RD, Middleton   836440000</title>
+      <link>https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0811%27&amp;outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | SINGLE_FAMILY | RICKMAN BUILDING COMPANY | 324,820 | Official issue date: 2026-11-10</description>
+      <guid isPermaLink="false">ID:CANYON COUNTY:BP2026-0811</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Meridian: New SFR - Two-Story, 5 Bedroom, 3.5 Bathroom, 4-Car Tandem Garage, Covered Entry and Covered Patio — 6138 N ARCTIC FOX WAY</title>
+      <link>https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf</link>
+      <description>Issued | SINGLE_FAMILY | BOISE PLH, LLC | 304,775 | Official issue date: 2026-11-10</description>
+      <guid isPermaLink="false">ID:MERIDIAN:R-NEW-2026-0994</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[15] Idaho Falls: Res New Construction Permit — 1132 Walsh St</title>
+      <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27RES26-00565%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | SINGLE_FAMILY | Contractor unknown | 0 | Official issue date: 2026-11-10</description>
+      <guid isPermaLink="false">ID:IDAHO FALLS:RES26-00565</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[45] Meridian: NEW 1984 SQ FT TOWNHOME WITH 523 SQ FT ATTACHED GARAGE — 5660 W WILDFIRE DR</title>
+      <link>https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf</link>
+      <description>Issued | MULTIFAMILY | HUBBLE HOMES | 206,751 | Official issue date: 2026-11-09</description>
+      <guid isPermaLink="false">ID:MERIDIAN:R-NEW-2026-0960</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[45] Meridian: NEW 1984 SQ FT TOWNHOME WITH 523 SQ FT ATTACHED GARAGE — 5636 W WILDFIRE DR</title>
+      <link>https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf</link>
+      <description>Issued | MULTIFAMILY | HUBBLE HOMES | 206,751 | Official issue date: 2026-11-09</description>
+      <guid isPermaLink="false">ID:MERIDIAN:R-NEW-2026-0962</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[45] Meridian: NEW 1984 SQ FT TOWNHOME WITH 523 SQ FT ATTACHED GARAGE — 5622 W WILDFIRE DR</title>
+      <link>https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf</link>
+      <description>Issued | MULTIFAMILY | HUBBLE HOMES | 206,751 | Official issue date: 2026-11-09</description>
+      <guid isPermaLink="false">ID:MERIDIAN:R-NEW-2026-0963</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[25] Kootenai County: NEW SFR w/ATTACHED GARAGE | ATLAS BUILDING — 11699 [TEMP] N Fox Hole</title>
+      <link>https://kcgov.us/Archive/ViewFile/Item/3620</link>
+      <description>Issued | SINGLE_FAMILY | ATLAS BUILDING GROUP LLC | 668,099 | Official issue date: 2026-11-09</description>
+      <guid isPermaLink="false">ID:KOOTENAI COUNTY:RES26-1496</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Boise: Lot 01, Blk 01 Easy Street Sub — 506 W HIGHLAND ST, Boise ID 83706</title>
+      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00SSF&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
+      <description>Issued | SINGLE_FAMILY | WEST RIDGE HOMES | 300,000 | Official issue date: 2026-11-09</description>
+      <guid isPermaLink="false">ID:BOISE:BLD26-02810</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Boise: 14-17 Barnwood #3 — 7236 S KANARA AVE, Boise ID 83709</title>
+      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00W3U&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
+      <description>Issued | SINGLE_FAMILY | COREY BARTON HOMES INC | 157,990 | Official issue date: 2026-11-09</description>
+      <guid isPermaLink="false">ID:BOISE:BLD26-03199</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Boise: 15-17 Barnwood #3 — 7248 S KANARA AVE, Boise ID 83709</title>
+      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00W3V&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
+      <description>Issued | SINGLE_FAMILY | COREY BARTON HOMES INC | 155,990 | Official issue date: 2026-11-09</description>
+      <guid isPermaLink="false">ID:BOISE:BLD26-03200</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Boise: 13-17 Barnwood #3 — 7224 S KANARA AVE, Boise ID 83709</title>
+      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00W8U&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
+      <description>Issued | SINGLE_FAMILY | COREY BARTON HOMES INC | 169,490 | Official issue date: 2026-11-09</description>
+      <guid isPermaLink="false">ID:BOISE:BLD26-03219</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Meridian: NEW 1984 SQ FT SINGLE FAMILY DWELLING WITH 523 SQ FT ATTACHED GARAGE — 5648 W WILDFIRE DR</title>
+      <link>https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf</link>
+      <description>Issued | SINGLE_FAMILY | HUBBLE HOMES | 206,751 | Official issue date: 2026-11-09</description>
+      <guid isPermaLink="false">ID:MERIDIAN:R-NEW-2026-0961</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[15] Idaho Falls: Res New Construction Permit — 1078 Walsh St</title>
+      <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27RES26-00622%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | SINGLE_FAMILY | Contractor unknown | 0 | Official issue date: 2026-11-09</description>
+      <guid isPermaLink="false">ID:IDAHO FALLS:RES26-00622</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[15] Idaho Falls: Res New Construction Permit — 521 Boxwood Dr</title>
+      <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27RES26-00628%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | SINGLE_FAMILY | Contractor unknown | 0 | Official issue date: 2026-11-09</description>
+      <guid isPermaLink="false">ID:IDAHO FALLS:RES26-00628</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[15] Idaho Falls: Res New Construction Permit — 1006 Walsh St</title>
+      <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27RES26-00630%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | SINGLE_FAMILY | Contractor unknown | 0 | Official issue date: 2026-11-09</description>
+      <guid isPermaLink="false">ID:IDAHO FALLS:RES26-00630</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[15] Idaho Falls: Res New Construction Permit — 990 Walsh St</title>
+      <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27RES26-00636%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | SINGLE_FAMILY | Contractor unknown | 0 | Official issue date: 2026-11-09</description>
+      <guid isPermaLink="false">ID:IDAHO FALLS:RES26-00636</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[42] Boise: Veolia Bethel Well — 7180 W BETHEL ST, Boise ID 83704</title>
+      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=003BB&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
+      <description>Issued | COMMERCIAL | THE EWING COMPANY INC | 4,854,138 | Official issue date: 2026-11-06</description>
+      <guid isPermaLink="false">ID:BOISE:BLD26-00280</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[40] Idaho Falls: Res New Construction Permit — 1319 Latah Ave</title>
+      <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27RES25-00562%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | MULTIFAMILY | Contractor unknown | 0 | Official issue date: 2026-11-06</description>
+      <guid isPermaLink="false">ID:IDAHO FALLS:RES25-00562</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[25] Boise: Hewitt Residence — 3518 N 36TH ST, Boise ID 83703</title>
+      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00UKP&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
+      <description>Issued | SINGLE_FAMILY | Justin Cafferty | 750,000 | Official issue date: 2026-11-06</description>
+      <guid isPermaLink="false">ID:BOISE:BLD26-03002</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[25] Kootenai County: NEW SFR w/ATTACHED GARAGE | Hammer — 4820 W Solitaire Rd</title>
+      <link>https://kcgov.us/Archive/ViewFile/Item/3616</link>
+      <description>Issued | SINGLE_FAMILY | THOMAS MILLER CONSTRUCTION | 736,870 | Official issue date: 2026-11-06</description>
+      <guid isPermaLink="false">ID:KOOTENAI COUNTY:RES26-0747</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[45] Boise: 1424 S. Denver Ave — 1424 S DENVER AVE, Boise ID 83706</title>
+      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00SFD&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
+      <description>Issued | MULTIFAMILY | CHAMNESS CONSTRUCTION AND DESIGN, LLC | 250,000 | Official issue date: 2026-11-05</description>
+      <guid isPermaLink="false">ID:BOISE:BLD26-02772</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+  </channel>
+</rss>
