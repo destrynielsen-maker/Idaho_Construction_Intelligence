@@ -6,7 +6,7 @@
     <description>Idaho Commercial</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 06 Dec 2026 00:58:33 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 01:19:48 +0000</lastBuildDate>
     <item>
       <title>[42] Boise: MICRON ID1 B170A Well #9 Wellhouse — 8000 S FEDERAL WAY, Boise ID 83716</title>
       <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00TID&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
@@ -44,6 +44,12 @@
       <guid isPermaLink="false">ID:EAGLE:269593</guid>
     </item>
     <item>
+      <title>[30] Idaho Falls: Com New Construction Permit — 745 E 25th St</title>
+      <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27COM26-00092%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | COMMERCIAL | Contractor unknown | 0</description>
+      <guid isPermaLink="false">ID:IDAHO FALLS:COM26-00092</guid>
+    </item>
+    <item>
       <title>[42] Eagle: New Commercial — 166 N 2ND ST</title>
       <link>https://lf.cityofeagle.org/WebLink/DocView.aspx?id=816425&amp;dbid=0&amp;repo=CityofEagle</link>
       <description>Issued | COMMERCIAL | BLACK PLATINUM | 3,200,000</description>
@@ -54,6 +60,24 @@
       <link>https://lf.cityofeagle.org/WebLink/DocView.aspx?id=816425&amp;dbid=0&amp;repo=CityofEagle</link>
       <description>Issued | COMMERCIAL | LZL Ventutures LLC/Chad | 1,697,391</description>
       <guid isPermaLink="false">ID:EAGLE:266611</guid>
+    </item>
+    <item>
+      <title>[30] Idaho Falls: Com New Construction Permit — 620 Northgate Mile</title>
+      <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27COM26-00115%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | COMMERCIAL | Contractor unknown | 0</description>
+      <guid isPermaLink="false">ID:IDAHO FALLS:COM26-00115</guid>
+    </item>
+    <item>
+      <title>[30] Idaho Falls: Com New Construction Permit — 2865 N 15th E</title>
+      <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27COM26-00123%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | COMMERCIAL | Contractor unknown | 0</description>
+      <guid isPermaLink="false">ID:IDAHO FALLS:COM26-00123</guid>
+    </item>
+    <item>
+      <title>[30] Idaho Falls: Com New Construction Permit — 220 S Woodruff Ave</title>
+      <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27COM26-00119%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | COMMERCIAL | Contractor unknown | 0</description>
+      <guid isPermaLink="false">ID:IDAHO FALLS:COM26-00119</guid>
     </item>
     <item>
       <title>[42] Boise: Veolia Bethel Well — 7180 W BETHEL ST, Boise ID 83704</title>

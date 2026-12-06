@@ -6,7 +6,19 @@
     <description>Idaho Multifamily</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 06 Dec 2026 00:58:33 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 01:19:48 +0000</lastBuildDate>
+    <item>
+      <title>[40] Idaho Falls: Res New Construction Permit — 425 East River Ln</title>
+      <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27RES26-00349%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | MULTIFAMILY | Contractor unknown | 0</description>
+      <guid isPermaLink="false">ID:IDAHO FALLS:RES26-00349</guid>
+    </item>
+    <item>
+      <title>[40] Idaho Falls: Com New Construction Permit — 1895 Woodruff Cir</title>
+      <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27COM26-00002%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | MULTIFAMILY | Contractor unknown | 0</description>
+      <guid isPermaLink="false">ID:IDAHO FALLS:COM26-00002</guid>
+    </item>
     <item>
       <title>[45] Boise: Tresidio Homes HH 10-01 — 4439 E HAYSTACK ST, Boise ID 83716</title>
       <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00WI9&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
@@ -38,6 +50,60 @@
       <guid isPermaLink="false">ID:NAMPA:RES-15758-2024</guid>
     </item>
     <item>
+      <title>[40] Idaho Falls: Res New Construction Permit — 1527 Cassiopeia St, #2</title>
+      <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27RES26-00360%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | MULTIFAMILY | Contractor unknown | 0</description>
+      <guid isPermaLink="false">ID:IDAHO FALLS:RES26-00360</guid>
+    </item>
+    <item>
+      <title>[40] Idaho Falls: Res New Construction Permit — 1527 Cassiopeia St, #4</title>
+      <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27RES26-00365%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | MULTIFAMILY | Contractor unknown | 0</description>
+      <guid isPermaLink="false">ID:IDAHO FALLS:RES26-00365</guid>
+    </item>
+    <item>
+      <title>[40] Idaho Falls: Res New Construction Permit — 1527 Cassiopeia St, #5</title>
+      <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27RES26-00366%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | MULTIFAMILY | Contractor unknown | 0</description>
+      <guid isPermaLink="false">ID:IDAHO FALLS:RES26-00366</guid>
+    </item>
+    <item>
+      <title>[40] Idaho Falls: Res New Construction Permit — 1543 Cassiopeia St, #4</title>
+      <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27RES26-00390%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | MULTIFAMILY | Contractor unknown | 0</description>
+      <guid isPermaLink="false">ID:IDAHO FALLS:RES26-00390</guid>
+    </item>
+    <item>
+      <title>[40] Idaho Falls: Res New Construction Permit — 1543 Cassiopeia St, #5</title>
+      <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27RES26-00391%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | MULTIFAMILY | Contractor unknown | 0</description>
+      <guid isPermaLink="false">ID:IDAHO FALLS:RES26-00391</guid>
+    </item>
+    <item>
+      <title>[40] Idaho Falls: Res New Construction Permit — 1543 Cassiopeia St, #6</title>
+      <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27RES26-00392%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | MULTIFAMILY | Contractor unknown | 0</description>
+      <guid isPermaLink="false">ID:IDAHO FALLS:RES26-00392</guid>
+    </item>
+    <item>
+      <title>[40] Idaho Falls: Res New Construction Permit — 1544 Lola St, #1</title>
+      <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27RES26-00393%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | MULTIFAMILY | Contractor unknown | 0</description>
+      <guid isPermaLink="false">ID:IDAHO FALLS:RES26-00393</guid>
+    </item>
+    <item>
+      <title>[40] Idaho Falls: Res New Construction Permit — 1544 Lola St, #2</title>
+      <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27RES26-00394%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | MULTIFAMILY | Contractor unknown | 0</description>
+      <guid isPermaLink="false">ID:IDAHO FALLS:RES26-00394</guid>
+    </item>
+    <item>
+      <title>[40] Idaho Falls: Res New Construction Permit — 1544 Lola St, #3</title>
+      <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27RES26-00395%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | MULTIFAMILY | Contractor unknown | 0</description>
+      <guid isPermaLink="false">ID:IDAHO FALLS:RES26-00395</guid>
+    </item>
+    <item>
       <title>[65] Meridian: Outerbanks Flats Building D aka Building F 2 — 3445 W ARETE LN</title>
       <link>https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf</link>
       <description>Issued | MULTIFAMILY | PERRYMAN CONSTRUCTION MANAGEMENT INC | 8,178,141</description>
@@ -48,6 +114,96 @@
       <link>https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf</link>
       <description>Issued | MULTIFAMILY | PERRYMAN CONSTRUCTION MANAGEMENT INC | 8,409,000</description>
       <guid isPermaLink="false">ID:MERIDIAN:C-MULTI-2025-0020</guid>
+    </item>
+    <item>
+      <title>[40] Idaho Falls: Res New Construction Permit — 1527 Cassiopeia St, #1</title>
+      <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27RES26-00356%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | MULTIFAMILY | Contractor unknown | 0</description>
+      <guid isPermaLink="false">ID:IDAHO FALLS:RES26-00356</guid>
+    </item>
+    <item>
+      <title>[40] Idaho Falls: Res New Construction Permit — 1528 Lola St, #1</title>
+      <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27RES26-00375%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | MULTIFAMILY | Contractor unknown | 0</description>
+      <guid isPermaLink="false">ID:IDAHO FALLS:RES26-00375</guid>
+    </item>
+    <item>
+      <title>[40] Idaho Falls: Res New Construction Permit — 1528 Lola St, #2</title>
+      <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27RES26-00376%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | MULTIFAMILY | Contractor unknown | 0</description>
+      <guid isPermaLink="false">ID:IDAHO FALLS:RES26-00376</guid>
+    </item>
+    <item>
+      <title>[40] Idaho Falls: Res New Construction Permit — 1528 Lola St, #3</title>
+      <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27RES26-00377%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | MULTIFAMILY | Contractor unknown | 0</description>
+      <guid isPermaLink="false">ID:IDAHO FALLS:RES26-00377</guid>
+    </item>
+    <item>
+      <title>[40] Idaho Falls: Res New Construction Permit — 1528 Lola St, #4</title>
+      <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27RES26-00378%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | MULTIFAMILY | Contractor unknown | 0</description>
+      <guid isPermaLink="false">ID:IDAHO FALLS:RES26-00378</guid>
+    </item>
+    <item>
+      <title>[40] Idaho Falls: Res New Construction Permit — 1528 Lola St, #5</title>
+      <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27RES26-00379%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | MULTIFAMILY | Contractor unknown | 0</description>
+      <guid isPermaLink="false">ID:IDAHO FALLS:RES26-00379</guid>
+    </item>
+    <item>
+      <title>[40] Idaho Falls: Res New Construction Permit — 1539 Cassiopeia St, #1</title>
+      <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27RES26-00381%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | MULTIFAMILY | Contractor unknown | 0</description>
+      <guid isPermaLink="false">ID:IDAHO FALLS:RES26-00381</guid>
+    </item>
+    <item>
+      <title>[40] Idaho Falls: Res New Construction Permit — 1539 Cassiopeia St, #2</title>
+      <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27RES26-00382%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | MULTIFAMILY | Contractor unknown | 0</description>
+      <guid isPermaLink="false">ID:IDAHO FALLS:RES26-00382</guid>
+    </item>
+    <item>
+      <title>[40] Idaho Falls: Res New Construction Permit — 1539 Cassiopeia St, #3</title>
+      <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27RES26-00383%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | MULTIFAMILY | Contractor unknown | 0</description>
+      <guid isPermaLink="false">ID:IDAHO FALLS:RES26-00383</guid>
+    </item>
+    <item>
+      <title>[40] Idaho Falls: Res New Construction Permit — 1539 Cassiopeia St, #4</title>
+      <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27RES26-00384%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | MULTIFAMILY | Contractor unknown | 0</description>
+      <guid isPermaLink="false">ID:IDAHO FALLS:RES26-00384</guid>
+    </item>
+    <item>
+      <title>[40] Idaho Falls: Res New Construction Permit — 1539 Cassiopeia St, #5</title>
+      <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27RES26-00385%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | MULTIFAMILY | Contractor unknown | 0</description>
+      <guid isPermaLink="false">ID:IDAHO FALLS:RES26-00385</guid>
+    </item>
+    <item>
+      <title>[40] Idaho Falls: Res New Construction Permit — 1539 Cassiopeia St, #6</title>
+      <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27RES26-00386%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | MULTIFAMILY | Contractor unknown | 0</description>
+      <guid isPermaLink="false">ID:IDAHO FALLS:RES26-00386</guid>
+    </item>
+    <item>
+      <title>[40] Idaho Falls: Res New Construction Permit — 1543 Cassiopeia St, #1</title>
+      <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27RES26-00387%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | MULTIFAMILY | Contractor unknown | 0</description>
+      <guid isPermaLink="false">ID:IDAHO FALLS:RES26-00387</guid>
+    </item>
+    <item>
+      <title>[40] Idaho Falls: Res New Construction Permit — 1543 Cassiopeia St, #2</title>
+      <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27RES26-00388%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | MULTIFAMILY | Contractor unknown | 0</description>
+      <guid isPermaLink="false">ID:IDAHO FALLS:RES26-00388</guid>
+    </item>
+    <item>
+      <title>[40] Idaho Falls: Res New Construction Permit — 1543 Cassiopeia St, #3</title>
+      <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27RES26-00389%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | MULTIFAMILY | Contractor unknown | 0</description>
+      <guid isPermaLink="false">ID:IDAHO FALLS:RES26-00389</guid>
     </item>
     <item>
       <title>[45] Eagle: New Townhome — 7050 W AMAZON DR</title>
@@ -126,6 +282,12 @@
       <link>https://portal.iworq.net/EAGLE/permit/600/29913574</link>
       <description>Stage unknown | MULTIFAMILY | TRESIDIO HOMES | 0</description>
       <guid isPermaLink="false">ID:EAGLE:269161</guid>
+    </item>
+    <item>
+      <title>[40] Idaho Falls: Res New Construction Permit — 1319 Latah Ave</title>
+      <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27RES25-00562%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | MULTIFAMILY | Contractor unknown | 0</description>
+      <guid isPermaLink="false">ID:IDAHO FALLS:RES25-00562</guid>
     </item>
     <item>
       <title>[45] Boise: 1424 S. Denver Ave — 1424 S DENVER AVE, Boise ID 83706</title>

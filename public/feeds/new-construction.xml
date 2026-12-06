@@ -6,12 +6,18 @@
     <description>Idaho New Construction</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 06 Dec 2026 00:58:33 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 01:19:48 +0000</lastBuildDate>
     <item>
       <title>[42] Boise: MICRON ID1 B170A Well #9 Wellhouse — 8000 S FEDERAL WAY, Boise ID 83716</title>
       <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00TID&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
       <description>Issued | COMMERCIAL | ANDERSEN CONSTRUCTION COMPANY OF IDAHO LLC | 1,703,267</description>
       <guid isPermaLink="false">ID:BOISE:BLD26-02894</guid>
+    </item>
+    <item>
+      <title>[40] Idaho Falls: Res New Construction Permit — 425 East River Ln</title>
+      <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27RES26-00349%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | MULTIFAMILY | Contractor unknown | 0</description>
+      <guid isPermaLink="false">ID:IDAHO FALLS:RES26-00349</guid>
     </item>
     <item>
       <title>[20] Boise: TE-L16 — 3940 E BARBER DR, Boise ID 83716</title>
@@ -74,6 +80,54 @@
       <guid isPermaLink="false">ID:BOISE:BLD26-03415</guid>
     </item>
     <item>
+      <title>[15] Idaho Falls: Res New Construction Permit — 6533 Glen Abby Ln</title>
+      <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27RES26-00655%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | SINGLE_FAMILY | Contractor unknown | 0</description>
+      <guid isPermaLink="false">ID:IDAHO FALLS:RES26-00655</guid>
+    </item>
+    <item>
+      <title>[15] Idaho Falls: Res New Construction Permit — 6559 Glen Abby Ln</title>
+      <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27RES26-00656%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | SINGLE_FAMILY | Contractor unknown | 0</description>
+      <guid isPermaLink="false">ID:IDAHO FALLS:RES26-00656</guid>
+    </item>
+    <item>
+      <title>[15] Idaho Falls: Res New Construction Permit — 6585 Glen Abby Ln</title>
+      <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27RES26-00657%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | SINGLE_FAMILY | Contractor unknown | 0</description>
+      <guid isPermaLink="false">ID:IDAHO FALLS:RES26-00657</guid>
+    </item>
+    <item>
+      <title>[15] Idaho Falls: Res New Construction Permit — 6613 Glen Abby Ln</title>
+      <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27RES26-00658%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | SINGLE_FAMILY | Contractor unknown | 0</description>
+      <guid isPermaLink="false">ID:IDAHO FALLS:RES26-00658</guid>
+    </item>
+    <item>
+      <title>[15] Idaho Falls: Res New Construction Permit — 6635 Glen Abby Ln</title>
+      <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27RES26-00659%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | SINGLE_FAMILY | Contractor unknown | 0</description>
+      <guid isPermaLink="false">ID:IDAHO FALLS:RES26-00659</guid>
+    </item>
+    <item>
+      <title>[15] Idaho Falls: Res New Construction Permit — 245 Tempe Dr</title>
+      <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27RES26-00660%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | SINGLE_FAMILY | Contractor unknown | 0</description>
+      <guid isPermaLink="false">ID:IDAHO FALLS:RES26-00660</guid>
+    </item>
+    <item>
+      <title>[15] Idaho Falls: Res New Construction Permit — 209 Tempe Dr</title>
+      <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27RES26-00673%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | SINGLE_FAMILY | Contractor unknown | 0</description>
+      <guid isPermaLink="false">ID:IDAHO FALLS:RES26-00673</guid>
+    </item>
+    <item>
+      <title>[40] Idaho Falls: Com New Construction Permit — 1895 Woodruff Cir</title>
+      <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27COM26-00002%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | MULTIFAMILY | Contractor unknown | 0</description>
+      <guid isPermaLink="false">ID:IDAHO FALLS:COM26-00002</guid>
+    </item>
+    <item>
       <title>[35] Boise: Lander Street WRF Phase 2 Improvements — 790 N LANDER ST, Boise ID 83703</title>
       <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=008WG&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
       <description>Issued | COMMERCIAL | MCALVAIN CONSTRUCTION, INC | 1</description>
@@ -92,10 +146,22 @@
       <guid isPermaLink="false">ID:BOISE:PLN26-00659</guid>
     </item>
     <item>
+      <title>[15] Idaho Falls: Res New Construction Permit — 1024 Walsh St</title>
+      <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27RES26-00621%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | SINGLE_FAMILY | Contractor unknown | 0</description>
+      <guid isPermaLink="false">ID:IDAHO FALLS:RES26-00621</guid>
+    </item>
+    <item>
       <title>[20] Nampa: NEW SFD LT13 BLK07 Chisum Estates #01 — 4558 E Troubadour Dr Nampa ID 83687</title>
       <link>https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/33ade781-e3dc-4dd6-ab82-5e3ad2b30b10</link>
       <description>Issued | SINGLE_FAMILY | Tresidio Homes DBA TH Construction | Valuation not reported</description>
       <guid isPermaLink="false">ID:NAMPA:RES-19139-2026</guid>
+    </item>
+    <item>
+      <title>[15] Idaho Falls: Res New Construction Permit — 5471 Boardwalk Rd</title>
+      <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27RES26-00317%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | SINGLE_FAMILY | Contractor unknown | 0</description>
+      <guid isPermaLink="false">ID:IDAHO FALLS:RES26-00317</guid>
     </item>
     <item>
       <title>[20] Boise: Sycamore Residence — 3801 W CATALPA DR, Boise ID 83703</title>
@@ -168,6 +234,60 @@
       <link>https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/4e5a6e74-69ac-4e70-8b9d-51f20b078233</link>
       <description>Issued | MULTIFAMILY | Matson Home Builders | Valuation not reported</description>
       <guid isPermaLink="false">ID:NAMPA:RES-15758-2024</guid>
+    </item>
+    <item>
+      <title>[40] Idaho Falls: Res New Construction Permit — 1527 Cassiopeia St, #2</title>
+      <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27RES26-00360%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | MULTIFAMILY | Contractor unknown | 0</description>
+      <guid isPermaLink="false">ID:IDAHO FALLS:RES26-00360</guid>
+    </item>
+    <item>
+      <title>[40] Idaho Falls: Res New Construction Permit — 1527 Cassiopeia St, #4</title>
+      <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27RES26-00365%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | MULTIFAMILY | Contractor unknown | 0</description>
+      <guid isPermaLink="false">ID:IDAHO FALLS:RES26-00365</guid>
+    </item>
+    <item>
+      <title>[40] Idaho Falls: Res New Construction Permit — 1527 Cassiopeia St, #5</title>
+      <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27RES26-00366%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | MULTIFAMILY | Contractor unknown | 0</description>
+      <guid isPermaLink="false">ID:IDAHO FALLS:RES26-00366</guid>
+    </item>
+    <item>
+      <title>[40] Idaho Falls: Res New Construction Permit — 1543 Cassiopeia St, #4</title>
+      <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27RES26-00390%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | MULTIFAMILY | Contractor unknown | 0</description>
+      <guid isPermaLink="false">ID:IDAHO FALLS:RES26-00390</guid>
+    </item>
+    <item>
+      <title>[40] Idaho Falls: Res New Construction Permit — 1543 Cassiopeia St, #5</title>
+      <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27RES26-00391%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | MULTIFAMILY | Contractor unknown | 0</description>
+      <guid isPermaLink="false">ID:IDAHO FALLS:RES26-00391</guid>
+    </item>
+    <item>
+      <title>[40] Idaho Falls: Res New Construction Permit — 1543 Cassiopeia St, #6</title>
+      <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27RES26-00392%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | MULTIFAMILY | Contractor unknown | 0</description>
+      <guid isPermaLink="false">ID:IDAHO FALLS:RES26-00392</guid>
+    </item>
+    <item>
+      <title>[40] Idaho Falls: Res New Construction Permit — 1544 Lola St, #1</title>
+      <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27RES26-00393%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | MULTIFAMILY | Contractor unknown | 0</description>
+      <guid isPermaLink="false">ID:IDAHO FALLS:RES26-00393</guid>
+    </item>
+    <item>
+      <title>[40] Idaho Falls: Res New Construction Permit — 1544 Lola St, #2</title>
+      <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27RES26-00394%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | MULTIFAMILY | Contractor unknown | 0</description>
+      <guid isPermaLink="false">ID:IDAHO FALLS:RES26-00394</guid>
+    </item>
+    <item>
+      <title>[40] Idaho Falls: Res New Construction Permit — 1544 Lola St, #3</title>
+      <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27RES26-00395%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | MULTIFAMILY | Contractor unknown | 0</description>
+      <guid isPermaLink="false">ID:IDAHO FALLS:RES26-00395</guid>
     </item>
     <item>
       <title>[20] Boise: 7-17 Barnwood #3 — 7207 S CHINOOK AVE, Boise ID 83709</title>
@@ -248,6 +368,12 @@
       <guid isPermaLink="false">ID:MERIDIAN:R-NEW-2026-1015</guid>
     </item>
     <item>
+      <title>[15] Idaho Falls: Res New Construction Permit — 943 Walsh St</title>
+      <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27RES26-00579%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | SINGLE_FAMILY | Contractor unknown | 0</description>
+      <guid isPermaLink="false">ID:IDAHO FALLS:RES26-00579</guid>
+    </item>
+    <item>
       <title>[65] Meridian: Outerbanks Flats Building D aka Building F 2 — 3445 W ARETE LN</title>
       <link>https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf</link>
       <description>Issued | MULTIFAMILY | PERRYMAN CONSTRUCTION MANAGEMENT INC | 8,178,141</description>
@@ -264,6 +390,96 @@
       <link>https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf</link>
       <description>Issued | COMMERCIAL | HALL &amp; HILL CONSTRUCTION | 2,885,925</description>
       <guid isPermaLink="false">ID:MERIDIAN:C-NEW-2026-0053</guid>
+    </item>
+    <item>
+      <title>[40] Idaho Falls: Res New Construction Permit — 1527 Cassiopeia St, #1</title>
+      <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27RES26-00356%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | MULTIFAMILY | Contractor unknown | 0</description>
+      <guid isPermaLink="false">ID:IDAHO FALLS:RES26-00356</guid>
+    </item>
+    <item>
+      <title>[40] Idaho Falls: Res New Construction Permit — 1528 Lola St, #1</title>
+      <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27RES26-00375%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | MULTIFAMILY | Contractor unknown | 0</description>
+      <guid isPermaLink="false">ID:IDAHO FALLS:RES26-00375</guid>
+    </item>
+    <item>
+      <title>[40] Idaho Falls: Res New Construction Permit — 1528 Lola St, #2</title>
+      <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27RES26-00376%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | MULTIFAMILY | Contractor unknown | 0</description>
+      <guid isPermaLink="false">ID:IDAHO FALLS:RES26-00376</guid>
+    </item>
+    <item>
+      <title>[40] Idaho Falls: Res New Construction Permit — 1528 Lola St, #3</title>
+      <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27RES26-00377%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | MULTIFAMILY | Contractor unknown | 0</description>
+      <guid isPermaLink="false">ID:IDAHO FALLS:RES26-00377</guid>
+    </item>
+    <item>
+      <title>[40] Idaho Falls: Res New Construction Permit — 1528 Lola St, #4</title>
+      <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27RES26-00378%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | MULTIFAMILY | Contractor unknown | 0</description>
+      <guid isPermaLink="false">ID:IDAHO FALLS:RES26-00378</guid>
+    </item>
+    <item>
+      <title>[40] Idaho Falls: Res New Construction Permit — 1528 Lola St, #5</title>
+      <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27RES26-00379%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | MULTIFAMILY | Contractor unknown | 0</description>
+      <guid isPermaLink="false">ID:IDAHO FALLS:RES26-00379</guid>
+    </item>
+    <item>
+      <title>[40] Idaho Falls: Res New Construction Permit — 1539 Cassiopeia St, #1</title>
+      <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27RES26-00381%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | MULTIFAMILY | Contractor unknown | 0</description>
+      <guid isPermaLink="false">ID:IDAHO FALLS:RES26-00381</guid>
+    </item>
+    <item>
+      <title>[40] Idaho Falls: Res New Construction Permit — 1539 Cassiopeia St, #2</title>
+      <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27RES26-00382%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | MULTIFAMILY | Contractor unknown | 0</description>
+      <guid isPermaLink="false">ID:IDAHO FALLS:RES26-00382</guid>
+    </item>
+    <item>
+      <title>[40] Idaho Falls: Res New Construction Permit — 1539 Cassiopeia St, #3</title>
+      <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27RES26-00383%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | MULTIFAMILY | Contractor unknown | 0</description>
+      <guid isPermaLink="false">ID:IDAHO FALLS:RES26-00383</guid>
+    </item>
+    <item>
+      <title>[40] Idaho Falls: Res New Construction Permit — 1539 Cassiopeia St, #4</title>
+      <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27RES26-00384%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | MULTIFAMILY | Contractor unknown | 0</description>
+      <guid isPermaLink="false">ID:IDAHO FALLS:RES26-00384</guid>
+    </item>
+    <item>
+      <title>[40] Idaho Falls: Res New Construction Permit — 1539 Cassiopeia St, #5</title>
+      <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27RES26-00385%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | MULTIFAMILY | Contractor unknown | 0</description>
+      <guid isPermaLink="false">ID:IDAHO FALLS:RES26-00385</guid>
+    </item>
+    <item>
+      <title>[40] Idaho Falls: Res New Construction Permit — 1539 Cassiopeia St, #6</title>
+      <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27RES26-00386%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | MULTIFAMILY | Contractor unknown | 0</description>
+      <guid isPermaLink="false">ID:IDAHO FALLS:RES26-00386</guid>
+    </item>
+    <item>
+      <title>[40] Idaho Falls: Res New Construction Permit — 1543 Cassiopeia St, #1</title>
+      <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27RES26-00387%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | MULTIFAMILY | Contractor unknown | 0</description>
+      <guid isPermaLink="false">ID:IDAHO FALLS:RES26-00387</guid>
+    </item>
+    <item>
+      <title>[40] Idaho Falls: Res New Construction Permit — 1543 Cassiopeia St, #2</title>
+      <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27RES26-00388%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | MULTIFAMILY | Contractor unknown | 0</description>
+      <guid isPermaLink="false">ID:IDAHO FALLS:RES26-00388</guid>
+    </item>
+    <item>
+      <title>[40] Idaho Falls: Res New Construction Permit — 1543 Cassiopeia St, #3</title>
+      <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27RES26-00389%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | MULTIFAMILY | Contractor unknown | 0</description>
+      <guid isPermaLink="false">ID:IDAHO FALLS:RES26-00389</guid>
     </item>
     <item>
       <title>[25] Kootenai County: NEW SFR w/ATTACHED GARAGE | Clagstone Country — 34070 (TEMP) N WANDERING</title>
@@ -360,6 +576,12 @@
       <link>https://portal.iworq.net/EAGLE/permit/600/29969866</link>
       <description>Stage unknown | COMMERCIAL | Contractor unknown | 0</description>
       <guid isPermaLink="false">ID:EAGLE:269593</guid>
+    </item>
+    <item>
+      <title>[30] Idaho Falls: Com New Construction Permit — 745 E 25th St</title>
+      <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27COM26-00092%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | COMMERCIAL | Contractor unknown | 0</description>
+      <guid isPermaLink="false">ID:IDAHO FALLS:COM26-00092</guid>
     </item>
     <item>
       <title>[25] Kootenai County: NEW SFR w/ATTACHED GARAGE | DeLanoy — 32608 [TEMP] N LEONARD</title>
@@ -518,6 +740,12 @@
       <guid isPermaLink="false">ID:BOISE:BLD26-03076</guid>
     </item>
     <item>
+      <title>[30] Idaho Falls: Com New Construction Permit — 620 Northgate Mile</title>
+      <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27COM26-00115%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | COMMERCIAL | Contractor unknown | 0</description>
+      <guid isPermaLink="false">ID:IDAHO FALLS:COM26-00115</guid>
+    </item>
+    <item>
       <title>[20] Meridian: JR 10-03 New SFD — 1926 W SMOKEY LAKE DR</title>
       <link>https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf</link>
       <description>Issued | SINGLE_FAMILY | TH CONSTRUCTION LLC | 343,770</description>
@@ -546,6 +774,24 @@
       <link>https://portal.iworq.net/EAGLE/permit/600/29959277</link>
       <description>Stage unknown | SINGLE_FAMILY | AVIMOR DEVELOPMENT LLC | 0</description>
       <guid isPermaLink="false">ID:EAGLE:269461</guid>
+    </item>
+    <item>
+      <title>[15] Idaho Falls: Res New Construction Permit — 5360 Rye Dr</title>
+      <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27RES26-00452%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | SINGLE_FAMILY | Contractor unknown | 0</description>
+      <guid isPermaLink="false">ID:IDAHO FALLS:RES26-00452</guid>
+    </item>
+    <item>
+      <title>[15] Idaho Falls: Res New Construction Permit — 5323 Rye Dr</title>
+      <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27RES26-00453%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | SINGLE_FAMILY | Contractor unknown | 0</description>
+      <guid isPermaLink="false">ID:IDAHO FALLS:RES26-00453</guid>
+    </item>
+    <item>
+      <title>[15] Idaho Falls: Res New Construction Permit — 5455 Kelly Ann Dr</title>
+      <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27RES26-00454%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | SINGLE_FAMILY | Contractor unknown | 0</description>
+      <guid isPermaLink="false">ID:IDAHO FALLS:RES26-00454</guid>
     </item>
     <item>
       <title>[45] Boise: Milwaukee Single family home — 2966 N MILWAUKEE ST, Boise ID 83704</title>
@@ -618,6 +864,12 @@
       <link>https://portal.iworq.net/EAGLE/permit/600/29957705</link>
       <description>Stage unknown | SINGLE_FAMILY | Solitude Homes Inc | 0</description>
       <guid isPermaLink="false">ID:EAGLE:269441</guid>
+    </item>
+    <item>
+      <title>[30] Idaho Falls: Com New Construction Permit — 2865 N 15th E</title>
+      <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27COM26-00123%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | COMMERCIAL | Contractor unknown | 0</description>
+      <guid isPermaLink="false">ID:IDAHO FALLS:COM26-00123</guid>
     </item>
     <item>
       <title>[27] Boise: HR 18-01 — 6103 E PROMINENCE CT, Boise ID 83716</title>
@@ -753,6 +1005,12 @@
       <guid isPermaLink="false">ID:HAYDEN:PB26-0509</guid>
     </item>
     <item>
+      <title>[30] Idaho Falls: Com New Construction Permit — 220 S Woodruff Ave</title>
+      <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27COM26-00119%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | COMMERCIAL | Contractor unknown | 0</description>
+      <guid isPermaLink="false">ID:IDAHO FALLS:COM26-00119</guid>
+    </item>
+    <item>
       <title>[27] Kootenai County: SFR w/ATTACHED GARAGE | Olsen Residence — 32475 [TEMP] N</title>
       <link>https://kcgov.us/Archive/ViewFile/Item/3620</link>
       <description>Issued | SINGLE_FAMILY | BENTON DEVELOPMENT INC | 1,012,215</description>
@@ -805,6 +1063,12 @@
       <link>https://kcgov.us/Archive/ViewFile/Item/3620</link>
       <description>Issued | SINGLE_FAMILY | Contractor unknown | 0</description>
       <guid isPermaLink="false">ID:KOOTENAI COUNTY:RES26-1698</guid>
+    </item>
+    <item>
+      <title>[15] Idaho Falls: Res New Construction Permit — 5381 Rye Dr</title>
+      <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27RES26-00648%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | SINGLE_FAMILY | Contractor unknown | 0</description>
+      <guid isPermaLink="false">ID:IDAHO FALLS:RES26-00648</guid>
     </item>
     <item>
       <title>[20] Meridian: New SFR - Two-Story, 5 Bedroom, 3.5 Bathroom, 2-Car Garage + Boat Bay, Covered Entry and Covered Patio — 6070 N ARCTIC FOX WAY</title>
@@ -903,6 +1167,12 @@
       <guid isPermaLink="false">ID:BOISE:BLD26-02910</guid>
     </item>
     <item>
+      <title>[15] Idaho Falls: Res New Construction Permit — 1132 Walsh St</title>
+      <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27RES26-00565%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | SINGLE_FAMILY | Contractor unknown | 0</description>
+      <guid isPermaLink="false">ID:IDAHO FALLS:RES26-00565</guid>
+    </item>
+    <item>
       <title>[45] Meridian: NEW 1984 SQ FT TOWNHOME WITH 523 SQ FT ATTACHED GARAGE — 5622 W WILDFIRE DR</title>
       <link>https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf</link>
       <description>Issued | MULTIFAMILY | HUBBLE HOMES | 206,751</description>
@@ -937,276 +1207,6 @@
       <link>https://portal.iworq.net/EAGLE/permit/600/29913574</link>
       <description>Stage unknown | MULTIFAMILY | TRESIDIO HOMES | 0</description>
       <guid isPermaLink="false">ID:EAGLE:269161</guid>
-    </item>
-    <item>
-      <title>[25] Kootenai County: NEW SFR w/ATTACHED GARAGE | ATLAS BUILDING — 11699 [TEMP] N Fox Hole</title>
-      <link>https://kcgov.us/Archive/ViewFile/Item/3620</link>
-      <description>Issued | SINGLE_FAMILY | ATLAS BUILDING GROUP LLC | 668,099</description>
-      <guid isPermaLink="false">ID:KOOTENAI COUNTY:RES26-1496</guid>
-    </item>
-    <item>
-      <title>[20] Meridian: NEW 1984 SQ FT SINGLE FAMILY DWELLING WITH 523 SQ FT ATTACHED GARAGE — 5648 W WILDFIRE DR</title>
-      <link>https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf</link>
-      <description>Issued | SINGLE_FAMILY | HUBBLE HOMES | 206,751</description>
-      <guid isPermaLink="false">ID:MERIDIAN:R-NEW-2026-0961</guid>
-    </item>
-    <item>
-      <title>[20] Eagle: New Home — 7030 W CRISTOBAL DR</title>
-      <link>https://portal.iworq.net/EAGLE/permit/600/29913756</link>
-      <description>Stage unknown | SINGLE_FAMILY | Toll Bros, Inc | 0</description>
-      <guid isPermaLink="false">ID:EAGLE:269166</guid>
-    </item>
-    <item>
-      <title>[20] Eagle: New Home — 6678 W VELINO CT</title>
-      <link>https://portal.iworq.net/EAGLE/permit/600/29913174</link>
-      <description>Stage unknown | SINGLE_FAMILY | Toll Bros, Inc | 0</description>
-      <guid isPermaLink="false">ID:EAGLE:269160</guid>
-    </item>
-    <item>
-      <title>[20] Eagle: New Home — 1610 W DEADWOOD ST</title>
-      <link>https://portal.iworq.net/EAGLE/permit/600/29913053</link>
-      <description>Stage unknown | SINGLE_FAMILY | Core Building Co | 0</description>
-      <guid isPermaLink="false">ID:EAGLE:269156</guid>
-    </item>
-    <item>
-      <title>[20] Eagle: New Home — 6352 W SOLLAS CT</title>
-      <link>https://portal.iworq.net/EAGLE/permit/600/29912082</link>
-      <description>Stage unknown | SINGLE_FAMILY | TRESIDIO HOMES | 0</description>
-      <guid isPermaLink="false">ID:EAGLE:269148</guid>
-    </item>
-    <item>
-      <title>[20] Eagle: New Home — 6588 W SOLLAS DR</title>
-      <link>https://portal.iworq.net/EAGLE/permit/600/29911980</link>
-      <description>Stage unknown | SINGLE_FAMILY | TRESIDIO HOMES | 0</description>
-      <guid isPermaLink="false">ID:EAGLE:269144</guid>
-    </item>
-    <item>
-      <title>[20] Eagle: New Home — 5455 W SATINWOOD LN</title>
-      <link>https://portal.iworq.net/EAGLE/permit/600/29905541</link>
-      <description>Stage unknown | SINGLE_FAMILY | Brighton Homes Idaho Inc | 0</description>
-      <guid isPermaLink="false">ID:EAGLE:269077</guid>
-    </item>
-    <item>
-      <title>[20] Boise: 13-17 Barnwood #3 — 7224 S KANARA AVE, Boise ID 83709</title>
-      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00W8U&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
-      <description>Issued | SINGLE_FAMILY | COREY BARTON HOMES INC | 169,490</description>
-      <guid isPermaLink="false">ID:BOISE:BLD26-03219</guid>
-    </item>
-    <item>
-      <title>[20] Boise: 15-17 Barnwood #3 — 7248 S KANARA AVE, Boise ID 83709</title>
-      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00W3V&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
-      <description>Issued | SINGLE_FAMILY | COREY BARTON HOMES INC | 155,990</description>
-      <guid isPermaLink="false">ID:BOISE:BLD26-03200</guid>
-    </item>
-    <item>
-      <title>[20] Boise: 14-17 Barnwood #3 — 7236 S KANARA AVE, Boise ID 83709</title>
-      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00W3U&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
-      <description>Issued | SINGLE_FAMILY | COREY BARTON HOMES INC | 157,990</description>
-      <guid isPermaLink="false">ID:BOISE:BLD26-03199</guid>
-    </item>
-    <item>
-      <title>[20] Boise: Lot 01, Blk 01 Easy Street Sub — 506 W HIGHLAND ST, Boise ID 83706</title>
-      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00SSF&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
-      <description>Issued | SINGLE_FAMILY | WEST RIDGE HOMES | 300,000</description>
-      <guid isPermaLink="false">ID:BOISE:BLD26-02810</guid>
-    </item>
-    <item>
-      <title>[42] Boise: Veolia Bethel Well — 7180 W BETHEL ST, Boise ID 83704</title>
-      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=003BB&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
-      <description>Issued | COMMERCIAL | THE EWING COMPANY INC | 4,854,138</description>
-      <guid isPermaLink="false">ID:BOISE:BLD26-00280</guid>
-    </item>
-    <item>
-      <title>[25] Kootenai County: NEW SFR w/ATTACHED GARAGE | Hammer — 4820 W Solitaire Rd</title>
-      <link>https://kcgov.us/Archive/ViewFile/Item/3616</link>
-      <description>Issued | SINGLE_FAMILY | THOMAS MILLER CONSTRUCTION | 736,870</description>
-      <guid isPermaLink="false">ID:KOOTENAI COUNTY:RES26-0747</guid>
-    </item>
-    <item>
-      <title>[25] Boise: Hewitt Residence — 3518 N 36TH ST, Boise ID 83703</title>
-      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00UKP&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
-      <description>Issued | SINGLE_FAMILY | Justin Cafferty | 750,000</description>
-      <guid isPermaLink="false">ID:BOISE:BLD26-03002</guid>
-    </item>
-    <item>
-      <title>[20] Eagle: New Home — 1964 N SAND SPRINGS WAY</title>
-      <link>https://portal.iworq.net/EAGLE/permit/600/29910463</link>
-      <description>Stage unknown | SINGLE_FAMILY | Toll Bros, Inc | 0</description>
-      <guid isPermaLink="false">ID:EAGLE:269126</guid>
-    </item>
-    <item>
-      <title>[20] Eagle: New Home — 1861 N CAWOOD WAY</title>
-      <link>https://portal.iworq.net/EAGLE/permit/600/29909319</link>
-      <description>Stage unknown | SINGLE_FAMILY | Toll Bros, Inc | 0</description>
-      <guid isPermaLink="false">ID:EAGLE:269111</guid>
-    </item>
-    <item>
-      <title>[20] Eagle: New Home — 8337 Maclachlan Dr</title>
-      <link>https://portal.iworq.net/EAGLE/permit/600/29907451</link>
-      <description>Stage unknown | SINGLE_FAMILY | AVIMOR DEVELOPMENT LLC | 0</description>
-      <guid isPermaLink="false">ID:EAGLE:269101</guid>
-    </item>
-    <item>
-      <title>[20] Eagle: New Home — 6423 W One Tree Place</title>
-      <link>https://portal.iworq.net/EAGLE/permit/600/29906433</link>
-      <description>Stage unknown | SINGLE_FAMILY | TRESIDIO HOMES | 0</description>
-      <guid isPermaLink="false">ID:EAGLE:269089</guid>
-    </item>
-    <item>
-      <title>[20] Canyon County: NEW SFR W/ ATTACHED GARAGE AND RV BAY — 14301 RED RIVER AVE, Nampa   836510000</title>
-      <link>https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1</link>
-      <description>Issued | SINGLE_FAMILY | ZZ CONSTRUCTION | 366,714</description>
-      <guid isPermaLink="false">ID:CANYON COUNTY:BP2026-0848</guid>
-    </item>
-    <item>
-      <title>[45] Boise: 1424 S. Denver Ave — 1424 S DENVER AVE, Boise ID 83706</title>
-      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00SFD&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
-      <description>Issued | MULTIFAMILY | CHAMNESS CONSTRUCTION AND DESIGN, LLC | 250,000</description>
-      <guid isPermaLink="false">ID:BOISE:BLD26-02772</guid>
-    </item>
-    <item>
-      <title>[35] Eagle: Mailbox structure for Mailboxes and Parcels — S050832540</title>
-      <link>https://portal.iworq.net/EAGLE/permit/600/29902824</link>
-      <description>Stage unknown | COMMERCIAL | Conger Management Group | 0</description>
-      <guid isPermaLink="false">ID:EAGLE:269049</guid>
-    </item>
-    <item>
-      <title>[25] Kootenai County: NEW SFR w/ATTACHED GARAGE | Timbered Ridge — 4384 (TEMP) W GEMINI LN</title>
-      <link>https://kcgov.us/Archive/ViewFile/Item/3616</link>
-      <description>Issued | SINGLE_FAMILY | TIMBERED RIDGE HOMES LLC | 576,982</description>
-      <guid isPermaLink="false">ID:KOOTENAI COUNTY:RES26-1853</guid>
-    </item>
-    <item>
-      <title>[20] Meridian: New Single Family Home — 3135 E MARDIA ST</title>
-      <link>https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf</link>
-      <description>Issued | SINGLE_FAMILY | HHS CONSTRUCTION LLC | 365,386</description>
-      <guid isPermaLink="false">ID:MERIDIAN:R-NEW-2026-0989</guid>
-    </item>
-    <item>
-      <title>[20] Eagle: New Home — 6158 W Largo Ct</title>
-      <link>https://portal.iworq.net/EAGLE/permit/600/29905253</link>
-      <description>Stage unknown | SINGLE_FAMILY | Core Building Co | 0</description>
-      <guid isPermaLink="false">ID:EAGLE:269074</guid>
-    </item>
-    <item>
-      <title>[20] Eagle: New Home — 1711 W Deadwood Ct</title>
-      <link>https://portal.iworq.net/EAGLE/permit/600/29905085</link>
-      <description>Stage unknown | SINGLE_FAMILY | Core Building Co | 0</description>
-      <guid isPermaLink="false">ID:EAGLE:269072</guid>
-    </item>
-    <item>
-      <title>[45] Boise: 1426 S Denver Ave Townhouse — 1426 S DENVER AVE, Boise ID 83706</title>
-      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00QPP&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
-      <description>Issued | MULTIFAMILY | CHAMNESS CONSTRUCTION AND DESIGN, LLC | 440,000</description>
-      <guid isPermaLink="false">ID:BOISE:BLD26-02557</guid>
-    </item>
-    <item>
-      <title>[45] Boise: 1428 S Denver Ave Townhouse — 1428 S DENVER AVE, Boise ID 83706</title>
-      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00QPN&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
-      <description>Issued | MULTIFAMILY | CHAMNESS CONSTRUCTION AND DESIGN, LLC | 440,000</description>
-      <guid isPermaLink="false">ID:BOISE:BLD26-02556</guid>
-    </item>
-    <item>
-      <title>[20] Meridian: Building of a new single family home — 4694 N BRANDY CREEK AVE</title>
-      <link>https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf</link>
-      <description>Issued | SINGLE_FAMILY | BILTMORE CO LLC | 299,384</description>
-      <guid isPermaLink="false">ID:MERIDIAN:R-NEW-2026-0955</guid>
-    </item>
-    <item>
-      <title>[20] Eagle: New Home — 8351 Maclachlan Dr</title>
-      <link>https://portal.iworq.net/EAGLE/permit/600/29901270</link>
-      <description>Issued | SINGLE_FAMILY | AVIMOR DEVELOPMENT LLC | 0</description>
-      <guid isPermaLink="false">ID:EAGLE:269029</guid>
-    </item>
-    <item>
-      <title>[20] Eagle: New Home — 6920 W YUMA ST</title>
-      <link>https://portal.iworq.net/EAGLE/permit/600/29900452</link>
-      <description>Stage unknown | SINGLE_FAMILY | Toll Bros, Inc | 0</description>
-      <guid isPermaLink="false">ID:EAGLE:269019</guid>
-    </item>
-    <item>
-      <title>[20] Eagle: NEW HOME — 2826 N RIDER STONE AVE</title>
-      <link>https://portal.iworq.net/EAGLE/permit/600/29881108</link>
-      <description>Stage unknown | SINGLE_FAMILY | RTL HOMES LLC | 0</description>
-      <guid isPermaLink="false">ID:EAGLE:268833</guid>
-    </item>
-    <item>
-      <title>[20] Eagle: New Home — 7450 W MILLHOUSE ST</title>
-      <link>https://portal.iworq.net/EAGLE/permit/600/29881083</link>
-      <description>Stage unknown | SINGLE_FAMILY | RTL HOMES LLC | 0</description>
-      <guid isPermaLink="false">ID:EAGLE:268831</guid>
-    </item>
-    <item>
-      <title>[20] Eagle: New Home — 7434 W MILLHOUSE ST</title>
-      <link>https://portal.iworq.net/EAGLE/permit/600/29880994</link>
-      <description>Stage unknown | SINGLE_FAMILY | RTL HOMES LLC | 0</description>
-      <guid isPermaLink="false">ID:EAGLE:268828</guid>
-    </item>
-    <item>
-      <title>[20] Hayden: SINGLE FAMILY RESIDENCE — 471 E SANDMYRTLE AVE</title>
-      <link>https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued11-2026.pdf?t=202612030754240#page=2</link>
-      <description>Issued | SINGLE_FAMILY | ANTHEM PACIFIC HOMES LLC | 399,042</description>
-      <guid isPermaLink="false">ID:HAYDEN:PB26-0494</guid>
-    </item>
-    <item>
-      <title>[62] Boise: Building H (Type 5) — 2215 W VICTORY RD, Boise ID 83705</title>
-      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00G5F&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
-      <description>Issued | MULTIFAMILY | ROUNDHOUSE CONSTRUCTION, LLC | 4,000,000</description>
-      <guid isPermaLink="false">ID:BOISE:BLD26-01555</guid>
-    </item>
-    <item>
-      <title>[62] Boise: Building D (Type 5) — 2361 W VICTORY RD, Boise ID 83705</title>
-      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00G5E&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
-      <description>Issued | MULTIFAMILY | ROUNDHOUSE CONSTRUCTION, LLC | 4,000,000</description>
-      <guid isPermaLink="false">ID:BOISE:BLD26-01554</guid>
-    </item>
-    <item>
-      <title>[62] Boise: Building C (Type 5) — 2521 W VICTORY RD, Boise ID 83705</title>
-      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00G5D&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
-      <description>Issued | MULTIFAMILY | ROUNDHOUSE CONSTRUCTION, LLC | 4,000,000</description>
-      <guid isPermaLink="false">ID:BOISE:BLD26-01553</guid>
-    </item>
-    <item>
-      <title>[62] Boise: Building A (Type 5) — 2455 W VICTORY RD, Boise ID 83705</title>
-      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00G5B&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
-      <description>Issued | MULTIFAMILY | ROUNDHOUSE CONSTRUCTION, LLC | 4,000,000</description>
-      <guid isPermaLink="false">ID:BOISE:BLD26-01552</guid>
-    </item>
-    <item>
-      <title>[45] Meridian: New single family dwelling town home unit — 3949 E DITMARS DR</title>
-      <link>https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf</link>
-      <description>Issued | MULTIFAMILY | River valley framing llc | 170,767</description>
-      <guid isPermaLink="false">ID:MERIDIAN:R-NEW-2026-0938</guid>
-    </item>
-    <item>
-      <title>[42] Boise: Homewood Suites Boise - Whitewater Village — 3274 W MAIN ST, Boise ID 83702</title>
-      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00M7D&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
-      <description>Issued | COMMERCIAL | ENGINEERED STRUCTURES, INC. | 1,400,000</description>
-      <guid isPermaLink="false">ID:BOISE:BLD26-02077</guid>
-    </item>
-    <item>
-      <title>[25] Kootenai County: NEW SFR w/ATTACHED GARAGE | Grossman — 17042 [TEMP] S LAZURITE DR</title>
-      <link>https://kcgov.us/Archive/ViewFile/Item/3616</link>
-      <description>Issued | SINGLE_FAMILY | PATAP CONSTRUCTION LLC | 768,657</description>
-      <guid isPermaLink="false">ID:KOOTENAI COUNTY:RES26-0473</guid>
-    </item>
-    <item>
-      <title>[20] Meridian: NEW SFD HORSE MEADOWS #3 LOT 8 BLK 7 — 788 N BILTMORE AVE</title>
-      <link>https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf</link>
-      <description>Issued | SINGLE_FAMILY | KB HOME IDAHO LLC | 215,071</description>
-      <guid isPermaLink="false">ID:MERIDIAN:R-NEW-2026-0965</guid>
-    </item>
-    <item>
-      <title>[20] Eagle: New Home — 8329 ROGERS WAY</title>
-      <link>https://portal.iworq.net/EAGLE/permit/600/29898656</link>
-      <description>Stage unknown | SINGLE_FAMILY | TRESIDIO HOMES | 0</description>
-      <guid isPermaLink="false">ID:EAGLE:268993</guid>
-    </item>
-    <item>
-      <title>[20] Boise: 4-17 Barnwood #3 — 7035 W STEADING ST, Boise ID 83709</title>
-      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00U60&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
-      <description>Issued | SINGLE_FAMILY | COREY BARTON HOMES INC | 259,990</description>
-      <guid isPermaLink="false">ID:BOISE:BLD26-02971</guid>
     </item>
   </channel>
 </rss>
