@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T19:44:19+00:00",
+  "generated_at": "2026-12-06T20:04:00+00:00",
   "issuer": "Nampa",
   "issue_date_start": "2026-09-08",
   "issue_date_end": "2026-12-06",
@@ -219,6 +219,46 @@
       ]
     },
     {
+      "key": "ID:NAMPA:RES-19123-2026",
+      "state": "ID",
+      "issuer": "Nampa",
+      "permit_id": "RES-19123-2026",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-04",
+      "project_name": "NEW SFD LT15 BLK01 Stoddard Crossing",
+      "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/6354f09c-8956-48c8-969e-90b48afaeacd",
+      "named_parties": [
+        {
+          "name": "Richmond American Homes of Idaho INC",
+          "role": "contractor",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/6354f09c-8956-48c8-969e-90b48afaeacd",
+          "source_role": "Registered Building Contractor"
+        }
+      ]
+    },
+    {
+      "key": "ID:NAMPA:RES-19136-2026",
+      "state": "ID",
+      "issuer": "Nampa",
+      "permit_id": "RES-19136-2026",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-04",
+      "project_name": "NEW SFD LT03 BLK13 FRANKLIN VILLAGE NORTH #4",
+      "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/eebe7c08-68e6-4e96-b781-fd0239b39179",
+      "named_parties": [
+        {
+          "name": "Hubble Homes LLC",
+          "role": "contractor",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/eebe7c08-68e6-4e96-b781-fd0239b39179",
+          "source_role": "Registered Building Contractor"
+        }
+      ]
+    },
+    {
       "key": "ID:NAMPA:RES-19139-2026",
       "state": "ID",
       "issuer": "Nampa",
@@ -279,6 +319,126 @@
       ]
     },
     {
+      "key": "ID:NAMPA:RES-19149-2026",
+      "state": "ID",
+      "issuer": "Nampa",
+      "permit_id": "RES-19149-2026",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-04",
+      "project_name": "NEW SFD LT01 BLK11 SPRING SHORES #4",
+      "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/fb29ef1e-3c96-4f3c-960d-fd77d2503377",
+      "named_parties": [
+        {
+          "name": "CBH Homes Inc",
+          "role": "contractor",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/fb29ef1e-3c96-4f3c-960d-fd77d2503377",
+          "source_role": "Registered Building Contractor"
+        }
+      ]
+    },
+    {
+      "key": "ID:NAMPA:RES-19150-2026",
+      "state": "ID",
+      "issuer": "Nampa",
+      "permit_id": "RES-19150-2026",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-04",
+      "project_name": "NEW SFD LT02 BLK11 SPRING SHORES #4",
+      "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/ada4c860-5490-4555-b47e-d02bc9d4709b",
+      "named_parties": [
+        {
+          "name": "CBH Homes Inc",
+          "role": "contractor",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/ada4c860-5490-4555-b47e-d02bc9d4709b",
+          "source_role": "Registered Building Contractor"
+        }
+      ]
+    },
+    {
+      "key": "ID:NAMPA:RES-19151-2026",
+      "state": "ID",
+      "issuer": "Nampa",
+      "permit_id": "RES-19151-2026",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-04",
+      "project_name": "NEW SFD LT03 BLK11 SPRING SHORES #4",
+      "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/69b13f98-6a15-44c5-a762-b01a15447cef",
+      "named_parties": [
+        {
+          "name": "CBH Homes Inc",
+          "role": "contractor",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/69b13f98-6a15-44c5-a762-b01a15447cef",
+          "source_role": "Registered Building Contractor"
+        }
+      ]
+    },
+    {
+      "key": "ID:NAMPA:RES-19153-2026",
+      "state": "ID",
+      "issuer": "Nampa",
+      "permit_id": "RES-19153-2026",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-04",
+      "project_name": "NEW SFD LT03 BLK12 SPRING SHORES #4",
+      "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/409b3ff3-e898-422f-b976-1d8cddfedac5",
+      "named_parties": [
+        {
+          "name": "CBH Homes Inc",
+          "role": "contractor",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/409b3ff3-e898-422f-b976-1d8cddfedac5",
+          "source_role": "Registered Building Contractor"
+        }
+      ]
+    },
+    {
+      "key": "ID:NAMPA:RES-19154-2026",
+      "state": "ID",
+      "issuer": "Nampa",
+      "permit_id": "RES-19154-2026",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-04",
+      "project_name": "NEW SFD LT02 BLK14 SPRING SHORES #4",
+      "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/d66c0360-9aff-472c-a338-423a48a10ff8",
+      "named_parties": [
+        {
+          "name": "CBH Homes Inc",
+          "role": "contractor",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/d66c0360-9aff-472c-a338-423a48a10ff8",
+          "source_role": "Registered Building Contractor"
+        }
+      ]
+    },
+    {
+      "key": "ID:NAMPA:RES-19156-2026",
+      "state": "ID",
+      "issuer": "Nampa",
+      "permit_id": "RES-19156-2026",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-04",
+      "project_name": "NEW SFD LT04 BLK14 SPRING SHORES #4",
+      "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/ba0abfb5-0888-4dda-a205-5879449d7033",
+      "named_parties": [
+        {
+          "name": "CBH Homes Inc",
+          "role": "contractor",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/ba0abfb5-0888-4dda-a205-5879449d7033",
+          "source_role": "Registered Building Contractor"
+        }
+      ]
+    },
+    {
       "key": "ID:NAMPA:RES-19159-2026",
       "state": "ID",
       "issuer": "Nampa",
@@ -294,6 +454,46 @@
           "name": "KB Home Idaho LLC",
           "role": "contractor",
           "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/1103ae98-9a3b-4a71-afdb-aa272fa2aa3c",
+          "source_role": "Registered Building Contractor"
+        }
+      ]
+    },
+    {
+      "key": "ID:NAMPA:RES-19163-2026",
+      "state": "ID",
+      "issuer": "Nampa",
+      "permit_id": "RES-19163-2026",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-04",
+      "project_name": "NEW SFD LT05 BLK14 SPRING SHORES #4",
+      "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/482a4d82-9b5c-4afe-b0b0-6551980ba78e",
+      "named_parties": [
+        {
+          "name": "CBH Homes Inc",
+          "role": "contractor",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/482a4d82-9b5c-4afe-b0b0-6551980ba78e",
+          "source_role": "Registered Building Contractor"
+        }
+      ]
+    },
+    {
+      "key": "ID:NAMPA:RES-19164-2026",
+      "state": "ID",
+      "issuer": "Nampa",
+      "permit_id": "RES-19164-2026",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-04",
+      "project_name": "NEW SFD LT06 BLK14 SPRING SHORES #4",
+      "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/69a1458b-6556-4fc2-90f9-e726283b4d75",
+      "named_parties": [
+        {
+          "name": "CBH Homes Inc",
+          "role": "contractor",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/69a1458b-6556-4fc2-90f9-e726283b4d75",
           "source_role": "Registered Building Contractor"
         }
       ]

@@ -7,7 +7,7 @@
     <atom:link href="https://destrynielsen-maker.github.io/Idaho_Construction_Intelligence/feeds/single-family.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 06 Dec 2026 20:02:07 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 20:22:35 +0000</lastBuildDate>
     <item>
       <title>[20] Boise: TE-L16 — 3940 E BARBER DR, Boise ID 83716</title>
       <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00TCO&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
@@ -77,6 +77,76 @@
       <description>Issued | SINGLE_FAMILY | COREY BARTON HOMES INC | 0 | Official issue date: 2026-12-04</description>
       <guid isPermaLink="false">ID:BOISE:BLD26-03415</guid>
       <pubDate>Sat, 05 Dec 2026 00:38:17 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Nampa: NEW SFD LT15 BLK01 Stoddard Crossing — 3499 S Anise Ave Nampa ID 83686</title>
+      <link>https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/6354f09c-8956-48c8-969e-90b48afaeacd</link>
+      <description>Issued | SINGLE_FAMILY | Richmond American Homes of Idaho INC | Valuation not reported | Official issue date: 2026-12-04</description>
+      <guid isPermaLink="false">ID:NAMPA:RES-19123-2026</guid>
+      <pubDate>Sun, 06 Dec 2026 20:04:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Nampa: NEW SFD LT03 BLK13 FRANKLIN VILLAGE NORTH #4 — 7642 E Westing House St Nampa ID 83687</title>
+      <link>https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/eebe7c08-68e6-4e96-b781-fd0239b39179</link>
+      <description>Issued | SINGLE_FAMILY | Hubble Homes LLC | Valuation not reported | Official issue date: 2026-12-04</description>
+      <guid isPermaLink="false">ID:NAMPA:RES-19136-2026</guid>
+      <pubDate>Sun, 06 Dec 2026 20:04:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Nampa: NEW SFD LT01 BLK11 SPRING SHORES #4 — 7188 E Spring Shores Dr Nampa ID 83687</title>
+      <link>https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/fb29ef1e-3c96-4f3c-960d-fd77d2503377</link>
+      <description>Issued | SINGLE_FAMILY | CBH Homes Inc | Valuation not reported | Official issue date: 2026-12-04</description>
+      <guid isPermaLink="false">ID:NAMPA:RES-19149-2026</guid>
+      <pubDate>Sun, 06 Dec 2026 20:04:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Nampa: NEW SFD LT02 BLK11 SPRING SHORES #4 — 7172 E Spring Shores Dr Nampa ID 83687</title>
+      <link>https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/ada4c860-5490-4555-b47e-d02bc9d4709b</link>
+      <description>Issued | SINGLE_FAMILY | CBH Homes Inc | Valuation not reported | Official issue date: 2026-12-04</description>
+      <guid isPermaLink="false">ID:NAMPA:RES-19150-2026</guid>
+      <pubDate>Sun, 06 Dec 2026 20:04:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Nampa: NEW SFD LT03 BLK11 SPRING SHORES #4 — 7156 E Spring Shores Dr Nampa ID 83687</title>
+      <link>https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/69b13f98-6a15-44c5-a762-b01a15447cef</link>
+      <description>Issued | SINGLE_FAMILY | CBH Homes Inc | Valuation not reported | Official issue date: 2026-12-04</description>
+      <guid isPermaLink="false">ID:NAMPA:RES-19151-2026</guid>
+      <pubDate>Sun, 06 Dec 2026 20:04:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Nampa: NEW SFD LT03 BLK12 SPRING SHORES #4 — 7265 E Alpine Springs Dr Nampa ID 83687</title>
+      <link>https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/409b3ff3-e898-422f-b976-1d8cddfedac5</link>
+      <description>Issued | SINGLE_FAMILY | CBH Homes Inc | Valuation not reported | Official issue date: 2026-12-04</description>
+      <guid isPermaLink="false">ID:NAMPA:RES-19153-2026</guid>
+      <pubDate>Sun, 06 Dec 2026 20:04:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Nampa: NEW SFD LT02 BLK14 SPRING SHORES #4 — 7179 E Spring Shores Dr Nampa ID 83687</title>
+      <link>https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/d66c0360-9aff-472c-a338-423a48a10ff8</link>
+      <description>Issued | SINGLE_FAMILY | CBH Homes Inc | Valuation not reported | Official issue date: 2026-12-04</description>
+      <guid isPermaLink="false">ID:NAMPA:RES-19154-2026</guid>
+      <pubDate>Sun, 06 Dec 2026 20:04:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Nampa: NEW SFD LT04 BLK14 SPRING SHORES #4 — 7155 E Spring Shores Dr Nampa ID 83687</title>
+      <link>https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/ba0abfb5-0888-4dda-a205-5879449d7033</link>
+      <description>Issued | SINGLE_FAMILY | CBH Homes Inc | Valuation not reported | Official issue date: 2026-12-04</description>
+      <guid isPermaLink="false">ID:NAMPA:RES-19156-2026</guid>
+      <pubDate>Sun, 06 Dec 2026 20:04:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Nampa: NEW SFD LT05 BLK14 SPRING SHORES #4 — 7147 E Spring Shores Dr Nampa ID 83687</title>
+      <link>https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/482a4d82-9b5c-4afe-b0b0-6551980ba78e</link>
+      <description>Issued | SINGLE_FAMILY | CBH Homes Inc | Valuation not reported | Official issue date: 2026-12-04</description>
+      <guid isPermaLink="false">ID:NAMPA:RES-19163-2026</guid>
+      <pubDate>Sun, 06 Dec 2026 20:04:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Nampa: NEW SFD LT06 BLK14 SPRING SHORES #4 — 7139 E Spring Shores Dr Nampa ID 83687</title>
+      <link>https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/69a1458b-6556-4fc2-90f9-e726283b4d75</link>
+      <description>Issued | SINGLE_FAMILY | CBH Homes Inc | Valuation not reported | Official issue date: 2026-12-04</description>
+      <guid isPermaLink="false">ID:NAMPA:RES-19164-2026</guid>
+      <pubDate>Sun, 06 Dec 2026 20:04:00 +0000</pubDate>
     </item>
     <item>
       <title>[15] Idaho Falls: Res New Construction Permit — 6533 Glen Abby Ln</title>
@@ -1337,76 +1407,6 @@
       <link>https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf</link>
       <description>Issued | SINGLE_FAMILY | BLACKROCK HOMES LLC | 154,908 | Official issue date: 2026-11-02</description>
       <guid isPermaLink="false">ID:MERIDIAN:R-NEW-2026-0951</guid>
-      <pubDate>Thu, 26 Nov 2026 09:25:03 +0000</pubDate>
-    </item>
-    <item>
-      <title>[20] Meridian: New single family dwelling — 1695 E OVERT DR</title>
-      <link>https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf</link>
-      <description>Issued | SINGLE_FAMILY | BLACKROCK HOMES LLC | 149,727 | Official issue date: 2026-11-02</description>
-      <guid isPermaLink="false">ID:MERIDIAN:R-NEW-2026-0950</guid>
-      <pubDate>Thu, 26 Nov 2026 09:25:03 +0000</pubDate>
-    </item>
-    <item>
-      <title>[20] Meridian: New single family dwelling — 1681 E OVERT DR</title>
-      <link>https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf</link>
-      <description>Issued | SINGLE_FAMILY | BLACKROCK HOMES LLC | 155,566 | Official issue date: 2026-11-02</description>
-      <guid isPermaLink="false">ID:MERIDIAN:R-NEW-2026-0949</guid>
-      <pubDate>Thu, 26 Nov 2026 09:25:03 +0000</pubDate>
-    </item>
-    <item>
-      <title>[20] Meridian: New single family dwelling — 1673 E OVERT DR</title>
-      <link>https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf</link>
-      <description>Issued | SINGLE_FAMILY | BLACKROCK HOMES LLC | 149,727 | Official issue date: 2026-11-02</description>
-      <guid isPermaLink="false">ID:MERIDIAN:R-NEW-2026-0948</guid>
-      <pubDate>Thu, 26 Nov 2026 09:25:03 +0000</pubDate>
-    </item>
-    <item>
-      <title>[20] Meridian: NEW SINGLE FAMILY RESIDENTIAL — 1983 W SMOKEY LAKE DR</title>
-      <link>https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf</link>
-      <description>Issued | SINGLE_FAMILY | TH CONSTRUCTION LLC | 289,861 | Official issue date: 2026-11-02</description>
-      <guid isPermaLink="false">ID:MERIDIAN:R-NEW-2026-0885</guid>
-      <pubDate>Thu, 26 Nov 2026 09:25:03 +0000</pubDate>
-    </item>
-    <item>
-      <title>[20] Eagle: New Home — 3830 N TEMPLETON PL</title>
-      <link>https://portal.iworq.net/EAGLE/permit/600/29892463</link>
-      <description>Issued | SINGLE_FAMILY | COPPER CANYON HOMES LLC | 0 | Official issue date: 2026-11-24</description>
-      <guid isPermaLink="false">ID:EAGLE:268949</guid>
-      <pubDate>Tue, 03 Nov 2026 00:56:08 +0000</pubDate>
-    </item>
-    <item>
-      <title>[20] Canyon County: NEW SFR W/ ATTACHED GARAGE — 14328 SALADO CREEK AVE, Nampa   836510000</title>
-      <link>https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1</link>
-      <description>Issued | SINGLE_FAMILY | BROOKSTONE CUSTOM HOMES | 440,886 | Official issue date: 2026-11-12</description>
-      <guid isPermaLink="false">ID:CANYON COUNTY:BP2026-0839</guid>
-      <pubDate>Thu, 05 Nov 2026 19:55:01 +0000</pubDate>
-    </item>
-    <item>
-      <title>[15] Post Falls: New Single Family Residential — 2689 N NEPTUNE ST, POST FALLS ID 83854</title>
-      <link>https://gis.postfalls.gov/server/rest/services/Building_Permits/FeatureServer/17</link>
-      <description>Issued | SINGLE_FAMILY | Contractor unknown | 235,320 | Official issue date: 2026-11-02</description>
-      <guid isPermaLink="false">ID:POST FALLS:BLDR-26-863</guid>
-      <pubDate>Tue, 03 Nov 2026 23:20:26 +0000</pubDate>
-    </item>
-    <item>
-      <title>[15] Hailey: New single-family building — 190 Sand Badger Dr.</title>
-      <link>https://haileycityhall.org/wp-content/uploads/2026/12/11-November-Detailed-Month_Year-End-Final.pdf#page=1</link>
-      <description>Issued | SINGLE_FAMILY | Contractor unknown | 320,112 | Official issue date: 2026-11-02</description>
-      <guid isPermaLink="false">ID:HAILEY:26-200</guid>
-      <pubDate>Thu, 03 Dec 2026 00:52:48 +0000</pubDate>
-    </item>
-    <item>
-      <title>[20] Meridian: New Single Family Residential New — 3085 E MARDIA ST</title>
-      <link>https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf</link>
-      <description>Issued | SINGLE_FAMILY | HHS CONSTRUCTION LLC | 385,009 | Official issue date: 2026-10-30</description>
-      <guid isPermaLink="false">ID:MERIDIAN:R-NEW-2026-0988</guid>
-      <pubDate>Thu, 26 Nov 2026 09:25:03 +0000</pubDate>
-    </item>
-    <item>
-      <title>[20] Meridian: New Single Family Residential — 2661 E DARCY CT</title>
-      <link>https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf</link>
-      <description>Issued | SINGLE_FAMILY | HIGHLAND HOMES LLC | 394,354 | Official issue date: 2026-10-30</description>
-      <guid isPermaLink="false">ID:MERIDIAN:R-NEW-2026-0866</guid>
       <pubDate>Thu, 26 Nov 2026 09:25:03 +0000</pubDate>
     </item>
   </channel>

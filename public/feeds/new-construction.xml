@@ -7,7 +7,7 @@
     <atom:link href="https://destrynielsen-maker.github.io/Idaho_Construction_Intelligence/feeds/new-construction.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 06 Dec 2026 20:02:07 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 20:22:35 +0000</lastBuildDate>
     <item>
       <title>[42] Boise: MICRON ID1 B170A Well #9 Wellhouse — 8000 S FEDERAL WAY, Boise ID 83716</title>
       <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00TID&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
@@ -91,6 +91,76 @@
       <description>Issued | SINGLE_FAMILY | COREY BARTON HOMES INC | 0 | Official issue date: 2026-12-04</description>
       <guid isPermaLink="false">ID:BOISE:BLD26-03415</guid>
       <pubDate>Sat, 05 Dec 2026 00:38:17 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Nampa: NEW SFD LT15 BLK01 Stoddard Crossing — 3499 S Anise Ave Nampa ID 83686</title>
+      <link>https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/6354f09c-8956-48c8-969e-90b48afaeacd</link>
+      <description>Issued | SINGLE_FAMILY | Richmond American Homes of Idaho INC | Valuation not reported | Official issue date: 2026-12-04</description>
+      <guid isPermaLink="false">ID:NAMPA:RES-19123-2026</guid>
+      <pubDate>Sun, 06 Dec 2026 20:04:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Nampa: NEW SFD LT03 BLK13 FRANKLIN VILLAGE NORTH #4 — 7642 E Westing House St Nampa ID 83687</title>
+      <link>https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/eebe7c08-68e6-4e96-b781-fd0239b39179</link>
+      <description>Issued | SINGLE_FAMILY | Hubble Homes LLC | Valuation not reported | Official issue date: 2026-12-04</description>
+      <guid isPermaLink="false">ID:NAMPA:RES-19136-2026</guid>
+      <pubDate>Sun, 06 Dec 2026 20:04:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Nampa: NEW SFD LT01 BLK11 SPRING SHORES #4 — 7188 E Spring Shores Dr Nampa ID 83687</title>
+      <link>https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/fb29ef1e-3c96-4f3c-960d-fd77d2503377</link>
+      <description>Issued | SINGLE_FAMILY | CBH Homes Inc | Valuation not reported | Official issue date: 2026-12-04</description>
+      <guid isPermaLink="false">ID:NAMPA:RES-19149-2026</guid>
+      <pubDate>Sun, 06 Dec 2026 20:04:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Nampa: NEW SFD LT02 BLK11 SPRING SHORES #4 — 7172 E Spring Shores Dr Nampa ID 83687</title>
+      <link>https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/ada4c860-5490-4555-b47e-d02bc9d4709b</link>
+      <description>Issued | SINGLE_FAMILY | CBH Homes Inc | Valuation not reported | Official issue date: 2026-12-04</description>
+      <guid isPermaLink="false">ID:NAMPA:RES-19150-2026</guid>
+      <pubDate>Sun, 06 Dec 2026 20:04:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Nampa: NEW SFD LT03 BLK11 SPRING SHORES #4 — 7156 E Spring Shores Dr Nampa ID 83687</title>
+      <link>https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/69b13f98-6a15-44c5-a762-b01a15447cef</link>
+      <description>Issued | SINGLE_FAMILY | CBH Homes Inc | Valuation not reported | Official issue date: 2026-12-04</description>
+      <guid isPermaLink="false">ID:NAMPA:RES-19151-2026</guid>
+      <pubDate>Sun, 06 Dec 2026 20:04:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Nampa: NEW SFD LT03 BLK12 SPRING SHORES #4 — 7265 E Alpine Springs Dr Nampa ID 83687</title>
+      <link>https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/409b3ff3-e898-422f-b976-1d8cddfedac5</link>
+      <description>Issued | SINGLE_FAMILY | CBH Homes Inc | Valuation not reported | Official issue date: 2026-12-04</description>
+      <guid isPermaLink="false">ID:NAMPA:RES-19153-2026</guid>
+      <pubDate>Sun, 06 Dec 2026 20:04:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Nampa: NEW SFD LT02 BLK14 SPRING SHORES #4 — 7179 E Spring Shores Dr Nampa ID 83687</title>
+      <link>https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/d66c0360-9aff-472c-a338-423a48a10ff8</link>
+      <description>Issued | SINGLE_FAMILY | CBH Homes Inc | Valuation not reported | Official issue date: 2026-12-04</description>
+      <guid isPermaLink="false">ID:NAMPA:RES-19154-2026</guid>
+      <pubDate>Sun, 06 Dec 2026 20:04:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Nampa: NEW SFD LT04 BLK14 SPRING SHORES #4 — 7155 E Spring Shores Dr Nampa ID 83687</title>
+      <link>https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/ba0abfb5-0888-4dda-a205-5879449d7033</link>
+      <description>Issued | SINGLE_FAMILY | CBH Homes Inc | Valuation not reported | Official issue date: 2026-12-04</description>
+      <guid isPermaLink="false">ID:NAMPA:RES-19156-2026</guid>
+      <pubDate>Sun, 06 Dec 2026 20:04:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Nampa: NEW SFD LT05 BLK14 SPRING SHORES #4 — 7147 E Spring Shores Dr Nampa ID 83687</title>
+      <link>https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/482a4d82-9b5c-4afe-b0b0-6551980ba78e</link>
+      <description>Issued | SINGLE_FAMILY | CBH Homes Inc | Valuation not reported | Official issue date: 2026-12-04</description>
+      <guid isPermaLink="false">ID:NAMPA:RES-19163-2026</guid>
+      <pubDate>Sun, 06 Dec 2026 20:04:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Nampa: NEW SFD LT06 BLK14 SPRING SHORES #4 — 7139 E Spring Shores Dr Nampa ID 83687</title>
+      <link>https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/69a1458b-6556-4fc2-90f9-e726283b4d75</link>
+      <description>Issued | SINGLE_FAMILY | CBH Homes Inc | Valuation not reported | Official issue date: 2026-12-04</description>
+      <guid isPermaLink="false">ID:NAMPA:RES-19164-2026</guid>
+      <pubDate>Sun, 06 Dec 2026 20:04:00 +0000</pubDate>
     </item>
     <item>
       <title>[15] Idaho Falls: Res New Construction Permit — 6533 Glen Abby Ln</title>
@@ -1338,76 +1408,6 @@
       <description>Stage unknown | SINGLE_FAMILY | TRESIDIO HOMES | 0</description>
       <guid isPermaLink="false">ID:EAGLE:269206</guid>
       <pubDate>Tue, 10 Nov 2026 19:41:47 +0000</pubDate>
-    </item>
-    <item>
-      <title>[20] Canyon County: NEW SFR W/ ATTACHED GARAGE — 18427 BOW LN, Wilder   836760000</title>
-      <link>https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1</link>
-      <description>Building review approved, issuance not recorded | SINGLE_FAMILY | EELLS LAREN | 0 | Official building review date: 2026-11-10</description>
-      <guid isPermaLink="false">ID:CANYON COUNTY:BP2026-0857</guid>
-      <pubDate>Thu, 12 Nov 2026 00:39:58 +0000</pubDate>
-    </item>
-    <item>
-      <title>[20] Boise: 10-17 Barnwood #3 — 7155 S CHINOOK AVE, Boise ID 83709</title>
-      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00V83&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
-      <description>Issued | SINGLE_FAMILY | COREY BARTON HOMES INC | 139,990 | Official issue date: 2026-11-10</description>
-      <guid isPermaLink="false">ID:BOISE:BLD26-03086</guid>
-      <pubDate>Tue, 10 Nov 2026 19:41:47 +0000</pubDate>
-    </item>
-    <item>
-      <title>[20] Boise: 9-17 Barnwood #3 — 7173 S CHINOOK AVE, Boise ID 83709</title>
-      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00V7Z&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
-      <description>Issued | SINGLE_FAMILY | COREY BARTON HOMES INC | 164,990 | Official issue date: 2026-11-10</description>
-      <guid isPermaLink="false">ID:BOISE:BLD26-03083</guid>
-      <pubDate>Tue, 10 Nov 2026 19:41:47 +0000</pubDate>
-    </item>
-    <item>
-      <title>[20] Boise: 6-17 Barnwood #3 — 7229 S CHINOOK AVE, Boise ID 83709</title>
-      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00UM6&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
-      <description>Issued | SINGLE_FAMILY | COREY BARTON HOMES INC | 169,490 | Official issue date: 2026-11-10</description>
-      <guid isPermaLink="false">ID:BOISE:BLD26-03009</guid>
-      <pubDate>Tue, 10 Nov 2026 19:41:47 +0000</pubDate>
-    </item>
-    <item>
-      <title>[20] Boise: 1810 Euclid — 1810 S EUCLID AVE, Boise ID 83706</title>
-      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00TMI&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
-      <description>Issued | SINGLE_FAMILY | COOK BROTHERS CONSTRUCTION INC | 250,000 | Official issue date: 2026-11-10</description>
-      <guid isPermaLink="false">ID:BOISE:BLD26-02913</guid>
-      <pubDate>Wed, 11 Nov 2026 06:12:24 +0000</pubDate>
-    </item>
-    <item>
-      <title>[20] Boise: MAIN HOME Euclid — 1808 S EUCLID AVE, Boise ID 83706</title>
-      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00TMD&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
-      <description>Issued | SINGLE_FAMILY | COOK BROTHERS CONSTRUCTION INC | 250,000 | Official issue date: 2026-11-10</description>
-      <guid isPermaLink="false">ID:BOISE:BLD26-02910</guid>
-      <pubDate>Tue, 10 Nov 2026 19:41:47 +0000</pubDate>
-    </item>
-    <item>
-      <title>[15] Idaho Falls: Res New Construction Permit — 1132 Walsh St</title>
-      <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27RES26-00565%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
-      <description>Issued | SINGLE_FAMILY | Contractor unknown | 0 | Official issue date: 2026-11-10</description>
-      <guid isPermaLink="false">ID:IDAHO FALLS:RES26-00565</guid>
-      <pubDate>Sun, 06 Dec 2026 01:03:03 +0000</pubDate>
-    </item>
-    <item>
-      <title>[45] Meridian: NEW 1984 SQ FT TOWNHOME WITH 523 SQ FT ATTACHED GARAGE — 5622 W WILDFIRE DR</title>
-      <link>https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf</link>
-      <description>Issued | MULTIFAMILY | HUBBLE HOMES | 206,751 | Official issue date: 2026-11-09</description>
-      <guid isPermaLink="false">ID:MERIDIAN:R-NEW-2026-0963</guid>
-      <pubDate>Thu, 26 Nov 2026 09:25:03 +0000</pubDate>
-    </item>
-    <item>
-      <title>[45] Meridian: NEW 1984 SQ FT TOWNHOME WITH 523 SQ FT ATTACHED GARAGE — 5636 W WILDFIRE DR</title>
-      <link>https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf</link>
-      <description>Issued | MULTIFAMILY | HUBBLE HOMES | 206,751 | Official issue date: 2026-11-09</description>
-      <guid isPermaLink="false">ID:MERIDIAN:R-NEW-2026-0962</guid>
-      <pubDate>Thu, 26 Nov 2026 09:25:03 +0000</pubDate>
-    </item>
-    <item>
-      <title>[45] Meridian: NEW 1984 SQ FT TOWNHOME WITH 523 SQ FT ATTACHED GARAGE — 5660 W WILDFIRE DR</title>
-      <link>https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf</link>
-      <description>Issued | MULTIFAMILY | HUBBLE HOMES | 206,751 | Official issue date: 2026-11-09</description>
-      <guid isPermaLink="false">ID:MERIDIAN:R-NEW-2026-0960</guid>
-      <pubDate>Thu, 26 Nov 2026 09:25:03 +0000</pubDate>
     </item>
   </channel>
 </rss>
