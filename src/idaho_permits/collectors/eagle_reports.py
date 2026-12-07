@@ -38,11 +38,14 @@ ACQUISITION_REASONS = (
     "Public report directory has ambiguous documents for a selected date",
     "public report viewer navigation failed",
     "public report viewer did not deliver a PDF",
+    "public report viewer exposed ambiguous download controls",
+    "public Eagle report did not match the verified table layout",
     "document period does not match directory label",
     "two distinct reports required",
 )
 KINDS={
     ("Building Residenti","New Home-","New Home"):"New single-family dwelling",
+    ("Building Residentia","New Home-","New Home"):"New single-family dwelling",
     ("Building Residential","New Home Single","New Home"):"New single-family dwelling",
     ("Building Residential","New Home- Single","New Home"):"New single-family dwelling",
     ("Building Commercial","New Commerci","New Commercial"):"New commercial construction",
@@ -144,8 +147,8 @@ def _acquisition_failure(error):
     timed_out = isinstance(error, subprocess.TimeoutExpired)
     reason = "public archive browser exceeded its timeout" if timed_out else "public archive browser step did not complete"
     last = _as_text(error.stderr).strip().splitlines()
-    if last and last[-1].startswith("RuntimeError: "):
-        message = last[-1].removeprefix("RuntimeError: ")
+    if last and last[-1].startswith(("RuntimeError: ", "DirectoryNotReady: ")):
+        message = last[-1].split(": ", 1)[1]
         for allowed in ACQUISITION_REASONS:
             if message == allowed or (allowed.endswith(": ") and message.startswith(allowed)
                                        and re.fullmatch(r"(?:[1-5]\d\d|robots)(?:,(?:[1-5]\d\d|robots))*", message[len(allowed):])):

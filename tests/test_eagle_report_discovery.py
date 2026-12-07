@@ -91,14 +91,17 @@ class EagleDiscoveryTests(unittest.TestCase):
             with self.subTest(reason=reason), redirect_stdout(StringIO()), self.assertRaisesRegex(RuntimeError, reason):
                 acquisition.discover_reports(_DirectoryPage(snapshots(*links)), lambda: None, None, today=TODAY)
 
-    def test_missing_named_folder_waits_then_logs_only_safe_counts(self):
-        page = _DirectoryPage({acquisition.PUBLIC_ENTRY: [[('Owner information', acquisition.FOLDER)]]})
-        with redirect_stdout(StringIO()) as output, self.assertRaisesRegex(RuntimeError, 'directory did not become ready'):
-            acquisition.discover_reports(page, lambda: None, None, today=TODAY)
-        self.assertEqual(page.visits, [acquisition.PUBLIC_ENTRY])
-        self.assertEqual(page.poll, acquisition.DIRECTORY_POLLS - 1)
-        self.assertEqual(diagnostic_lines(output.getvalue()),
-                         [{'phase':'entry', 'directory_id':None, 'links':1, 'dated_reports':0, 'ready':False}])
+    def test_unrendered_entry_uses_the_known_public_building_folder(self):
+        pages = snapshots(('Building Permit Report - 11-09-2026', document(815026)),
+                          ('Building Permit Report - 11-16-2026', document(816425)))
+        pages[acquisition.PUBLIC_ENTRY] = [[('Owner information', acquisition.FOLDER)]]
+        page = _DirectoryPage(pages)
+        with redirect_stdout(StringIO()) as output:
+            result = acquisition.discover_reports(page, lambda: None, None, today=TODAY)
+        self.assertEqual(page.visits, [acquisition.PUBLIC_ENTRY, acquisition.FOLDER, REPORTS, YEAR])
+        self.assertEqual(len(result), 2)
+        self.assertEqual(diagnostic_lines(output.getvalue())[0],
+                         {'phase':'entry', 'directory_id':None, 'links':1, 'dated_reports':0, 'ready':False})
         self.assertNotIn('Owner information', output.getvalue())
 
     def test_publisher_policy_and_browser_restriction_stop_before_following_links(self):
@@ -106,7 +109,7 @@ class EagleDiscoveryTests(unittest.TestCase):
         page = _DirectoryPage(snapshots(week))
         rules = RobotFileParser()
         rules.parse(['User-agent: *', 'Disallow: /WebLink/Browse.aspx', 'Disallow: /WebLink/browse.aspx'])
-        with redirect_stdout(StringIO()), self.assertRaisesRegex(RuntimeError, 'directory did not become ready'):
+        with redirect_stdout(StringIO()), self.assertRaisesRegex(RuntimeError, 'robots policy prohibits report acquisition'):
             acquisition.discover_reports(page, lambda: None, rules, today=TODAY)
         self.assertEqual(page.visits, [acquisition.PUBLIC_ENTRY])
 

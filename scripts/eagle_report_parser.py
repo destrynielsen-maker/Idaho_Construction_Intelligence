@@ -47,7 +47,9 @@ def parse_report(path):
             if not table or any(len(r)!=19 for r in table):
                 raise ValueError('unexpected ruled table layout')
             if n==1:
-                actual=tuple(clean(table[0][i]).replace('Descriptio n','Description') for i in COLS)
+                actual=tuple(clean(table[0][i]) for i in COLS)
+                if actual[9] in {'Descriptio n', 'Descripti on'}:
+                    actual = (*actual[:9], 'Description', *actual[10:])
                 if actual not in (HEADER, CLIPPED_NUMERIC_HEADER):
                     raise ValueError('unexpected issue report columns: '+repr(actual))
                 clipped_numeric_header = actual == CLIPPED_NUMERIC_HEADER
@@ -65,6 +67,10 @@ def parse_report(path):
                 if re.fullmatch(r'Total Records:\s*\d+',r[0]):
                     totals.append(int(re.search(r'\d+',r[0]).group()))
                     continue
+                if (n == len(doc.pages) and row_number == len(table) - 1 and r[0] == 'Total Records:'
+                        and re.fullmatch(r'\d{1,2}/\d{1,2}/\d{4}', r[4]) and not any(r[1:4] + r[5:])):
+                    # The footer gives the report's print date but no record total.
+                    continue
                 if not re.fullmatch(r'\d{4,12}',r[1]):
                     raise ValueError('unrecognized nonempty report row')
                 permit_id=r[1]; issue=dt(r[2])
@@ -75,11 +81,12 @@ def parse_report(path):
                 kind=None
                 if (ptype,use) in {
                     ('Building Residenti','New Home-'),
+                    ('Building Residentia','New Home-'),
                     ('Building Residential','New Home Single'),
                     ('Building Residential','New Home- Single'),
                 }:
                     if description=='New Home': kind='New single-family dwelling'
-                    elif description=='New Townhome' and use=='New Home-': kind='New townhome'
+                    elif description=='New Townhome' and ptype=='Building Residenti' and use=='New Home-': kind='New townhome'
                 elif (ptype,use) in {('Building Commer','New Commerc'),('Building Commercial','New Commerci')}:
                     if description in ('New Commercial','Core & shell construction'): kind='New commercial construction'
                 records.append(dict(permit_number=permit_id,issued_date=issue,address=r[4],subdivision=r[7],apn=r[0] or None,contractor=r[13] or None,valuation=integer(r[15]),living_area_sqft=integer(r[8]),description=description,report_type=ptype,use_class=use,candidate_type=kind,source_page=n))
