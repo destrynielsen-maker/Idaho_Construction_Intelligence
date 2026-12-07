@@ -26,6 +26,9 @@ REPORT = re.compile(r"^Building Permit Report\s*[-–]\s*(\d{1,2})[-./](\d{1,2})
 DIRECTORY_POLLS = 32
 DIRECTORY_WAIT_MS = 250
 
+
+class DirectoryNotReady(RuntimeError):
+    pass
 def check_robots():
     r = requests.get(ROOT + "/robots.txt", headers={"User-Agent": UA}, timeout=15, allow_redirects=False)
     if r.status_code == 404:
@@ -118,7 +121,7 @@ def _directory(page, url, phase, guard, robots, ready):
         "ready": settled,
     }}), flush=True)
     if not settled:
-        raise RuntimeError("Public report directory did not become ready")
+        raise DirectoryNotReady("Public report directory did not become ready")
     return links
 
 
@@ -135,7 +138,12 @@ def discover_reports(page, guard, robots, *, today=None):
     """Follow the public labels for Building Permits, Building Permit Reports and year."""
     today = today or datetime.now(ZoneInfo("America/Boise")).date()
     cutoff = today - timedelta(days=45)
-    building = _follow_folder(page, PUBLIC_ENTRY, "entry", "Building Permits", guard, robots)
+    try:
+        building = _follow_folder(page, PUBLIC_ENTRY, "entry", "Building Permits", guard, robots)
+    except DirectoryNotReady:
+        # This is the municipality's documented public Building Permits folder.
+        # Access restrictions raise separately and never reach this fallback.
+        building = FOLDER
     reports = _follow_folder(page, building, "building-permits", "Building Permit Reports", guard, robots)
     years = sorted({str(today.year), str(cutoff.year)}, reverse=True)
     folders = _directory(page, reports, "report-folder", guard, robots,
@@ -166,6 +174,20 @@ def discover_reports(page, guard, robots, *, today=None):
     if any(len(candidates[day]) != 1 for day in newest):
         raise RuntimeError("Public report directory has ambiguous documents for a selected date")
     return [next(iter(candidates[day].values())) for day in newest]
+
+def _download_button(context, report_href, robots):
+    controls = []
+    for viewer in context.pages:
+        if (not public_href(viewer.url, robots, "DocView")
+                or _document_id(viewer.url) != _document_id(report_href)):
+            continue
+        for frame in viewer.frames:
+            buttons = frame.get_by_role("button", name="Download", exact=True)
+            controls.extend(button for button in buttons.all() if button.is_visible())
+    if len(controls) > 1:
+        raise RuntimeError("public report viewer exposed ambiguous download controls")
+    return controls[0] if controls else None
+
 
 def verify_pdf(path):
     raw = path.read_bytes()
@@ -267,20 +289,37 @@ def main():
                     guard()
                     if not (downloads or pdf_responses):
                         raise RuntimeError("public report viewer navigation failed") from error
+                clicked = False
                 for _ in range(16):
-                    page.wait_for_timeout(1000)
                     guard()
-                    if downloads or pdf_responses: break
-                dest=Path(tmp)/("report-"+report_day.isoformat()+".pdf")
+                    if downloads:
+                        break
+                    if not clicked and (button := _download_button(context, report_href, robots)):
+                        button.click(timeout=5000)
+                        clicked = True
+                    page.wait_for_timeout(1000)
+                guard()
+                dest = Path(tmp) / ("report-" + report_day.isoformat() + ".pdf")
                 if downloads:
                     downloads[0].save_as(dest)
-                elif pdf_responses:
-                    dest.write_bytes(pdf_responses[0].body())
                 else:
-                    raise RuntimeError("public report viewer did not deliver a PDF")
+                    for response in pdf_responses:
+                        try:
+                            pdf_bytes = response.body()
+                        except PlaywrightError:
+                            # A browser-managed file may have no readable response body.
+                            continue
+                        if pdf_bytes.startswith(b"%PDF-"):
+                            dest.write_bytes(pdf_bytes)
+                            break
+                    else:
+                        raise RuntimeError("public report viewer did not deliver a PDF")
                 from eagle_report_parser import parse_report
-                parsed=parse_report(dest)
-                summary=verify_pdf(dest)
+                try:
+                    parsed = parse_report(dest)
+                    summary = verify_pdf(dest)
+                except ValueError as error:
+                    raise RuntimeError("public Eagle report did not match the verified table layout") from error
                 if parsed["period_start"]!=report_day.isoformat():
                     raise RuntimeError("document period does not match directory label")
                 # Official report explicitly lists issuance date and source column names.
