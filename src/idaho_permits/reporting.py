@@ -4,6 +4,7 @@ from datetime import date
 from pathlib import Path
 from .collectors.canyon_progress import LAYER_URL as CANYON_TRACKER, canyon_utc_civil
 from .collectors.idaho_falls import SOURCE as IDAHO_FALLS_SOURCE
+from .collectors.nampa_commercial import COLLECTOR as NAMPA_COMMERCIAL_COLLECTOR
 
 SOURCES = {
     'Boise': ('boise-planning', 'Boise Development Tracker', 'planning', {'Boise Development Tracker'}),
@@ -20,6 +21,7 @@ SOURCES = {
     'Post Falls': ('post-falls', 'Post Falls', 'issued', {'City of Post Falls Building Permits GIS'}),
     'Meridian': ('meridian', 'Meridian', 'issued', {'Meridian permit report'}),
     'Nampa': ('nampa', 'Nampa', 'issued', {'Nampa weekly permit activity report','Nampa permit report'}),
+    NAMPA_COMMERCIAL_COLLECTOR: ('nampa-commercial-issued', 'City of Nampa commercial permits', 'issued', set()),
     'Garden City': ('garden-city', 'Garden City', 'issued', {'Garden City issued building permit CSV'}),
     'Hailey': ('hailey', 'Hailey', 'issued', {'City of Hailey detailed issued building permit report'}),
     'Blackfoot': ('blackfoot', 'Blackfoot', 'issued', {'City of Blackfoot issued building permit report'}),
@@ -47,6 +49,7 @@ COVERAGE = {
     'Post Falls': 'City of Post Falls · rolling 90-day building permit window',
     'Meridian': 'City of Meridian · building permit reports',
     'Nampa': 'City of Nampa · weekly building permit reports',
+    NAMPA_COMMERCIAL_COLLECTOR: 'City of Nampa \u00b7 issued shell and new complete building with tenant permits in Permit Progress',
     'Garden City': 'City of Garden City · issued new commercial and single-family buildings',
     'Hailey': 'City of Hailey · issued new buildings',
     'Blackfoot': 'City of Blackfoot · issued detached new homes',
@@ -62,7 +65,7 @@ EASTERN_GAPS = (
     ('eastern-idaho-issued-gap', 'Eastern Idaho coverage gaps', 'uncovered',
      'Rexburg and Pocatello city-issued permits not collected here'),
 )
-EXPLICIT_REPORT_DATES = {'Meridian','Nampa','Post Falls','Eagle','Garden City','Hailey','Blackfoot','Moscow','Bannock County','Hayden','Twin Falls','Jerome','Bingham County','Idaho Falls'}
+EXPLICIT_REPORT_DATES = {'Meridian','Nampa','Post Falls','Eagle','Garden City','Hailey','Blackfoot','Moscow','Bannock County','Hayden','Twin Falls','Jerome','Bingham County','Idaho Falls',NAMPA_COMMERCIAL_COLLECTOR}
 
 def prior_status(path: Path):
     try:
@@ -144,6 +147,8 @@ def reporting_report(statuses, observations, permits, original_ids, previous, no
         report_date=validated(status.get('latest_issued_date'),today) if name in EXPLICIT_REPORT_DATES else None
         progress_only = status.get('progress_only') is True
         has_evidence=bool(observed or report_date or (name == 'Idaho Falls' and status.get('progress_success_at')))
+        scoped_success = (name == NAMPA_COMMERCIAL_COLLECTOR and state == 'degraded'
+                          and bool(status.get('progress_success_at')))
         partial=state in {'degraded','stale'} and has_evidence
         succeeded=state=='ok' and has_evidence
         if progress_only:
@@ -152,12 +157,12 @@ def reporting_report(statuses, observations, permits, original_ids, previous, no
             elif kind == 'approval':
                 report_date = validated(status.get('latest_review_date'), today)
             succeeded = state == 'ok' and bool(status.get('progress_success_at'))
-            partial = not succeeded and state != 'error' and bool(status.get('records_seen'))
+            partial = not succeeded and state != 'error' and bool(status.get('records_seen') or scoped_success)
         # Meridian index discovery may fail while its official direct PDFs give
         # a successful current data collection. Never call the index healthy or
         # move the comparable baseline for partial discovery.
         verified_fallback=name=='Meridian' and partial and bool(observed and report_date)
-        data_success=succeeded or verified_fallback
+        data_success=succeeded or verified_fallback or scoped_success
         if succeeded:
             availability,outcome='reachable','success'
         elif partial:

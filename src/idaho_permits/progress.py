@@ -21,7 +21,7 @@ MOUNTAIN = ZoneInfo('America/Boise')
 PARTY_ROLES = {'owner', 'developer', 'builder', 'general_contractor', 'contractor',
                'licensed_professional', 'framing_contractor', 'manufacturer'}
 SOURCE_EVIDENCE_FIELDS = {'BP_ReceivedDate', 'BP_Building_Review_Result', 'BP_Building_Review_ResultDate',
-                          'PemitIssued', 'PermitIssuedDate', 'BP_DateClosed', 'pdf_page', 'pdf_sha256'}
+                          'PemitIssued', 'PermitIssuedDate', 'BP_DateClosed', 'pdf_page', 'pdf_sha256', 'permit_type'}
 
 
 def _text(value):

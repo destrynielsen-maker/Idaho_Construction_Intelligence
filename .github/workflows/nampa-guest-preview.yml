@@ -13,7 +13,8 @@ jobs:
   preview:
     if: >-
       github.event.pull_request.head.repo.full_name == github.repository &&
-      (github.head_ref == 'scout/nampa-civic-access-guest-preview' || github.head_ref == 'fix/nampa-guest-pagination')
+      (github.head_ref == 'scout/nampa-civic-access-guest-preview' || github.head_ref == 'fix/nampa-guest-pagination' ||
+       github.head_ref == 'fix/nampa-commercial-coverage')
     runs-on: ubuntu-latest
     timeout-minutes: 9
     steps:
@@ -99,3 +100,66 @@ jobs:
                      for row in result.progress)
           print(f'18 of 18 verified official residential results through {result.latest_issued_date}; city scope partial.')
           PY
+      - name: Verify commercial case controls and replay the progress-only collector
+        if: github.head_ref == 'fix/nampa-commercial-coverage'
+        env:
+          PYTHONPATH: src
+          NAMPA_CSS_FALLBACK: '1'
+        shell: python
+        run: |
+          import csv
+          import json
+          from datetime import date
+          from pathlib import Path
+          from shutil import copytree
+          from tempfile import TemporaryDirectory
+          from unittest.mock import patch
+
+          from idaho_permits import pipeline
+          from idaho_permits.collectors.nampa_commercial import NampaCommercialCollector, SOURCE
+          from idaho_permits.storage import load_permits
+
+          collector = NampaCommercialCollector()
+          historical = collector.collect(today=date(2026, 11, 18))
+          controls = {
+              'COM-05001-2025': ('2026-11-12', 'Commercial New Building Shell'),
+              'COM-05552-2026': ('2026-11-18', 'Commercial New Complete Building With Tenant'),
+          }
+          observed = {r['permit_id']: (r['issue_date'], r['source_evidence']['permit_type']) for r in historical.progress}
+          assert controls.items() <= observed.items(), observed
+          current = collector.collect(today=date(2026, 12, 7))
+          assert current.progress_complete and not current.permits
+          latest = {r['permit_id']: r['issue_date'] for r in current.progress}
+          assert latest.get('COM-05665-2026') == '2026-12-03', latest
+          print(json.dumps(dict(verified_controls=controls, latest_current_window=latest, production_writes=0)))
+
+          with TemporaryDirectory() as work:
+              root = Path(work)
+              copytree('data', root / 'data')
+              copytree('public', root / 'public')
+              permits = root / 'data' / 'permits.json'
+              prior = {p.key: p.to_dict() for p in load_permits(permits).values()}
+              public = root / 'public' / 'data'
+              with (patch.object(pipeline, 'COLLECTORS', [collector]),
+                    patch.object(collector, 'collect', side_effect=[current, current, RuntimeError('failed refresh')])):
+                  first = pipeline.run(root)
+                  assert not first['sources'][0].get('progress_error'), first['sources'][0]
+                  initial = json.loads((public / 'permit-progress.json').read_text())
+                  cases = {r['permit_id']: r for r in initial['permits'] if r['source_name'] == SOURCE}
+                  assert latest == {n: r['issue_date'] for n, r in cases.items()}
+                  assert all(r['issuer'] == 'Nampa' and r['issued_flag'] is True for r in cases.values())
+                  with (public / 'permit-progress.csv').open(newline='', encoding='utf-8') as file:
+                      observed_csv = {r['permit_id']: r['issue_date'] for r in csv.DictReader(file) if r['source_name'] == SOURCE}
+                  assert observed_csv == latest
+                  pipeline.run(root)
+                  repeat = json.loads((public / 'permit-progress.json').read_text())
+                  assert len(repeat['permits']) == len(initial['permits'])
+                  failed = pipeline.run(root)
+                  assert failed['sources'][0]['status'] == 'error'
+                  assert json.loads((public / 'permit-progress.json').read_text()) == repeat
+                  assert {p.key: p.to_dict() for p in load_permits(permits).values()} == prior
+                  with (public / 'source-health.csv').open(newline='', encoding='utf-8') as file:
+                      health, = [r for r in csv.DictReader(file) if r['source_name'] == SOURCE]
+                  assert health['issuer'] == 'Nampa' and health['status'] == 'failed'
+                  assert health['latest_official_record_date'] == max(latest.values())
+                  print('Live source cases, official issue dates, prior history, export parity and failed-refresh retention verified.')
