@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T21:29:11+00:00",
+  "generated_at": "2026-12-07T21:50:19+00:00",
   "issuer": "Eagle",
   "issue_date_start": "2026-09-09",
   "issue_date_end": "2026-12-07",
@@ -121,6 +121,46 @@
           "name": "Tresidio Homes",
           "role": "contractor",
           "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=816425&dbid=0&repo=CityofEagle",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:EAGLE:268012",
+      "state": "ID",
+      "issuer": "Eagle",
+      "permit_id": "268012",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-11-30",
+      "project_name": "New Home",
+      "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=819195&dbid=0&repo=CityofEagle",
+      "named_parties": [
+        {
+          "name": "TOLL BROTHERS",
+          "role": "contractor",
+          "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=819195&dbid=0&repo=CityofEagle",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:EAGLE:268199",
+      "state": "ID",
+      "issuer": "Eagle",
+      "permit_id": "268199",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-03",
+      "project_name": "New Home",
+      "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=819195&dbid=0&repo=CityofEagle",
+      "named_parties": [
+        {
+          "name": "Core Building Company",
+          "role": "contractor",
+          "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=819195&dbid=0&repo=CityofEagle",
           "source_role": "City report Contractor field"
         }
       ]
@@ -306,6 +346,26 @@
       ]
     },
     {
+      "key": "ID:EAGLE:268459",
+      "state": "ID",
+      "issuer": "Eagle",
+      "permit_id": "268459",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-03",
+      "project_name": "New Home",
+      "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=819195&dbid=0&repo=CityofEagle",
+      "named_parties": [
+        {
+          "name": "Solitude Homes",
+          "role": "contractor",
+          "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=819195&dbid=0&repo=CityofEagle",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
       "key": "ID:EAGLE:268476",
       "state": "ID",
       "issuer": "Eagle",
@@ -341,6 +401,26 @@
           "name": "Core Building Co",
           "role": "contractor",
           "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=816425&dbid=0&repo=CityofEagle",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:EAGLE:268478",
+      "state": "ID",
+      "issuer": "Eagle",
+      "permit_id": "268478",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-03",
+      "project_name": "New Home",
+      "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=819195&dbid=0&repo=CityofEagle",
+      "named_parties": [
+        {
+          "name": "Core Building Company",
+          "role": "contractor",
+          "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=819195&dbid=0&repo=CityofEagle",
           "source_role": "City report Contractor field"
         }
       ]
@@ -546,6 +626,26 @@
       ]
     },
     {
+      "key": "ID:EAGLE:268993",
+      "state": "ID",
+      "issuer": "Eagle",
+      "permit_id": "268993",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-11-30",
+      "project_name": "New Home",
+      "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=819195&dbid=0&repo=CityofEagle",
+      "named_parties": [
+        {
+          "name": "TH CONSTRUCTIO",
+          "role": "contractor",
+          "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=819195&dbid=0&repo=CityofEagle",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
       "key": "ID:EAGLE:269029",
       "state": "ID",
       "issuer": "Eagle",
@@ -561,6 +661,166 @@
           "name": "Avimor Development",
           "role": "contractor",
           "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=816425&dbid=0&repo=CityofEagle",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:EAGLE:269072",
+      "state": "ID",
+      "issuer": "Eagle",
+      "permit_id": "269072",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-03",
+      "project_name": "New Home",
+      "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=819195&dbid=0&repo=CityofEagle",
+      "named_parties": [
+        {
+          "name": "Core Building Co",
+          "role": "contractor",
+          "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=819195&dbid=0&repo=CityofEagle",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:EAGLE:269074",
+      "state": "ID",
+      "issuer": "Eagle",
+      "permit_id": "269074",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-03",
+      "project_name": "New Home",
+      "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=819195&dbid=0&repo=CityofEagle",
+      "named_parties": [
+        {
+          "name": "Core Building Co",
+          "role": "contractor",
+          "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=819195&dbid=0&repo=CityofEagle",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:EAGLE:269089",
+      "state": "ID",
+      "issuer": "Eagle",
+      "permit_id": "269089",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-11-30",
+      "project_name": "New Home",
+      "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=819195&dbid=0&repo=CityofEagle",
+      "named_parties": [
+        {
+          "name": "Tresidio Homes LLC",
+          "role": "contractor",
+          "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=819195&dbid=0&repo=CityofEagle",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:EAGLE:269101",
+      "state": "ID",
+      "issuer": "Eagle",
+      "permit_id": "269101",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-11-30",
+      "project_name": "New Home",
+      "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=819195&dbid=0&repo=CityofEagle",
+      "named_parties": [
+        {
+          "name": "Avimor Development",
+          "role": "contractor",
+          "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=819195&dbid=0&repo=CityofEagle",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:EAGLE:269111",
+      "state": "ID",
+      "issuer": "Eagle",
+      "permit_id": "269111",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-11-30",
+      "project_name": "New Home",
+      "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=819195&dbid=0&repo=CityofEagle",
+      "named_parties": [
+        {
+          "name": "TOLL BROTHERS",
+          "role": "contractor",
+          "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=819195&dbid=0&repo=CityofEagle",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:EAGLE:269126",
+      "state": "ID",
+      "issuer": "Eagle",
+      "permit_id": "269126",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-11-30",
+      "project_name": "New Home",
+      "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=819195&dbid=0&repo=CityofEagle",
+      "named_parties": [
+        {
+          "name": "TOLL BROTHERS",
+          "role": "contractor",
+          "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=819195&dbid=0&repo=CityofEagle",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:EAGLE:269287",
+      "state": "ID",
+      "issuer": "Eagle",
+      "permit_id": "269287",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-03",
+      "project_name": "New Home",
+      "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=819195&dbid=0&repo=CityofEagle",
+      "named_parties": [
+        {
+          "name": "Highland Homes LLC",
+          "role": "contractor",
+          "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=819195&dbid=0&repo=CityofEagle",
+          "source_role": "City report Contractor field"
+        }
+      ]
+    },
+    {
+      "key": "ID:EAGLE:269468",
+      "state": "ID",
+      "issuer": "Eagle",
+      "permit_id": "269468",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-02",
+      "project_name": "New Home",
+      "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=819195&dbid=0&repo=CityofEagle",
+      "named_parties": [
+        {
+          "name": "Sunlite Homes",
+          "role": "contractor",
+          "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=819195&dbid=0&repo=CityofEagle",
           "source_role": "City report Contractor field"
         }
       ]
