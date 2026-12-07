@@ -18,7 +18,8 @@ INDEX = f'https://{CITY_HOST}/building-permits-issued'
 SOURCE_NAME = 'City of Emmett monthly building permit approval report'
 AGENT = 'IdahoConstructionIntelligence/1.0'
 REPORT_PATH = re.compile(r'/_files/ugd/([a-f0-9]{6}_[a-f0-9]{32}\.pdf)')
-COLUMNS = ('Permit', 'Date', 'Property Address', 'Type', 'Applicant', 'Valuation', 'Exp. Date')
+LEGACY_COLUMNS = ('Permit', 'Date', 'Property Address', 'Type', 'Applicant', 'Valuation', 'Exp. Date')
+GROUPED_COLUMNS = ('Date', 'Permit', 'Property #', 'Type', 'Applicant', 'Valuation', 'Exp. Date')
 
 
 def _month_end(period):
@@ -111,24 +112,57 @@ def _report(url, city_policy, cdn_policy):
     return _get(destination)
 
 
+def _grouped_rows(lines, starts):
+    category_has_subtotal = None
+    permit_type = None
+    count = 0
+    for line in lines:
+        subtotal = re.fullmatch(r'   Total Permits:\s+(\d+)', line)
+        if subtotal and permit_type is not None and count == int(subtotal[1]):
+            category_has_subtotal = True
+            permit_type = None
+            count = 0
+        elif (re.fullmatch(r' [A-Z0-9]{2,8} [A-Z][A-Z /&-]*', line)
+              and permit_type is None and category_has_subtotal is not False):
+            category_has_subtotal = False
+        elif (re.fullmatch(r'   [A-Z0-9][A-Z0-9 /&-]*', line)
+              and permit_type is None and category_has_subtotal is not None):
+            permit_type = line.strip()
+        elif permit_type is not None and line[starts[3]:starts[4]].strip() == permit_type:
+            count += 1
+            yield line
+        else:
+            raise ValueError('Unrecognized Emmett approval report group or incorrect subtotal')
+    if permit_type is not None or not category_has_subtotal:
+        raise ValueError('Emmett approval report group is missing its subtotal')
+
+
 def _approval_rows(data, url, period, today):
     rows = {}
     expected_period = f'{period:%m/%d/%y} to {_month_end(period):%m/%d/%y}'
     for page, layout in enumerate(pdf_layout(data), 1):
         lines = [line for line in layout.splitlines() if line.strip()]
-        if (len(lines) < 6
-                or not re.search(r'\bCITY OF EMMETT\s+Page:', lines[0])
-                or f'Permit Detail by Type For Permits Approved from {expected_period}' not in lines[1]
-                or not re.search(r'Report ID:\s*P100A2\s*$', lines[1])
-                or lines[2].strip() != 'Approval'
-                or tuple(re.split(r'\s{2,}', lines[3].strip())) != COLUMNS):
+        if len(lines) < 6 or not re.search(r'\bCITY OF EMMETT\s+Page:', lines[0]):
+            raise ValueError('Unrecognized City of Emmett approval report schema')
+        columns = tuple(re.split(r'\s{2,}', lines[3].strip()))
+        legacy = (f'Permit Detail by Type For Permits Approved from {expected_period}' in lines[1]
+                  and re.search(r'Report ID:\s*P100A2\s*$', lines[1])
+                  and lines[2].strip() == 'Approval'
+                  and columns == LEGACY_COLUMNS)
+        grouped = (f'Permit Detail by Permit Type For Permits Approved from {expected_period}' in lines[1]
+                   and re.search(r'Report ID:\s*P100F\s*$', lines[1])
+                   and re.split(r'\s{2,}', lines[2].strip()) == ['Approval', 'Property Address']
+                   and columns == GROUPED_COLUMNS)
+        if not (legacy or grouped):
             raise ValueError('Unrecognized City of Emmett approval report schema')
         if not re.fullmatch(r'\s*(?:-+\s+){6}-+\s*', lines[4]):
             raise ValueError('Unrecognized City of Emmett approval report columns')
         starts = [item.start() for item in re.finditer(r'-+', lines[4])]
-        for line in lines[5:]:
-            number = line[starts[0]:starts[1]].strip()
-            approval = line[starts[1]:starts[2]].strip()
+        report_rows = _grouped_rows(lines[5:], starts) if grouped else lines[5:]
+        for line in report_rows:
+            first = line[starts[0]:starts[1]].strip()
+            second = line[starts[1]:starts[2]].strip()
+            approval, number = (first, second) if grouped else (second, first)
             kind = line[starts[3]:starts[4]].strip()
             if not re.fullmatch(r'\d{5,8}', number) or not kind or number in rows:
                 raise ValueError('Invalid or duplicate Emmett permit approval row')
