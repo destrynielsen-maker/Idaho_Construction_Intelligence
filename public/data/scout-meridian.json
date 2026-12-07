@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T22:40:25+00:00",
+  "generated_at": "2026-12-07T23:18:46+00:00",
   "issuer": "Meridian",
   "issue_date_start": "2026-09-09",
   "issue_date_end": "2026-12-07",
@@ -1979,6 +1979,19 @@
       ]
     },
     {
+      "key": "ID:MERIDIAN:R-NEW-2026-0943",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-0943",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-01",
+      "project_name": "New residential building at 4692 N SUPAI PL",
+      "source_url": "https://gis.meridiancity.org/server/rest/services/CD/COMPASS_Tracking/FeatureServer/0/query?f=pjson&where=B1_ALT_ID+%3D+%27R-NEW-2026-0943%27&outFields=OBJECTID%2CB1_ALT_ID%2CB1_PER_TYPE%2CB1_PER_SUB_TYPE%2Cissue_date%2CPermit_Issued_Task%2CPermit_Issued_Status%2CPermit_Issued_Date%2Cjob_address%2Cunit_count&returnGeometry=false",
+      "named_parties": []
+    },
+    {
       "key": "ID:MERIDIAN:R-NEW-2026-0947",
       "state": "ID",
       "issuer": "Meridian",
@@ -2439,6 +2452,32 @@
       ]
     },
     {
+      "key": "ID:MERIDIAN:R-NEW-2026-0991",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-0991",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-01",
+      "project_name": "New residential building at 5767 S HEYDAY PL",
+      "source_url": "https://gis.meridiancity.org/server/rest/services/CD/COMPASS_Tracking/FeatureServer/0/query?f=pjson&where=B1_ALT_ID+%3D+%27R-NEW-2026-0991%27&outFields=OBJECTID%2CB1_ALT_ID%2CB1_PER_TYPE%2CB1_PER_SUB_TYPE%2Cissue_date%2CPermit_Issued_Task%2CPermit_Issued_Status%2CPermit_Issued_Date%2Cjob_address%2Cunit_count&returnGeometry=false",
+      "named_parties": []
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-0992",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-0992",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-04",
+      "project_name": "New residential building at 5493 W LOST RAPIDS ST",
+      "source_url": "https://gis.meridiancity.org/server/rest/services/CD/COMPASS_Tracking/FeatureServer/0/query?f=pjson&where=B1_ALT_ID+%3D+%27R-NEW-2026-0992%27&outFields=OBJECTID%2CB1_ALT_ID%2CB1_PER_TYPE%2CB1_PER_SUB_TYPE%2Cissue_date%2CPermit_Issued_Task%2CPermit_Issued_Status%2CPermit_Issued_Date%2Cjob_address%2Cunit_count&returnGeometry=false",
+      "named_parties": []
+    },
+    {
       "key": "ID:MERIDIAN:R-NEW-2026-0994",
       "state": "ID",
       "issuer": "Meridian",
@@ -2479,6 +2518,19 @@
       ]
     },
     {
+      "key": "ID:MERIDIAN:R-NEW-2026-1002",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-1002",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-01",
+      "project_name": "New residential building at 1896 W DRAWBAR DR",
+      "source_url": "https://gis.meridiancity.org/server/rest/services/CD/COMPASS_Tracking/FeatureServer/0/query?f=pjson&where=B1_ALT_ID+%3D+%27R-NEW-2026-1002%27&outFields=OBJECTID%2CB1_ALT_ID%2CB1_PER_TYPE%2CB1_PER_SUB_TYPE%2Cissue_date%2CPermit_Issued_Task%2CPermit_Issued_Status%2CPermit_Issued_Date%2Cjob_address%2Cunit_count&returnGeometry=false",
+      "named_parties": []
+    },
+    {
       "key": "ID:MERIDIAN:R-NEW-2026-1003",
       "state": "ID",
       "issuer": "Meridian",
@@ -2497,6 +2549,32 @@
           "source_role": "City report Contractor field"
         }
       ]
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-1006",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-1006",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-02",
+      "project_name": "New residential building at 3711 S INTERNATIONAL WAY",
+      "source_url": "https://gis.meridiancity.org/server/rest/services/CD/COMPASS_Tracking/FeatureServer/0/query?f=pjson&where=B1_ALT_ID+%3D+%27R-NEW-2026-1006%27&outFields=OBJECTID%2CB1_ALT_ID%2CB1_PER_TYPE%2CB1_PER_SUB_TYPE%2Cissue_date%2CPermit_Issued_Task%2CPermit_Issued_Status%2CPermit_Issued_Date%2Cjob_address%2Cunit_count&returnGeometry=false",
+      "named_parties": []
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-1013",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-1013",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-02",
+      "project_name": "New residential building at 3697 S INTERNATIONAL WAY",
+      "source_url": "https://gis.meridiancity.org/server/rest/services/CD/COMPASS_Tracking/FeatureServer/0/query?f=pjson&where=B1_ALT_ID+%3D+%27R-NEW-2026-1013%27&outFields=OBJECTID%2CB1_ALT_ID%2CB1_PER_TYPE%2CB1_PER_SUB_TYPE%2Cissue_date%2CPermit_Issued_Task%2CPermit_Issued_Status%2CPermit_Issued_Date%2Cjob_address%2Cunit_count&returnGeometry=false",
+      "named_parties": []
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-1014",
@@ -2537,6 +2615,123 @@
           "source_role": "City report Contractor field"
         }
       ]
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-1018",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-1018",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-04",
+      "project_name": "New residential building at 881 W SCORIA CT",
+      "source_url": "https://gis.meridiancity.org/server/rest/services/CD/COMPASS_Tracking/FeatureServer/0/query?f=pjson&where=B1_ALT_ID+%3D+%27R-NEW-2026-1018%27&outFields=OBJECTID%2CB1_ALT_ID%2CB1_PER_TYPE%2CB1_PER_SUB_TYPE%2Cissue_date%2CPermit_Issued_Task%2CPermit_Issued_Status%2CPermit_Issued_Date%2Cjob_address%2Cunit_count&returnGeometry=false",
+      "named_parties": []
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-1023",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-1023",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-03",
+      "project_name": "New residential building at 3523 W EDIZA DR",
+      "source_url": "https://gis.meridiancity.org/server/rest/services/CD/COMPASS_Tracking/FeatureServer/0/query?f=pjson&where=B1_ALT_ID+%3D+%27R-NEW-2026-1023%27&outFields=OBJECTID%2CB1_ALT_ID%2CB1_PER_TYPE%2CB1_PER_SUB_TYPE%2Cissue_date%2CPermit_Issued_Task%2CPermit_Issued_Status%2CPermit_Issued_Date%2Cjob_address%2Cunit_count&returnGeometry=false",
+      "named_parties": []
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-1024",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-1024",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-03",
+      "project_name": "New residential building at 3501 W EDIZA DR",
+      "source_url": "https://gis.meridiancity.org/server/rest/services/CD/COMPASS_Tracking/FeatureServer/0/query?f=pjson&where=B1_ALT_ID+%3D+%27R-NEW-2026-1024%27&outFields=OBJECTID%2CB1_ALT_ID%2CB1_PER_TYPE%2CB1_PER_SUB_TYPE%2Cissue_date%2CPermit_Issued_Task%2CPermit_Issued_Status%2CPermit_Issued_Date%2Cjob_address%2Cunit_count&returnGeometry=false",
+      "named_parties": []
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-1025",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-1025",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-03",
+      "project_name": "New residential building at 3489 W EDIZA DR",
+      "source_url": "https://gis.meridiancity.org/server/rest/services/CD/COMPASS_Tracking/FeatureServer/0/query?f=pjson&where=B1_ALT_ID+%3D+%27R-NEW-2026-1025%27&outFields=OBJECTID%2CB1_ALT_ID%2CB1_PER_TYPE%2CB1_PER_SUB_TYPE%2Cissue_date%2CPermit_Issued_Task%2CPermit_Issued_Status%2CPermit_Issued_Date%2Cjob_address%2Cunit_count&returnGeometry=false",
+      "named_parties": []
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-1026",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-1026",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-03",
+      "project_name": "New residential building at 3477 W EDIZA DR",
+      "source_url": "https://gis.meridiancity.org/server/rest/services/CD/COMPASS_Tracking/FeatureServer/0/query?f=pjson&where=B1_ALT_ID+%3D+%27R-NEW-2026-1026%27&outFields=OBJECTID%2CB1_ALT_ID%2CB1_PER_TYPE%2CB1_PER_SUB_TYPE%2Cissue_date%2CPermit_Issued_Task%2CPermit_Issued_Status%2CPermit_Issued_Date%2Cjob_address%2Cunit_count&returnGeometry=false",
+      "named_parties": []
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-1027",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-1027",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-03",
+      "project_name": "New residential building at 3455 W EDIZA DR",
+      "source_url": "https://gis.meridiancity.org/server/rest/services/CD/COMPASS_Tracking/FeatureServer/0/query?f=pjson&where=B1_ALT_ID+%3D+%27R-NEW-2026-1027%27&outFields=OBJECTID%2CB1_ALT_ID%2CB1_PER_TYPE%2CB1_PER_SUB_TYPE%2Cissue_date%2CPermit_Issued_Task%2CPermit_Issued_Status%2CPermit_Issued_Date%2Cjob_address%2Cunit_count&returnGeometry=false",
+      "named_parties": []
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-1028",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-1028",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-03",
+      "project_name": "New residential building at 3443 W EDIZA DR",
+      "source_url": "https://gis.meridiancity.org/server/rest/services/CD/COMPASS_Tracking/FeatureServer/0/query?f=pjson&where=B1_ALT_ID+%3D+%27R-NEW-2026-1028%27&outFields=OBJECTID%2CB1_ALT_ID%2CB1_PER_TYPE%2CB1_PER_SUB_TYPE%2Cissue_date%2CPermit_Issued_Task%2CPermit_Issued_Status%2CPermit_Issued_Date%2Cjob_address%2Cunit_count&returnGeometry=false",
+      "named_parties": []
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-1029",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-1029",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-03",
+      "project_name": "New residential building at 3425 W EDIZA DR",
+      "source_url": "https://gis.meridiancity.org/server/rest/services/CD/COMPASS_Tracking/FeatureServer/0/query?f=pjson&where=B1_ALT_ID+%3D+%27R-NEW-2026-1029%27&outFields=OBJECTID%2CB1_ALT_ID%2CB1_PER_TYPE%2CB1_PER_SUB_TYPE%2Cissue_date%2CPermit_Issued_Task%2CPermit_Issued_Status%2CPermit_Issued_Date%2Cjob_address%2Cunit_count&returnGeometry=false",
+      "named_parties": []
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-1030",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-1030",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-04",
+      "project_name": "New residential building at 3413 W EDIZA DR",
+      "source_url": "https://gis.meridiancity.org/server/rest/services/CD/COMPASS_Tracking/FeatureServer/0/query?f=pjson&where=B1_ALT_ID+%3D+%27R-NEW-2026-1030%27&outFields=OBJECTID%2CB1_ALT_ID%2CB1_PER_TYPE%2CB1_PER_SUB_TYPE%2Cissue_date%2CPermit_Issued_Task%2CPermit_Issued_Status%2CPermit_Issued_Date%2Cjob_address%2Cunit_count&returnGeometry=false",
+      "named_parties": []
     },
     {
       "key": "ID:MERIDIAN:R-PATIO-2026-0116",

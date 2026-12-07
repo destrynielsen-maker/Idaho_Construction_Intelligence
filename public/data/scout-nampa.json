@@ -1,10 +1,23 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T22:40:25+00:00",
+  "generated_at": "2026-12-07T23:18:46+00:00",
   "issuer": "Nampa",
   "issue_date_start": "2026-09-09",
   "issue_date_end": "2026-12-07",
   "permits": [
+    {
+      "key": "ID:NAMPA:COM-05596-2026",
+      "state": "ID",
+      "issuer": "Nampa",
+      "permit_id": "COM-05596-2026",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-07",
+      "project_name": "Vintage Rose Event Center",
+      "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/87b8c3b1-f308-4d49-8ae0-59d7074516bb",
+      "named_parties": []
+    },
     {
       "key": "ID:NAMPA:COM-05648-2026",
       "state": "ID",
