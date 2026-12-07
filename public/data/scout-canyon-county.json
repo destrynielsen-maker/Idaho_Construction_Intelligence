@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T06:38:00+00:00",
+  "generated_at": "2026-12-07T12:26:00+00:00",
   "issuer": "Canyon County",
-  "issue_date_start": "2026-09-08",
-  "issue_date_end": "2026-12-06",
+  "issue_date_start": "2026-09-09",
+  "issue_date_end": "2026-12-07",
   "permits": [
     {
       "key": "ID:CANYON COUNTY:BP2025-0580",
@@ -1181,26 +1181,6 @@
           "name": "ARGON CARL",
           "role": "contractor",
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0677%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
-          "source_role": "BP_Contractor"
-        }
-      ]
-    },
-    {
-      "key": "ID:CANYON COUNTY:BP2026-0678",
-      "state": "ID",
-      "issuer": "Canyon County",
-      "permit_id": "BP2026-0678",
-      "record_kind": "building_permit",
-      "stage": "closed",
-      "issued_flag": true,
-      "issue_date": "2026-09-08",
-      "project_name": "8X11 MEZZANINE ADDITION INSIDE SHOP (ALREADY BUILT)",
-      "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0678%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
-      "named_parties": [
-        {
-          "name": "PORTWOOD RAYMOND AND MAUREEN",
-          "role": "contractor",
-          "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0678%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
       ]

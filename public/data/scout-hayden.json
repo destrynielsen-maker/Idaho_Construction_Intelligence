@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T06:38:00+00:00",
+  "generated_at": "2026-12-07T12:26:00+00:00",
   "issuer": "Hayden",
-  "issue_date_start": "2026-09-08",
-  "issue_date_end": "2026-12-06",
+  "issue_date_start": "2026-09-09",
+  "issue_date_end": "2026-12-07",
   "permits": [
     {
       "key": "ID:HAYDEN:PB25-0475",
@@ -159,19 +159,6 @@
       "issue_date": "2026-10-02",
       "project_name": null,
       "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=2",
-      "named_parties": []
-    },
-    {
-      "key": "ID:HAYDEN:PB26-0412",
-      "state": "ID",
-      "issuer": "Hayden",
-      "permit_id": "PB26-0412",
-      "record_kind": "building_permit",
-      "stage": "issued",
-      "issued_flag": true,
-      "issue_date": "2026-09-08",
-      "project_name": null,
-      "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued09-2026.pdf?t=202610061042560#page=2",
       "named_parties": []
     },
     {
