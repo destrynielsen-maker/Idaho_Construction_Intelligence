@@ -39,6 +39,26 @@ def _layout(period, *rows, label='Approval'):
     return '\n'.join(lines)
 
 
+def _grouped_layout(*permit_groups):
+    separator = '--------  ---------- ------------------------------ --------------- ----------------------------------   ------------  ----------'
+    starts = [match.start() for match in re.finditer(r'-+', separator)]
+    widths = [end - start for start, end in zip(starts, starts[1:])]
+    lines = [
+        '12/07/26        CITY OF EMMETT         Page: 1 of 1',
+        '08:50:00 Permit Detail by Permit Type For Permits Approved from 11/01/26 to 11/30/26 For Permits   Report ID: P100F',
+        'Approval                   Property Address',
+        ' Date      Permit             Property #                Type                    Applicant                 Valuation    Exp. Date',
+        separator,
+    ]
+    for category, kind, rows in permit_groups:
+        lines.extend([f' {category}', f'   {kind}'])
+        for number, approved in rows:
+            values = approved, number, '100 EXAMPLE STREET', kind, 'EXAMPLE APPLICANT', '20,000'
+            lines.append(''.join(value.ljust(width) for value, width in zip(values, widths)) + '05/09/27')
+        lines.append(f'   Total Permits:    {len(rows)}')
+    return '\n'.join(lines)
+
+
 def _http_error(url, status, location=None):
     headers = Message()
     if location:
@@ -79,6 +99,39 @@ class EmmettApprovalTests(unittest.TestCase):
         self.assertEqual(approval['inspection_status'], 'unknown')
         self.assertIsNone(approval.get('issued_flag'))
         self.assertIsNone(approval.get('issue_date'))
+
+    def test_grouped_november_report_reconciles_and_keeps_approvals_out_of_issued(self):
+        layout = _grouped_layout(
+            ('COMM COMMERCIAL', 'APARTMENTS', [('12769', '11/03/26')]),
+            ('RESI RESIDENTIAL', 'NEW HOME', [('12919', '11/16/26'), ('12920', '11/16/26')]),
+        )
+        index = _index([('October', OCTOBER), ('November', NOVEMBER)])
+        layouts = {
+            NOVEMBER: layout,
+            OCTOBER: _layout('10/01/26 to 10/31/26', ('12906', '10/08/26', 'NEW HOME')),
+        }
+        with (patch.object(emmett, '_get', return_value=index),
+              patch.object(emmett, '_report', side_effect=lambda url, *args: url),
+              patch.object(emmett, 'pdf_layout', side_effect=lambda url: iter([layouts[url]]))):
+            result = emmett.EmmettApprovalCollector().collect(today=date(2026, 12, 7))
+
+        self.assertEqual(result.permits, [])
+        self.assertIsNone(result.latest_issued_date)
+        self.assertTrue(result.progress_complete)
+        self.assertEqual(result.progress_coverage_end, '2026-11-30')
+        self.assertEqual({row['permit_id']: row['review_date'] for row in result.progress},
+                         {'12919': '2026-11-16', '12920': '2026-11-16', '12906': '2026-10-08'})
+        self.assertTrue(all(row['stage'] == 'review_approved_no_issue' for row in result.progress))
+
+    def test_grouped_report_rejects_missing_rows_and_mislabeled_group(self):
+        layout = _grouped_layout(('RESI RESIDENTIAL', 'NEW HOME', [('12919', '11/16/26')]))
+        for invalid in (layout.replace('Total Permits:    1', 'Total Permits:    2'),
+                        layout.replace('   NEW HOME\n', '   ADDITION\n'),
+                        layout.removesuffix('   Total Permits:    1')):
+            with (self.subTest(layout=invalid),
+                  patch.object(emmett, 'pdf_layout', return_value=iter([invalid]))):
+                with self.assertRaisesRegex(ValueError, 'Emmett approval report group'):
+                    emmett._approval_rows(b'pdf', NOVEMBER, date(2026, 11, 1), date(2026, 12, 7))
 
     def test_report_header_and_approval_dates_must_match_month(self):
         for layout in (_layout('10/01/26 to 10/31/26', ('12906', '10/08/26', 'NEW HOME'), label='Issued'),
