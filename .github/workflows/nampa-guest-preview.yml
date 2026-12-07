@@ -14,7 +14,8 @@ jobs:
     if: >-
       github.event.pull_request.head.repo.full_name == github.repository &&
       (github.head_ref == 'scout/nampa-civic-access-guest-preview' || github.head_ref == 'fix/nampa-guest-pagination' ||
-       github.head_ref == 'fix/nampa-commercial-coverage')
+       github.head_ref == 'fix/nampa-commercial-coverage' ||
+       github.head_ref == 'fix/nampa-residential-result-pages')
     runs-on: ubuntu-latest
     timeout-minutes: 9
     steps:
@@ -163,3 +164,71 @@ jobs:
                   assert health['issuer'] == 'Nampa' and health['status'] == 'failed'
                   assert health['latest_official_record_date'] == max(latest.values())
                   print('Live source cases, official issue dates, prior history, export parity and failed-refresh retention verified.')
+      - name: Reconcile the official 27-result residential window and verify retention
+        if: github.head_ref == 'fix/nampa-residential-result-pages'
+        env:
+          PYTHONPATH: src
+        shell: python
+        run: |
+          import csv
+          import json
+          from datetime import date
+          from pathlib import Path
+          from shutil import copytree
+          from tempfile import TemporaryDirectory
+          from unittest.mock import patch
+
+          from idaho_permits import pipeline
+          from idaho_permits.collectors.nampa import NampaPermitCollector
+          from idaho_permits.collectors.nampa_css import collect_css, parse_batch, SEARCH_TYPE
+          from idaho_permits.storage import load_permits
+
+          lo, hi = date(2026, 12, 1), date(2026, 12, 7)
+          expected_days = {
+              '2026-12-01': (18754, 19113, 19159),
+              '2026-12-02': (19139,),
+              '2026-12-04': (19123, 19136, 19149, 19150, 19151, 19153, 19154, 19156, 19163, 19164),
+              '2026-12-07': (19128, 19152, 19155, 19157, 19172, 19175, 19177, 19179, 19182, 19186, 19187, 19188, 19189),
+          }
+          controls = {f'RES-{n}-2026': day for day, ids in expected_days.items() for n in ids}
+          assert len(controls) == 27
+          result = collect_css(hi)
+          actual = {p.permit_number: p.issued_date for p in result.permits}
+          assert len(actual) == len(result.permits) and controls.items() <= actual.items(), actual
+          assert result.progress_complete and result.latest_issued_date == hi.isoformat()
+          print(json.dumps({'official_residential_issues': actual, 'unique': len(actual), 'controls': len(controls),
+                            'coverage_end': result.report_period_end, 'production_writes': 0}))
+
+          with TemporaryDirectory() as work:
+              root = Path(work)
+              copytree('data', root / 'data')
+              copytree('public', root / 'public')
+              permits = root / 'data' / 'permits.json'
+              prior = {p.key: p.first_seen_at for p in load_permits(permits).values()}
+              public = root / 'public' / 'data'
+              issuer = NampaPermitCollector()
+
+              def collect():
+                  if not published:
+                      published.append(True)
+                      return result
+                  incomplete_page = {'scope': SEARCH_TYPE, 'period': {'lo': lo.isoformat(), 'hi': hi.isoformat()},
+                                     'count': 27, 'observedCount': 27, 'rows': [{}] * 25}
+                  return parse_batch(incomplete_page, lo, hi)
+
+              published = []
+              with (patch.object(pipeline, 'COLLECTORS', [issuer]), patch.object(issuer, 'collect', side_effect=collect)):
+                  completed = pipeline.run(root)
+                  assert completed['sources'][0]['records_seen'] == len(actual)
+                  progress = public / 'permit-progress.json'
+                  saved = progress.read_bytes()
+                  rows = {r['permit_id']: r['issue_date'] for r in json.loads(saved)['permits'] if r['issuer'] == 'Nampa'}
+                  with (public / 'permit-progress.csv').open(newline='', encoding='utf-8') as stream:
+                      exported = {r['permit_id']: r['issue_date'] for r in csv.DictReader(stream) if r['issuer'] == 'Nampa'}
+                  assert all(rows[n] == exported[n] == day for n, day in actual.items())
+                  failed = pipeline.run(root)
+                  assert failed['sources'][0]['status'] == 'error'
+                  assert progress.read_bytes() == saved
+                  retained = {p.key: p.first_seen_at for p in load_permits(permits).values()}
+                  assert prior.items() <= retained.items()
+                  print('Verified prior IDs, official dates, CSV/JSON parity, and retention after a rejected 25-of-27 page.')

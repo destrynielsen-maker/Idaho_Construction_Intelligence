@@ -14,6 +14,7 @@ from ..models import Permit
 
 SITE = 'https://nampaid-energovpub.tylerhost.net/Apps/SelfService'
 NAME = 'City of Nampa Civic Access'
+RESIDENTIAL_RESULT_LIMIT = 50
 SEARCH_TYPE = 'Residential (New Single Family Dwelling, Townhouse, and/or Duplex)'
 PROBE = Path(__file__).resolve().parents[3] / 'scripts/nampa_guest_preview/probe.cjs'
 
@@ -24,12 +25,12 @@ def parse_batch(payload, lo, hi):
     if payload.get('scope') != SEARCH_TYPE or payload.get('period') != {'lo':lo.isoformat(),'hi':hi.isoformat()}:
         raise ValueError('unverified Civic Access window')
     rows = payload.get('rows')
-    if not isinstance(rows, list) or not 1 <= len(rows) <= 25 or type(payload.get('count')) is not int or payload['count'] != len(rows):
+    if not isinstance(rows, list) or not 1 <= len(rows) <= RESIDENTIAL_RESULT_LIMIT or type(payload.get('count')) is not int or payload['count'] != len(rows):
         raise ValueError('incomplete Civic Access result set')
     observed = payload.get('observedCount', len(rows))
     unavailable = payload.get('detailUnavailable', 0)
-    if (type(observed) is not int or type(unavailable) is not int or not 0 <= unavailable < 25
-            or observed > 25 or observed != len(rows) + unavailable):
+    if (type(observed) is not int or type(unavailable) is not int or not 0 <= unavailable < RESIDENTIAL_RESULT_LIMIT
+            or observed > RESIDENTIAL_RESULT_LIMIT or observed != len(rows) + unavailable):
         raise ValueError('unreconciled Civic Access case detail coverage')
     permits, seen, urls = [], set(), set()
     for r in rows:

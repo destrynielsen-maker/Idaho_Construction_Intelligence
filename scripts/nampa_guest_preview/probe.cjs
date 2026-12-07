@@ -8,6 +8,8 @@ const COMMERCIAL_TYPE = {
   shell: 'Commercial New Building Shell',
   completeWithTenant: 'Commercial New Complete Building With Tenant',
 };
+const RESIDENTIAL_RESULT_LIMIT = 50;
+const COMMERCIAL_RESULT_LIMIT = 25;
 const COMMERCIAL_ID = /^COM-\d+-20\d{2}$/;
 function iso(s) {
   const m=/^(\d{2})\/(\d{2})\/(20\d{2})$/.exec(s);
@@ -24,7 +26,8 @@ function windowOf(a,b) {
 }
 function validate(rows, count, {lo,hi}, type = TYPE) {
   const permitId = type === TYPE ? ID : COMMERCIAL_ID;
-  if(!Number.isInteger(count)||count<1||count>25||rows.length!==count) throw Error('partial, empty or oversized search result: review manually');
+  const limit = type === TYPE ? RESIDENTIAL_RESULT_LIMIT : COMMERCIAL_RESULT_LIMIT;
+  if(!Number.isInteger(count)||count<1||count>limit||rows.length!==count) throw Error('partial, empty or oversized search result: review manually');
   const seen=new Set();
   for(const r of rows) {
     const u=new URL(r.url);
@@ -124,8 +127,12 @@ async function run(from,to,type=TYPE) {
       return {scope:type,period,count:0,observedCount:0,detailUnavailable:0,rows:[]};
     }
     const count=Number((await counter.innerText()).match(/\d+/)[0]);
-    if(restricted||count>25||count<1)throw Error('restricted, empty or unbounded search');
-    if(count>10)await page.getByRole('combobox',{name:'Page size selection'}).selectOption({label:'25'});
+    const limit = type === TYPE ? RESIDENTIAL_RESULT_LIMIT : COMMERCIAL_RESULT_LIMIT;
+    if(restricted||count>limit||count<1)throw Error('restricted, empty or unbounded search');
+    if (count > 10) {
+      const size = count > 25 ? '50' : '25';
+      await page.getByRole('combobox',{name:'Page size selection'}).selectOption({label:size});
+    }
     const expected=new RegExp('^1\\s*-\\s*'+count+' of '+count+'$');
     if (type === TYPE || count > 1) await page.getByText(expected).waitFor({state:'visible'});
     // The pager can update before the permit links repaint for the new page size.
