@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T13:05:06+00:00",
+  "generated_at": "2026-12-07T18:23:12+00:00",
   "events": [
     {
       "event_id": "a3ae4f7c59ec5659f7ac66029b0da6190be5a670c6232a105147911adc3b3181",
@@ -23,6 +23,30 @@
         "BP_ReceivedDate": "2024-01-10",
         "PemitIssued": "Permit Issued",
         "PermitIssuedDate": "2024-02-05"
+      },
+      "verified": true
+    },
+    {
+      "event_id": "2d5a5ac8ab986cf33a8503fc33a710a31cd17b324c94db892b0bbfe1d16e3498",
+      "permit_key": "ID:CANYON COUNTY:BP2026-0417",
+      "state": "ID",
+      "issuer": "Canyon County",
+      "permit_id": "BP2026-0417",
+      "field": "stage",
+      "previous_value": "issued",
+      "new_value": "closed",
+      "observed_at": "2026-12-07T18:38:39+00:00",
+      "event_date": "2026-12-07",
+      "source_name": "Canyon County DSD Building Permit Tracker",
+      "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0417%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
+      "source_status": "Expired / Not Approved",
+      "source_evidence": {
+        "BP_ReceivedDate": "2026-05-15",
+        "BP_Building_Review_ResultDate": "2026-05-15",
+        "PermitIssuedDate": "2026-06-05",
+        "BP_DateClosed": "2026-12-07",
+        "BP_Building_Review_Result": "Approved",
+        "PemitIssued": "Permit Issued"
       },
       "verified": true
     }

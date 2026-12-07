@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T13:05:06+00:00",
+  "generated_at": "2026-12-07T18:23:12+00:00",
   "issuer": "Canyon County",
   "issue_date_start": "2026-09-09",
   "issue_date_end": "2026-12-07",
@@ -646,6 +646,26 @@
       ]
     },
     {
+      "key": "ID:CANYON COUNTY:BP2026-0634",
+      "state": "ID",
+      "issuer": "Canyon County",
+      "permit_id": "BP2026-0634",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-03",
+      "project_name": "RESIDENTIAL ADDITION - ADDING UPSTAIRS BEDROOM",
+      "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0634%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
+      "named_parties": [
+        {
+          "name": "SHEREMET DANIEL",
+          "role": "contractor",
+          "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0634%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
+          "source_role": "BP_Contractor"
+        }
+      ]
+    },
+    {
       "key": "ID:CANYON COUNTY:BP2026-0638",
       "state": "ID",
       "issuer": "Canyon County",
@@ -1006,6 +1026,26 @@
       ]
     },
     {
+      "key": "ID:CANYON COUNTY:BP2026-0664",
+      "state": "ID",
+      "issuer": "Canyon County",
+      "permit_id": "BP2026-0664",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-03",
+      "project_name": "RESIDENTIAL REMODEL/ALTERATION --Remodel including relocating front entry door. The landing will be concrete pavers, back deck is concrete, changing floor plan - no structural changes",
+      "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0664%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
+      "named_parties": [
+        {
+          "name": "P5 HOME CO.",
+          "role": "contractor",
+          "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0664%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
+          "source_role": "BP_Contractor"
+        }
+      ]
+    },
+    {
       "key": "ID:CANYON COUNTY:BP2026-0667",
       "state": "ID",
       "issuer": "Canyon County",
@@ -1131,7 +1171,7 @@
       "issuer": "Canyon County",
       "permit_id": "BP2026-0675",
       "record_kind": "building_permit",
-      "stage": "issued",
+      "stage": "closed",
       "issued_flag": true,
       "issue_date": "2026-09-22",
       "project_name": "14X28 DRY SHED",
@@ -1266,6 +1306,26 @@
       ]
     },
     {
+      "key": "ID:CANYON COUNTY:BP2026-0683",
+      "state": "ID",
+      "issuer": "Canyon County",
+      "permit_id": "BP2026-0683",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-03",
+      "project_name": "NEW SFR W/ ATTACHED GARAGE",
+      "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0683%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
+      "named_parties": [
+        {
+          "name": "RIVERWOOD HOMES",
+          "role": "contractor",
+          "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0683%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
+          "source_role": "BP_Contractor"
+        }
+      ]
+    },
+    {
       "key": "ID:CANYON COUNTY:BP2026-0684",
       "state": "ID",
       "issuer": "Canyon County",
@@ -1391,7 +1451,7 @@
       "issuer": "Canyon County",
       "permit_id": "BP2026-0693",
       "record_kind": "building_permit",
-      "stage": "issued",
+      "stage": "closed",
       "issued_flag": true,
       "issue_date": "2026-10-02",
       "project_name": "40X60 DRY SHOP",
@@ -3486,6 +3546,126 @@
       ]
     },
     {
+      "key": "ID:CANYON COUNTY:BP2026-0850",
+      "state": "ID",
+      "issuer": "Canyon County",
+      "permit_id": "BP2026-0850",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-04",
+      "project_name": "BATHROOM ADDITION TO HOME - CONNECTING HOME TO DETACHED GARAGE",
+      "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0850%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
+      "named_parties": [
+        {
+          "name": "DARLING DAVID",
+          "role": "contractor",
+          "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0850%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
+          "source_role": "BP_Contractor"
+        }
+      ]
+    },
+    {
+      "key": "ID:CANYON COUNTY:BP2026-0851",
+      "state": "ID",
+      "issuer": "Canyon County",
+      "permit_id": "BP2026-0851",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-04",
+      "project_name": "RESIDENTIAL REMODEL/ADDITION - Two-level rear addition with a kitchen remodel walk-in pantry, laundry updates, living-room modifications, and a covered rear deck with patio below",
+      "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0851%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
+      "named_parties": [
+        {
+          "name": "THE HOME BUILDING COMPANY",
+          "role": "contractor",
+          "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0851%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
+          "source_role": "BP_Contractor"
+        }
+      ]
+    },
+    {
+      "key": "ID:CANYON COUNTY:BP2026-0853",
+      "state": "ID",
+      "issuer": "Canyon County",
+      "permit_id": "BP2026-0853",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-04",
+      "project_name": "24X40 DRY POLE BARN",
+      "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0853%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
+      "named_parties": [
+        {
+          "name": "SHERMAN LARRY",
+          "role": "contractor",
+          "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0853%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
+          "source_role": "BP_Contractor"
+        }
+      ]
+    },
+    {
+      "key": "ID:CANYON COUNTY:BP2026-0856",
+      "state": "ID",
+      "issuer": "Canyon County",
+      "permit_id": "BP2026-0856",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-04",
+      "project_name": "24X24 DRY STORAGE SHOP",
+      "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0856%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
+      "named_parties": [
+        {
+          "name": "CLEARY BUILDING CORP",
+          "role": "contractor",
+          "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0856%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
+          "source_role": "BP_Contractor"
+        }
+      ]
+    },
+    {
+      "key": "ID:CANYON COUNTY:BP2026-0857",
+      "state": "ID",
+      "issuer": "Canyon County",
+      "permit_id": "BP2026-0857",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-04",
+      "project_name": "NEW SFR W/ ATTACHED GARAGE",
+      "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0857%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
+      "named_parties": [
+        {
+          "name": "EELLS LAREN",
+          "role": "contractor",
+          "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0857%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
+          "source_role": "BP_Contractor"
+        }
+      ]
+    },
+    {
+      "key": "ID:CANYON COUNTY:BP2026-0858",
+      "state": "ID",
+      "issuer": "Canyon County",
+      "permit_id": "BP2026-0858",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-04",
+      "project_name": "RES ADDITION/ALTERATION - CREATING EXTERIOR DOOR",
+      "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0858%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
+      "named_parties": [
+        {
+          "name": "ADAMS JOSHUA",
+          "role": "contractor",
+          "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0858%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
+          "source_role": "BP_Contractor"
+        }
+      ]
+    },
+    {
       "key": "ID:CANYON COUNTY:BP2026-0868",
       "state": "ID",
       "issuer": "Canyon County",
@@ -3501,6 +3681,26 @@
           "name": "MITCHELL GARY",
           "role": "contractor",
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0868%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
+          "source_role": "BP_Contractor"
+        }
+      ]
+    },
+    {
+      "key": "ID:CANYON COUNTY:BP2026-0880",
+      "state": "ID",
+      "issuer": "Canyon County",
+      "permit_id": "BP2026-0880",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-03",
+      "project_name": "SECONDARY RES / USED 2018 SW MFH",
+      "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0880%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
+      "named_parties": [
+        {
+          "name": "SCHINDLER SUSAN",
+          "role": "contractor",
+          "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0880%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
       ]

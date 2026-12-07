@@ -66,6 +66,12 @@
     "valuation_total": 11520206.039999997
   },
   {
+    "contractor": "CBH Homes Inc",
+    "count": 19,
+    "score_total": 380,
+    "valuation_total": 0
+  },
+  {
     "contractor": "CHAMNESS CONSTRUCTION AND DESIGN, LLC",
     "count": 7,
     "score_total": 335,
@@ -163,12 +169,6 @@
   },
   {
     "contractor": "TEAL POINT CUSTOM HOMES LLC",
-    "count": 10,
-    "score_total": 200,
-    "valuation_total": 0
-  },
-  {
-    "contractor": "CBH Homes Inc",
     "count": 10,
     "score_total": 200,
     "valuation_total": 0
@@ -312,6 +312,12 @@
     "valuation_total": 411358.28
   },
   {
+    "contractor": "ANDERSEN CONSTRUCTION COMPANY OF IDAHO LLC",
+    "count": 2,
+    "score_total": 84,
+    "valuation_total": 4025631.0
+  },
+  {
     "contractor": "VISSER BUILDING COMPANY LLC",
     "count": 3,
     "score_total": 81,
@@ -339,7 +345,7 @@
     "contractor": "RIVERWOOD HOMES",
     "count": 4,
     "score_total": 80,
-    "valuation_total": 859116.96
+    "valuation_total": 1117729.08
   },
   {
     "contractor": "MADDYN HOMES LLC",
@@ -660,12 +666,6 @@
     "valuation_total": 1697391
   },
   {
-    "contractor": "ANDERSEN CONSTRUCTION COMPANY OF IDAHO LLC",
-    "count": 1,
-    "score_total": 42,
-    "valuation_total": 1703267.0
-  },
-  {
     "contractor": "HALL & HILL CONSTRUCTION",
     "count": 1,
     "score_total": 42,
@@ -904,6 +904,12 @@
     "count": 2,
     "score_total": 40,
     "valuation_total": 0
+  },
+  {
+    "contractor": "STONE SUMMIT HOMES LLC",
+    "count": 2,
+    "score_total": 40,
+    "valuation_total": 327337.68
   },
   {
     "contractor": "RRC CONTRACTORS INC",
@@ -1353,7 +1359,7 @@
     "contractor": "EELLS LAREN",
     "count": 1,
     "score_total": 20,
-    "valuation_total": 0
+    "valuation_total": 263673.84
   },
   {
     "contractor": "WEST RIDGE HOMES",
@@ -1756,12 +1762,6 @@
     "count": 1,
     "score_total": 20,
     "valuation_total": 214603.56
-  },
-  {
-    "contractor": "STONE SUMMIT HOMES LLC",
-    "count": 1,
-    "score_total": 20,
-    "valuation_total": 327337.68
   },
   {
     "contractor": "INMAN DARIN R",
@@ -2416,5 +2416,17 @@
     "count": 1,
     "score_total": 20,
     "valuation_total": 0
+  },
+  {
+    "contractor": "CANYON VIEW CONSULTANTS",
+    "count": 1,
+    "score_total": 20,
+    "valuation_total": 0
+  },
+  {
+    "contractor": "HENRICKSON KATHY",
+    "count": 1,
+    "score_total": 20,
+    "valuation_total": 329266.0
   }
 ]

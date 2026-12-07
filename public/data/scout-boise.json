@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T13:05:06+00:00",
+  "generated_at": "2026-12-07T18:23:12+00:00",
   "issuer": "Boise",
   "issue_date_start": "2026-09-09",
   "issue_date_end": "2026-12-07",
@@ -521,6 +521,26 @@
           "name": "HHS CONSTRUCTION LLC",
           "role": "licensed_professional",
           "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00OK6&agencyCode=BOISE&IsToShowInspection=",
+          "source_role": "Licensed Professional"
+        }
+      ]
+    },
+    {
+      "key": "ID:BOISE:BLD26-02299",
+      "state": "ID",
+      "issuer": "Boise",
+      "permit_id": "BLD26-02299",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-07",
+      "project_name": "MICRON ID1 - B172 Wellhouse #11",
+      "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00OK9&agencyCode=BOISE&IsToShowInspection=",
+      "named_parties": [
+        {
+          "name": "ANDERSEN CONSTRUCTION COMPANY OF IDAHO LLC",
+          "role": "licensed_professional",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00OK9&agencyCode=BOISE&IsToShowInspection=",
           "source_role": "Licensed Professional"
         }
       ]
