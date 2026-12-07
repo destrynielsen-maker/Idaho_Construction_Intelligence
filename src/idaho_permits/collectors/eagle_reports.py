@@ -38,11 +38,14 @@ ACQUISITION_REASONS = (
     "Public report directory has ambiguous documents for a selected date",
     "public report viewer navigation failed",
     "public report viewer did not deliver a PDF",
+    "public report viewer exposed ambiguous download controls",
+    "public Eagle report did not match the verified table layout",
     "document period does not match directory label",
     "two distinct reports required",
 )
 KINDS={
     ("Building Residenti","New Home-","New Home"):"New single-family dwelling",
+    ("Building Residentia","New Home-","New Home"):"New single-family dwelling",
     ("Building Residential","New Home Single","New Home"):"New single-family dwelling",
     ("Building Residential","New Home- Single","New Home"):"New single-family dwelling",
     ("Building Commercial","New Commerci","New Commercial"):"New commercial construction",

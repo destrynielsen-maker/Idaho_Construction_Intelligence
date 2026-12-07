@@ -38,6 +38,8 @@ class EagleReportAdapterTests(unittest.TestCase):
         row=self.payload[0]['records'][0]
         row.update(report_type='Building Residential',use_class='New Home Single')
         self.assertEqual(parse_batch(self.payload,TODAY).permits[0].permit_type,'New single-family dwelling')
+        row.update(report_type='Building Residentia',use_class='New Home-')
+        self.assertEqual(parse_batch(self.payload,TODAY).permits[0].permit_type,'New single-family dwelling')
         row.update(description='New Commercial',report_type='Building Commercial',
                    use_class='New Commerci',candidate_type='New commercial construction')
         self.assertEqual(parse_batch(self.payload,TODAY).permits[0].permit_type,'New commercial construction')
