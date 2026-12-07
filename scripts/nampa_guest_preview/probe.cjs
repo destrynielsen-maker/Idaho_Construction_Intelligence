@@ -4,6 +4,11 @@ const HOST = 'https://nampaid-energovpub.tylerhost.net';
 const SEARCH = HOST + '/Apps/SelfService#/search';
 const TYPE = 'Residential (New Single Family Dwelling, Townhouse, and/or Duplex)';
 const ID = /^RES-\d+-20\d{2}$/;
+const COMMERCIAL_TYPE = {
+  shell: 'Commercial New Building Shell',
+  completeWithTenant: 'Commercial New Complete Building With Tenant',
+};
+const COMMERCIAL_ID = /^COM-\d+-20\d{2}$/;
 function iso(s) {
   const m=/^(\d{2})\/(\d{2})\/(20\d{2})$/.exec(s);
   if (!m) throw Error('not an explicit issue date');
@@ -17,14 +22,15 @@ function windowOf(a,b) {
   if(span<0||span>6||hi>today) throw Error('only a bounded past or current municipal week is allowed');
   return {lo,hi};
 }
-function validate(rows, count, {lo,hi}) {
+function validate(rows, count, {lo,hi}, type = TYPE) {
+  const permitId = type === TYPE ? ID : COMMERCIAL_ID;
   if(!Number.isInteger(count)||count<1||count>25||rows.length!==count) throw Error('partial, empty or oversized search result: review manually');
   const seen=new Set();
   for(const r of rows) {
     const u=new URL(r.url);
-    if(!ID.test(r.id)||seen.has(r.id)||u.origin!==HOST||!/^\/apps\/selfservice(?:\/NampaIDProd)?\/?$/i.test(u.pathname)||
+    if(!permitId.test(r.id)||seen.has(r.id)||u.origin!==HOST||!/^\/apps\/selfservice(?:\/NampaIDProd)?\/?$/i.test(u.pathname)||
        !/^#\/permit\/[0-9a-f-]{36}$/i.test(u.hash)||u.search||
-       r.type!==TYPE||!['Issued','Finaled','Finalized'].includes(r.status)||
+       r.type!==type||!['Issued','Finaled','Finalized'].includes(r.status)||
        iso(r.issued)<lo||iso(r.issued)>hi||!r.address) throw Error('identity, status, or issue-date evidence failed');
     seen.add(r.id);
   }
@@ -36,9 +42,16 @@ function mergeDetail(row, detail) {
   const distinct=[...new Set(detail.contractors.map(c=>c.trim()).filter(Boolean))];
   return {...row, issued:iso(row.issued),description:detail.scope,contractor:distinct.length===1?distinct[0]:null};
 }
+function mergeCommercialDetail(row, detail) {
+  if (detail.id !== row.id || iso(detail.issued) !== iso(row.issued))
+    throw Error('commercial case detail identity or issue date did not match the official search');
+  const companies = [...new Set(detail.contractors.map(company => company.trim()).filter(Boolean))];
+  return {...row, issued: iso(row.issued), description: detail.scope,
+          contractor: companies.length === 1 ? companies[0] : null};
+}
 class DetailUnavailableError extends Error {}
 
-async function collectVerified(rows, readDetail, isRestricted) {
+async function collectVerified(rows, readDetail, isRestricted, merge = mergeDetail) {
   const verified=[];
   let detailUnavailable=0;
   for (const row of rows) {
@@ -53,7 +66,7 @@ async function collectVerified(rows, readDetail, isRestricted) {
       continue;
     }
     if (isRestricted()) throw Error('portal access restricted');
-    verified.push(mergeDetail(row,detail));
+    verified.push(merge(row,detail));
   }
   if (!verified.length) throw Error('no case details verified');
   return {rows:verified,detailUnavailable};
@@ -64,7 +77,10 @@ async function guard(page) {
   const title=await page.title();
   if(/access denied|human verification|just a moment|captcha/i.test(title))throw Error('portal access and verification gate');
 }
-async function run(from,to) {
+async function run(from,to,type=TYPE) {
+  if (type !== TYPE && !Object.values(COMMERCIAL_TYPE).includes(type))
+    throw Error('unsupported Nampa permit type');
+  const permitId = type === TYPE ? ID : COMMERCIAL_ID;
   const { chromium } = require('playwright');
   const period=windowOf(from,to);
   const browser=await chromium.launch({headless:true,...(process.env.NAMPA_USE_SYSTEM_CHROME==='1'?{channel:'chrome'}:{})});
@@ -84,41 +100,43 @@ async function run(from,to) {
       if(restricted)throw Error('portal access restricted');
       await guard(page);
       await mode.selectOption({label:'Permit'});
-      await mode.locator('option:checked').filter({hasText:/^Permit$/}).waitFor({state:'attached'});
+      const selectedPermit = await mode.locator('option:checked').filter({hasText:/^Permit$/})
+        .waitFor({state:'attached',timeout:3500}).then(() => true, () => false);
+      if (!selectedPermit) continue;
       if(!await dateFrom.isVisible())await advanced.click();
       // The tenant can reset the initial option while the first view is loading.
       if(await dateFrom.waitFor({state:'visible',timeout:3500}).then(()=>true,()=>false))break;
     }
     await dateFrom.waitFor({state:'visible'});
-    await page.getByRole('combobox',{name:'Permit Type',exact:true}).selectOption({label:TYPE});
+    await page.getByRole('combobox',{name:'Permit Type',exact:true}).selectOption({label:type});
     for(const [k,v] of [['IssueDateFrom',from],['IssueDateTo',to]]) {
       const field=page.locator('#'+k);
       await field.fill(v); await field.press('Tab');
       if(await field.inputValue()!==v || await field.getAttribute('aria-invalid')==='true')throw Error('date entry was not accepted');
     }
     await page.getByRole('button',{name:/Search$/}).click();
-    const counter=page.getByText(/^Found \d+ results?$/).first();
+    const counter=page.getByText(/^Found \d+ results?$/).filter({visible:true}).first();
     await counter.waitFor({state:'visible'});
     const count=Number((await counter.innerText()).match(/\d+/)[0]);
     if(restricted||count>25||count<1)throw Error('restricted, empty or unbounded search');
     if(count>10)await page.getByRole('combobox',{name:'Page size selection'}).selectOption({label:'25'});
     const expected=new RegExp('^1\\s*-\\s*'+count+' of '+count+'$');
-    await page.getByText(expected).waitFor({state:'visible'});
+    if (type === TYPE || count > 1) await page.getByText(expected).waitFor({state:'visible'});
     // The pager can update before the permit links repaint for the new page size.
-    const links = page.getByRole('link', {name: ID});
+    const links = page.getByRole('link', {name: permitId});
     await links.nth(count - 1).waitFor({state: 'visible'});
-    const rows=await links.evaluateAll(anchors=>anchors.map(a=>{
+    const rows=await links.evaluateAll((anchors, pattern)=>anchors.map(a=>{
       let p=a.parentElement;
       for(let depth=0; p&&depth<8; depth++,p=p.parentElement) {
         const text=p.innerText;
         if(!text.includes('Issued Date')||!text.includes('Permit Number')||!text.includes('Address'))continue;
-        if([...p.querySelectorAll('a[href*="#/permit/"]')].filter(x=>/^RES-\d+-20\d{2}$/.test(x.textContent.trim())).length!==1)break;
+        if([...p.querySelectorAll('a[href*="#/permit/"]')].filter(x=>new RegExp(pattern).test(x.textContent.trim())).length!==1)break;
         const value=(label)=>{const s=text.split(/\n/).map(s=>s.trim()).find(s=>s.startsWith(label+' ')); return s?s.slice(label.length).trim():''; };
         return {id:a.textContent.trim(),url:a.href,issued:value('Issued Date'),status:value('Status'),type:value('Type'),address:value('Address')};
       }
       return {id:a.textContent.trim(),url:a.href};
-    }));
-    validate(rows,count,period);
+    }), permitId.source);
+    validate(rows,count,period,type);
     const reviewed=await collectVerified(rows,async r=>{
       const issue=page.locator('#label-PermitDetail-IssuedDate').getByText(/^\d{2}\/\d{2}\/20\d{2}$/);
       const scope=page.locator('#label-PermitDetail-Description').filter({hasText:/\S/});
@@ -132,7 +150,7 @@ async function run(from,to) {
         if (error.name!=='TimeoutError') throw error;
         await guard(page);
         const heading=await page.getByRole('heading',{name:/^Permit Number:/}).allTextContents();
-        if (heading.some(text=>/\bRES-\d+-20\d{2}\b/.test(text)&&!text.includes(r.id)))
+        if (heading.some(text=>/\b(?:RES|COM)-\d+-20\d{2}\b/.test(text)&&!text.includes(r.id)))
           throw Error('detail identity, date or new-build scope not proved');
         throw new DetailUnavailableError('case details unavailable');
       }
@@ -147,9 +165,9 @@ async function run(from,to) {
         await guard(page);
       }
       return {...summary,contractors};
-    },()=>restricted);
-    return {scope:TYPE,period,count:reviewed.rows.length,observedCount:count,...reviewed};
+    },()=>restricted,type===TYPE ? mergeDetail : mergeCommercialDetail);
+    return {scope:type,period,count:reviewed.rows.length,observedCount:count,...reviewed};
   } finally {await browser.close();}
 }
-module.exports={iso,windowOf,validate,mergeDetail,collectVerified,DetailUnavailableError,TYPE};
+module.exports={iso,windowOf,validate,mergeDetail,collectVerified,DetailUnavailableError,TYPE,COMMERCIAL_TYPE,run};
 if(require.main===module)run(process.argv[2],process.argv[3]).then(x=>console.log(JSON.stringify({...x,rows:process.argv.includes('--full')?x.rows:x.rows.map(r=>({id:r.id,issued:r.issued,contractor:r.contractor}))},null,2))).catch(e=>{console.error(e.message);process.exitCode=1;});

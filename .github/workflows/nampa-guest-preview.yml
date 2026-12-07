@@ -13,7 +13,8 @@ jobs:
   preview:
     if: >-
       github.event.pull_request.head.repo.full_name == github.repository &&
-      (github.head_ref == 'scout/nampa-civic-access-guest-preview' || github.head_ref == 'fix/nampa-guest-pagination')
+      (github.head_ref == 'scout/nampa-civic-access-guest-preview' || github.head_ref == 'fix/nampa-guest-pagination' ||
+       github.head_ref == 'fix/nampa-commercial-coverage')
     runs-on: ubuntu-latest
     timeout-minutes: 9
     steps:
@@ -99,3 +100,30 @@ jobs:
                      for row in result.progress)
           print(f'18 of 18 verified official residential results through {result.latest_issued_date}; city scope partial.')
           PY
+      - name: Verify both commercial issue-date controls through the public form
+        if: github.head_ref == 'fix/nampa-commercial-coverage'
+        run: |
+          node - <<'JS'
+          const assert = require('node:assert/strict');
+          const { run, COMMERCIAL_TYPE } = require('./scripts/nampa_guest_preview/probe.cjs');
+          async function main() {
+            const controls = [
+              ['11/09/2026', '11/15/2026', COMMERCIAL_TYPE.shell, 'COM-05001-2025',
+               '2026-11-12', '1a7b62f0-ce01-4744-aa55-9c395aa83648'],
+              ['11/16/2026', '11/22/2026', COMMERCIAL_TYPE.completeWithTenant, 'COM-05552-2026',
+               '2026-11-18', '912ee993-1c03-4933-bcc8-5e9b15305fe1'],
+            ];
+            for (const [from, to, type, id, issue, uuid] of controls) {
+              const result = await run(from, to, type);
+              assert.equal(result.scope, type);
+              assert.equal(result.observedCount, result.count);
+              assert.equal(result.detailUnavailable, 0);
+              const permit = result.rows.find(row => row.id === id);
+              assert.ok(permit, id);
+              assert.equal(permit.issued, issue);
+              assert.equal(new URL(permit.url).hash, '#/permit/' + uuid);
+              console.log(JSON.stringify({id, issue, type, officialCase: permit.url, observed: result.count}));
+            }
+          }
+          main().catch(error => { console.error(error.message); process.exitCode = 1; });
+          JS
