@@ -7,7 +7,7 @@
     <atom:link href="https://destrynielsen-maker.github.io/Idaho_Construction_Intelligence/feeds/new-construction.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 07 Dec 2026 23:29:13 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 23:54:03 +0000</lastBuildDate>
     <item>
       <title>[42] Boise: MICRON ID1 - B172 Wellhouse #11 — 3851 E COLUMBIA RD, Boise ID 83716</title>
       <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00OK9&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
@@ -77,6 +77,27 @@
       <description>Issued | SINGLE_FAMILY | CBH Homes Inc | Valuation not reported | Official issue date: 2026-12-07</description>
       <guid isPermaLink="false">ID:NAMPA:RES-19189-2026</guid>
       <pubDate>Mon, 07 Dec 2026 18:23:12 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Nampa: NEW SFD LT14 BLK14 FRANKLIN VILLAGE NORTH #5 — 17091 N Yorktown Way Nampa ID 83687</title>
+      <link>https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/de630664-5eaa-4965-b17e-35f8a93d4c6d</link>
+      <description>Issued | SINGLE_FAMILY | Richmond American Homes of Idaho INC | Valuation not reported | Official issue date: 2026-12-07</description>
+      <guid isPermaLink="false">ID:NAMPA:RES-19128-2026</guid>
+      <pubDate>Mon, 07 Dec 2026 23:33:34 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Nampa: NEW SFD LT39 BLK03 REFLECTIONS EDGE #2 — 1748 S Backbone Ave Nampa ID 83687</title>
+      <link>https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/6bc24cab-5534-46f1-a1d4-b85c87a97021</link>
+      <description>Issued | SINGLE_FAMILY | KB Home Idaho LLC | Valuation not reported | Official issue date: 2026-12-07</description>
+      <guid isPermaLink="false">ID:NAMPA:RES-19172-2026</guid>
+      <pubDate>Mon, 07 Dec 2026 23:33:34 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Nampa: NEW SFD LT23 BLK18 SRING HOLLOW RANCH #5 — 17648 N Rendezvous Ave Nampa ID 83687</title>
+      <link>https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/74b85d0e-e4bf-41f2-975f-aca08b924ff1</link>
+      <description>Issued | SINGLE_FAMILY | CBH Homes Inc | Valuation not reported | Official issue date: 2026-12-07</description>
+      <guid isPermaLink="false">ID:NAMPA:RES-19187-2026</guid>
+      <pubDate>Mon, 07 Dec 2026 23:33:34 +0000</pubDate>
     </item>
     <item>
       <title>[15] Nampa: NEW SFD LT 12 BLK 9 SPRING Hollow Ranch #5 — 17660 N Veiled Peak Ave Nampa ID 83687</title>
@@ -1389,27 +1410,6 @@ NOTE:  Jay Gibbons, Director indicated to have the permit accepted without pavin
       <description>Issued | SINGLE_FAMILY | IRON RIDGE CUSTOM HOMES LLC | | 330,696 | Official issue date: 2026-11-12</description>
       <guid isPermaLink="false">ID:KOOTENAI COUNTY:RES26-1473</guid>
       <pubDate>Mon, 16 Nov 2026 21:59:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[20] Eagle: New Home — 6384 W Danes Ct</title>
-      <link>https://portal.iworq.net/EAGLE/permit/600/29946212</link>
-      <description>Stage unknown | SINGLE_FAMILY | ABC &amp; MHK INC DBA BROOKSTONE CUSTOM HOMES | 0</description>
-      <guid isPermaLink="false">ID:EAGLE:269288</guid>
-      <pubDate>Thu, 12 Nov 2026 23:36:58 +0000</pubDate>
-    </item>
-    <item>
-      <title>[20] Eagle: New Home — 7169 N Hillswick Way</title>
-      <link>https://portal.iworq.net/EAGLE/permit/600/29946182</link>
-      <description>Issued | SINGLE_FAMILY | Highland Homes LLC | 0 | Official issue date: 2026-12-03</description>
-      <guid isPermaLink="false">ID:EAGLE:269287</guid>
-      <pubDate>Thu, 12 Nov 2026 23:36:58 +0000</pubDate>
-    </item>
-    <item>
-      <title>[20] Eagle: New Home — 7334 N Hillswick Way</title>
-      <link>https://portal.iworq.net/EAGLE/permit/600/29945824</link>
-      <description>Stage unknown | SINGLE_FAMILY | Hammett Companies LLC (residential) | 0</description>
-      <guid isPermaLink="false">ID:EAGLE:269283</guid>
-      <pubDate>Thu, 12 Nov 2026 23:36:58 +0000</pubDate>
     </item>
   </channel>
 </rss>

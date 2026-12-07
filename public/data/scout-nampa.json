@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T23:18:46+00:00",
+  "generated_at": "2026-12-07T23:33:34+00:00",
   "issuer": "Nampa",
   "issue_date_start": "2026-09-09",
   "issue_date_end": "2026-12-07",
@@ -273,6 +273,26 @@
           "name": "Richmond American Homes of Idaho INC",
           "role": "contractor",
           "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/6354f09c-8956-48c8-969e-90b48afaeacd",
+          "source_role": "Registered Building Contractor"
+        }
+      ]
+    },
+    {
+      "key": "ID:NAMPA:RES-19128-2026",
+      "state": "ID",
+      "issuer": "Nampa",
+      "permit_id": "RES-19128-2026",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-07",
+      "project_name": "NEW SFD LT14 BLK14 FRANKLIN VILLAGE NORTH #5",
+      "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/de630664-5eaa-4965-b17e-35f8a93d4c6d",
+      "named_parties": [
+        {
+          "name": "Richmond American Homes of Idaho INC",
+          "role": "contractor",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/de630664-5eaa-4965-b17e-35f8a93d4c6d",
           "source_role": "Registered Building Contractor"
         }
       ]
@@ -598,6 +618,26 @@
       ]
     },
     {
+      "key": "ID:NAMPA:RES-19172-2026",
+      "state": "ID",
+      "issuer": "Nampa",
+      "permit_id": "RES-19172-2026",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-07",
+      "project_name": "NEW SFD LT39 BLK03 REFLECTIONS EDGE #2",
+      "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/6bc24cab-5534-46f1-a1d4-b85c87a97021",
+      "named_parties": [
+        {
+          "name": "KB Home Idaho LLC",
+          "role": "contractor",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/6bc24cab-5534-46f1-a1d4-b85c87a97021",
+          "source_role": "Registered Building Contractor"
+        }
+      ]
+    },
+    {
       "key": "ID:NAMPA:RES-19175-2026",
       "state": "ID",
       "issuer": "Nampa",
@@ -686,6 +726,26 @@
           "name": "CBH Homes Inc",
           "role": "contractor",
           "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/a26c55b1-8e21-4b38-bad1-6870e3dd916b",
+          "source_role": "Registered Building Contractor"
+        }
+      ]
+    },
+    {
+      "key": "ID:NAMPA:RES-19187-2026",
+      "state": "ID",
+      "issuer": "Nampa",
+      "permit_id": "RES-19187-2026",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-07",
+      "project_name": "NEW SFD LT23 BLK18 SRING HOLLOW RANCH #5",
+      "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/74b85d0e-e4bf-41f2-975f-aca08b924ff1",
+      "named_parties": [
+        {
+          "name": "CBH Homes Inc",
+          "role": "contractor",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/74b85d0e-e4bf-41f2-975f-aca08b924ff1",
           "source_role": "Registered Building Contractor"
         }
       ]

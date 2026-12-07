@@ -60,16 +60,16 @@
     "valuation_total": 0
   },
   {
+    "contractor": "CBH Homes Inc",
+    "count": 20,
+    "score_total": 400,
+    "valuation_total": 0
+  },
+  {
     "contractor": "TIMBERED RIDGE HOMES LLC",
     "count": 16,
     "score_total": 400,
     "valuation_total": 11520206.039999997
-  },
-  {
-    "contractor": "CBH Homes Inc",
-    "count": 19,
-    "score_total": 380,
-    "valuation_total": 0
   },
   {
     "contractor": "CHAMNESS CONSTRUCTION AND DESIGN, LLC",
@@ -270,6 +270,12 @@
     "valuation_total": 0
   },
   {
+    "contractor": "Richmond American Homes of Idaho INC",
+    "count": 5,
+    "score_total": 100,
+    "valuation_total": 0
+  },
+  {
     "contractor": "ENGINEERED STRUCTURES, INC.",
     "count": 2,
     "score_total": 97,
@@ -364,12 +370,6 @@
     "count": 4,
     "score_total": 80,
     "valuation_total": 625114.24
-  },
-  {
-    "contractor": "Richmond American Homes of Idaho INC",
-    "count": 4,
-    "score_total": 80,
-    "valuation_total": 0
   },
   {
     "contractor": "BENWAY QUALITY HOMES INC",
@@ -910,6 +910,12 @@
     "count": 2,
     "score_total": 40,
     "valuation_total": 327337.68
+  },
+  {
+    "contractor": "KB Home Idaho LLC",
+    "count": 2,
+    "score_total": 40,
+    "valuation_total": 0
   },
   {
     "contractor": "RRC CONTRACTORS INC",
@@ -2377,12 +2383,6 @@
   },
   {
     "contractor": "IPF Construction LLC",
-    "count": 1,
-    "score_total": 20,
-    "valuation_total": 0
-  },
-  {
-    "contractor": "KB Home Idaho LLC",
     "count": 1,
     "score_total": 20,
     "valuation_total": 0
