@@ -59,6 +59,20 @@ class NampaCSSTest(unittest.TestCase):
         with self.assertRaises(ValueError):
             parse_batch(batch, LO, HI)
 
+    def test_larger_official_page_requires_all_27_unique_results(self):
+        batch = fixture()
+        row = batch['rows'][0]
+        batch.update(count=27, observedCount=27, detailUnavailable=0, rows=[
+            dict(row, id=f'RES-{10000 + index}-2026',
+                 url=SITE + f'#/permit/11111111-1111-1111-1111-{index:012}')
+            for index in range(27)
+        ])
+        result = parse_batch(batch, LO, HI)
+        self.assertEqual(len(result.permits), 27)
+        self.assertTrue(result.progress_complete)
+        with self.assertRaisesRegex(ValueError, 'incomplete Civic Access result set'):
+            parse_batch(dict(batch, rows=batch['rows'][:25]), LO, HI)
+
     def test_keep_pdf_if_fallback_unavailable(self):
         from idaho_permits.collectors.nampa import NampaPermitCollector
 
