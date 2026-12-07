@@ -12,6 +12,7 @@ from ..models import Permit
 
 
 REPORT_URL = 'https://building.cdaid.org/Reports/IssuedPermits'
+REPORT_PERIOD = re.compile(r'From ([0-9]{1,2}/[0-9]{1,2}/[0-9]{4}) to ([0-9]{1,2}/[0-9]{1,2}/[0-9]{4})')
 
 
 class CoeurDAleneCollector:
@@ -19,8 +20,8 @@ class CoeurDAleneCollector:
     landing_url = REPORT_URL
     window_days = 45
 
-    def collect(self):
-        end = date.today()
+    def collect(self, *, today: date | None = None):
+        end = today or date.today()
         start = end - timedelta(days=self.window_days - 1)
         response = requests.post(
             REPORT_URL,
@@ -65,14 +66,31 @@ class CoeurDAleneCollector:
             note += f'; newest primary building permit issued {newest}'
         result = CollectorResult(self.name, REPORT_URL, permits, note)
         headings = {' '.join(line.split()) for line in text.splitlines()}
-        if {'Issued Building Permits', f'From {start:%m/%d/%Y} to {end:%m/%d/%Y}',
-                'Issued: Valuation: Type:'} <= headings:
+        if ({'Issued Building Permits', 'Issued: Valuation: Type:'} <= headings
+                and matches_report_period(headings, start, end)):
             result.progress = [dict(issued_progress(permit), issued_flag=True, source_status='Issued')
                                for permit in permits]
+            result.latest_issued_date = newest
             result.progress_complete = True
             result.progress_source_name = "Coeur d'Alene Issued Permits"
+            result.progress_coverage_start = start.isoformat()
             result.progress_coverage_end = end.isoformat()
         return result
+
+
+
+def matches_report_period(headings: set[str], start: date, end: date) -> bool:
+    periods = set()
+    for heading in headings:
+        match = REPORT_PERIOD.fullmatch(heading)
+        if not match:
+            continue
+        try:
+            reported_start, reported_end = (datetime.strptime(value, '%m/%d/%Y').date() for value in match.groups())
+        except ValueError:
+            return False
+        periods.add((reported_start, reported_end))
+    return periods == {(start, end)}
 
 
 def money(value: str | None):

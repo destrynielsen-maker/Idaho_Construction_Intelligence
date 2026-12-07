@@ -90,5 +90,41 @@ Contractor: EXAMPLE HOMES LLC
         self.assertEqual(permit.owner, 'Example Owner LLC')
 
 
+    def test_progress_requires_the_exact_requested_period_regardless_of_date_padding(self):
+        current = date(2026, 9, 7)
+        text = (
+            'Issued Building Permits\n{period}\n'
+            'Address: 412 W LINDEN AVE Project: DUPLEX W/GARAGE\n'
+            'Issued: Valuation: Type:\n152695-B\n'
+            'Duplex08/17/2026Example Owner LLC $450,000.00\n'
+        )
+        official = response(200, b'%PDF-1.4 fixture', 'application/pdf')
+        periods = (
+            ('From 07/25/2026 to 09/07/2026', True),
+            ('From 7/25/2026 to 9/7/2026', True),
+            ('From 7/25/2026 to 9/6/2026', False),
+            ('From 7/24/2026 to 9/7/2026', False),
+            ('From 7/25/2026 to 9/7/2026\nFrom 7/25/2026 to 9/6/2026', False),
+            ('From 7/25/2026 to 9/31/2026', False),
+        )
+        for period, matches in periods:
+            with self.subTest(period=period), \
+                    patch(MODULE + '.requests.post', return_value=official), \
+                    patch(MODULE + '.pdf_text', return_value=text.format(period=period)):
+                result = CoeurDAleneCollector().collect(today=current)
+                self.assertEqual(len(result.permits), 1)
+                self.assertEqual(result.progress_complete, matches)
+                if matches:
+                    self.assertEqual(result.progress[0]['permit_id'], '152695-B')
+                    self.assertEqual(result.latest_issued_date, '2026-08-17')
+                    self.assertEqual(result.progress_coverage_start, '2026-07-25')
+                    self.assertEqual(result.progress_coverage_end, '2026-09-07')
+                else:
+                    self.assertIsNone(result.progress)
+                    self.assertIsNone(result.latest_issued_date)
+                    self.assertIsNone(result.progress_coverage_start)
+                    self.assertIsNone(result.progress_coverage_end)
+
+
 if __name__ == '__main__':
     unittest.main()
