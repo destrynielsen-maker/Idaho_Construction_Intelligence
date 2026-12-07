@@ -56,7 +56,16 @@ def compare_outputs(root, expected, verified_issued):
     for path in sorted(Path('public/feeds').glob('*.xml')):
         a=feed_items(path); b=feed_items(root/'public/feeds'/path.name)
         added=set(b)-set(a); removed=set(a)-set(b)
-        assert added<=set(expected) and len(removed)<=len(added)
+        allowed_new = set(expected)
+        if path.name == 'verified-issued.xml':
+            allowed_new.update(verified_issued)
+            for key in added & verified_issued.keys():
+                row = ET.fromstring(b[key])
+                official = verified_issued[key]
+                assert row.findtext('link') == official.source_url, (path.name, key)
+                assert row.findtext('description').endswith(
+                    f' | Official issue date: {official.issued_date}'), (path.name, key)
+        assert added <= allowed_new and len(removed) <= len(added)
         if removed: assert len(b)==200
         for key in set(a) & set(b):
             if a[key] == b[key]:
@@ -64,7 +73,8 @@ def compare_outputs(root, expected, verified_issued):
             prior = ET.fromstring(a[key])
             description = prior.find('description')
             assert key in verified_issued and description.text.startswith('Stage unknown | '), (path.name, key)
-            description.text = description.text.replace('Stage unknown | ', 'Issued | ', 1)
+            description.text = (description.text.replace('Stage unknown | ', 'Issued | ', 1)
+                                + f' | Official issue date: {verified_issued[key].issued_date}')
             assert ET.tostring(prior, encoding='unicode') == b[key], (path.name, key)
         assert [k for k in a if k in b]==[k for k in b if k in a]
 
@@ -97,7 +107,7 @@ def main(source):
             first=pipeline.run(root)
             after=ledger(root/"data/permits.json")
             published=public(root/"public/data/permits.json")
-            compare_outputs(root,expected,{p.key for p in result.permits})
+            compare_outputs(root,expected,{p.key: p for p in result.permits})
             data = root / "public" / "data"
             progress = json.loads((data / "scout-eagle-issue-ids.json").read_text(encoding="utf-8"))
             expected_progress = {(p.permit_number, "building_permit", p.issued_date) for p in result.permits}
