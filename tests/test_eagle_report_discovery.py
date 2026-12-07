@@ -109,7 +109,7 @@ class EagleDiscoveryTests(unittest.TestCase):
         page = _DirectoryPage(snapshots(week))
         rules = RobotFileParser()
         rules.parse(['User-agent: *', 'Disallow: /WebLink/Browse.aspx', 'Disallow: /WebLink/browse.aspx'])
-        with redirect_stdout(StringIO()), self.assertRaisesRegex(RuntimeError, 'directory did not become ready'):
+        with redirect_stdout(StringIO()), self.assertRaisesRegex(RuntimeError, 'robots policy prohibits report acquisition'):
             acquisition.discover_reports(page, lambda: None, rules, today=TODAY)
         self.assertEqual(page.visits, [acquisition.PUBLIC_ENTRY])
 
