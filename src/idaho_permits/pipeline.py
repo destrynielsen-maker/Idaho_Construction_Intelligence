@@ -21,6 +21,7 @@ from .collectors.idaho_falls import IdahoFallsPermitCollector, SOURCE as IDAHO_F
 from .collectors.jefferson_county import JeffersonCountyApplicationCollector
 from .collectors.jerome import JeromePermitCollector
 from .collectors.kootenai_county import KootenaiCountyCollector
+from .collectors.meridian_gis import COLLECTOR as MERIDIAN_GIS_COLLECTOR, SOURCE as MERIDIAN_GIS_SOURCE, MeridianGISCollector
 from .collectors.moscow import MoscowPermitCollector
 from .collectors.nampa import NampaPermitCollector
 from .collectors.nampa_commercial import (
@@ -65,6 +66,7 @@ SCOPED_PROGRESS_SOURCES = {
     'Boise': ('Boise', 'Boise Development Tracker (planning cases)'),
     'Boise Issued Building Permits': ('Boise', 'Boise Accela (issued new buildings, 45-day window)'),
     'Meridian': ('Meridian', 'Meridian permit report'),
+    MERIDIAN_GIS_COLLECTOR: ('Meridian', MERIDIAN_GIS_SOURCE),
     NAMPA_COMMERCIAL_COLLECTOR: (NAMPA_ISSUER, NAMPA_COMMERCIAL_SOURCE),
     'Idaho Falls': ('Idaho Falls', IDAHO_FALLS_SOURCE),
 }
@@ -112,7 +114,7 @@ def _verify_progress_only(issuer, result, kind):
     return latest_date
 
 
-COLLECTORS=[BoiseDevelopmentCollector(),BoiseIssuedPermitCollector(),EaglePermitCollector(),CanyonCountyPermitCollector(),CaldwellCompassCollector(),CoeurDAleneCollector(),KootenaiCountyCollector(),PostFallsPermitCollector(),MeridianCollector(),NampaPermitCollector(),NampaCommercialCollector(),GardenCityPermitCollector(),HaileyPermitCollector(),BlackfootPermitCollector(),MoscowPermitCollector(),BannockCountyPermitCollector(),HaydenPermitCollector(),AdaCountyApplicationCollector(),TwinFallsCityPermitCollector(),JeromePermitCollector(),BinghamCountyPermitCollector(),EmmettApprovalCollector(),JeffersonCountyApplicationCollector(),VictorPlanningCollector(),IdahoFallsPermitCollector()]
+COLLECTORS=[BoiseDevelopmentCollector(),BoiseIssuedPermitCollector(),EaglePermitCollector(),CanyonCountyPermitCollector(),CaldwellCompassCollector(),CoeurDAleneCollector(),KootenaiCountyCollector(),PostFallsPermitCollector(),MeridianCollector(),MeridianGISCollector(),NampaPermitCollector(),NampaCommercialCollector(),GardenCityPermitCollector(),HaileyPermitCollector(),BlackfootPermitCollector(),MoscowPermitCollector(),BannockCountyPermitCollector(),HaydenPermitCollector(),AdaCountyApplicationCollector(),TwinFallsCityPermitCollector(),JeromePermitCollector(),BinghamCountyPermitCollector(),EmmettApprovalCollector(),JeffersonCountyApplicationCollector(),VictorPlanningCollector(),IdahoFallsPermitCollector()]
 
 def _site_base_url():
     x=os.getenv('SITE_BASE_URL','').strip()
@@ -173,14 +175,14 @@ def run(root: Path):
                     coverage_end = coverage_end or r.latest_issued_date  # legacy latest-date display only
                 try:
                     progress_rows = r.progress
-                    if c.name == NAMPA_COMMERCIAL_COLLECTOR:
+                    if c.name in {NAMPA_COMMERCIAL_COLLECTOR, MERIDIAN_GIS_COLLECTOR}:
                         # A narrower issue-date check cannot replace an existing verified source.
                         progress_rows = []
                         for row in r.progress:
-                            current = progress.permits.get(f"ID:NAMPA:{row['permit_id']}", {})
+                            current = progress.permits.get(f"ID:{issuer.upper()}:{row['permit_id']}", {})
                             if current.get('source_name') != progress_source and current.get('issue_date'):
                                 if current['issue_date'] != row['issue_date']:
-                                    raise ValueError('Nampa commercial case conflicts with retained issue evidence')
+                                    raise ValueError(f'{c.name} case conflicts with retained issue evidence')
                                 continue
                             progress_rows.append(row)
                     progress.observe(progress_source, r.source_url, progress_rows, observed_at,
