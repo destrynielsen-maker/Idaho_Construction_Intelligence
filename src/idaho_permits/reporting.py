@@ -4,6 +4,7 @@ from datetime import date
 from pathlib import Path
 from .collectors.canyon_progress import LAYER_URL as CANYON_TRACKER, canyon_utc_civil
 from .collectors.idaho_falls import SOURCE as IDAHO_FALLS_SOURCE
+from .collectors.meridian_gis import COLLECTOR as MERIDIAN_GIS_COLLECTOR
 from .collectors.nampa_commercial import COLLECTOR as NAMPA_COMMERCIAL_COLLECTOR
 
 SOURCES = {
@@ -20,6 +21,7 @@ SOURCES = {
     'Jerome': ('jerome', 'City of Jerome', 'issued', {'City of Jerome monthly issued building permit report'}),
     'Post Falls': ('post-falls', 'Post Falls', 'issued', {'City of Post Falls Building Permits GIS'}),
     'Meridian': ('meridian', 'Meridian', 'issued', {'Meridian permit report'}),
+    MERIDIAN_GIS_COLLECTOR: ('meridian-new-construction-gis', 'City of Meridian new construction GIS', 'issued', set()),
     'Nampa': ('nampa', 'Nampa', 'issued', {'Nampa weekly permit activity report','Nampa permit report'}),
     NAMPA_COMMERCIAL_COLLECTOR: ('nampa-commercial-issued', 'City of Nampa commercial permits', 'issued', set()),
     'Garden City': ('garden-city', 'Garden City', 'issued', {'Garden City issued building permit CSV'}),
@@ -48,6 +50,7 @@ COVERAGE = {
     'Jerome': 'City of Jerome · monthly issued new single-family homes and commercial or industrial buildings',
     'Post Falls': 'City of Post Falls · rolling 90-day building permit window',
     'Meridian': 'City of Meridian · building permit reports',
+    MERIDIAN_GIS_COLLECTOR: 'City of Meridian · verified GIS new-building issuance in Permit Progress',
     'Nampa': 'City of Nampa · weekly building permit reports',
     NAMPA_COMMERCIAL_COLLECTOR: 'City of Nampa \u00b7 issued shell and new complete building with tenant permits in Permit Progress',
     'Garden City': 'City of Garden City · issued new commercial and single-family buildings',
@@ -65,7 +68,7 @@ EASTERN_GAPS = (
     ('eastern-idaho-issued-gap', 'Eastern Idaho coverage gaps', 'uncovered',
      'Rexburg and Pocatello city-issued permits not collected here'),
 )
-EXPLICIT_REPORT_DATES = {'Meridian','Nampa','Post Falls','Eagle','Garden City','Hailey','Blackfoot','Moscow','Bannock County','Hayden','Twin Falls','Jerome','Bingham County','Idaho Falls',NAMPA_COMMERCIAL_COLLECTOR}
+EXPLICIT_REPORT_DATES = {'Meridian','Nampa','Post Falls','Eagle','Garden City','Hailey','Blackfoot','Moscow','Bannock County','Hayden','Twin Falls','Jerome','Bingham County','Idaho Falls', NAMPA_COMMERCIAL_COLLECTOR, MERIDIAN_GIS_COLLECTOR}
 
 def prior_status(path: Path):
     try:
