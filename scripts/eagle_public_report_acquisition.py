@@ -26,6 +26,9 @@ REPORT = re.compile(r"^Building Permit Report\s*[-–]\s*(\d{1,2})[-./](\d{1,2})
 DIRECTORY_POLLS = 32
 DIRECTORY_WAIT_MS = 250
 
+
+class DirectoryNotReady(RuntimeError):
+    pass
 def check_robots():
     r = requests.get(ROOT + "/robots.txt", headers={"User-Agent": UA}, timeout=15, allow_redirects=False)
     if r.status_code == 404:
@@ -118,7 +121,7 @@ def _directory(page, url, phase, guard, robots, ready):
         "ready": settled,
     }}), flush=True)
     if not settled:
-        raise RuntimeError("Public report directory did not become ready")
+        raise DirectoryNotReady("Public report directory did not become ready")
     return links
 
 
@@ -135,7 +138,12 @@ def discover_reports(page, guard, robots, *, today=None):
     """Follow the public labels for Building Permits, Building Permit Reports and year."""
     today = today or datetime.now(ZoneInfo("America/Boise")).date()
     cutoff = today - timedelta(days=45)
-    building = _follow_folder(page, PUBLIC_ENTRY, "entry", "Building Permits", guard, robots)
+    try:
+        building = _follow_folder(page, PUBLIC_ENTRY, "entry", "Building Permits", guard, robots)
+    except DirectoryNotReady:
+        # This is the municipality's documented public Building Permits folder.
+        # Access restrictions raise separately and never reach this fallback.
+        building = FOLDER
     reports = _follow_folder(page, building, "building-permits", "Building Permit Reports", guard, robots)
     years = sorted({str(today.year), str(cutoff.year)}, reverse=True)
     folders = _directory(page, reports, "report-folder", guard, robots,

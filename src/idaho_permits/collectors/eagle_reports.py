@@ -147,8 +147,8 @@ def _acquisition_failure(error):
     timed_out = isinstance(error, subprocess.TimeoutExpired)
     reason = "public archive browser exceeded its timeout" if timed_out else "public archive browser step did not complete"
     last = _as_text(error.stderr).strip().splitlines()
-    if last and last[-1].startswith("RuntimeError: "):
-        message = last[-1].removeprefix("RuntimeError: ")
+    if last and last[-1].startswith(("RuntimeError: ", "DirectoryNotReady: ")):
+        message = last[-1].split(": ", 1)[1]
         for allowed in ACQUISITION_REASONS:
             if message == allowed or (allowed.endswith(": ") and message.startswith(allowed)
                                        and re.fullmatch(r"(?:[1-5]\d\d|robots)(?:,(?:[1-5]\d\d|robots))*", message[len(allowed):])):
