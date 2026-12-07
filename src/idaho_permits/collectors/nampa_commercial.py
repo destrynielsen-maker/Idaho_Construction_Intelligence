@@ -90,5 +90,12 @@ class NampaCommercialCollector:
             if not 1 <= len(response.stdout) <= 240_000:
                 raise ValueError('Nampa commercial output exceeded collection bounds')
             return parse_batches(json.loads(response.stdout), lo, hi)
+        except subprocess.CalledProcessError as error:
+            reasons = {'public access restricted', 'public browser timeout', 'public results did not reconcile'}
+            detail = (error.stderr or b'').decode('utf-8', errors='replace').strip()
+            scope, separator, reason = detail.partition(': ')
+            if separator and scope in TYPES and reason in reasons:
+                raise RuntimeError(f'{scope}: {reason}') from error
+            raise RuntimeError('Civic Access did not return two verified Nampa commercial searches') from error
         except (subprocess.SubprocessError, OSError, ValueError, TypeError, AttributeError) as error:
             raise RuntimeError('Civic Access did not return two verified Nampa commercial searches') from error

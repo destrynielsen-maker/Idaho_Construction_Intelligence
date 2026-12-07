@@ -84,10 +84,10 @@ async function run(from,to,type=TYPE) {
   const { chromium } = require('playwright');
   const period=windowOf(from,to);
   const browser=await chromium.launch({headless:true,...(process.env.NAMPA_USE_SYSTEM_CHROME==='1'?{channel:'chrome'}:{})});
+  let restricted=false;
   try {
     const page=await browser.newPage();
     page.setDefaultTimeout(10000);
-    let restricted=false;
     page.on('response',r=>{ const u=new URL(r.url()); if(u.origin===HOST&&[401,403,429].includes(r.status())&&['document','xhr','fetch'].includes(r.request().resourceType()))restricted=true; });
     // The user-facing search path; only the public form is submitted.
     await page.goto(SEARCH,{waitUntil:'domcontentloaded'});
@@ -173,6 +173,9 @@ async function run(from,to,type=TYPE) {
       return {...summary,contractors};
     },()=>restricted,type===TYPE ? mergeDetail : mergeCommercialDetail);
     return {scope:type,period,count:reviewed.rows.length,observedCount:count,...reviewed};
+  } catch (error) {
+    if (restricted) throw Error('portal access restricted');
+    throw error;
   } finally {await browser.close();}
 }
 module.exports={iso,windowOf,validate,mergeDetail,collectVerified,DetailUnavailableError,TYPE,COMMERCIAL_TYPE,run};
