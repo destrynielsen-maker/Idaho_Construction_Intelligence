@@ -452,7 +452,9 @@ function progressRow(permit){
   const status=progressText(permit.source_status);
   const statusUrl=progressUrl(permit.source_status_url);
   const statusText=statusUrl&&statusUrl!==progressUrl(permit.source_url)?progressLink(statusUrl,status):esc(status);
-  const sourceStatus=cell('Source status',statusText+progressConflicts(permit));
+  const type=permit.source_evidence?.permit_type;
+  const permitType=type?'<div class="muted">'+esc(type)+'</div>':'';
+  const sourceStatus=cell('Source status',statusText+permitType+progressConflicts(permit));
   return `<tr>${cell(planning?'Planning record':'Permit',progressLink(permit.source_url,permit.permit_id))}
     ${text('Issuer',`${permit.issuer} · ${permit.state}`)}
     ${planning?received:stage+received+review+issued+text('Closed',progressDate(permit.closed_date))}
@@ -473,13 +475,13 @@ function matchProgressSource(permit,sources){
 }
 function permitProgressCsv(rows,sources){
   const headers=['key','state','issuer','permit_id','record_kind','stage','received_date','review_result','review_date','issued_flag',
-    'issue_date','closed_date','source_status','inspection_status','source_name','source_url','source_status_url','last_observed_at','last_successful_refresh','latest_date_covered','changes'];
+    'issue_date','closed_date','source_status','inspection_status','source_name','source_url','source_status_url','last_observed_at','last_successful_refresh','latest_date_covered','changes','permit_type'];
   const values=rows.map(permit=>{
     const source=matchProgressSource(permit,sources);
     const record={...permit,stage:progressStage(permit),source_url:progressUrl(permit.source_url),
       source_status_url:progressUrl(permit.source_status_url),
       last_successful_refresh:source.last_successful_refresh,latest_date_covered:source.latest_date_covered,
-      changes:JSON.stringify(progressChanges(permit))};
+      changes:JSON.stringify(progressChanges(permit)),permit_type:permit.source_evidence?.permit_type};
     return headers.map(key=>record[key]);
   });
   return [headers,...values].map(row=>row.map(csvCell).join(',')).join('\r\n')+'\r\n';

@@ -116,7 +116,13 @@ async function run(from,to,type=TYPE) {
     }
     await page.getByRole('button',{name:/Search$/}).click();
     const counter=page.getByText(/^Found \d+ results?$/).filter({visible:true}).first();
-    await counter.waitFor({state:'visible'});
+    const empty=page.getByText('No results were found',{exact:true}).filter({visible:true}).first();
+    await (type === TYPE ? counter : counter.or(empty).first()).waitFor({state:'visible'});
+    if (restricted) throw Error('portal access restricted');
+    await guard(page);
+    if (type !== TYPE && await empty.isVisible() && !await counter.isVisible()) {
+      return {scope:type,period,count:0,observedCount:0,detailUnavailable:0,rows:[]};
+    }
     const count=Number((await counter.innerText()).match(/\d+/)[0]);
     if(restricted||count>25||count<1)throw Error('restricted, empty or unbounded search');
     if(count>10)await page.getByRole('combobox',{name:'Page size selection'}).selectOption({label:'25'});

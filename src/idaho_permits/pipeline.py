@@ -23,6 +23,10 @@ from .collectors.jerome import JeromePermitCollector
 from .collectors.kootenai_county import KootenaiCountyCollector
 from .collectors.moscow import MoscowPermitCollector
 from .collectors.nampa import NampaPermitCollector
+from .collectors.nampa_commercial import (
+    COLLECTOR as NAMPA_COMMERCIAL_COLLECTOR, ISSUER as NAMPA_ISSUER,
+    SOURCE as NAMPA_COMMERCIAL_SOURCE, NampaCommercialCollector,
+)
 from .collectors.post_falls import PostFallsPermitCollector
 from .collectors.report_pages import MeridianCollector
 from .collectors.twin_falls_city import TwinFallsCityPermitCollector
@@ -61,6 +65,7 @@ SCOPED_PROGRESS_SOURCES = {
     'Boise': ('Boise', 'Boise Development Tracker (planning cases)'),
     'Boise Issued Building Permits': ('Boise', 'Boise Accela (issued new buildings, 45-day window)'),
     'Meridian': ('Meridian', 'Meridian permit report'),
+    NAMPA_COMMERCIAL_COLLECTOR: (NAMPA_ISSUER, NAMPA_COMMERCIAL_SOURCE),
     'Idaho Falls': ('Idaho Falls', IDAHO_FALLS_SOURCE),
 }
 
@@ -72,9 +77,10 @@ def _verify_progress_only(issuer, result, kind):
     event = PROGRESS_EVENTS.get(kind)
     other_dates = tuple(field for field in DATE_FIELDS if event and field != event[1])
     expected_kind = 'planning' if kind == 'planning' else 'building_permit'
+    expected_issuer = SCOPED_PROGRESS_SOURCES.get(issuer, (issuer, None))[0]
     dates = []
     for row in result.progress:
-        if (not isinstance(row, dict) or row.get('state') != 'ID' or row.get('issuer') != issuer
+        if (not isinstance(row, dict) or row.get('state') != 'ID' or row.get('issuer') != expected_issuer
                 or row.get('record_kind') != expected_kind):
             raise ValueError('Progress-only source returned evidence outside its issuer or record scope')
         if kind == 'planning':
@@ -106,7 +112,7 @@ def _verify_progress_only(issuer, result, kind):
     return latest_date
 
 
-COLLECTORS=[BoiseDevelopmentCollector(),BoiseIssuedPermitCollector(),EaglePermitCollector(),CanyonCountyPermitCollector(),CaldwellCompassCollector(),CoeurDAleneCollector(),KootenaiCountyCollector(),PostFallsPermitCollector(),MeridianCollector(),NampaPermitCollector(),GardenCityPermitCollector(),HaileyPermitCollector(),BlackfootPermitCollector(),MoscowPermitCollector(),BannockCountyPermitCollector(),HaydenPermitCollector(),AdaCountyApplicationCollector(),TwinFallsCityPermitCollector(),JeromePermitCollector(),BinghamCountyPermitCollector(),EmmettApprovalCollector(),JeffersonCountyApplicationCollector(),VictorPlanningCollector(),IdahoFallsPermitCollector()]
+COLLECTORS=[BoiseDevelopmentCollector(),BoiseIssuedPermitCollector(),EaglePermitCollector(),CanyonCountyPermitCollector(),CaldwellCompassCollector(),CoeurDAleneCollector(),KootenaiCountyCollector(),PostFallsPermitCollector(),MeridianCollector(),NampaPermitCollector(),NampaCommercialCollector(),GardenCityPermitCollector(),HaileyPermitCollector(),BlackfootPermitCollector(),MoscowPermitCollector(),BannockCountyPermitCollector(),HaydenPermitCollector(),AdaCountyApplicationCollector(),TwinFallsCityPermitCollector(),JeromePermitCollector(),BinghamCountyPermitCollector(),EmmettApprovalCollector(),JeffersonCountyApplicationCollector(),VictorPlanningCollector(),IdahoFallsPermitCollector()]
 
 def _site_base_url():
     x=os.getenv('SITE_BASE_URL','').strip()
@@ -157,7 +163,7 @@ def run(root: Path):
             if progress_only:
                 status['progress_only'] = True
             if r.progress is not None and r.status in {'ok', 'degraded', 'stale'}:
-                issuer = 'Boise' if r.source == 'Boise Issued Building Permits' else r.source
+                issuer = SCOPED_PROGRESS_SOURCES.get(r.source, (r.source, None))[0]
                 observed_at = datetime.now(timezone.utc).replace(microsecond=0).isoformat()
                 progress_source = r.progress_source_name or r.source
                 status.update(progress_issuer=issuer, progress_source_name=progress_source,
@@ -166,7 +172,18 @@ def run(root: Path):
                 if r.progress_coverage_start is None:
                     coverage_end = coverage_end or r.latest_issued_date  # legacy latest-date display only
                 try:
-                    progress.observe(progress_source, r.source_url, r.progress, observed_at,
+                    progress_rows = r.progress
+                    if c.name == NAMPA_COMMERCIAL_COLLECTOR:
+                        # A narrower issue-date check cannot replace an existing verified source.
+                        progress_rows = []
+                        for row in r.progress:
+                            current = progress.permits.get(f"ID:NAMPA:{row['permit_id']}", {})
+                            if current.get('source_name') != progress_source and current.get('issue_date'):
+                                if current['issue_date'] != row['issue_date']:
+                                    raise ValueError('Nampa commercial case conflicts with retained issue evidence')
+                                continue
+                            progress_rows.append(row)
+                    progress.observe(progress_source, r.source_url, progress_rows, observed_at,
                         complete=r.progress_complete,
                         coverage_end=coverage_end,
                         coverage_start=r.progress_coverage_start,
