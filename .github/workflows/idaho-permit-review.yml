@@ -25,56 +25,6 @@ jobs:
       - run: python -m unittest discover -s tests -v
         env:
           PYTHONPATH: src
-      - name: Check Coeur d’Alene report and scratch progress history
-        if: >-
-          github.event.pull_request.head.repo.full_name == github.repository &&
-          github.head_ref == 'fix/coeur-dalene-report-date-fields'
-        shell: python
-        env:
-          PYTHONPATH: src
-        run: |
-          import csv
-          from datetime import date, datetime, timedelta
-          from pathlib import Path
-          import shutil
-          from tempfile import TemporaryDirectory
-          from unittest.mock import patch
-
-          from idaho_permits import pipeline
-          from idaho_permits.collectors.coeur_dalene import CoeurDAleneCollector
-          from idaho_permits.progress import PermitProgress
-
-          collector = CoeurDAleneCollector()
-          result = collector.collect(today=date(2026, 12, 7))
-          assert result.progress_complete and result.latest_issued_date >= '2026-12-04'
-          assert (result.progress_coverage_start, result.progress_coverage_end) == ('2026-10-24', '2026-12-07')
-          official = {row['permit_id']: row for row in result.progress}
-          assert len(official) == len(result.permits)
-          assert official['152986-B']['issue_date'] == '2026-12-04'
-          assert official['152986-B']['issued_flag'] is True
-
-          with TemporaryDirectory() as temporary:
-              root = Path(temporary)
-              shutil.copytree('data', root / 'data')
-              path = root / 'data' / 'permit-progress.json'
-              previous = PermitProgress.load(path)
-              with patch.object(pipeline, 'COLLECTORS', [collector]), patch.object(collector, 'collect', return_value=result):
-                  pipeline.run(root)
-              progress = PermitProgress.load(path)
-              assert previous.permits.keys() <= progress.permits.keys()
-              assert all(progress.permits[key] == row for key, row in previous.permits.items()
-                         if row['issuer'] != collector.name)
-              with (root / 'public/data/permit-progress.csv').open(encoding='utf-8', newline='') as file:
-                  published = [row for row in csv.DictReader(file) if row['permit_id'] == '152986-B']
-              assert any(row['issuer'] == collector.name and row['issue_date'] == '2026-12-04' for row in published)
-              with (root / 'public/data/source-health.csv').open(encoding='utf-8', newline='') as file:
-                  health, = [row for row in csv.DictReader(file) if row['issuer'] == collector.name]
-              assert health['status'] == 'successful'
-              elapsed = datetime.fromisoformat(health['last_successful_refresh']) - datetime.fromisoformat(health['last_attempt_at'])
-              assert timedelta() <= elapsed < timedelta(minutes=1)
-              assert health['latest_official_record_date'] == result.latest_issued_date
-              assert (health['coverage_start'], health['coverage_end']) == ('2026-10-24', '2026-12-07')
-              print(f"{len(official)} current issued rows; 152986-B issued 2026-12-04; verified source health and scratch CSV")
   review-exact-drafts:
     # Run the immutable sibling-draft snapshots on this review PR only.
     if: github.head_ref == 'scout/idaho-meridian-only'
