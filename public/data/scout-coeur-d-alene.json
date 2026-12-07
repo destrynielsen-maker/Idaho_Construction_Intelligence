@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T12:26:00+00:00",
+  "generated_at": "2026-12-07T13:05:06+00:00",
   "issuer": "Coeur d'Alene",
   "issue_date_start": "2026-09-09",
   "issue_date_end": "2026-12-07",
@@ -157,6 +157,19 @@
       "stage": "issued",
       "issued_flag": true,
       "issue_date": "2026-11-16",
+      "project_name": null,
+      "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+      "named_parties": []
+    },
+    {
+      "key": "ID:COEUR D'ALENE:152986-B",
+      "state": "ID",
+      "issuer": "Coeur d'Alene",
+      "permit_id": "152986-B",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-04",
       "project_name": null,
       "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
       "named_parties": []
@@ -578,6 +591,19 @@
       "named_parties": []
     },
     {
+      "key": "ID:COEUR D'ALENE:153648-B",
+      "state": "ID",
+      "issuer": "Coeur d'Alene",
+      "permit_id": "153648-B",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-04",
+      "project_name": null,
+      "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+      "named_parties": []
+    },
+    {
       "key": "ID:COEUR D'ALENE:153649-B",
       "state": "ID",
       "issuer": "Coeur d'Alene",
@@ -682,6 +708,19 @@
       "named_parties": []
     },
     {
+      "key": "ID:COEUR D'ALENE:153696-B",
+      "state": "ID",
+      "issuer": "Coeur d'Alene",
+      "permit_id": "153696-B",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-02",
+      "project_name": null,
+      "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+      "named_parties": []
+    },
+    {
       "key": "ID:COEUR D'ALENE:153716-B",
       "state": "ID",
       "issuer": "Coeur d'Alene",
@@ -703,6 +742,32 @@
       "stage": "issued",
       "issued_flag": true,
       "issue_date": "2026-11-03",
+      "project_name": null,
+      "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+      "named_parties": []
+    },
+    {
+      "key": "ID:COEUR D'ALENE:153739-B",
+      "state": "ID",
+      "issuer": "Coeur d'Alene",
+      "permit_id": "153739-B",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-01",
+      "project_name": null,
+      "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+      "named_parties": []
+    },
+    {
+      "key": "ID:COEUR D'ALENE:153750-B",
+      "state": "ID",
+      "issuer": "Coeur d'Alene",
+      "permit_id": "153750-B",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-04",
       "project_name": null,
       "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
       "named_parties": []
@@ -846,6 +911,45 @@
       "stage": "issued",
       "issued_flag": true,
       "issue_date": "2026-11-30",
+      "project_name": null,
+      "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+      "named_parties": []
+    },
+    {
+      "key": "ID:COEUR D'ALENE:153893-B",
+      "state": "ID",
+      "issuer": "Coeur d'Alene",
+      "permit_id": "153893-B",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-01",
+      "project_name": null,
+      "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+      "named_parties": []
+    },
+    {
+      "key": "ID:COEUR D'ALENE:153894-B",
+      "state": "ID",
+      "issuer": "Coeur d'Alene",
+      "permit_id": "153894-B",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-04",
+      "project_name": null,
+      "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+      "named_parties": []
+    },
+    {
+      "key": "ID:COEUR D'ALENE:153904-B",
+      "state": "ID",
+      "issuer": "Coeur d'Alene",
+      "permit_id": "153904-B",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-01",
       "project_name": null,
       "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
       "named_parties": []

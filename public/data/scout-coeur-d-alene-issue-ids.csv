@@ -11,6 +11,7 @@ permit_id,record_kind,issue_date
 152480-B,building_permit,2026-11-02
 152657-B,building_permit,2026-11-05
 152713-B,building_permit,2026-11-16
+152986-B,building_permit,2026-12-04
 153049-B,building_permit,2026-11-12
 153070-B,building_permit,2026-10-23
 153130-B,building_permit,2026-11-24
@@ -43,6 +44,7 @@ permit_id,record_kind,issue_date
 153640-B,building_permit,2026-10-22
 153642-B,building_permit,2026-10-22
 153643-B,building_permit,2026-10-22
+153648-B,building_permit,2026-12-04
 153649-B,building_permit,2026-10-23
 153654-B,building_permit,2026-11-23
 153660-B,building_permit,2026-11-25
@@ -51,8 +53,11 @@ permit_id,record_kind,issue_date
 153675-B,building_permit,2026-10-28
 153680-B,building_permit,2026-11-17
 153689-B,building_permit,2026-10-29
+153696-B,building_permit,2026-12-02
 153716-B,building_permit,2026-11-23
 153735-B,building_permit,2026-11-03
+153739-B,building_permit,2026-12-01
+153750-B,building_permit,2026-12-04
 153756-B,building_permit,2026-11-25
 153767-B,building_permit,2026-11-09
 153777-B,building_permit,2026-11-13
@@ -64,3 +69,6 @@ permit_id,record_kind,issue_date
 153873-B,building_permit,2026-11-25
 153877-B,building_permit,2026-11-25
 153886-B,building_permit,2026-11-30
+153893-B,building_permit,2026-12-01
+153894-B,building_permit,2026-12-04
+153904-B,building_permit,2026-12-01
