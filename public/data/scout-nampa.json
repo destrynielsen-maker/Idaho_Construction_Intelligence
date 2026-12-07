@@ -1,10 +1,36 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T21:50:19+00:00",
+  "generated_at": "2026-12-07T22:40:25+00:00",
   "issuer": "Nampa",
   "issue_date_start": "2026-09-09",
   "issue_date_end": "2026-12-07",
   "permits": [
+    {
+      "key": "ID:NAMPA:COM-05648-2026",
+      "state": "ID",
+      "issuer": "Nampa",
+      "permit_id": "COM-05648-2026",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-07",
+      "project_name": "Intermountain Gas Building",
+      "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/38254853-86dc-4374-8181-05a8a6ca2fd0",
+      "named_parties": []
+    },
+    {
+      "key": "ID:NAMPA:COM-05665-2026",
+      "state": "ID",
+      "issuer": "Nampa",
+      "permit_id": "COM-05665-2026",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-03",
+      "project_name": "Rocky Mountain Cutting Shop",
+      "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/02f11ce2-78c7-4626-a5a4-79a62059e4a6",
+      "named_parties": []
+    },
     {
       "key": "ID:NAMPA:RES-15758-2024",
       "state": "ID",
