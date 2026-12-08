@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T06:28:31+00:00",
+  "generated_at": "2026-12-08T12:25:28+00:00",
   "issuer": "Bingham County",
-  "issue_date_start": "2026-09-09",
-  "issue_date_end": "2026-12-07",
+  "issue_date_start": "2026-09-10",
+  "issue_date_end": "2026-12-08",
   "permits": [
     {
       "key": "ID:BINGHAM COUNTY:BPC-26-12",
@@ -81,19 +81,6 @@
       "issue_date": "2026-10-19",
       "project_name": null,
       "source_url": "https://www.binghamid.gov/media/Departments/PlanningandDevelopment/Building%20Permit%20Activity%20Reports/2026%20Reports/October%20BP%20Y2026.pdf#page=1",
-      "named_parties": []
-    },
-    {
-      "key": "ID:BINGHAM COUNTY:BPR-26-59",
-      "state": "ID",
-      "issuer": "Bingham County",
-      "permit_id": "BPR-26-59",
-      "record_kind": "building_permit",
-      "stage": "issued",
-      "issued_flag": true,
-      "issue_date": "2026-09-09",
-      "project_name": null,
-      "source_url": "https://www.binghamid.gov/media/Departments/PlanningandDevelopment/Building%20Permit%20Activity%20Reports/2026%20Reports/September%20BP%20Y2026.pdf#page=1",
       "named_parties": []
     },
     {

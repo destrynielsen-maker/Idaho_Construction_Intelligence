@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T06:28:31+00:00",
+  "generated_at": "2026-12-08T12:25:28+00:00",
   "issuer": "Canyon County",
-  "issue_date_start": "2026-09-09",
-  "issue_date_end": "2026-12-07",
+  "issue_date_start": "2026-09-10",
+  "issue_date_end": "2026-12-08",
   "permits": [
     {
       "key": "ID:CANYON COUNTY:BP2025-0580",
@@ -41,26 +41,6 @@
           "name": "RACITI VINCE",
           "role": "contractor",
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2025-0619%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
-          "source_role": "BP_Contractor"
-        }
-      ]
-    },
-    {
-      "key": "ID:CANYON COUNTY:BP2026-0439",
-      "state": "ID",
-      "issuer": "Canyon County",
-      "permit_id": "BP2026-0439",
-      "record_kind": "building_permit",
-      "stage": "issued",
-      "issued_flag": true,
-      "issue_date": "2026-09-09",
-      "project_name": "COMMERCIAL - New 2 Story Vehicle Repair Building",
-      "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0439%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
-      "named_parties": [
-        {
-          "name": "PLATFORM ARCHITECTURE DESIGN",
-          "role": "contractor",
-          "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0439%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
       ]
@@ -366,26 +346,6 @@
       ]
     },
     {
-      "key": "ID:CANYON COUNTY:BP2026-0599",
-      "state": "ID",
-      "issuer": "Canyon County",
-      "permit_id": "BP2026-0599",
-      "record_kind": "building_permit",
-      "stage": "closed",
-      "issued_flag": true,
-      "issue_date": "2026-09-09",
-      "project_name": "METAL PATIO COVER 13X26",
-      "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0599%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
-      "named_parties": [
-        {
-          "name": "PRASCH RICH LOUIS",
-          "role": "contractor",
-          "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0599%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
-          "source_role": "BP_Contractor"
-        }
-      ]
-    },
-    {
       "key": "ID:CANYON COUNTY:BP2026-0601",
       "state": "ID",
       "issuer": "Canyon County",
@@ -666,46 +626,6 @@
       ]
     },
     {
-      "key": "ID:CANYON COUNTY:BP2026-0638",
-      "state": "ID",
-      "issuer": "Canyon County",
-      "permit_id": "BP2026-0638",
-      "record_kind": "building_permit",
-      "stage": "closed",
-      "issued_flag": true,
-      "issue_date": "2026-09-09",
-      "project_name": "12X24 FREESTANDING PATIO COVER",
-      "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0638%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
-      "named_parties": [
-        {
-          "name": "BRAHAM JOE",
-          "role": "contractor",
-          "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0638%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
-          "source_role": "BP_Contractor"
-        }
-      ]
-    },
-    {
-      "key": "ID:CANYON COUNTY:BP2026-0639",
-      "state": "ID",
-      "issuer": "Canyon County",
-      "permit_id": "BP2026-0639",
-      "record_kind": "building_permit",
-      "stage": "issued",
-      "issued_flag": true,
-      "issue_date": "2026-09-09",
-      "project_name": "SECONDARY RESIDENCE W/ ATTACHED GARAGE",
-      "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0639%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
-      "named_parties": [
-        {
-          "name": "GIBBS GENE M",
-          "role": "contractor",
-          "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0639%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
-          "source_role": "BP_Contractor"
-        }
-      ]
-    },
-    {
       "key": "ID:CANYON COUNTY:BP2026-0641",
       "state": "ID",
       "issuer": "Canyon County",
@@ -761,26 +681,6 @@
           "name": "MORENO JEFFREY RYAN",
           "role": "contractor",
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0646%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
-          "source_role": "BP_Contractor"
-        }
-      ]
-    },
-    {
-      "key": "ID:CANYON COUNTY:BP2026-0647",
-      "state": "ID",
-      "issuer": "Canyon County",
-      "permit_id": "BP2026-0647",
-      "record_kind": "building_permit",
-      "stage": "issued",
-      "issued_flag": true,
-      "issue_date": "2026-09-09",
-      "project_name": "RESIDENTIAL ADDITIONS - 13X30 Sunroom, 16X13 Patio Cover, and 14X18 Patio Cover",
-      "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0647%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
-      "named_parties": [
-        {
-          "name": "PATIO COVERS UNLIMITED OF IDAHO",
-          "role": "contractor",
-          "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0647%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
       ]
