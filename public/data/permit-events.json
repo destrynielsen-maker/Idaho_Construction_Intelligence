@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T12:25:28+00:00",
+  "generated_at": "2026-12-08T18:23:05+00:00",
   "events": [
     {
       "event_id": "a3ae4f7c59ec5659f7ac66029b0da6190be5a670c6232a105147911adc3b3181",
@@ -47,6 +47,78 @@
         "BP_ReceivedDate": "2026-05-15",
         "PemitIssued": "Permit Issued",
         "PermitIssuedDate": "2026-06-05"
+      },
+      "verified": true
+    },
+    {
+      "event_id": "4526c4f3f279007580d383035931832cf1c18e715517c7f50c0c951104b4ec04",
+      "permit_key": "ID:CANYON COUNTY:BP2026-0109",
+      "state": "ID",
+      "issuer": "Canyon County",
+      "permit_id": "BP2026-0109",
+      "field": "stage",
+      "previous_value": "issued",
+      "new_value": "closed",
+      "observed_at": "2026-12-08T18:39:31+00:00",
+      "event_date": "2026-12-08",
+      "source_name": "Canyon County DSD Building Permit Tracker",
+      "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0109%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
+      "source_status": "Expired / Not Approved",
+      "source_evidence": {
+        "BP_ReceivedDate": "2026-02-13",
+        "BP_Building_Review_ResultDate": "2026-02-13",
+        "PermitIssuedDate": "2026-05-13",
+        "BP_DateClosed": "2026-12-08",
+        "BP_Building_Review_Result": "Approved",
+        "PemitIssued": "Permit Issued"
+      },
+      "verified": true
+    },
+    {
+      "event_id": "4f102ace8ff083a8c2602bdc6b666d1d8b5883e61e9587bdad6763b48897f596",
+      "permit_key": "ID:CANYON COUNTY:BP2026-0371",
+      "state": "ID",
+      "issuer": "Canyon County",
+      "permit_id": "BP2026-0371",
+      "field": "stage",
+      "previous_value": "issued",
+      "new_value": "closed",
+      "observed_at": "2026-12-08T18:39:31+00:00",
+      "event_date": "2026-12-08",
+      "source_name": "Canyon County DSD Building Permit Tracker",
+      "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0371%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
+      "source_status": "Expired / Not Approved",
+      "source_evidence": {
+        "BP_ReceivedDate": "2026-05-05",
+        "BP_Building_Review_ResultDate": "2026-05-05",
+        "PermitIssuedDate": "2026-06-01",
+        "BP_DateClosed": "2026-12-08",
+        "BP_Building_Review_Result": "Approved",
+        "PemitIssued": "Permit Issued"
+      },
+      "verified": true
+    },
+    {
+      "event_id": "bfc50f629c70674149846a2332d3d377e32e21d0e6ea742f3312f84e6f503127",
+      "permit_key": "ID:CANYON COUNTY:BP2026-0346",
+      "state": "ID",
+      "issuer": "Canyon County",
+      "permit_id": "BP2026-0346",
+      "field": "stage",
+      "previous_value": "issued",
+      "new_value": "closed",
+      "observed_at": "2026-12-08T18:39:31+00:00",
+      "event_date": "2026-12-08",
+      "source_name": "Canyon County DSD Building Permit Tracker",
+      "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0346%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
+      "source_status": "Expired / Not Approved",
+      "source_evidence": {
+        "BP_ReceivedDate": "2026-04-27",
+        "BP_Building_Review_ResultDate": "2026-05-01",
+        "PermitIssuedDate": "2026-06-08",
+        "BP_DateClosed": "2026-12-08",
+        "BP_Building_Review_Result": "Approved",
+        "PemitIssued": "Permit Issued"
       },
       "verified": true
     }

@@ -7,7 +7,14 @@
     <atom:link href="https://destrynielsen-maker.github.io/Idaho_Construction_Intelligence/feeds/verified-issued.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 08 Dec 2026 12:47:23 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 18:43:53 +0000</lastBuildDate>
+    <item>
+      <title>[20] Nampa: NEW SFD LT44 BLK06 REFLECTIONS EDGE #4 — 4516 E Briscoe Dr Nampa ID 83687</title>
+      <link>https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/e22a5643-0410-4d16-9b9c-cf8954c2569d</link>
+      <description>Issued | SINGLE_FAMILY | KB Home Idaho LLC | Valuation not reported | Official issue date: 2026-12-08</description>
+      <guid isPermaLink="false">ID:NAMPA:RES-19146-2026</guid>
+      <pubDate>Tue, 08 Dec 2026 18:23:05 +0000</pubDate>
+    </item>
     <item>
       <title>[42] Boise: MICRON ID1 - B172 Wellhouse #11 — 3851 E COLUMBIA RD, Boise ID 83716</title>
       <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00OK9&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
@@ -98,6 +105,13 @@
       <description>Issued | SINGLE_FAMILY | CBH Homes Inc | Valuation not reported | Official issue date: 2026-12-07</description>
       <guid isPermaLink="false">ID:NAMPA:RES-19187-2026</guid>
       <pubDate>Mon, 07 Dec 2026 23:33:34 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Canyon County: NEW SFR W/ ATTACHED GARAGE AND RV BAY — 6817 FOX DEN LN, Nampa   836860000</title>
+      <link>https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0776%27&amp;outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | SINGLE_FAMILY | PATHWAY BUILDERS | 298,605 | Official issue date: 2026-12-07</description>
+      <guid isPermaLink="false">ID:CANYON COUNTY:BP2026-0776</guid>
+      <pubDate>Tue, 08 Dec 2026 18:23:05 +0000</pubDate>
     </item>
     <item>
       <title>[15] Nampa: NEW SFD LT 12 BLK 9 SPRING Hollow Ranch #5 — 17660 N Veiled Peak Ave Nampa ID 83687</title>
@@ -1392,20 +1406,6 @@
       <link>https://kcgov.us/Archive/ViewFile/Item/3620</link>
       <description>Issued | SINGLE_FAMILY | BENTON DEVELOPMENT INC | 1,012,215 | Official issue date: 2026-11-12</description>
       <guid isPermaLink="false">ID:KOOTENAI COUNTY:RES26-1705</guid>
-      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
-    </item>
-    <item>
-      <title>[25] Kootenai County: NEW SFR w/ATTACHED GARAGE | Quality Diamond — 26597 N Asulkan St [TEMP]</title>
-      <link>https://kcgov.us/Archive/ViewFile/Item/3620</link>
-      <description>Issued | SINGLE_FAMILY | QUALITY DIAMOND CONSTRUCTION | 652,226 | Official issue date: 2026-11-12</description>
-      <guid isPermaLink="false">ID:KOOTENAI COUNTY:RES26-1519</guid>
-      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
-    </item>
-    <item>
-      <title>[20] Canyon County: NEW SFR W/ ATTACHED GARAGE AND RV BAY — 13340 ROUND ROCK CT, Nampa   836510000</title>
-      <link>https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0809%27&amp;outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&amp;returnGeometry=false&amp;f=pjson</link>
-      <description>Issued | SINGLE_FAMILY | TAMARACK CONSTRUCTION | 392,449 | Official issue date: 2026-11-12</description>
-      <guid isPermaLink="false">ID:CANYON COUNTY:BP2026-0809</guid>
       <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
     </item>
   </channel>

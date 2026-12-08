@@ -7,7 +7,14 @@
     <atom:link href="https://destrynielsen-maker.github.io/Idaho_Construction_Intelligence/feeds/single-family.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 08 Dec 2026 12:47:23 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 18:43:53 +0000</lastBuildDate>
+    <item>
+      <title>[20] Nampa: NEW SFD LT44 BLK06 REFLECTIONS EDGE #4 — 4516 E Briscoe Dr Nampa ID 83687</title>
+      <link>https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/e22a5643-0410-4d16-9b9c-cf8954c2569d</link>
+      <description>Issued | SINGLE_FAMILY | KB Home Idaho LLC | Valuation not reported | Official issue date: 2026-12-08</description>
+      <guid isPermaLink="false">ID:NAMPA:RES-19146-2026</guid>
+      <pubDate>Tue, 08 Dec 2026 18:23:05 +0000</pubDate>
+    </item>
     <item>
       <title>[20] Nampa: NEW SFD LT02 BLK12 SPRING SHORES #4 — 7281 E Alpine Springs Dr Nampa ID 83687</title>
       <link>https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/8f07b727-a9df-4ffa-bc02-47d64529d0de</link>
@@ -91,6 +98,13 @@
       <description>Issued | SINGLE_FAMILY | CBH Homes Inc | Valuation not reported | Official issue date: 2026-12-07</description>
       <guid isPermaLink="false">ID:NAMPA:RES-19187-2026</guid>
       <pubDate>Mon, 07 Dec 2026 23:33:34 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Canyon County: NEW SFR W/ ATTACHED GARAGE — 9896 WILD PRAIRIE WAY, Nampa   836860000</title>
+      <link>https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1</link>
+      <description>Building review approved, issuance not recorded | SINGLE_FAMILY | LOVE JUSTIN | 0 | Official building review date: 2026-12-07</description>
+      <guid isPermaLink="false">ID:CANYON COUNTY:BP2026-0921</guid>
+      <pubDate>Tue, 08 Dec 2026 18:23:05 +0000</pubDate>
     </item>
     <item>
       <title>[15] Nampa: NEW SFD LT 12 BLK 9 SPRING Hollow Ranch #5 — 17660 N Veiled Peak Ave Nampa ID 83687</title>
@@ -240,6 +254,13 @@
       <pubDate>Sun, 06 Dec 2026 20:04:00 +0000</pubDate>
     </item>
     <item>
+      <title>[20] Canyon County: NEW SFR W/ ATTACHED GARAGE — 0 PECKHAM RD, Wilder   836760000</title>
+      <link>https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1</link>
+      <description>Building review approved, issuance not recorded | SINGLE_FAMILY | PATHWAY BUILDERS | 0 | Official building review date: 2026-12-04</description>
+      <guid isPermaLink="false">ID:CANYON COUNTY:BP2026-0915</guid>
+      <pubDate>Tue, 08 Dec 2026 18:23:05 +0000</pubDate>
+    </item>
+    <item>
       <title>[15] Idaho Falls: Res New Construction Permit — 6533 Glen Abby Ln</title>
       <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27RES26-00655%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
       <description>Issued | SINGLE_FAMILY | Contractor unknown | 0 | Official issue date: 2026-12-04</description>
@@ -353,7 +374,7 @@
     </item>
     <item>
       <title>[20] Canyon County: NEW SFR &#13;
-DO NOT ISSUE BP UNTIL CP2026-0084 IS APPROVED/COMPLETE — 0 BOWMONT RD, Nampa   836860000</title>
+DO NOT ISSUE BP UNTIL CP2026-0084 IS APPROVED/COMPLETE — 5953 5TH AVE, Nampa   836860000</title>
       <link>https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1</link>
       <description>Building review approved, issuance not recorded | SINGLE_FAMILY | BOEPPLE SHANNON | 0 | Official building review date: 2026-12-01</description>
       <guid isPermaLink="false">ID:CANYON COUNTY:BP2026-0903</guid>
@@ -858,6 +879,13 @@ NOTE:  Jay Gibbons, Director indicated to have the permit accepted without pavin
       <pubDate>Mon, 16 Nov 2026 21:59:00 +0000</pubDate>
     </item>
     <item>
+      <title>[25] Canyon County: NEW SFR W/ ATTACHED GARAGE (Parade Home) — 14188 SALADO CREEK AVE, Nampa   836510000</title>
+      <link>https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1</link>
+      <description>Building review approved, issuance not recorded | SINGLE_FAMILY | PROMINENT HOMES LLC | 537,361 | Official building review date: 2026-11-16</description>
+      <guid isPermaLink="false">ID:CANYON COUNTY:BP2026-0871</guid>
+      <pubDate>Thu, 19 Nov 2026 18:22:07 +0000</pubDate>
+    </item>
+    <item>
       <title>[20] Meridian: NEW 2077 SQ FT SINGLE FAMILY DWELLING WITH ATTACHED GARAGE — 5507 W LOST RAPIDS ST</title>
       <link>https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf</link>
       <description>Issued | SINGLE_FAMILY | HUBBLE HOMES | 212,969 | Official issue date: 2026-11-16</description>
@@ -897,14 +925,6 @@ NOTE:  Jay Gibbons, Director indicated to have the permit accepted without pavin
       <link>https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1</link>
       <description>Building review approved, issuance not recorded | SINGLE_FAMILY | BROTHERS KUSTOM BUILD &amp; DESIGN LLC | 0 | Official building review date: 2026-11-16</description>
       <guid isPermaLink="false">ID:CANYON COUNTY:BP2026-0872</guid>
-      <pubDate>Thu, 19 Nov 2026 18:22:07 +0000</pubDate>
-    </item>
-    <item>
-      <title>[20] Canyon County: NEW SFR W/ ATTACHED GARAGE (Parade Home)&#13;
-***SUB DOCS NEED ADDED TO ONBASE*** — 14188 SALADO CREEK AVE, Nampa   836510000</title>
-      <link>https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1</link>
-      <description>Building review approved, issuance not recorded | SINGLE_FAMILY | PROMINENT HOMES LLC | 0 | Official building review date: 2026-11-16</description>
-      <guid isPermaLink="false">ID:CANYON COUNTY:BP2026-0871</guid>
       <pubDate>Thu, 19 Nov 2026 18:22:07 +0000</pubDate>
     </item>
     <item>
@@ -1389,27 +1409,6 @@ NOTE:  Jay Gibbons, Director indicated to have the permit accepted without pavin
       <description>Issued | SINGLE_FAMILY | Core Building Co | 0 | Official issue date: 2026-12-03</description>
       <guid isPermaLink="false">ID:EAGLE:269072</guid>
       <pubDate>Fri, 06 Nov 2026 06:40:09 +0000</pubDate>
-    </item>
-    <item>
-      <title>[20] Meridian: Building of a new single family home — 4694 N BRANDY CREEK AVE</title>
-      <link>https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf</link>
-      <description>Issued | SINGLE_FAMILY | BILTMORE CO LLC | 299,384 | Official issue date: 2026-11-04</description>
-      <guid isPermaLink="false">ID:MERIDIAN:R-NEW-2026-0955</guid>
-      <pubDate>Thu, 26 Nov 2026 09:25:03 +0000</pubDate>
-    </item>
-    <item>
-      <title>[20] Eagle: New Home — 8351 Maclachlan Dr</title>
-      <link>https://portal.iworq.net/EAGLE/permit/600/29901270</link>
-      <description>Issued | SINGLE_FAMILY | AVIMOR DEVELOPMENT LLC | 0 | Official issue date: 2026-11-17</description>
-      <guid isPermaLink="false">ID:EAGLE:269029</guid>
-      <pubDate>Wed, 04 Nov 2026 23:38:54 +0000</pubDate>
-    </item>
-    <item>
-      <title>[20] Eagle: New Home — 6920 W YUMA ST</title>
-      <link>https://portal.iworq.net/EAGLE/permit/600/29900452</link>
-      <description>Stage unknown | SINGLE_FAMILY | Toll Bros, Inc | 0</description>
-      <guid isPermaLink="false">ID:EAGLE:269019</guid>
-      <pubDate>Wed, 04 Nov 2026 23:38:54 +0000</pubDate>
     </item>
   </channel>
 </rss>

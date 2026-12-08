@@ -7,7 +7,7 @@
     <atom:link href="https://destrynielsen-maker.github.io/Idaho_Construction_Intelligence/feeds/commercial.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 08 Dec 2026 12:47:23 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 18:43:53 +0000</lastBuildDate>
     <item>
       <title>[42] Boise: MICRON ID1 - B172 Wellhouse #11 — 3851 E COLUMBIA RD, Boise ID 83716</title>
       <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00OK9&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
@@ -538,7 +538,7 @@ Changed contact to Property Owner/Contractor that was originally the architect (
     <item>
       <title>[35] Canyon County: NEW CELL TOWER — 353 HWY 45, Melba   83641</title>
       <link>https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1</link>
-      <description>Issued | COMMERCIAL | WHITE CLOUD COMMUNICATIONS INC | 65,000 | Official issue date: 2026-05-13</description>
+      <description>Closed | COMMERCIAL | WHITE CLOUD COMMUNICATIONS INC | 65,000 | Official closure date: 2026-12-08</description>
       <guid isPermaLink="false">ID:CANYON COUNTY:BP2026-0109</guid>
       <pubDate>Mon, 24 Aug 2026 23:58:20 +0000</pubDate>
     </item>

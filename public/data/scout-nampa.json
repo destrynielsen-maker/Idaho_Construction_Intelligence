@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T12:25:28+00:00",
+  "generated_at": "2026-12-08T18:23:05+00:00",
   "issuer": "Nampa",
   "issue_date_start": "2026-09-10",
   "issue_date_end": "2026-12-08",
@@ -353,6 +353,26 @@
           "name": "Tresidio Homes DBA TH Construction",
           "role": "contractor",
           "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/9587e3d8-d27b-4ee3-8f1d-997a0fc00266",
+          "source_role": "Registered Building Contractor"
+        }
+      ]
+    },
+    {
+      "key": "ID:NAMPA:RES-19146-2026",
+      "state": "ID",
+      "issuer": "Nampa",
+      "permit_id": "RES-19146-2026",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-08",
+      "project_name": "NEW SFD LT44 BLK06 REFLECTIONS EDGE #4",
+      "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/e22a5643-0410-4d16-9b9c-cf8954c2569d",
+      "named_parties": [
+        {
+          "name": "KB Home Idaho LLC",
+          "role": "contractor",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/e22a5643-0410-4d16-9b9c-cf8954c2569d",
           "source_role": "Registered Building Contractor"
         }
       ]
