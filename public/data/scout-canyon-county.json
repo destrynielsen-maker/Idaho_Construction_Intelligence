@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-09T06:34:23+00:00",
+  "generated_at": "2026-12-09T12:30:37+00:00",
   "issuer": "Canyon County",
-  "issue_date_start": "2026-09-10",
-  "issue_date_end": "2026-12-08",
+  "issue_date_start": "2026-09-11",
+  "issue_date_end": "2026-12-09",
   "permits": [
     {
       "key": "ID:CANYON COUNTY:BP2025-0580",
@@ -61,26 +61,6 @@
           "name": "BLACKWOOD PROPERTIES LLC.",
           "role": "contractor",
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0453%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
-          "source_role": "BP_Contractor"
-        }
-      ]
-    },
-    {
-      "key": "ID:CANYON COUNTY:BP2026-0479",
-      "state": "ID",
-      "issuer": "Canyon County",
-      "permit_id": "BP2026-0479",
-      "record_kind": "building_permit",
-      "stage": "issued",
-      "issued_flag": true,
-      "issue_date": "2026-09-10",
-      "project_name": "NEW SFR W/ ATTACHED GARAGE AND RV BAY",
-      "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0479%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
-      "named_parties": [
-        {
-          "name": "ALLIANCE BUILDING",
-          "role": "contractor",
-          "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0479%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
       ]
@@ -261,26 +241,6 @@
           "name": "PONTIFEX HOMES LLC",
           "role": "contractor",
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0563%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
-          "source_role": "BP_Contractor"
-        }
-      ]
-    },
-    {
-      "key": "ID:CANYON COUNTY:BP2026-0565",
-      "state": "ID",
-      "issuer": "Canyon County",
-      "permit_id": "BP2026-0565",
-      "record_kind": "building_permit",
-      "stage": "issued",
-      "issued_flag": true,
-      "issue_date": "2026-09-10",
-      "project_name": "NEW SFR W/ ATTACHED GARAGE",
-      "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0565%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
-      "named_parties": [
-        {
-          "name": "SPENCE SYLVAN",
-          "role": "contractor",
-          "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0565%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
       ]
@@ -701,46 +661,6 @@
           "name": "RICKMAN BUILDING COMPANY",
           "role": "contractor",
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0648%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
-          "source_role": "BP_Contractor"
-        }
-      ]
-    },
-    {
-      "key": "ID:CANYON COUNTY:BP2026-0649",
-      "state": "ID",
-      "issuer": "Canyon County",
-      "permit_id": "BP2026-0649",
-      "record_kind": "building_permit",
-      "stage": "issued",
-      "issued_flag": true,
-      "issue_date": "2026-09-10",
-      "project_name": "24X25 DRY SHOP",
-      "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0649%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
-      "named_parties": [
-        {
-          "name": "PATTERSON CHRISTINE",
-          "role": "contractor",
-          "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0649%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
-          "source_role": "BP_Contractor"
-        }
-      ]
-    },
-    {
-      "key": "ID:CANYON COUNTY:BP2026-0650",
-      "state": "ID",
-      "issuer": "Canyon County",
-      "permit_id": "BP2026-0650",
-      "record_kind": "building_permit",
-      "stage": "issued",
-      "issued_flag": true,
-      "issue_date": "2026-09-10",
-      "project_name": "30X60 DRY SHOP/HAY STORAGE (DP2026-0039)",
-      "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0650%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
-      "named_parties": [
-        {
-          "name": "BROWN RODNEY AND LORRI",
-          "role": "contractor",
-          "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0650%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
       ]

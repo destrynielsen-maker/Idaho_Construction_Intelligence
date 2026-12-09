@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-09T06:34:23+00:00",
+  "generated_at": "2026-12-09T12:30:37+00:00",
   "issuer": "Meridian",
-  "issue_date_start": "2026-09-10",
-  "issue_date_end": "2026-12-08",
+  "issue_date_start": "2026-09-11",
+  "issue_date_end": "2026-12-09",
   "permits": [
     {
       "key": "ID:MERIDIAN:C-MULTI-2025-0019",
@@ -2544,6 +2544,19 @@
       "named_parties": []
     },
     {
+      "key": "ID:MERIDIAN:R-NEW-2026-1000",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-1000",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-08",
+      "project_name": "New residential building at 7070 S CADENCE AVE",
+      "source_url": "https://gis.meridiancity.org/server/rest/services/CD/COMPASS_Tracking/FeatureServer/0/query?f=pjson&where=B1_ALT_ID+%3D+%27R-NEW-2026-1000%27&outFields=OBJECTID%2CB1_ALT_ID%2CB1_PER_TYPE%2CB1_PER_SUB_TYPE%2Cissue_date%2CPermit_Issued_Task%2CPermit_Issued_Status%2CPermit_Issued_Date%2Cjob_address%2Cunit_count&returnGeometry=false",
+      "named_parties": []
+    },
+    {
       "key": "ID:MERIDIAN:R-NEW-2026-1002",
       "state": "ID",
       "issuer": "Meridian",
@@ -2809,6 +2822,32 @@
       "issue_date": "2026-12-04",
       "project_name": "New residential building at 3413 W EDIZA DR",
       "source_url": "https://gis.meridiancity.org/server/rest/services/CD/COMPASS_Tracking/FeatureServer/0/query?f=pjson&where=B1_ALT_ID+%3D+%27R-NEW-2026-1030%27&outFields=OBJECTID%2CB1_ALT_ID%2CB1_PER_TYPE%2CB1_PER_SUB_TYPE%2Cissue_date%2CPermit_Issued_Task%2CPermit_Issued_Status%2CPermit_Issued_Date%2Cjob_address%2Cunit_count&returnGeometry=false",
+      "named_parties": []
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-1051",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-1051",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-08",
+      "project_name": "New residential building at 4563 N SEPINO AVE",
+      "source_url": "https://gis.meridiancity.org/server/rest/services/CD/COMPASS_Tracking/FeatureServer/0/query?f=pjson&where=B1_ALT_ID+%3D+%27R-NEW-2026-1051%27&outFields=OBJECTID%2CB1_ALT_ID%2CB1_PER_TYPE%2CB1_PER_SUB_TYPE%2Cissue_date%2CPermit_Issued_Task%2CPermit_Issued_Status%2CPermit_Issued_Date%2Cjob_address%2Cunit_count&returnGeometry=false",
+      "named_parties": []
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-1057",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-1057",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-08",
+      "project_name": "New residential building at 4524 W QUINTALE ST",
+      "source_url": "https://gis.meridiancity.org/server/rest/services/CD/COMPASS_Tracking/FeatureServer/0/query?f=pjson&where=B1_ALT_ID+%3D+%27R-NEW-2026-1057%27&outFields=OBJECTID%2CB1_ALT_ID%2CB1_PER_TYPE%2CB1_PER_SUB_TYPE%2Cissue_date%2CPermit_Issued_Task%2CPermit_Issued_Status%2CPermit_Issued_Date%2Cjob_address%2Cunit_count&returnGeometry=false",
       "named_parties": []
     },
     {
