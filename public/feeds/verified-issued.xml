@@ -7,13 +7,20 @@
     <atom:link href="https://destrynielsen-maker.github.io/Idaho_Construction_Intelligence/feeds/verified-issued.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 09 Dec 2026 12:49:22 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 18:44:26 +0000</lastBuildDate>
     <item>
       <title>[40] Idaho Falls: Com New Construction Permit — 1895 Woodruff Cir</title>
       <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27COM26-00002%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
       <description>Issued | MULTIFAMILY | Contractor unknown | 0 | Official issue date: 2026-12-08</description>
       <guid isPermaLink="false">ID:IDAHO FALLS:COM26-00002</guid>
       <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[25] Canyon County: NEW SFR W/ ATTACHED GARAGE (Parade Home) — 14188 SALADO CREEK AVE, Nampa   836510000</title>
+      <link>https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0871%27&amp;outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | SINGLE_FAMILY | PROMINENT HOMES LLC | 537,361 | Official issue date: 2026-12-08</description>
+      <guid isPermaLink="false">ID:CANYON COUNTY:BP2026-0871</guid>
+      <pubDate>Wed, 09 Dec 2026 18:23:52 +0000</pubDate>
     </item>
     <item>
       <title>[20] Nampa: NEW SFD LT44 BLK06 REFLECTIONS EDGE #4 — 4516 E Briscoe Dr Nampa ID 83687</title>
@@ -1399,13 +1406,6 @@
       <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27COM26-00119%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
       <description>Issued | COMMERCIAL | Contractor unknown | 0 | Official issue date: 2026-11-12</description>
       <guid isPermaLink="false">ID:IDAHO FALLS:COM26-00119</guid>
-      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
-    </item>
-    <item>
-      <title>[27] Kootenai County: SFR w/ATTACHED GARAGE | Olsen Residence — 32475 [TEMP] N</title>
-      <link>https://kcgov.us/Archive/ViewFile/Item/3620</link>
-      <description>Issued | SINGLE_FAMILY | BENTON DEVELOPMENT INC | 1,012,215 | Official issue date: 2026-11-12</description>
-      <guid isPermaLink="false">ID:KOOTENAI COUNTY:RES26-1705</guid>
       <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
     </item>
   </channel>

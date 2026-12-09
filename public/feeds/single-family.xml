@@ -7,7 +7,7 @@
     <atom:link href="https://destrynielsen-maker.github.io/Idaho_Construction_Intelligence/feeds/single-family.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 09 Dec 2026 12:49:22 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 18:44:26 +0000</lastBuildDate>
     <item>
       <title>[20] Nampa: NEW SFD LT44 BLK06 REFLECTIONS EDGE #4 — 4516 E Briscoe Dr Nampa ID 83687</title>
       <link>https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/e22a5643-0410-4d16-9b9c-cf8954c2569d</link>
@@ -881,8 +881,15 @@ NOTE:  Jay Gibbons, Director indicated to have the permit accepted without pavin
     <item>
       <title>[25] Canyon County: NEW SFR W/ ATTACHED GARAGE (Parade Home) — 14188 SALADO CREEK AVE, Nampa   836510000</title>
       <link>https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1</link>
-      <description>Building review approved, issuance not recorded | SINGLE_FAMILY | PROMINENT HOMES LLC | 537,361 | Official building review date: 2026-11-16</description>
+      <description>Issued | SINGLE_FAMILY | PROMINENT HOMES LLC | 537,361 | Official issue date: 2026-12-08</description>
       <guid isPermaLink="false">ID:CANYON COUNTY:BP2026-0871</guid>
+      <pubDate>Thu, 19 Nov 2026 18:22:07 +0000</pubDate>
+    </item>
+    <item>
+      <title>[25] Canyon County: NEW SFR W/ ATTACHED GARAGE — 8399 S HAPPY VALLEY RD, Nampa   0</title>
+      <link>https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1</link>
+      <description>Building review approved, issuance not recorded | SINGLE_FAMILY | BROTHERS KUSTOM BUILD &amp; DESIGN LLC | 589,045 | Official building review date: 2026-11-16</description>
+      <guid isPermaLink="false">ID:CANYON COUNTY:BP2026-0872</guid>
       <pubDate>Thu, 19 Nov 2026 18:22:07 +0000</pubDate>
     </item>
     <item>
@@ -919,13 +926,6 @@ NOTE:  Jay Gibbons, Director indicated to have the permit accepted without pavin
       <description>Stage unknown | SINGLE_FAMILY | Asbury Homes LLC | 0</description>
       <guid isPermaLink="false">ID:EAGLE:269379</guid>
       <pubDate>Mon, 16 Nov 2026 21:59:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[20] Canyon County: NEW SFR W/ ATTACHED GARAGE — 8399 S HAPPY VALLEY RD, Nampa   0</title>
-      <link>https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1</link>
-      <description>Building review approved, issuance not recorded | SINGLE_FAMILY | BROTHERS KUSTOM BUILD &amp; DESIGN LLC | 0 | Official building review date: 2026-11-16</description>
-      <guid isPermaLink="false">ID:CANYON COUNTY:BP2026-0872</guid>
-      <pubDate>Thu, 19 Nov 2026 18:22:07 +0000</pubDate>
     </item>
     <item>
       <title>[15] Jerome: Single-family dwelling — 810 23RD AVE E</title>

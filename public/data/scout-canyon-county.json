@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-09T12:30:37+00:00",
+  "generated_at": "2026-12-09T18:23:52+00:00",
   "issuer": "Canyon County",
   "issue_date_start": "2026-09-11",
   "issue_date_end": "2026-12-09",
@@ -3631,7 +3631,7 @@
       "issuer": "Canyon County",
       "permit_id": "BP2026-0859",
       "record_kind": "building_permit",
-      "stage": "issued",
+      "stage": "closed",
       "issued_flag": true,
       "issue_date": "2026-12-07",
       "project_name": "ACCESSORY ADD/ALT (ALREADY BUILT) - ADDED LEAN-TO + OFFICE/CRAFT ROOM, HALF BATH, AND KITCHENETTE (orig BP2013-471)",
@@ -3661,6 +3661,46 @@
           "name": "MITCHELL GARY",
           "role": "contractor",
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0868%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
+          "source_role": "BP_Contractor"
+        }
+      ]
+    },
+    {
+      "key": "ID:CANYON COUNTY:BP2026-0870",
+      "state": "ID",
+      "issuer": "Canyon County",
+      "permit_id": "BP2026-0870",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-08",
+      "project_name": "16X40 DRY CARPORT",
+      "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0870%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
+      "named_parties": [
+        {
+          "name": "GRAHAM TROY",
+          "role": "contractor",
+          "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0870%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
+          "source_role": "BP_Contractor"
+        }
+      ]
+    },
+    {
+      "key": "ID:CANYON COUNTY:BP2026-0871",
+      "state": "ID",
+      "issuer": "Canyon County",
+      "permit_id": "BP2026-0871",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-08",
+      "project_name": "NEW SFR W/ ATTACHED GARAGE (Parade Home)",
+      "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0871%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
+      "named_parties": [
+        {
+          "name": "PROMINENT HOMES LLC",
+          "role": "contractor",
+          "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0871%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
       ]
