@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T18:23:05+00:00",
+  "generated_at": "2026-12-09T00:38:19+00:00",
   "issuer": "Idaho Falls",
   "issue_date_start": "2026-09-10",
   "issue_date_end": "2026-12-08",
@@ -13,7 +13,7 @@
       "record_kind": "building_permit",
       "stage": "issued",
       "issued_flag": true,
-      "issue_date": "2026-12-03",
+      "issue_date": "2026-12-08",
       "project_name": null,
       "source_url": "https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27COM26-00002%27&outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&returnGeometry=false&f=pjson",
       "named_parties": []
