@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T12:30:51+00:00",
+  "generated_at": "2026-12-10T18:25:46+00:00",
   "issuer": "Moscow",
   "issue_date_start": "2026-09-12",
   "issue_date_end": "2026-12-10",
@@ -110,6 +110,32 @@
       "named_parties": []
     },
     {
+      "key": "ID:MOSCOW:BLD2026-0803",
+      "state": "ID",
+      "issuer": "Moscow",
+      "permit_id": "BLD2026-0803",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-11-10",
+      "project_name": null,
+      "source_url": "https://www.ci.moscow.id.us/ArchiveCenter/ViewFile/Item/559",
+      "named_parties": []
+    },
+    {
+      "key": "ID:MOSCOW:BLD2026-0837",
+      "state": "ID",
+      "issuer": "Moscow",
+      "permit_id": "BLD2026-0837",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-11-23",
+      "project_name": null,
+      "source_url": "https://www.ci.moscow.id.us/ArchiveCenter/ViewFile/Item/559",
+      "named_parties": []
+    },
+    {
       "key": "ID:MOSCOW:BLD2026-0856",
       "state": "ID",
       "issuer": "Moscow",
@@ -185,6 +211,32 @@
       "issue_date": "2026-10-28",
       "project_name": null,
       "source_url": "https://www.ci.moscow.id.us/ArchiveCenter/ViewFile/Item/558",
+      "named_parties": []
+    },
+    {
+      "key": "ID:MOSCOW:BLD2026-1051",
+      "state": "ID",
+      "issuer": "Moscow",
+      "permit_id": "BLD2026-1051",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-11-24",
+      "project_name": null,
+      "source_url": "https://www.ci.moscow.id.us/ArchiveCenter/ViewFile/Item/559",
+      "named_parties": []
+    },
+    {
+      "key": "ID:MOSCOW:BLD2026-1120",
+      "state": "ID",
+      "issuer": "Moscow",
+      "permit_id": "BLD2026-1120",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-11-17",
+      "project_name": null,
+      "source_url": "https://www.ci.moscow.id.us/ArchiveCenter/ViewFile/Item/559",
       "named_parties": []
     }
   ]

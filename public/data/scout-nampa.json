@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T12:30:51+00:00",
+  "generated_at": "2026-12-10T18:25:46+00:00",
   "issuer": "Nampa",
   "issue_date_start": "2026-09-12",
   "issue_date_end": "2026-12-10",
@@ -160,6 +160,26 @@
           "name": "CBH Homes Inc",
           "role": "contractor",
           "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/7c1c7217-36c9-410c-8bea-fd0d1b28da79",
+          "source_role": "Registered Building Contractor"
+        }
+      ]
+    },
+    {
+      "key": "ID:NAMPA:RES-19083-2026",
+      "state": "ID",
+      "issuer": "Nampa",
+      "permit_id": "RES-19083-2026",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-10",
+      "project_name": "NEW SFD LT12 BLK02 CAYUSE RIDGE",
+      "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/006b2e7d-f218-42b8-8d3e-f7495c62c76e",
+      "named_parties": [
+        {
+          "name": "Hayden Homes Idaho LLC",
+          "role": "contractor",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/006b2e7d-f218-42b8-8d3e-f7495c62c76e",
           "source_role": "Registered Building Contractor"
         }
       ]

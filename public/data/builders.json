@@ -120,16 +120,16 @@
     "valuation_total": 1205885.2999999998
   },
   {
+    "contractor": "Hayden Homes Idaho LLC",
+    "count": 13,
+    "score_total": 260,
+    "valuation_total": 2634674.5799999996
+  },
+  {
     "contractor": "MBH LLC",
     "count": 12,
     "score_total": 240,
     "valuation_total": 1549000.0
-  },
-  {
-    "contractor": "Hayden Homes Idaho LLC",
-    "count": 12,
-    "score_total": 240,
-    "valuation_total": 2634674.5799999996
   },
   {
     "contractor": "River valley framing llc",
@@ -202,6 +202,12 @@
     "count": 4,
     "score_total": 180,
     "valuation_total": 1144000.0
+  },
+  {
+    "contractor": "BLUM CONSTRUCTION LLC",
+    "count": 4,
+    "score_total": 166,
+    "valuation_total": 7554966.0
   },
   {
     "contractor": "Solitude Homes Inc",
@@ -292,12 +298,6 @@
     "count": 4,
     "score_total": 95,
     "valuation_total": 2456043.49
-  },
-  {
-    "contractor": "BLUM CONSTRUCTION LLC",
-    "count": 2,
-    "score_total": 94,
-    "valuation_total": 4618842.43
   },
   {
     "contractor": "ENGINEERED STRUCTURES, INC.",
@@ -2434,5 +2434,11 @@
     "count": 1,
     "score_total": 20,
     "valuation_total": 0
+  },
+  {
+    "contractor": "FORGED CONSTRUCTION",
+    "count": 1,
+    "score_total": 20,
+    "valuation_total": 323589.78
   }
 ]

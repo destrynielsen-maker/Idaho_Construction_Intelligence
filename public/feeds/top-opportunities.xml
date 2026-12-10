@@ -7,7 +7,7 @@
     <atom:link href="https://destrynielsen-maker.github.io/Idaho_Construction_Intelligence/feeds/top-opportunities.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 10 Dec 2026 12:50:44 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 18:45:51 +0000</lastBuildDate>
     <item>
       <title>[65] Meridian: Outerbanks Flats Building D aka Building F 2 — 3445 W ARETE LN</title>
       <link>https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf</link>
@@ -147,6 +147,13 @@
       <description>Issued | COMMERCIAL | ENGINEERED STRUCTURES, INC. | 64,481,344</description>
       <guid isPermaLink="false">ID:BOISE:BLD26-00463</guid>
       <pubDate>Wed, 26 Aug 2026 04:55:02 +0000</pubDate>
+    </item>
+    <item>
+      <title>[52] Moscow: New Commercial Building — 2131 BLOOM AVE</title>
+      <link>https://www.ci.moscow.id.us/ArchiveCenter/ViewFile/Item/559</link>
+      <description>Issued | COMMERCIAL | BLUM CONSTRUCTION LLC | 2,604,707 | Official issue date: 2026-11-17</description>
+      <guid isPermaLink="false">ID:MOSCOW:BLD2026-1120</guid>
+      <pubDate>Thu, 10 Dec 2026 18:25:46 +0000</pubDate>
     </item>
     <item>
       <title>[52] Boise: MAPLE GROVE APARTMENTS:  CLUBHOUSE — 1770 S MAPLE GROVE RD, Boise ID 83709</title>
@@ -1402,13 +1409,6 @@ Changed contact to Property Owner/Contractor that was originally the architect (
       <link>https://permits.cityofboise.org/CitizenAccess/Cap/GlobalSearchResults.aspx?QueryText=PLN26-00115</link>
       <description>Planning case | MULTIFAMILY | Contractor unknown | 0</description>
       <guid isPermaLink="false">ID:BOISE:PLN26-00115</guid>
-      <pubDate>Thu, 10 Dec 2026 00:44:26 +0000</pubDate>
-    </item>
-    <item>
-      <title>[40] Boise: 5309 W DENTON ST — 5309 W DENTON ST</title>
-      <link>https://permits.cityofboise.org/CitizenAccess/Cap/GlobalSearchResults.aspx?QueryText=PLN26-00014</link>
-      <description>Planning case | MULTIFAMILY | Contractor unknown | 0</description>
-      <guid isPermaLink="false">ID:BOISE:PLN26-00014</guid>
       <pubDate>Thu, 10 Dec 2026 00:44:26 +0000</pubDate>
     </item>
   </channel>

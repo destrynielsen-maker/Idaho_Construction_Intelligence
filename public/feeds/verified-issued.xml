@@ -7,7 +7,14 @@
     <atom:link href="https://destrynielsen-maker.github.io/Idaho_Construction_Intelligence/feeds/verified-issued.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 10 Dec 2026 12:50:44 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 18:45:51 +0000</lastBuildDate>
+    <item>
+      <title>[20] Nampa: NEW SFD LT12 BLK02 CAYUSE RIDGE — 901 W Roan Ridge St Nampa ID 83686</title>
+      <link>https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/006b2e7d-f218-42b8-8d3e-f7495c62c76e</link>
+      <description>Issued | SINGLE_FAMILY | Hayden Homes Idaho LLC | Valuation not reported | Official issue date: 2026-12-10</description>
+      <guid isPermaLink="false">ID:NAMPA:RES-19083-2026</guid>
+      <pubDate>Thu, 10 Dec 2026 18:25:46 +0000</pubDate>
+    </item>
     <item>
       <title>[45] Boise: 1119 Leadville SFD — 1119 S LEADVILLE AVE, Boise ID 83706</title>
       <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00UL1&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
@@ -968,6 +975,13 @@
       <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
     </item>
     <item>
+      <title>[20] Moscow: New Single Family Residential — 2520 CHESTERTON DR</title>
+      <link>https://www.ci.moscow.id.us/ArchiveCenter/ViewFile/Item/559</link>
+      <description>Issued | SINGLE_FAMILY | FORGED CONSTRUCTION | 323,590 | Official issue date: 2026-11-24</description>
+      <guid isPermaLink="false">ID:MOSCOW:BLD2026-1051</guid>
+      <pubDate>Thu, 10 Dec 2026 18:25:46 +0000</pubDate>
+    </item>
+    <item>
       <title>[30] Idaho Falls: Com New Construction Permit — 745 E 25th St</title>
       <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27COM26-00092%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
       <description>Issued | COMMERCIAL | Contractor unknown | 0 | Official issue date: 2026-11-23</description>
@@ -1015,6 +1029,13 @@
       <description>Issued | SINGLE_FAMILY | Hubble Homes LLC | Valuation not reported | Official issue date: 2026-11-23</description>
       <guid isPermaLink="false">ID:NAMPA:RES-19111-2026</guid>
       <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Moscow: New Single Family Residential — 2018 BEN GIFFORD CT</title>
+      <link>https://www.ci.moscow.id.us/ArchiveCenter/ViewFile/Item/559</link>
+      <description>Issued | SINGLE_FAMILY | BLUM CONSTRUCTION LLC | 331,416 | Official issue date: 2026-11-23</description>
+      <guid isPermaLink="false">ID:MOSCOW:BLD2026-0837</guid>
+      <pubDate>Thu, 10 Dec 2026 18:25:46 +0000</pubDate>
     </item>
     <item>
       <title>[15] Jerome: Single-family dwelling — 926 23RD AVE E</title>
@@ -1234,6 +1255,13 @@
       <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
     </item>
     <item>
+      <title>[52] Moscow: New Commercial Building — 2131 BLOOM AVE</title>
+      <link>https://www.ci.moscow.id.us/ArchiveCenter/ViewFile/Item/559</link>
+      <description>Issued | COMMERCIAL | BLUM CONSTRUCTION LLC | 2,604,707 | Official issue date: 2026-11-17</description>
+      <guid isPermaLink="false">ID:MOSCOW:BLD2026-1120</guid>
+      <pubDate>Thu, 10 Dec 2026 18:25:46 +0000</pubDate>
+    </item>
+    <item>
       <title>[45] Boise: Milwaukee Single family home — 2966 N MILWAUKEE ST, Boise ID 83704</title>
       <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00VHQ&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
       <description>Issued | MULTIFAMILY | TRINITY HOMES LLC | 400,000 | Official issue date: 2026-11-17</description>
@@ -1378,34 +1406,6 @@
       <link>https://kcgov.us/Archive/ViewFile/Item/3625</link>
       <description>Issued | SINGLE_FAMILY | Contractor unknown | 594,737 | Official issue date: 2026-11-16</description>
       <guid isPermaLink="false">ID:KOOTENAI COUNTY:RES26-1343</guid>
-      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
-    </item>
-    <item>
-      <title>[20] Meridian: NEW 2077 SQ FT SINGLE FAMILY DWELLING WITH ATTACHED GARAGE — 5507 W LOST RAPIDS ST</title>
-      <link>https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf</link>
-      <description>Issued | SINGLE_FAMILY | HUBBLE HOMES | 212,969 | Official issue date: 2026-11-16</description>
-      <guid isPermaLink="false">ID:MERIDIAN:R-NEW-2026-0966</guid>
-      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
-    </item>
-    <item>
-      <title>[15] Jerome: Single-family dwelling — 810 23RD AVE E</title>
-      <link>https://ci.jerome.id.us/DocumentCenter/View/1817/November-2026-Issued-permits#page=1</link>
-      <description>Issued | SINGLE_FAMILY | Contractor unknown | 324,457 | Official issue date: 2026-11-16</description>
-      <guid isPermaLink="false">ID:JEROME:BLD-27-00012</guid>
-      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
-    </item>
-    <item>
-      <title>[20] Boise: 28-5 Barnwood #3 — 7134 W SANDGROUSE ST, Boise ID 83709</title>
-      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00V74&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
-      <description>Issued | SINGLE_FAMILY | COREY BARTON HOMES INC | 139,990 | Official issue date: 2026-11-13</description>
-      <guid isPermaLink="false">ID:BOISE:BLD26-03073</guid>
-      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
-    </item>
-    <item>
-      <title>[20] Boise: 34-5 Barnwood #3 — 7052 W SANDGROUSE ST, Boise ID 83709</title>
-      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00V7G&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
-      <description>Issued | SINGLE_FAMILY | COREY BARTON HOMES INC | 0 | Official issue date: 2026-11-13</description>
-      <guid isPermaLink="false">ID:BOISE:BLD26-03077</guid>
       <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
     </item>
   </channel>

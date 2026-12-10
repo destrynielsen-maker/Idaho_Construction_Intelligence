@@ -7,7 +7,14 @@
     <atom:link href="https://destrynielsen-maker.github.io/Idaho_Construction_Intelligence/feeds/new-construction.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 10 Dec 2026 12:50:44 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 18:45:51 +0000</lastBuildDate>
+    <item>
+      <title>[20] Nampa: NEW SFD LT12 BLK02 CAYUSE RIDGE — 901 W Roan Ridge St Nampa ID 83686</title>
+      <link>https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/006b2e7d-f218-42b8-8d3e-f7495c62c76e</link>
+      <description>Issued | SINGLE_FAMILY | Hayden Homes Idaho LLC | Valuation not reported | Official issue date: 2026-12-10</description>
+      <guid isPermaLink="false">ID:NAMPA:RES-19083-2026</guid>
+      <pubDate>Thu, 10 Dec 2026 18:25:46 +0000</pubDate>
+    </item>
     <item>
       <title>[45] Boise: 1119 Leadville SFD — 1119 S LEADVILLE AVE, Boise ID 83706</title>
       <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00UL1&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
@@ -893,6 +900,13 @@ NOTE:  Jay Gibbons, Director indicated to have the permit accepted without pavin
       <pubDate>Sat, 05 Dec 2026 21:25:30 +0000</pubDate>
     </item>
     <item>
+      <title>[20] Moscow: New Single Family Residential — 2520 CHESTERTON DR</title>
+      <link>https://www.ci.moscow.id.us/ArchiveCenter/ViewFile/Item/559</link>
+      <description>Issued | SINGLE_FAMILY | FORGED CONSTRUCTION | 323,590 | Official issue date: 2026-11-24</description>
+      <guid isPermaLink="false">ID:MOSCOW:BLD2026-1051</guid>
+      <pubDate>Thu, 10 Dec 2026 18:25:46 +0000</pubDate>
+    </item>
+    <item>
       <title>[45] Eagle: New Townhome — 7050 W AMAZON DR</title>
       <link>https://portal.iworq.net/EAGLE/permit/600/29970802</link>
       <description>Stage unknown | MULTIFAMILY | TRESIDIO HOMES | 0</description>
@@ -989,6 +1003,13 @@ NOTE:  Jay Gibbons, Director indicated to have the permit accepted without pavin
       <description>Issued | SINGLE_FAMILY | HUBBLE HOMES | 241,361 | Official issue date: 2026-11-23</description>
       <guid isPermaLink="false">ID:MERIDIAN:R-NEW-2026-0964</guid>
       <pubDate>Sat, 05 Dec 2026 21:25:30 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Moscow: New Single Family Residential — 2018 BEN GIFFORD CT</title>
+      <link>https://www.ci.moscow.id.us/ArchiveCenter/ViewFile/Item/559</link>
+      <description>Issued | SINGLE_FAMILY | BLUM CONSTRUCTION LLC | 331,416 | Official issue date: 2026-11-23</description>
+      <guid isPermaLink="false">ID:MOSCOW:BLD2026-0837</guid>
+      <pubDate>Thu, 10 Dec 2026 18:25:46 +0000</pubDate>
     </item>
     <item>
       <title>[15] Nampa: NEW SFD LT06 BLK01 Stoddard Crossing — 3723 S Anise Ave Nampa ID 83686</title>
@@ -1178,6 +1199,13 @@ NOTE:  Jay Gibbons, Director indicated to have the permit accepted without pavin
       <description>Issued | SINGLE_FAMILY | Contractor unknown | 0 | Official issue date: 2026-11-18</description>
       <guid isPermaLink="false">ID:IDAHO FALLS:RES26-00454</guid>
       <pubDate>Sun, 06 Dec 2026 01:03:03 +0000</pubDate>
+    </item>
+    <item>
+      <title>[52] Moscow: New Commercial Building — 2131 BLOOM AVE</title>
+      <link>https://www.ci.moscow.id.us/ArchiveCenter/ViewFile/Item/559</link>
+      <description>Issued | COMMERCIAL | BLUM CONSTRUCTION LLC | 2,604,707 | Official issue date: 2026-11-17</description>
+      <guid isPermaLink="false">ID:MOSCOW:BLD2026-1120</guid>
+      <pubDate>Thu, 10 Dec 2026 18:25:46 +0000</pubDate>
     </item>
     <item>
       <title>[45] Boise: Milwaukee Single family home — 2966 N MILWAUKEE ST, Boise ID 83704</title>
@@ -1381,34 +1409,6 @@ NOTE:  Jay Gibbons, Director indicated to have the permit accepted without pavin
       <description>Stage unknown | SINGLE_FAMILY | TRESIDIO HOMES | 0</description>
       <guid isPermaLink="false">ID:EAGLE:269315</guid>
       <pubDate>Fri, 13 Nov 2026 19:39:14 +0000</pubDate>
-    </item>
-    <item>
-      <title>[20] Eagle: New Home — 3768 N Templeton Pl</title>
-      <link>https://portal.iworq.net/EAGLE/permit/600/29943101</link>
-      <description>Stage unknown | SINGLE_FAMILY | ABSOLUTE CONSTRUCTION &amp; CONSULTING dba Bachman Custom Homes | 0</description>
-      <guid isPermaLink="false">ID:EAGLE:269252</guid>
-      <pubDate>Thu, 12 Nov 2026 00:39:58 +0000</pubDate>
-    </item>
-    <item>
-      <title>[20] Boise: 11-17 Barnwood #3 — 7150 S KANARA AVE, Boise ID 83709</title>
-      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00VMA&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
-      <description>Issued | SINGLE_FAMILY | COREY BARTON HOMES INC | 168,990 | Official issue date: 2026-11-13</description>
-      <guid isPermaLink="false">ID:BOISE:BLD26-03138</guid>
-      <pubDate>Sat, 14 Nov 2026 06:18:05 +0000</pubDate>
-    </item>
-    <item>
-      <title>[20] Boise: 1-15 Barnwood #3 — 7131 W SANDGROUSE ST, Boise ID 83709</title>
-      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00VLZ&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
-      <description>Issued | SINGLE_FAMILY | COREY BARTON HOMES INC | 159,490 | Official issue date: 2026-11-13</description>
-      <guid isPermaLink="false">ID:BOISE:BLD26-03135</guid>
-      <pubDate>Sat, 14 Nov 2026 06:18:05 +0000</pubDate>
-    </item>
-    <item>
-      <title>[20] Boise: 33-5 Barnwood #3 — 7064 W SANDGROUSE ST, Boise ID 83709</title>
-      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00VC2&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
-      <description>Issued | SINGLE_FAMILY | COREY BARTON HOMES INC | 135,990 | Official issue date: 2026-11-13</description>
-      <guid isPermaLink="false">ID:BOISE:BLD26-03093</guid>
-      <pubDate>Sat, 14 Nov 2026 06:18:05 +0000</pubDate>
     </item>
   </channel>
 </rss>
