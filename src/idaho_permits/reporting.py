@@ -6,6 +6,7 @@ from .collectors.canyon_progress import LAYER_URL as CANYON_TRACKER, canyon_utc_
 from .collectors.idaho_falls import SOURCE as IDAHO_FALLS_SOURCE
 from .collectors.meridian_gis import COLLECTOR as MERIDIAN_GIS_COLLECTOR
 from .collectors.nampa_commercial import COLLECTOR as NAMPA_COMMERCIAL_COLLECTOR
+from .collectors.twin_falls_city_gis import COLLECTOR as TWIN_FALLS_GIS, SOURCE as TWIN_FALLS_GIS_SOURCE
 
 SOURCES = {
     'Boise': ('boise-planning', 'Boise Development Tracker', 'planning', {'Boise Development Tracker'}),
@@ -18,6 +19,7 @@ SOURCES = {
     'Kootenai County': ('kootenai-county', 'Kootenai County', 'issued', {'Kootenai County weekly building permit report'}),
     'Hayden': ('hayden', 'Hayden', 'issued', {'City of Hayden issued building permit report'}),
     'Twin Falls': ('twin-falls-city', 'City of Twin Falls', 'issued', {'City of Twin Falls monthly issued building permit report'}),
+    TWIN_FALLS_GIS: ('twin-falls-city-gis', 'City of Twin Falls Cityworks', 'issued', {TWIN_FALLS_GIS_SOURCE}),
     'Jerome': ('jerome', 'City of Jerome', 'issued', {'City of Jerome monthly issued building permit report'}),
     'Post Falls': ('post-falls', 'Post Falls', 'issued', {'City of Post Falls Building Permits GIS'}),
     'Meridian': ('meridian', 'Meridian', 'issued', {'Meridian permit report'}),
@@ -47,6 +49,7 @@ COVERAGE = {
     'Kootenai County': 'Unincorporated Kootenai County · weekly permit reports',
     'Hayden': 'City of Hayden · monthly issued new homes, townhomes and commercial buildings',
     'Twin Falls': 'City of Twin Falls · monthly issued detached single-family homes',
+    TWIN_FALLS_GIS: 'City of Twin Falls · previous-month primary building permits and current-month open commercial and multifamily permits',
     'Jerome': 'City of Jerome · monthly issued new single-family homes and commercial or industrial buildings',
     'Post Falls': 'City of Post Falls · rolling 90-day building permit window',
     'Meridian': 'City of Meridian · building permit reports',
@@ -68,7 +71,7 @@ EASTERN_GAPS = (
     ('eastern-idaho-issued-gap', 'Eastern Idaho coverage gaps', 'uncovered',
      'Rexburg and Pocatello city-issued permits not collected here'),
 )
-EXPLICIT_REPORT_DATES = {'Meridian','Nampa','Post Falls','Eagle','Garden City','Hailey','Blackfoot','Moscow','Bannock County','Hayden','Twin Falls','Jerome','Bingham County','Idaho Falls', NAMPA_COMMERCIAL_COLLECTOR, MERIDIAN_GIS_COLLECTOR}
+EXPLICIT_REPORT_DATES = {'Meridian','Nampa','Post Falls','Eagle','Garden City','Hailey','Blackfoot','Moscow','Bannock County','Hayden','Twin Falls','Jerome','Bingham County','Idaho Falls', NAMPA_COMMERCIAL_COLLECTOR, MERIDIAN_GIS_COLLECTOR, TWIN_FALLS_GIS}
 
 def prior_status(path: Path):
     try:
@@ -93,7 +96,7 @@ def authoritative_date(name,p,today):
     # Eagle/Boise legacy dates were not uniformly verified; require exact row flags.
     if name=='Eagle' and raw.get('issue_date_verified') is not True:
         return None
-    if name in {'Twin Falls','Jerome'} and raw.get('issue_date_verified') is not True:
+    if name in {'Twin Falls','Jerome',TWIN_FALLS_GIS} and raw.get('issue_date_verified') is not True:
         return None
     if name=='Boise Issued Building Permits' and raw.get('source_issue_date_authoritative') is not True:
         return None
@@ -149,7 +152,8 @@ def reporting_report(statuses, observations, permits, original_ids, previous, no
         state=str(status.get('status','error')).lower()
         report_date=validated(status.get('latest_issued_date'),today) if name in EXPLICIT_REPORT_DATES else None
         progress_only = status.get('progress_only') is True
-        has_evidence=bool(observed or report_date or (name == 'Idaho Falls' and status.get('progress_success_at')))
+        has_evidence=bool(observed or report_date or (name == 'Idaho Falls' and status.get('progress_success_at'))
+                          or (name == TWIN_FALLS_GIS and status.get('report_period_end')))
         scoped_success = (name == NAMPA_COMMERCIAL_COLLECTOR and state == 'degraded'
                           and bool(status.get('progress_success_at')))
         partial=state in {'degraded','stale'} and has_evidence
@@ -179,7 +183,7 @@ def reporting_report(statuses, observations, permits, original_ids, previous, no
         if progress_only:
             retained = status.get('progress_retained_records', old.get('retained_records'))
         retained_date = None
-        if name in {'Eagle', 'Post Falls', 'Idaho Falls'}:
+        if name in {'Eagle', 'Post Falls', 'Idaho Falls', TWIN_FALLS_GIS}:
             retained_dates = [d for p in retained_rows.values() if (d := authoritative_date(name, p, today))]
             if name == 'Eagle':
                 # An incomplete official PDF may establish a date without
@@ -196,7 +200,7 @@ def reporting_report(statuses, observations, permits, original_ids, previous, no
         last_success_date=max((d for d in (prior_success_date,current if data_success else None) if d),default=None)
         latest=max((d for d in (current,prior_success_date) if d),default=None)
         comparable=not progress_only and succeeded and bool(old.get('last_success_at')) and old.get('comparable_success_baseline') is True and original_ids is not None
-        observed_count = len(observed) if observed or (name == 'Idaho Falls' and succeeded) else None
+        observed_count = len(observed) if observed or (name in {'Idaho Falls', TWIN_FALLS_GIS} and succeeded) else None
         if progress_only:
             observed_count = status.get('records_seen')
         rows.append(dict(id=ident,label=label,mode='automatic',coverage=COVERAGE[name],

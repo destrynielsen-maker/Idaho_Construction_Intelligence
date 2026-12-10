@@ -31,6 +31,10 @@ from .collectors.nampa_commercial import (
 from .collectors.post_falls import PostFallsPermitCollector
 from .collectors.report_pages import MeridianCollector
 from .collectors.twin_falls_city import TwinFallsCityPermitCollector
+from .collectors.twin_falls_city_gis import (
+    COLLECTOR as TWIN_FALLS_GIS, ISSUER as TWIN_FALLS_ISSUER,
+    SOURCE as TWIN_FALLS_GIS_SOURCE, TwinFallsCityGISCollector,
+)
 from .collectors.victor import VictorPlanningCollector
 from .dashboard import write_public_data
 from .feeds import write_all_feeds
@@ -69,6 +73,7 @@ SCOPED_PROGRESS_SOURCES = {
     MERIDIAN_GIS_COLLECTOR: ('Meridian', MERIDIAN_GIS_SOURCE),
     NAMPA_COMMERCIAL_COLLECTOR: (NAMPA_ISSUER, NAMPA_COMMERCIAL_SOURCE),
     'Idaho Falls': ('Idaho Falls', IDAHO_FALLS_SOURCE),
+    TWIN_FALLS_GIS: (TWIN_FALLS_ISSUER, TWIN_FALLS_GIS_SOURCE),
 }
 
 
@@ -114,7 +119,7 @@ def _verify_progress_only(issuer, result, kind):
     return latest_date
 
 
-COLLECTORS=[BoiseDevelopmentCollector(),BoiseIssuedPermitCollector(),EaglePermitCollector(),CanyonCountyPermitCollector(),CaldwellCompassCollector(),CoeurDAleneCollector(),KootenaiCountyCollector(),PostFallsPermitCollector(),MeridianCollector(),MeridianGISCollector(),NampaPermitCollector(),NampaCommercialCollector(),GardenCityPermitCollector(),HaileyPermitCollector(),BlackfootPermitCollector(),MoscowPermitCollector(),BannockCountyPermitCollector(),HaydenPermitCollector(),AdaCountyApplicationCollector(),TwinFallsCityPermitCollector(),JeromePermitCollector(),BinghamCountyPermitCollector(),EmmettApprovalCollector(),JeffersonCountyApplicationCollector(),VictorPlanningCollector(),IdahoFallsPermitCollector()]
+COLLECTORS=[BoiseDevelopmentCollector(),BoiseIssuedPermitCollector(),EaglePermitCollector(),CanyonCountyPermitCollector(),CaldwellCompassCollector(),CoeurDAleneCollector(),KootenaiCountyCollector(),PostFallsPermitCollector(),MeridianCollector(),MeridianGISCollector(),NampaPermitCollector(),NampaCommercialCollector(),GardenCityPermitCollector(),HaileyPermitCollector(),BlackfootPermitCollector(),MoscowPermitCollector(),BannockCountyPermitCollector(),HaydenPermitCollector(),AdaCountyApplicationCollector(),TwinFallsCityPermitCollector(),TwinFallsCityGISCollector(),JeromePermitCollector(),BinghamCountyPermitCollector(),EmmettApprovalCollector(),JeffersonCountyApplicationCollector(),VictorPlanningCollector(),IdahoFallsPermitCollector()]
 
 def _site_base_url():
     x=os.getenv('SITE_BASE_URL','').strip()
@@ -142,6 +147,13 @@ def run(root: Path):
             if getattr(c, 'replace_jurisdiction', False):
                 current_keys = {p.key for p in r.permits}
                 omitted_count = sum(p.jurisdiction == c.name and p.key not in current_keys for p in existing.values())
+            if c.name == TWIN_FALLS_GIS:
+                for permit in r.permits:
+                    prior = existing.get(permit.key)
+                    stored = progress.permits.get(permit.key, {})
+                    if ((prior and prior.issued_date != permit.issued_date)
+                            or (stored.get('issue_date') and stored['issue_date'] != permit.issued_date)):
+                        raise ValueError('Twin Falls Cityworks conflicts with retained issuance evidence')
             total+=len(r.permits); qual=0
             for p in r.permits:
                 classify_permit(p); qual+=int(p.qualifies); old=existing.get(p.key)
@@ -149,6 +161,8 @@ def run(root: Path):
                 # A changed detail record must not remove or rewrite an already-published lead.
                 if old and c.name==p.jurisdiction=='Eagle':
                     continue
+                if old and c.name == TWIN_FALLS_GIS and old.source_name != TWIN_FALLS_GIS_SOURCE:
+                    continue  # retain richer, date-matched monthly report evidence
                 if old and c.name==p.jurisdiction=='Nampa':
                     # Narrow CSS evidence can add an ID, never replace prior full source evidence.
                     if p.source_name == 'City of Nampa Civic Access':
@@ -175,7 +189,7 @@ def run(root: Path):
                     coverage_end = coverage_end or r.latest_issued_date  # legacy latest-date display only
                 try:
                     progress_rows = r.progress
-                    if c.name in {NAMPA_COMMERCIAL_COLLECTOR, MERIDIAN_GIS_COLLECTOR}:
+                    if c.name in {NAMPA_COMMERCIAL_COLLECTOR, MERIDIAN_GIS_COLLECTOR, TWIN_FALLS_GIS}:
                         # A narrower issue-date check cannot replace an existing verified source.
                         progress_rows = []
                         for row in r.progress:

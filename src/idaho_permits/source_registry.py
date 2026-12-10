@@ -21,6 +21,7 @@ SOURCES = [
  {'market':'Post Falls','grade':'A+','mode':'automated-gis','url':'https://gis.postfalls.gov/server/rest/services/Building_Permits/FeatureServer/17','use':'Official rolling issued building-permit GIS with permit number, issued date, valuation, work type, building type, address and status; ground-up SFR, duplex/townhouse/multifamily and commercial only'},
  {'market':'Post Falls OpenGov','grade':'B+','mode':'rep-research','url':'https://postfallsid.portal.opengov.com/','use':'Building/planning/engineering project research'},
  {'market':'Twin Falls','grade':'A','mode':'automated-pdf','url':'https://www.tfid.org/Archive/48','use':'City monthly issued permit reports for explicit detached new single-family dwellings'},
+ {'market':'Twin Falls','grade':'A','mode':'automated-gis','url':'https://www.tfid.org/214/Building-Permit-Information','use':'Cityworks previous-month issued buildings; current month limited to open commercial and multifamily permits'},
  {'market':'Jerome','grade':'A','mode':'automated-pdf','url':'https://ci.jerome.id.us/353/Permit-Reports','use':'City monthly issued permit reports for explicit new single-family dwellings and full commercial or industrial buildings'},
  {'market':'Pocatello','grade':'B+','mode':'rep-research','url':'https://poca.csqrcloud.com/community-etrakit/','use':'Permit/project/contractor/map search'},
  {'market':'Idaho Falls','grade':'B','mode':'rep-research','url':'https://cw.idahofalls.gov/','use':'Cityworks permit/project research'},
