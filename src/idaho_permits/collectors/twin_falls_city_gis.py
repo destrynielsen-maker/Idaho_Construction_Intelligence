@@ -156,7 +156,8 @@ class TwinFallsCityGISCollector:
             'Current-month coverage includes open commercial and multifamily permits only.',
             latest_issued_date=permits[0].issued_date if permits else None,
             report_period_end=previous_month_end.isoformat(),
-            progress=[dict(issued_progress(permit), source_status=permit.raw['official_status']) for permit in permits],
+            progress=[dict(issued_progress(permit), source_status=permit.raw['official_status'],
+                           source_evidence={'permit_type': permit.raw['source_type']}) for permit in permits],
             progress_complete=True, progress_source_name=SOURCE,
             progress_coverage_start=first_day.isoformat(), progress_coverage_end=previous_month_end.isoformat(),
         )

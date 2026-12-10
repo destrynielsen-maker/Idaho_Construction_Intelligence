@@ -149,6 +149,8 @@ jobs:
         with:
           python-version: '3.12'
       - run: python -m pip install -r requirements.txt
+      - name: Check the dashboard issued filter and CSV projection
+        run: node --test tests/test_permit_progress_ui.cjs
       - name: Replay public city views and isolated exports
         env:
           PYTHONPATH: src

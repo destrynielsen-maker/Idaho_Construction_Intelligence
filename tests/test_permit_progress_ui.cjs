@@ -153,6 +153,22 @@ test('Twin Falls issue evidence and attribution stay with the city issuer', () =
   assert.equal(context.evidence({ ...permit, jurisdiction: 'Twin Falls County' }), 'unverified');
 });
 
+test('Twin Falls Cityworks appears as verified city issuance in the dashboard and CSV', () => {
+  const { context } = runtime();
+  const permit = {
+    jurisdiction: 'Twin Falls', permit_number: '26-2967', issued_date: '2026-12-02',
+    source_name: 'City of Twin Falls issued building permits GIS', raw: { issue_date_verified: true },
+  };
+  assert.equal(context.evidence(permit), 'issued');
+  assert.match(context.csvText([permit]), /"26-2967","2026-12-02","issued","2026-12-02"/);
+  assert.equal(context.contractorEvidence(permit), 'Not reported');
+  assert.equal(context.evidence({ ...permit, raw: {} }), 'unverified');
+  assert.equal(context.evidence({ ...permit, jurisdiction: 'Twin Falls County' }), 'unverified');
+  const [card] = context.sourceCardData({ collector_status: [{ source: 'Twin Falls Cityworks' }] });
+  assert.equal(card.id, 'twin-falls-city-gis');
+  assert.match(card.coverage, /current-month open commercial and multifamily/);
+});
+
 test('Jerome issue evidence requires the city report flag and city issuer', () => {
   const { context } = runtime();
   const permit = {
