@@ -7,13 +7,41 @@
     <atom:link href="https://destrynielsen-maker.github.io/Idaho_Construction_Intelligence/feeds/new-construction.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 10 Dec 2026 18:45:51 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 21:40:19 +0000</lastBuildDate>
+    <item>
+      <title>[27] Boise: Clarizio Build — 4691 N ACCIPITER PL, Boise ID 83703</title>
+      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00EG3&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
+      <description>Issued | SINGLE_FAMILY | SENDERO CONSTRUCTION LLC | 1,200,000 | Official issue date: 2026-12-10</description>
+      <guid isPermaLink="false">ID:BOISE:BLD26-01369</guid>
+      <pubDate>Thu, 10 Dec 2026 21:19:40 +0000</pubDate>
+    </item>
     <item>
       <title>[20] Nampa: NEW SFD LT12 BLK02 CAYUSE RIDGE — 901 W Roan Ridge St Nampa ID 83686</title>
       <link>https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/006b2e7d-f218-42b8-8d3e-f7495c62c76e</link>
       <description>Issued | SINGLE_FAMILY | Hayden Homes Idaho LLC | Valuation not reported | Official issue date: 2026-12-10</description>
       <guid isPermaLink="false">ID:NAMPA:RES-19083-2026</guid>
       <pubDate>Thu, 10 Dec 2026 18:25:46 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Boise: 30-5 Barnwood #3 — 7118 W SANDGROUSE ST, Boise ID 83709</title>
+      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00V76&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
+      <description>Issued | SINGLE_FAMILY | COREY BARTON HOMES INC | 136,990 | Official issue date: 2026-12-10</description>
+      <guid isPermaLink="false">ID:BOISE:BLD26-03074</guid>
+      <pubDate>Thu, 10 Dec 2026 21:19:40 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Boise: 31-5 Barnwood #3 — 7102 W SANDGROUSE ST, Boise ID 83709</title>
+      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00V79&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
+      <description>Issued | SINGLE_FAMILY | COREY BARTON HOMES INC | 133,990 | Official issue date: 2026-12-10</description>
+      <guid isPermaLink="false">ID:BOISE:BLD26-03075</guid>
+      <pubDate>Thu, 10 Dec 2026 21:19:40 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Boise: 38-5 Barnwood #3 — 7024 W SANDGROUSE ST, Boise ID 83709</title>
+      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00VLX&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
+      <description>Issued | SINGLE_FAMILY | COREY BARTON HOMES INC | 133,990 | Official issue date: 2026-12-10</description>
+      <guid isPermaLink="false">ID:BOISE:BLD26-03134</guid>
+      <pubDate>Thu, 10 Dec 2026 21:19:40 +0000</pubDate>
     </item>
     <item>
       <title>[45] Boise: 1119 Leadville SFD — 1119 S LEADVILLE AVE, Boise ID 83706</title>
@@ -49,6 +77,13 @@
       <description>Issued | SINGLE_FAMILY | COOK BROTHERS CONSTRUCTION INC | 250,000 | Official issue date: 2026-12-09</description>
       <guid isPermaLink="false">ID:BOISE:BLD26-03005</guid>
       <pubDate>Thu, 10 Dec 2026 00:44:26 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Canyon County: NEW SFR W/ ATTACHED GARAGE — 0 SALADO CREEK AVE, Nampa   836510000</title>
+      <link>https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1</link>
+      <description>Building review approved, issuance not recorded | SINGLE_FAMILY | TREASURE VALLEY INNOVATIONS | 0 | Official building review date: 2026-12-09</description>
+      <guid isPermaLink="false">ID:CANYON COUNTY:BP2026-0923</guid>
+      <pubDate>Thu, 10 Dec 2026 21:19:40 +0000</pubDate>
     </item>
     <item>
       <title>[40] Idaho Falls: Com New Construction Permit — 1895 Woodruff Cir</title>
@@ -415,6 +450,27 @@
       <pubDate>Sun, 06 Dec 2026 01:03:03 +0000</pubDate>
     </item>
     <item>
+      <title>[40] Twin Falls: New multifamily building — 113 Ibex Loop</title>
+      <link>https://cityworks.tfid.org/cityworks/gis/2/1/rest/services/qe/FeatureServer/112/query?where=CaseNumber%20%3D%20%2726-2966%27&amp;outFields=CaObjectId%2CCaseNumber%2CDateIssued%2CIsIssued%2CCaseStatus%2CLocation%2CCaseTypeDesc%2CSubTypeDesc%2CBusCaseDesc%2CCaseName%2CProjectDesc&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | MULTIFAMILY | Contractor unknown | 0 | Official issue date: 2026-12-02</description>
+      <guid isPermaLink="false">ID:TWIN FALLS:26-2966</guid>
+      <pubDate>Thu, 10 Dec 2026 21:19:40 +0000</pubDate>
+    </item>
+    <item>
+      <title>[40] Twin Falls: New multifamily building — 118 Ibex Loop</title>
+      <link>https://cityworks.tfid.org/cityworks/gis/2/1/rest/services/qe/FeatureServer/112/query?where=CaseNumber%20%3D%20%2726-2967%27&amp;outFields=CaObjectId%2CCaseNumber%2CDateIssued%2CIsIssued%2CCaseStatus%2CLocation%2CCaseTypeDesc%2CSubTypeDesc%2CBusCaseDesc%2CCaseName%2CProjectDesc&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | MULTIFAMILY | Contractor unknown | 0 | Official issue date: 2026-12-02</description>
+      <guid isPermaLink="false">ID:TWIN FALLS:26-2967</guid>
+      <pubDate>Thu, 10 Dec 2026 21:19:40 +0000</pubDate>
+    </item>
+    <item>
+      <title>[40] Twin Falls: New multifamily building — 126 Ibex Loop</title>
+      <link>https://cityworks.tfid.org/cityworks/gis/2/1/rest/services/qe/FeatureServer/112/query?where=CaseNumber%20%3D%20%2726-2968%27&amp;outFields=CaObjectId%2CCaseNumber%2CDateIssued%2CIsIssued%2CCaseStatus%2CLocation%2CCaseTypeDesc%2CSubTypeDesc%2CBusCaseDesc%2CCaseName%2CProjectDesc&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | MULTIFAMILY | Contractor unknown | 0 | Official issue date: 2026-12-02</description>
+      <guid isPermaLink="false">ID:TWIN FALLS:26-2968</guid>
+      <pubDate>Thu, 10 Dec 2026 21:19:40 +0000</pubDate>
+    </item>
+    <item>
       <title>[20] Nampa: NEW SFD LT13 BLK07 Chisum Estates #01 — 4558 E Troubadour Dr Nampa ID 83687</title>
       <link>https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/33ade781-e3dc-4dd6-ab82-5e3ad2b30b10</link>
       <description>Issued | SINGLE_FAMILY | Tresidio Homes DBA TH Construction | Valuation not reported | Official issue date: 2026-12-02</description>
@@ -585,6 +641,41 @@ NOTE:  Jay Gibbons, Director indicated to have the permit accepted without pavin
       <pubDate>Sun, 06 Dec 2026 01:03:03 +0000</pubDate>
     </item>
     <item>
+      <title>[40] Twin Falls: New multifamily building — 102 Ibex Loop</title>
+      <link>https://cityworks.tfid.org/Cityworks/gis/2/1/rest/services/qe/FeatureServer/57/query?where=CaseNumber%20%3D%20%2726-2454%27&amp;outFields=CaObjectId%2CCaseNumber%2CDateIssued%2CIsIssued%2CCaseStatus%2CLocation%2CCaseTypeDesc%2CSubTypeDesc%2CBusCaseDesc%2CCaseName%2CProjectDesc&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | MULTIFAMILY | Contractor unknown | 0 | Official issue date: 2026-11-30</description>
+      <guid isPermaLink="false">ID:TWIN FALLS:26-2454</guid>
+      <pubDate>Thu, 10 Dec 2026 21:19:40 +0000</pubDate>
+    </item>
+    <item>
+      <title>[40] Twin Falls: New duplex — 121 &amp; 119 Ibex Loop</title>
+      <link>https://cityworks.tfid.org/Cityworks/gis/2/1/rest/services/qe/FeatureServer/57/query?where=CaseNumber%20%3D%20%2726-2950%27&amp;outFields=CaObjectId%2CCaseNumber%2CDateIssued%2CIsIssued%2CCaseStatus%2CLocation%2CCaseTypeDesc%2CSubTypeDesc%2CBusCaseDesc%2CCaseName%2CProjectDesc&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | MULTIFAMILY | Contractor unknown | 0 | Official issue date: 2026-11-30</description>
+      <guid isPermaLink="false">ID:TWIN FALLS:26-2950</guid>
+      <pubDate>Thu, 10 Dec 2026 21:19:40 +0000</pubDate>
+    </item>
+    <item>
+      <title>[40] Twin Falls: New multifamily building — 101 Ibex Loop</title>
+      <link>https://cityworks.tfid.org/Cityworks/gis/2/1/rest/services/qe/FeatureServer/57/query?where=CaseNumber%20%3D%20%2726-2963%27&amp;outFields=CaObjectId%2CCaseNumber%2CDateIssued%2CIsIssued%2CCaseStatus%2CLocation%2CCaseTypeDesc%2CSubTypeDesc%2CBusCaseDesc%2CCaseName%2CProjectDesc&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | MULTIFAMILY | Contractor unknown | 0 | Official issue date: 2026-11-30</description>
+      <guid isPermaLink="false">ID:TWIN FALLS:26-2963</guid>
+      <pubDate>Thu, 10 Dec 2026 21:19:40 +0000</pubDate>
+    </item>
+    <item>
+      <title>[40] Twin Falls: New multifamily building — 107 Ibex Loop</title>
+      <link>https://cityworks.tfid.org/Cityworks/gis/2/1/rest/services/qe/FeatureServer/57/query?where=CaseNumber%20%3D%20%2726-2964%27&amp;outFields=CaObjectId%2CCaseNumber%2CDateIssued%2CIsIssued%2CCaseStatus%2CLocation%2CCaseTypeDesc%2CSubTypeDesc%2CBusCaseDesc%2CCaseName%2CProjectDesc&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | MULTIFAMILY | Contractor unknown | 0 | Official issue date: 2026-11-30</description>
+      <guid isPermaLink="false">ID:TWIN FALLS:26-2964</guid>
+      <pubDate>Thu, 10 Dec 2026 21:19:40 +0000</pubDate>
+    </item>
+    <item>
+      <title>[40] Twin Falls: New multifamily building — 110 Ibex Loop</title>
+      <link>https://cityworks.tfid.org/Cityworks/gis/2/1/rest/services/qe/FeatureServer/57/query?where=CaseNumber%20%3D%20%2726-2965%27&amp;outFields=CaObjectId%2CCaseNumber%2CDateIssued%2CIsIssued%2CCaseStatus%2CLocation%2CCaseTypeDesc%2CSubTypeDesc%2CBusCaseDesc%2CCaseName%2CProjectDesc&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | MULTIFAMILY | Contractor unknown | 0 | Official issue date: 2026-11-30</description>
+      <guid isPermaLink="false">ID:TWIN FALLS:26-2965</guid>
+      <pubDate>Thu, 10 Dec 2026 21:19:40 +0000</pubDate>
+    </item>
+    <item>
       <title>[20] Boise: 7-17 Barnwood #3 — 7207 S CHINOOK AVE, Boise ID 83709</title>
       <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00UMB&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
       <description>Issued | SINGLE_FAMILY | COREY BARTON HOMES INC | 146,990 | Official issue date: 2026-11-30</description>
@@ -641,6 +732,13 @@ NOTE:  Jay Gibbons, Director indicated to have the permit accepted without pavin
       <pubDate>Sun, 06 Dec 2026 01:44:57 +0000</pubDate>
     </item>
     <item>
+      <title>[30] Twin Falls: New commercial building — 1916 Floral Ave</title>
+      <link>https://cityworks.tfid.org/Cityworks/gis/2/1/rest/services/qe/FeatureServer/57/query?where=CaseNumber%20%3D%20%2726-2214%27&amp;outFields=CaObjectId%2CCaseNumber%2CDateIssued%2CIsIssued%2CCaseStatus%2CLocation%2CCaseTypeDesc%2CSubTypeDesc%2CBusCaseDesc%2CCaseName%2CProjectDesc&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | COMMERCIAL | Contractor unknown | 0 | Official issue date: 2026-11-25</description>
+      <guid isPermaLink="false">ID:TWIN FALLS:26-2214</guid>
+      <pubDate>Thu, 10 Dec 2026 21:19:40 +0000</pubDate>
+    </item>
+    <item>
       <title>[25] Kootenai County: NEW SFR | Wood Residence — 20998 S Watson Rd</title>
       <link>https://kcgov.us/Archive/ViewFile/Item/3630</link>
       <description>Issued | SINGLE_FAMILY | ELA CONSTRUCTION LLC | 542,597 | Official issue date: 2026-11-25</description>
@@ -688,6 +786,13 @@ NOTE:  Jay Gibbons, Director indicated to have the permit accepted without pavin
       <description>Issued | SINGLE_FAMILY | Contractor unknown | 0 | Official issue date: 2026-11-25</description>
       <guid isPermaLink="false">ID:IDAHO FALLS:RES26-00579</guid>
       <pubDate>Sun, 06 Dec 2026 01:03:03 +0000</pubDate>
+    </item>
+    <item>
+      <title>[15] Twin Falls: New single-family building — 587 Moonbeam Way</title>
+      <link>https://cityworks.tfid.org/Cityworks/gis/2/1/rest/services/qe/FeatureServer/57/query?where=CaseNumber%20%3D%20%2726-3238%27&amp;outFields=CaObjectId%2CCaseNumber%2CDateIssued%2CIsIssued%2CCaseStatus%2CLocation%2CCaseTypeDesc%2CSubTypeDesc%2CBusCaseDesc%2CCaseName%2CProjectDesc&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | SINGLE_FAMILY | Contractor unknown | 0 | Official issue date: 2026-11-25</description>
+      <guid isPermaLink="false">ID:TWIN FALLS:26-3238</guid>
+      <pubDate>Thu, 10 Dec 2026 21:19:40 +0000</pubDate>
     </item>
     <item>
       <title>[65] Meridian: Outerbanks Flats Building D aka Building F 2 — 3445 W ARETE LN</title>
@@ -1089,6 +1194,13 @@ NOTE:  Jay Gibbons, Director indicated to have the permit accepted without pavin
       <pubDate>Mon, 23 Nov 2026 18:21:19 +0000</pubDate>
     </item>
     <item>
+      <title>[15] Twin Falls: New single-family building — 554 Upland Ave</title>
+      <link>https://cityworks.tfid.org/Cityworks/gis/2/1/rest/services/qe/FeatureServer/57/query?where=CaseNumber%20%3D%20%2726-2787%27&amp;outFields=CaObjectId%2CCaseNumber%2CDateIssued%2CIsIssued%2CCaseStatus%2CLocation%2CCaseTypeDesc%2CSubTypeDesc%2CBusCaseDesc%2CCaseName%2CProjectDesc&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | SINGLE_FAMILY | Contractor unknown | 0 | Official issue date: 2026-11-20</description>
+      <guid isPermaLink="false">ID:TWIN FALLS:26-2787</guid>
+      <pubDate>Thu, 10 Dec 2026 21:19:40 +0000</pubDate>
+    </item>
+    <item>
       <title>[42] Eagle: New Commercial — 166 N 2ND ST</title>
       <link>https://lf.cityofeagle.org/WebLink/DocView.aspx?id=816425&amp;dbid=0&amp;repo=CityofEagle</link>
       <description>Issued | COMMERCIAL | BLACK PLATINUM | 3,200,000 | Official issue date: 2026-11-19</description>
@@ -1136,6 +1248,13 @@ NOTE:  Jay Gibbons, Director indicated to have the permit accepted without pavin
       <description>Issued | SINGLE_FAMILY | COREY BARTON HOMES INC | 146,990 | Official issue date: 2026-11-19</description>
       <guid isPermaLink="false">ID:BOISE:BLD26-03076</guid>
       <pubDate>Fri, 20 Nov 2026 00:36:36 +0000</pubDate>
+    </item>
+    <item>
+      <title>[15] Twin Falls: New single-family building — 546 Full Moon Way</title>
+      <link>https://cityworks.tfid.org/Cityworks/gis/2/1/rest/services/qe/FeatureServer/57/query?where=CaseNumber%20%3D%20%2726-3190%27&amp;outFields=CaObjectId%2CCaseNumber%2CDateIssued%2CIsIssued%2CCaseStatus%2CLocation%2CCaseTypeDesc%2CSubTypeDesc%2CBusCaseDesc%2CCaseName%2CProjectDesc&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | SINGLE_FAMILY | Contractor unknown | 0 | Official issue date: 2026-11-19</description>
+      <guid isPermaLink="false">ID:TWIN FALLS:26-3190</guid>
+      <pubDate>Thu, 10 Dec 2026 21:19:40 +0000</pubDate>
     </item>
     <item>
       <title>[30] Idaho Falls: Com New Construction Permit — 620 Northgate Mile</title>
@@ -1290,125 +1409,6 @@ NOTE:  Jay Gibbons, Director indicated to have the permit accepted without pavin
       <description>Stage unknown | SINGLE_FAMILY | Solitude Homes Inc | 0</description>
       <guid isPermaLink="false">ID:EAGLE:269441</guid>
       <pubDate>Wed, 18 Nov 2026 00:39:24 +0000</pubDate>
-    </item>
-    <item>
-      <title>[30] Idaho Falls: Com New Construction Permit — 2865 N 15th E</title>
-      <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27COM26-00123%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
-      <description>Issued | COMMERCIAL | Contractor unknown | 0 | Official issue date: 2026-11-16</description>
-      <guid isPermaLink="false">ID:IDAHO FALLS:COM26-00123</guid>
-      <pubDate>Sun, 06 Dec 2026 01:03:03 +0000</pubDate>
-    </item>
-    <item>
-      <title>[27] Boise: HR 18-01 — 6103 E PROMINENCE CT, Boise ID 83716</title>
-      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00OK6&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
-      <description>Issued | SINGLE_FAMILY | HHS CONSTRUCTION LLC | 1,024,600 | Official issue date: 2026-11-16</description>
-      <guid isPermaLink="false">ID:BOISE:BLD26-02298</guid>
-      <pubDate>Mon, 16 Nov 2026 21:59:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[25] Canyon County: NEW SFR W/ ATTACHED GARAGE (Parade Home) — 14188 SALADO CREEK AVE, Nampa   836510000</title>
-      <link>https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1</link>
-      <description>Issued | SINGLE_FAMILY | PROMINENT HOMES LLC | 537,361 | Official issue date: 2026-12-08</description>
-      <guid isPermaLink="false">ID:CANYON COUNTY:BP2026-0871</guid>
-      <pubDate>Thu, 19 Nov 2026 18:22:07 +0000</pubDate>
-    </item>
-    <item>
-      <title>[25] Canyon County: NEW SFR W/ ATTACHED GARAGE — 8399 S HAPPY VALLEY RD, Nampa   0</title>
-      <link>https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1</link>
-      <description>Building review approved, issuance not recorded | SINGLE_FAMILY | BROTHERS KUSTOM BUILD &amp; DESIGN LLC | 589,045 | Official building review date: 2026-11-16</description>
-      <guid isPermaLink="false">ID:CANYON COUNTY:BP2026-0872</guid>
-      <pubDate>Thu, 19 Nov 2026 18:22:07 +0000</pubDate>
-    </item>
-    <item>
-      <title>[20] Meridian: NEW 2077 SQ FT SINGLE FAMILY DWELLING WITH ATTACHED GARAGE — 5507 W LOST RAPIDS ST</title>
-      <link>https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf</link>
-      <description>Issued | SINGLE_FAMILY | HUBBLE HOMES | 212,969 | Official issue date: 2026-11-16</description>
-      <guid isPermaLink="false">ID:MERIDIAN:R-NEW-2026-0966</guid>
-      <pubDate>Thu, 26 Nov 2026 09:25:03 +0000</pubDate>
-    </item>
-    <item>
-      <title>[20] Kootenai County: NEW SFR w/ATTACHED GARAGE | Howard Residence — 18179 W Rice Ave</title>
-      <link>https://kcgov.us/Archive/ViewFile/Item/3625</link>
-      <description>Issued | SINGLE_FAMILY | Contractor unknown | 594,737 | Official issue date: 2026-11-16</description>
-      <guid isPermaLink="false">ID:KOOTENAI COUNTY:RES26-1343</guid>
-      <pubDate>Mon, 23 Nov 2026 18:21:19 +0000</pubDate>
-    </item>
-    <item>
-      <title>[20] Eagle: New Home — 2149 N HONALEE AVE</title>
-      <link>https://portal.iworq.net/EAGLE/permit/600/29953990</link>
-      <description>Stage unknown | SINGLE_FAMILY | Toll Bros, Inc | 0</description>
-      <guid isPermaLink="false">ID:EAGLE:269401</guid>
-      <pubDate>Mon, 16 Nov 2026 21:59:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[20] Eagle: New Home — 2156 N BUHRSTONE AVE</title>
-      <link>https://portal.iworq.net/EAGLE/permit/600/29952433</link>
-      <description>Stage unknown | SINGLE_FAMILY | Asbury Homes LLC | 0</description>
-      <guid isPermaLink="false">ID:EAGLE:269382</guid>
-      <pubDate>Mon, 16 Nov 2026 21:59:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[20] Eagle: New Home — 2600 N Palaestra Ave</title>
-      <link>https://portal.iworq.net/EAGLE/permit/600/29952388</link>
-      <description>Stage unknown | SINGLE_FAMILY | Asbury Homes LLC | 0</description>
-      <guid isPermaLink="false">ID:EAGLE:269379</guid>
-      <pubDate>Mon, 16 Nov 2026 21:59:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[15] Jerome: Single-family dwelling — 810 23RD AVE E</title>
-      <link>https://ci.jerome.id.us/DocumentCenter/View/1817/November-2026-Issued-permits#page=1</link>
-      <description>Issued | SINGLE_FAMILY | Contractor unknown | 324,457 | Official issue date: 2026-11-16</description>
-      <guid isPermaLink="false">ID:JEROME:BLD-27-00012</guid>
-      <pubDate>Sun, 06 Dec 2026 01:44:57 +0000</pubDate>
-    </item>
-    <item>
-      <title>[20] Eagle: New Home — 334 N BOULDER RIDGE WAY</title>
-      <link>https://portal.iworq.net/EAGLE/permit/600/29949727</link>
-      <description>Stage unknown | SINGLE_FAMILY | RTL HOMES LLC | 0</description>
-      <guid isPermaLink="false">ID:EAGLE:269345</guid>
-      <pubDate>Fri, 13 Nov 2026 19:39:14 +0000</pubDate>
-    </item>
-    <item>
-      <title>[20] Eagle: New Home — 358 N BOULDER RIDGE WAY</title>
-      <link>https://portal.iworq.net/EAGLE/permit/600/29949703</link>
-      <description>Stage unknown | SINGLE_FAMILY | RTL HOMES LLC | 0</description>
-      <guid isPermaLink="false">ID:EAGLE:269343</guid>
-      <pubDate>Fri, 13 Nov 2026 19:39:14 +0000</pubDate>
-    </item>
-    <item>
-      <title>[20] Eagle: New Home — 361 N HUNTER CREEK AVE</title>
-      <link>https://portal.iworq.net/EAGLE/permit/600/29949622</link>
-      <description>Stage unknown | SINGLE_FAMILY | RTL HOMES LLC | 0</description>
-      <guid isPermaLink="false">ID:EAGLE:269341</guid>
-      <pubDate>Fri, 13 Nov 2026 19:39:14 +0000</pubDate>
-    </item>
-    <item>
-      <title>[20] Eagle: New Home — 339 N HUNTER CREEK</title>
-      <link>https://portal.iworq.net/EAGLE/permit/600/29949599</link>
-      <description>Stage unknown | SINGLE_FAMILY | RTL HOMES LLC | 0</description>
-      <guid isPermaLink="false">ID:EAGLE:269340</guid>
-      <pubDate>Fri, 13 Nov 2026 19:39:14 +0000</pubDate>
-    </item>
-    <item>
-      <title>[20] Eagle: New Home — 1864 N CAWOOD WAY</title>
-      <link>https://portal.iworq.net/EAGLE/permit/600/29948871</link>
-      <description>Stage unknown | SINGLE_FAMILY | Toll Bros, Inc | 0</description>
-      <guid isPermaLink="false">ID:EAGLE:269327</guid>
-      <pubDate>Fri, 13 Nov 2026 19:39:14 +0000</pubDate>
-    </item>
-    <item>
-      <title>[20] Eagle: New Home — 6383 W CARNOCK DR</title>
-      <link>https://portal.iworq.net/EAGLE/permit/600/29948489</link>
-      <description>Stage unknown | SINGLE_FAMILY | TRESIDIO HOMES | 0</description>
-      <guid isPermaLink="false">ID:EAGLE:269318</guid>
-      <pubDate>Fri, 13 Nov 2026 19:39:14 +0000</pubDate>
-    </item>
-    <item>
-      <title>[20] Eagle: New Home — 7075 W TOLLAND ST</title>
-      <link>https://portal.iworq.net/EAGLE/permit/600/29948434</link>
-      <description>Stage unknown | SINGLE_FAMILY | TRESIDIO HOMES | 0</description>
-      <guid isPermaLink="false">ID:EAGLE:269315</guid>
-      <pubDate>Fri, 13 Nov 2026 19:39:14 +0000</pubDate>
     </item>
   </channel>
 </rss>

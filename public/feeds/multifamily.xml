@@ -7,7 +7,7 @@
     <atom:link href="https://destrynielsen-maker.github.io/Idaho_Construction_Intelligence/feeds/multifamily.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 10 Dec 2026 18:45:51 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 21:40:19 +0000</lastBuildDate>
     <item>
       <title>[45] Boise: 1119 Leadville SFD — 1119 S LEADVILLE AVE, Boise ID 83706</title>
       <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00UL1&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
@@ -28,6 +28,27 @@
       <description>Issued | MULTIFAMILY | Contractor unknown | 0 | Official issue date: 2026-12-04</description>
       <guid isPermaLink="false">ID:IDAHO FALLS:RES26-00349</guid>
       <pubDate>Sun, 06 Dec 2026 01:03:03 +0000</pubDate>
+    </item>
+    <item>
+      <title>[40] Twin Falls: New multifamily building — 113 Ibex Loop</title>
+      <link>https://cityworks.tfid.org/cityworks/gis/2/1/rest/services/qe/FeatureServer/112/query?where=CaseNumber%20%3D%20%2726-2966%27&amp;outFields=CaObjectId%2CCaseNumber%2CDateIssued%2CIsIssued%2CCaseStatus%2CLocation%2CCaseTypeDesc%2CSubTypeDesc%2CBusCaseDesc%2CCaseName%2CProjectDesc&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | MULTIFAMILY | Contractor unknown | 0 | Official issue date: 2026-12-02</description>
+      <guid isPermaLink="false">ID:TWIN FALLS:26-2966</guid>
+      <pubDate>Thu, 10 Dec 2026 21:19:40 +0000</pubDate>
+    </item>
+    <item>
+      <title>[40] Twin Falls: New multifamily building — 118 Ibex Loop</title>
+      <link>https://cityworks.tfid.org/cityworks/gis/2/1/rest/services/qe/FeatureServer/112/query?where=CaseNumber%20%3D%20%2726-2967%27&amp;outFields=CaObjectId%2CCaseNumber%2CDateIssued%2CIsIssued%2CCaseStatus%2CLocation%2CCaseTypeDesc%2CSubTypeDesc%2CBusCaseDesc%2CCaseName%2CProjectDesc&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | MULTIFAMILY | Contractor unknown | 0 | Official issue date: 2026-12-02</description>
+      <guid isPermaLink="false">ID:TWIN FALLS:26-2967</guid>
+      <pubDate>Thu, 10 Dec 2026 21:19:40 +0000</pubDate>
+    </item>
+    <item>
+      <title>[40] Twin Falls: New multifamily building — 126 Ibex Loop</title>
+      <link>https://cityworks.tfid.org/cityworks/gis/2/1/rest/services/qe/FeatureServer/112/query?where=CaseNumber%20%3D%20%2726-2968%27&amp;outFields=CaObjectId%2CCaseNumber%2CDateIssued%2CIsIssued%2CCaseStatus%2CLocation%2CCaseTypeDesc%2CSubTypeDesc%2CBusCaseDesc%2CCaseName%2CProjectDesc&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | MULTIFAMILY | Contractor unknown | 0 | Official issue date: 2026-12-02</description>
+      <guid isPermaLink="false">ID:TWIN FALLS:26-2968</guid>
+      <pubDate>Thu, 10 Dec 2026 21:19:40 +0000</pubDate>
     </item>
     <item>
       <title>[45] Boise: Tresidio Homes HH 10-01 — 4439 E HAYSTACK ST, Boise ID 83716</title>
@@ -126,6 +147,41 @@
       <description>Issued | MULTIFAMILY | Contractor unknown | 0 | Official issue date: 2026-11-30</description>
       <guid isPermaLink="false">ID:IDAHO FALLS:RES26-00395</guid>
       <pubDate>Sun, 06 Dec 2026 01:03:03 +0000</pubDate>
+    </item>
+    <item>
+      <title>[40] Twin Falls: New multifamily building — 102 Ibex Loop</title>
+      <link>https://cityworks.tfid.org/Cityworks/gis/2/1/rest/services/qe/FeatureServer/57/query?where=CaseNumber%20%3D%20%2726-2454%27&amp;outFields=CaObjectId%2CCaseNumber%2CDateIssued%2CIsIssued%2CCaseStatus%2CLocation%2CCaseTypeDesc%2CSubTypeDesc%2CBusCaseDesc%2CCaseName%2CProjectDesc&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | MULTIFAMILY | Contractor unknown | 0 | Official issue date: 2026-11-30</description>
+      <guid isPermaLink="false">ID:TWIN FALLS:26-2454</guid>
+      <pubDate>Thu, 10 Dec 2026 21:19:40 +0000</pubDate>
+    </item>
+    <item>
+      <title>[40] Twin Falls: New duplex — 121 &amp; 119 Ibex Loop</title>
+      <link>https://cityworks.tfid.org/Cityworks/gis/2/1/rest/services/qe/FeatureServer/57/query?where=CaseNumber%20%3D%20%2726-2950%27&amp;outFields=CaObjectId%2CCaseNumber%2CDateIssued%2CIsIssued%2CCaseStatus%2CLocation%2CCaseTypeDesc%2CSubTypeDesc%2CBusCaseDesc%2CCaseName%2CProjectDesc&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | MULTIFAMILY | Contractor unknown | 0 | Official issue date: 2026-11-30</description>
+      <guid isPermaLink="false">ID:TWIN FALLS:26-2950</guid>
+      <pubDate>Thu, 10 Dec 2026 21:19:40 +0000</pubDate>
+    </item>
+    <item>
+      <title>[40] Twin Falls: New multifamily building — 101 Ibex Loop</title>
+      <link>https://cityworks.tfid.org/Cityworks/gis/2/1/rest/services/qe/FeatureServer/57/query?where=CaseNumber%20%3D%20%2726-2963%27&amp;outFields=CaObjectId%2CCaseNumber%2CDateIssued%2CIsIssued%2CCaseStatus%2CLocation%2CCaseTypeDesc%2CSubTypeDesc%2CBusCaseDesc%2CCaseName%2CProjectDesc&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | MULTIFAMILY | Contractor unknown | 0 | Official issue date: 2026-11-30</description>
+      <guid isPermaLink="false">ID:TWIN FALLS:26-2963</guid>
+      <pubDate>Thu, 10 Dec 2026 21:19:40 +0000</pubDate>
+    </item>
+    <item>
+      <title>[40] Twin Falls: New multifamily building — 107 Ibex Loop</title>
+      <link>https://cityworks.tfid.org/Cityworks/gis/2/1/rest/services/qe/FeatureServer/57/query?where=CaseNumber%20%3D%20%2726-2964%27&amp;outFields=CaObjectId%2CCaseNumber%2CDateIssued%2CIsIssued%2CCaseStatus%2CLocation%2CCaseTypeDesc%2CSubTypeDesc%2CBusCaseDesc%2CCaseName%2CProjectDesc&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | MULTIFAMILY | Contractor unknown | 0 | Official issue date: 2026-11-30</description>
+      <guid isPermaLink="false">ID:TWIN FALLS:26-2964</guid>
+      <pubDate>Thu, 10 Dec 2026 21:19:40 +0000</pubDate>
+    </item>
+    <item>
+      <title>[40] Twin Falls: New multifamily building — 110 Ibex Loop</title>
+      <link>https://cityworks.tfid.org/Cityworks/gis/2/1/rest/services/qe/FeatureServer/57/query?where=CaseNumber%20%3D%20%2726-2965%27&amp;outFields=CaObjectId%2CCaseNumber%2CDateIssued%2CIsIssued%2CCaseStatus%2CLocation%2CCaseTypeDesc%2CSubTypeDesc%2CBusCaseDesc%2CCaseName%2CProjectDesc&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | MULTIFAMILY | Contractor unknown | 0 | Official issue date: 2026-11-30</description>
+      <guid isPermaLink="false">ID:TWIN FALLS:26-2965</guid>
+      <pubDate>Thu, 10 Dec 2026 21:19:40 +0000</pubDate>
     </item>
     <item>
       <title>[65] Meridian: Outerbanks Flats Building D aka Building F 2 — 3445 W ARETE LN</title>
@@ -294,6 +350,48 @@
       <description>Stage unknown | MULTIFAMILY | Contractor unknown | 0</description>
       <guid isPermaLink="false">ID:EAGLE:269421</guid>
       <pubDate>Tue, 17 Nov 2026 20:52:43 +0000</pubDate>
+    </item>
+    <item>
+      <title>[40] Twin Falls: New multifamily building — 394 Washington St N</title>
+      <link>https://cityworks.tfid.org/Cityworks/gis/2/1/rest/services/qe/FeatureServer/57/query?where=CaseNumber%20%3D%20%2726-2499%27&amp;outFields=CaObjectId%2CCaseNumber%2CDateIssued%2CIsIssued%2CCaseStatus%2CLocation%2CCaseTypeDesc%2CSubTypeDesc%2CBusCaseDesc%2CCaseName%2CProjectDesc&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | MULTIFAMILY | Contractor unknown | 0 | Official issue date: 2026-11-12</description>
+      <guid isPermaLink="false">ID:TWIN FALLS:26-2499</guid>
+      <pubDate>Thu, 10 Dec 2026 21:19:40 +0000</pubDate>
+    </item>
+    <item>
+      <title>[40] Twin Falls: New multifamily building — 408 Washington St N</title>
+      <link>https://cityworks.tfid.org/Cityworks/gis/2/1/rest/services/qe/FeatureServer/57/query?where=CaseNumber%20%3D%20%2726-2500%27&amp;outFields=CaObjectId%2CCaseNumber%2CDateIssued%2CIsIssued%2CCaseStatus%2CLocation%2CCaseTypeDesc%2CSubTypeDesc%2CBusCaseDesc%2CCaseName%2CProjectDesc&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | MULTIFAMILY | Contractor unknown | 0 | Official issue date: 2026-11-12</description>
+      <guid isPermaLink="false">ID:TWIN FALLS:26-2500</guid>
+      <pubDate>Thu, 10 Dec 2026 21:19:40 +0000</pubDate>
+    </item>
+    <item>
+      <title>[40] Twin Falls: New duplex — 133 &amp; 131 Ibex Loop</title>
+      <link>https://cityworks.tfid.org/Cityworks/gis/2/1/rest/services/qe/FeatureServer/57/query?where=CaseNumber%20%3D%20%2726-2948%27&amp;outFields=CaObjectId%2CCaseNumber%2CDateIssued%2CIsIssued%2CCaseStatus%2CLocation%2CCaseTypeDesc%2CSubTypeDesc%2CBusCaseDesc%2CCaseName%2CProjectDesc&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | MULTIFAMILY | Contractor unknown | 0 | Official issue date: 2026-11-12</description>
+      <guid isPermaLink="false">ID:TWIN FALLS:26-2948</guid>
+      <pubDate>Thu, 10 Dec 2026 21:19:40 +0000</pubDate>
+    </item>
+    <item>
+      <title>[40] Twin Falls: New duplex — 127 &amp; 125 Ibex Loop</title>
+      <link>https://cityworks.tfid.org/Cityworks/gis/2/1/rest/services/qe/FeatureServer/57/query?where=CaseNumber%20%3D%20%2726-2949%27&amp;outFields=CaObjectId%2CCaseNumber%2CDateIssued%2CIsIssued%2CCaseStatus%2CLocation%2CCaseTypeDesc%2CSubTypeDesc%2CBusCaseDesc%2CCaseName%2CProjectDesc&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | MULTIFAMILY | Contractor unknown | 0 | Official issue date: 2026-11-12</description>
+      <guid isPermaLink="false">ID:TWIN FALLS:26-2949</guid>
+      <pubDate>Thu, 10 Dec 2026 21:19:40 +0000</pubDate>
+    </item>
+    <item>
+      <title>[40] Twin Falls: New multifamily building — 134 Ibex Loop</title>
+      <link>https://cityworks.tfid.org/Cityworks/gis/2/1/rest/services/qe/FeatureServer/57/query?where=CaseNumber%20%3D%20%2726-2969%27&amp;outFields=CaObjectId%2CCaseNumber%2CDateIssued%2CIsIssued%2CCaseStatus%2CLocation%2CCaseTypeDesc%2CSubTypeDesc%2CBusCaseDesc%2CCaseName%2CProjectDesc&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | MULTIFAMILY | Contractor unknown | 0 | Official issue date: 2026-11-12</description>
+      <guid isPermaLink="false">ID:TWIN FALLS:26-2969</guid>
+      <pubDate>Thu, 10 Dec 2026 21:19:40 +0000</pubDate>
+    </item>
+    <item>
+      <title>[40] Twin Falls: New multifamily building — 142 Ibex Loop</title>
+      <link>https://cityworks.tfid.org/Cityworks/gis/2/1/rest/services/qe/FeatureServer/57/query?where=CaseNumber%20%3D%20%2726-2970%27&amp;outFields=CaObjectId%2CCaseNumber%2CDateIssued%2CIsIssued%2CCaseStatus%2CLocation%2CCaseTypeDesc%2CSubTypeDesc%2CBusCaseDesc%2CCaseName%2CProjectDesc&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | MULTIFAMILY | Contractor unknown | 0 | Official issue date: 2026-11-12</description>
+      <guid isPermaLink="false">ID:TWIN FALLS:26-2970</guid>
+      <pubDate>Thu, 10 Dec 2026 21:19:40 +0000</pubDate>
     </item>
     <item>
       <title>[45] Meridian: NEW 1984 SQ FT TOWNHOME WITH 523 SQ FT ATTACHED GARAGE — 5622 W WILDFIRE DR</title>
@@ -1310,104 +1408,6 @@ Charged for multi-family ($825) instead of single family ($1,984) fire impact fe
       <description>Planning case | MULTIFAMILY | Contractor unknown | 0</description>
       <guid isPermaLink="false">ID:BOISE:PLN25-00572</guid>
       <pubDate>Mon, 24 Aug 2026 21:55:56 +0000</pubDate>
-    </item>
-    <item>
-      <title>[45] Canyon County: COMMERICAL - IDAHO YOUTH RANCH SINGLE STORY DUPLEX (A) — 28379 EL PASO RD, Caldwell   836070000</title>
-      <link>https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1</link>
-      <description>Issued | MULTIFAMILY | ERSTAD ARCHITECTS | 201,216 | Official issue date: 2026-07-13</description>
-      <guid isPermaLink="false">ID:CANYON COUNTY:BP2025-0808</guid>
-      <pubDate>Mon, 24 Aug 2026 23:58:20 +0000</pubDate>
-    </item>
-    <item>
-      <title>[40] Boise: 3113 W MOORE ST — 3113 W MOORE ST</title>
-      <link>https://permits.cityofboise.org/CitizenAccess/Cap/GlobalSearchResults.aspx?QueryText=PLN25-00534</link>
-      <description>Planning case | MULTIFAMILY | Contractor unknown | 0</description>
-      <guid isPermaLink="false">ID:BOISE:PLN25-00534</guid>
-      <pubDate>Mon, 24 Aug 2026 21:55:56 +0000</pubDate>
-    </item>
-    <item>
-      <title>[40] Boise: 13809 W AUDRA LN — 13809 W AUDRA LN, APT# 101</title>
-      <link>https://permits.cityofboise.org/CitizenAccess/Cap/GlobalSearchResults.aspx?QueryText=PLN25-00722</link>
-      <description>Planning case | MULTIFAMILY | Contractor unknown | 0</description>
-      <guid isPermaLink="false">ID:BOISE:PLN25-00722</guid>
-      <pubDate>Mon, 24 Aug 2026 21:55:56 +0000</pubDate>
-    </item>
-    <item>
-      <title>[40] Boise: 1505 S WARDLE ST — 1505 S WARDLE ST</title>
-      <link>https://permits.cityofboise.org/CitizenAccess/Cap/GlobalSearchResults.aspx?QueryText=PLN25-00757</link>
-      <description>Planning case | MULTIFAMILY | Contractor unknown | 0</description>
-      <guid isPermaLink="false">ID:BOISE:PLN25-00757</guid>
-      <pubDate>Mon, 24 Aug 2026 21:55:56 +0000</pubDate>
-    </item>
-    <item>
-      <title>[40] Boise: 1615 N 13TH ST — 1615 N 13TH ST</title>
-      <link>https://permits.cityofboise.org/CitizenAccess/Cap/GlobalSearchResults.aspx?QueryText=PLN25-00267</link>
-      <description>Planning case | MULTIFAMILY | Contractor unknown | 0</description>
-      <guid isPermaLink="false">ID:BOISE:PLN25-00267</guid>
-      <pubDate>Mon, 24 Aug 2026 21:55:56 +0000</pubDate>
-    </item>
-    <item>
-      <title>[40] Boise: 1501 S CHRISWAY DR — 1501 S CHRISWAY DR</title>
-      <link>https://permits.cityofboise.org/CitizenAccess/Cap/GlobalSearchResults.aspx?QueryText=PLN24-01141</link>
-      <description>Planning case | MULTIFAMILY | Contractor unknown | 0</description>
-      <guid isPermaLink="false">ID:BOISE:PLN24-01141</guid>
-      <pubDate>Mon, 24 Aug 2026 21:55:56 +0000</pubDate>
-    </item>
-    <item>
-      <title>[40] Boise: 2233 S DIVISION AVE — 2233 S DIVISION AVE</title>
-      <link>https://permits.cityofboise.org/CitizenAccess/Cap/GlobalSearchResults.aspx?QueryText=PLN25-00401</link>
-      <description>Planning case | MULTIFAMILY | Contractor unknown | 0</description>
-      <guid isPermaLink="false">ID:BOISE:PLN25-00401</guid>
-      <pubDate>Mon, 24 Aug 2026 21:55:56 +0000</pubDate>
-    </item>
-    <item>
-      <title>[40] Boise: 10473 W SHIELDS AVE — 10473 W SHIELDS AVE</title>
-      <link>https://permits.cityofboise.org/CitizenAccess/Cap/GlobalSearchResults.aspx?QueryText=PLN24-01039</link>
-      <description>Planning case | MULTIFAMILY | Contractor unknown | 0</description>
-      <guid isPermaLink="false">ID:BOISE:PLN24-01039</guid>
-      <pubDate>Mon, 24 Aug 2026 21:55:56 +0000</pubDate>
-    </item>
-    <item>
-      <title>[40] Boise: 1229 S LINCOLN AVE - DRH/SUB — 1229 S LINCOLN AVE</title>
-      <link>https://permits.cityofboise.org/CitizenAccess/Cap/GlobalSearchResults.aspx?QueryText=PLN24-01024</link>
-      <description>Planning case | MULTIFAMILY | Contractor unknown | 0</description>
-      <guid isPermaLink="false">ID:BOISE:PLN24-01024</guid>
-      <pubDate>Mon, 24 Aug 2026 21:55:56 +0000</pubDate>
-    </item>
-    <item>
-      <title>[40] Boise: 2501 S EAGLESON RD — 2501 S EAGLESON RD</title>
-      <link>https://permits.cityofboise.org/CitizenAccess/Cap/GlobalSearchResults.aspx?QueryText=PLN25-00107</link>
-      <description>Planning case | MULTIFAMILY | Contractor unknown | 0</description>
-      <guid isPermaLink="false">ID:BOISE:PLN25-00107</guid>
-      <pubDate>Mon, 24 Aug 2026 21:55:56 +0000</pubDate>
-    </item>
-    <item>
-      <title>[40] Coeur d'Alene: DUPLEX W/GARAGE — 412 W LINDEN AVE</title>
-      <link>https://building.cdaid.org/Reports/IssuedPermitsLastWeek</link>
-      <description>Stage unknown | MULTIFAMILY | Contractor unknown | 0</description>
-      <guid isPermaLink="false">ID:COEUR D'ALENE:152695-P2</guid>
-      <pubDate>Mon, 24 Aug 2026 17:17:04 +0000</pubDate>
-    </item>
-    <item>
-      <title>[40] Coeur d'Alene: DUPLEX W/GARAGE — 412 W LINDEN AVE</title>
-      <link>https://building.cdaid.org/Reports/IssuedPermitsLastWeek</link>
-      <description>Stage unknown | MULTIFAMILY | Contractor unknown | 0</description>
-      <guid isPermaLink="false">ID:COEUR D'ALENE:152695-P1</guid>
-      <pubDate>Mon, 24 Aug 2026 17:17:04 +0000</pubDate>
-    </item>
-    <item>
-      <title>[40] Coeur d'Alene: DUPLEX W/GARAGE — 412 W LINDEN AVE</title>
-      <link>https://building.cdaid.org/Reports/IssuedPermitsLastWeek</link>
-      <description>Stage unknown | MULTIFAMILY | Contractor unknown | 0</description>
-      <guid isPermaLink="false">ID:COEUR D'ALENE:152695-M1</guid>
-      <pubDate>Mon, 24 Aug 2026 17:17:04 +0000</pubDate>
-    </item>
-    <item>
-      <title>[40] Coeur d'Alene: DUPLEX W/GARAGE — 412 W LINDEN AVE</title>
-      <link>https://building.cdaid.org/Reports/IssuedPermitsLastWeek</link>
-      <description>Stage unknown | MULTIFAMILY | Contractor unknown | 0</description>
-      <guid isPermaLink="false">ID:COEUR D'ALENE:152695-EN1</guid>
-      <pubDate>Mon, 24 Aug 2026 17:17:04 +0000</pubDate>
     </item>
   </channel>
 </rss>

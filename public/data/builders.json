@@ -1,9 +1,9 @@
 [
   {
     "contractor": "COREY BARTON HOMES INC",
-    "count": 95,
-    "score_total": 2062,
-    "valuation_total": 15821993.76
+    "count": 98,
+    "score_total": 2122,
+    "valuation_total": 16226963.76
   },
   {
     "contractor": "BLACKROCK HOMES LLC",
@@ -1044,6 +1044,12 @@
     "valuation_total": 1200000.0
   },
   {
+    "contractor": "SENDERO CONSTRUCTION LLC",
+    "count": 1,
+    "score_total": 27,
+    "valuation_total": 1200000.0
+  },
+  {
     "contractor": "HAROLD SAND CONSTRUCTION DBA",
     "count": 1,
     "score_total": 25,
@@ -1246,12 +1252,6 @@
     "count": 1,
     "score_total": 25,
     "valuation_total": 846774.6
-  },
-  {
-    "contractor": "PIIRTO BEAU",
-    "count": 1,
-    "score_total": 25,
-    "valuation_total": 743381.4
   },
   {
     "contractor": "SCHROEDER ENTERPRISES INC",
@@ -2440,5 +2440,11 @@
     "count": 1,
     "score_total": 20,
     "valuation_total": 323589.78
+  },
+  {
+    "contractor": "TREASURE VALLEY INNOVATIONS",
+    "count": 1,
+    "score_total": 20,
+    "valuation_total": 0
   }
 ]

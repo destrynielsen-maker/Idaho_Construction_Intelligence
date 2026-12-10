@@ -7,7 +7,7 @@
     <atom:link href="https://destrynielsen-maker.github.io/Idaho_Construction_Intelligence/feeds/commercial.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 10 Dec 2026 18:45:51 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 21:40:19 +0000</lastBuildDate>
     <item>
       <title>[35] Boise: MICRON ID1 - B172 Wellhouse #11 — 3851 E COLUMBIA RD, Boise ID 83716</title>
       <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00OK9&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
@@ -42,6 +42,13 @@
       <description>Planning case | COMMERCIAL | Contractor unknown | 0</description>
       <guid isPermaLink="false">ID:BOISE:PLN26-00659</guid>
       <pubDate>Fri, 04 Dec 2026 18:23:04 +0000</pubDate>
+    </item>
+    <item>
+      <title>[30] Twin Falls: New commercial building — 1916 Floral Ave</title>
+      <link>https://cityworks.tfid.org/Cityworks/gis/2/1/rest/services/qe/FeatureServer/57/query?where=CaseNumber%20%3D%20%2726-2214%27&amp;outFields=CaObjectId%2CCaseNumber%2CDateIssued%2CIsIssued%2CCaseStatus%2CLocation%2CCaseTypeDesc%2CSubTypeDesc%2CBusCaseDesc%2CCaseName%2CProjectDesc&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | COMMERCIAL | Contractor unknown | 0 | Official issue date: 2026-11-25</description>
+      <guid isPermaLink="false">ID:TWIN FALLS:26-2214</guid>
+      <pubDate>Thu, 10 Dec 2026 21:19:40 +0000</pubDate>
     </item>
     <item>
       <title>[42] Meridian: Kiddie Academy of Meridian #2 - New 860 sq. ft Daycare Facility on a 1.33 acre site. S.Z. - To construct a new one-story, 8,640 sqft, commercial building to be used for child daycare. The proposed functions of space will include daycare rooms, flex gym, nursery, kitchen area, office, storage, and restrooms. New — 6513 N LEVI AVE</title>
@@ -121,11 +128,32 @@
       <pubDate>Thu, 05 Nov 2026 19:55:01 +0000</pubDate>
     </item>
     <item>
+      <title>[30] Twin Falls: New commercial building — 3450 Kimberly Rd</title>
+      <link>https://cityworks.tfid.org/Cityworks/gis/2/1/rest/services/qe/FeatureServer/57/query?where=CaseNumber%20%3D%20%2726-1642%27&amp;outFields=CaObjectId%2CCaseNumber%2CDateIssued%2CIsIssued%2CCaseStatus%2CLocation%2CCaseTypeDesc%2CSubTypeDesc%2CBusCaseDesc%2CCaseName%2CProjectDesc&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | COMMERCIAL | Contractor unknown | 0 | Official issue date: 2026-11-04</description>
+      <guid isPermaLink="false">ID:TWIN FALLS:26-1642</guid>
+      <pubDate>Thu, 10 Dec 2026 21:19:40 +0000</pubDate>
+    </item>
+    <item>
       <title>[35] Boise: Homewood Suites Boise - Whitewater Village — 3274 W MAIN ST, Boise ID 83702</title>
       <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00M7D&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
       <description>Issued | COMMERCIAL | ENGINEERED STRUCTURES, INC. | 0 | Official issue date: 2026-11-03</description>
       <guid isPermaLink="false">ID:BOISE:BLD26-02077</guid>
       <pubDate>Tue, 03 Nov 2026 23:20:26 +0000</pubDate>
+    </item>
+    <item>
+      <title>[30] Twin Falls: New commercial building — 195 Avenida Del Rio</title>
+      <link>https://cityworks.tfid.org/Cityworks/gis/2/1/rest/services/qe/FeatureServer/57/query?where=CaseNumber%20%3D%20%2725-2918%27&amp;outFields=CaObjectId%2CCaseNumber%2CDateIssued%2CIsIssued%2CCaseStatus%2CLocation%2CCaseTypeDesc%2CSubTypeDesc%2CBusCaseDesc%2CCaseName%2CProjectDesc&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | COMMERCIAL | Contractor unknown | 0 | Official issue date: 2026-11-03</description>
+      <guid isPermaLink="false">ID:TWIN FALLS:25-2918</guid>
+      <pubDate>Thu, 10 Dec 2026 21:19:40 +0000</pubDate>
+    </item>
+    <item>
+      <title>[30] Twin Falls: New commercial building — 3450 Kimberly Rd</title>
+      <link>https://cityworks.tfid.org/Cityworks/gis/2/1/rest/services/qe/FeatureServer/57/query?where=CaseNumber%20%3D%20%2726-0994%27&amp;outFields=CaObjectId%2CCaseNumber%2CDateIssued%2CIsIssued%2CCaseStatus%2CLocation%2CCaseTypeDesc%2CSubTypeDesc%2CBusCaseDesc%2CCaseName%2CProjectDesc&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | COMMERCIAL | Contractor unknown | 0 | Official issue date: 2026-11-03</description>
+      <guid isPermaLink="false">ID:TWIN FALLS:26-0994</guid>
+      <pubDate>Thu, 10 Dec 2026 21:19:40 +0000</pubDate>
     </item>
     <item>
       <title>[35] Boise: Take 5 Milwaukee St — 1255 N MILWAUKEE ST, Boise ID 83704</title>

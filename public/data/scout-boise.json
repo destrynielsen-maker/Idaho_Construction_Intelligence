@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T18:25:46+00:00",
+  "generated_at": "2026-12-10T21:19:40+00:00",
   "issuer": "Boise",
   "issue_date_start": "2026-09-12",
   "issue_date_end": "2026-12-10",
@@ -81,6 +81,26 @@
           "name": "RRC CONTRACTORS INC",
           "role": "licensed_professional",
           "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00DDB&agencyCode=BOISE&IsToShowInspection=",
+          "source_role": "Licensed Professional"
+        }
+      ]
+    },
+    {
+      "key": "ID:BOISE:BLD26-01369",
+      "state": "ID",
+      "issuer": "Boise",
+      "permit_id": "BLD26-01369",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-10",
+      "project_name": "Clarizio Build",
+      "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00EG3&agencyCode=BOISE&IsToShowInspection=",
+      "named_parties": [
+        {
+          "name": "SENDERO CONSTRUCTION LLC",
+          "role": "licensed_professional",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00EG3&agencyCode=BOISE&IsToShowInspection=",
           "source_role": "Licensed Professional"
         }
       ]
@@ -1346,6 +1366,46 @@
       ]
     },
     {
+      "key": "ID:BOISE:BLD26-03074",
+      "state": "ID",
+      "issuer": "Boise",
+      "permit_id": "BLD26-03074",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-10",
+      "project_name": "30-5 Barnwood #3",
+      "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00V76&agencyCode=BOISE&IsToShowInspection=",
+      "named_parties": [
+        {
+          "name": "COREY BARTON HOMES INC",
+          "role": "licensed_professional",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00V76&agencyCode=BOISE&IsToShowInspection=",
+          "source_role": "Licensed Professional"
+        }
+      ]
+    },
+    {
+      "key": "ID:BOISE:BLD26-03075",
+      "state": "ID",
+      "issuer": "Boise",
+      "permit_id": "BLD26-03075",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-10",
+      "project_name": "31-5 Barnwood #3",
+      "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00V79&agencyCode=BOISE&IsToShowInspection=",
+      "named_parties": [
+        {
+          "name": "COREY BARTON HOMES INC",
+          "role": "licensed_professional",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00V79&agencyCode=BOISE&IsToShowInspection=",
+          "source_role": "Licensed Professional"
+        }
+      ]
+    },
+    {
       "key": "ID:BOISE:BLD26-03076",
       "state": "ID",
       "issuer": "Boise",
@@ -1481,6 +1541,26 @@
           "name": "COREY BARTON HOMES INC",
           "role": "licensed_professional",
           "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00VLR&agencyCode=BOISE&IsToShowInspection=",
+          "source_role": "Licensed Professional"
+        }
+      ]
+    },
+    {
+      "key": "ID:BOISE:BLD26-03134",
+      "state": "ID",
+      "issuer": "Boise",
+      "permit_id": "BLD26-03134",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-10",
+      "project_name": "38-5 Barnwood #3",
+      "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00VLX&agencyCode=BOISE&IsToShowInspection=",
+      "named_parties": [
+        {
+          "name": "COREY BARTON HOMES INC",
+          "role": "licensed_professional",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00VLX&agencyCode=BOISE&IsToShowInspection=",
           "source_role": "Licensed Professional"
         }
       ]
