@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T06:34:33+00:00",
+  "generated_at": "2026-12-10T12:30:51+00:00",
   "issuer": "Canyon County",
-  "issue_date_start": "2026-09-11",
-  "issue_date_end": "2026-12-09",
+  "issue_date_start": "2026-09-12",
+  "issue_date_end": "2026-12-10",
   "permits": [
     {
       "key": "ID:CANYON COUNTY:BP2025-0580",
@@ -1361,26 +1361,6 @@
           "name": "COBB ZAC",
           "role": "contractor",
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0697%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
-          "source_role": "BP_Contractor"
-        }
-      ]
-    },
-    {
-      "key": "ID:CANYON COUNTY:BP2026-0698",
-      "state": "ID",
-      "issuer": "Canyon County",
-      "permit_id": "BP2026-0698",
-      "record_kind": "building_permit",
-      "stage": "issued",
-      "issued_flag": true,
-      "issue_date": "2026-09-11",
-      "project_name": "8X40 CONNEX CONTAINER",
-      "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0698%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
-      "named_parties": [
-        {
-          "name": "RICHARDSON DENNIS",
-          "role": "contractor",
-          "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0698%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
       ]

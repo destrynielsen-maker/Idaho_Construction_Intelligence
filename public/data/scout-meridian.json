@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T06:34:33+00:00",
+  "generated_at": "2026-12-10T12:30:51+00:00",
   "issuer": "Meridian",
-  "issue_date_start": "2026-09-11",
-  "issue_date_end": "2026-12-09",
+  "issue_date_start": "2026-09-12",
+  "issue_date_end": "2026-12-10",
   "permits": [
     {
       "key": "ID:MERIDIAN:C-MULTI-2025-0019",
@@ -76,6 +76,19 @@
       "issue_date": "2026-11-09",
       "project_name": "Les Schwab Tire Center - The Overall Project consists of the construction of a Les Schwab Tire Store, specializing in automotive tire sales, brakes, alignment and shocks. The one-story building is a linear prototype store including retail s",
       "source_url": "https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf",
+      "named_parties": []
+    },
+    {
+      "key": "ID:MERIDIAN:C-NEW-2026-0051",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "C-NEW-2026-0051",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-09",
+      "project_name": "New commercial building at 3570 E FAIRVIEW AVE",
+      "source_url": "https://gis.meridiancity.org/server/rest/services/CD/COMPASS_Tracking/FeatureServer/0/query?f=pjson&where=B1_ALT_ID+%3D+%27C-NEW-2026-0051%27&outFields=OBJECTID%2CB1_ALT_ID%2CB1_PER_TYPE%2CB1_PER_SUB_TYPE%2Cissue_date%2CPermit_Issued_Task%2CPermit_Issued_Status%2CPermit_Issued_Date%2Cjob_address%2Cunit_count&returnGeometry=false",
       "named_parties": []
     },
     {
@@ -2498,6 +2511,19 @@
       ]
     },
     {
+      "key": "ID:MERIDIAN:R-NEW-2026-0996",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-0996",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-09",
+      "project_name": "New residential building at 6687 S NETHERFIELD WAY",
+      "source_url": "https://gis.meridiancity.org/server/rest/services/CD/COMPASS_Tracking/FeatureServer/0/query?f=pjson&where=B1_ALT_ID+%3D+%27R-NEW-2026-0996%27&outFields=OBJECTID%2CB1_ALT_ID%2CB1_PER_TYPE%2CB1_PER_SUB_TYPE%2Cissue_date%2CPermit_Issued_Task%2CPermit_Issued_Status%2CPermit_Issued_Date%2Cjob_address%2Cunit_count&returnGeometry=false",
+      "named_parties": []
+    },
+    {
       "key": "ID:MERIDIAN:R-NEW-2026-0997",
       "state": "ID",
       "issuer": "Meridian",
@@ -2825,6 +2851,19 @@
       "named_parties": []
     },
     {
+      "key": "ID:MERIDIAN:R-NEW-2026-1044",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-1044",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-09",
+      "project_name": "New residential building at 4384 W QUINTALE ST",
+      "source_url": "https://gis.meridiancity.org/server/rest/services/CD/COMPASS_Tracking/FeatureServer/0/query?f=pjson&where=B1_ALT_ID+%3D+%27R-NEW-2026-1044%27&outFields=OBJECTID%2CB1_ALT_ID%2CB1_PER_TYPE%2CB1_PER_SUB_TYPE%2Cissue_date%2CPermit_Issued_Task%2CPermit_Issued_Status%2CPermit_Issued_Date%2Cjob_address%2Cunit_count&returnGeometry=false",
+      "named_parties": []
+    },
+    {
       "key": "ID:MERIDIAN:R-NEW-2026-1051",
       "state": "ID",
       "issuer": "Meridian",
@@ -2835,6 +2874,32 @@
       "issue_date": "2026-12-08",
       "project_name": "New residential building at 4563 N SEPINO AVE",
       "source_url": "https://gis.meridiancity.org/server/rest/services/CD/COMPASS_Tracking/FeatureServer/0/query?f=pjson&where=B1_ALT_ID+%3D+%27R-NEW-2026-1051%27&outFields=OBJECTID%2CB1_ALT_ID%2CB1_PER_TYPE%2CB1_PER_SUB_TYPE%2Cissue_date%2CPermit_Issued_Task%2CPermit_Issued_Status%2CPermit_Issued_Date%2Cjob_address%2Cunit_count&returnGeometry=false",
+      "named_parties": []
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-1054",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-1054",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-09",
+      "project_name": "New residential building at 4572 W QUINTALE ST",
+      "source_url": "https://gis.meridiancity.org/server/rest/services/CD/COMPASS_Tracking/FeatureServer/0/query?f=pjson&where=B1_ALT_ID+%3D+%27R-NEW-2026-1054%27&outFields=OBJECTID%2CB1_ALT_ID%2CB1_PER_TYPE%2CB1_PER_SUB_TYPE%2Cissue_date%2CPermit_Issued_Task%2CPermit_Issued_Status%2CPermit_Issued_Date%2Cjob_address%2Cunit_count&returnGeometry=false",
+      "named_parties": []
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-1056",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-1056",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-09",
+      "project_name": "New residential building at 4540 W QUINTALE ST",
+      "source_url": "https://gis.meridiancity.org/server/rest/services/CD/COMPASS_Tracking/FeatureServer/0/query?f=pjson&where=B1_ALT_ID+%3D+%27R-NEW-2026-1056%27&outFields=OBJECTID%2CB1_ALT_ID%2CB1_PER_TYPE%2CB1_PER_SUB_TYPE%2Cissue_date%2CPermit_Issued_Task%2CPermit_Issued_Status%2CPermit_Issued_Date%2Cjob_address%2Cunit_count&returnGeometry=false",
       "named_parties": []
     },
     {

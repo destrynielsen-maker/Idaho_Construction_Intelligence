@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T06:34:33+00:00",
+  "generated_at": "2026-12-10T12:30:51+00:00",
   "issuer": "Moscow",
-  "issue_date_start": "2026-09-11",
-  "issue_date_end": "2026-12-09",
+  "issue_date_start": "2026-09-12",
+  "issue_date_end": "2026-12-10",
   "permits": [
     {
       "key": "ID:MOSCOW:BLD2026-0248",
@@ -105,19 +105,6 @@
       "stage": "issued",
       "issued_flag": true,
       "issue_date": "2026-09-30",
-      "project_name": null,
-      "source_url": "https://www.ci.moscow.id.us/ArchiveCenter/ViewFile/Item/556",
-      "named_parties": []
-    },
-    {
-      "key": "ID:MOSCOW:BLD2026-0770",
-      "state": "ID",
-      "issuer": "Moscow",
-      "permit_id": "BLD2026-0770",
-      "record_kind": "building_permit",
-      "stage": "issued",
-      "issued_flag": true,
-      "issue_date": "2026-09-11",
       "project_name": null,
       "source_url": "https://www.ci.moscow.id.us/ArchiveCenter/ViewFile/Item/556",
       "named_parties": []
