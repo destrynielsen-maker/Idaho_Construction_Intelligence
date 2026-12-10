@@ -346,7 +346,7 @@ function evidence(p){
   if(src==='Canyon County DSD Building Permit Tracker')return 'application received';
   if(src==='Eagle iWorQ Permit Portal'||src==='City of Eagle weekly building permit report')return raw.issue_date_verified===true?'issued':'unverified';
   if(src==='City of Hayden issued building permit report')return p.jurisdiction==='Hayden'&&raw.issue_date_verified===true?'issued':'unverified';
-  if(src==='City of Twin Falls monthly issued building permit report')return p.jurisdiction==='Twin Falls'&&raw.issue_date_verified===true?'issued':'unverified';
+  if(src==='City of Twin Falls monthly issued building permit report'||src==='City of Twin Falls issued building permits GIS')return p.jurisdiction==='Twin Falls'&&raw.issue_date_verified===true?'issued':'unverified';
   if(src==='City of Jerome monthly issued building permit report')return p.jurisdiction==='Jerome'&&raw.issue_date_verified===true?'issued':'unverified';
   if(src==='City of Boise Accela Citizen Access')return raw.source_issue_date_authoritative===true?'issued':'unverified';
   if(src==='Nampa weekly permit activity report'){
@@ -550,6 +550,7 @@ const sourceProfiles={
   'Kootenai County':['kootenai-county','Kootenai County','Issued building permits','Unincorporated Kootenai County weekly reports'],
   'Hayden':['hayden','Hayden','Issued building permits','City of Hayden monthly new-building permit reports'],
   'Twin Falls':['twin-falls-city','City of Twin Falls','Issued building permits','City of Twin Falls monthly issued detached single-family homes'],
+  'Twin Falls Cityworks':['twin-falls-city-gis','City of Twin Falls Cityworks','Issued building permits','Previous-month primary buildings and current-month open commercial and multifamily permits'],
   'Jerome':['jerome','City of Jerome','Issued building permits','City of Jerome monthly issued new single-family homes and commercial or industrial buildings'],
   'Bingham County':['bingham-county-issued','Bingham County','Issued building permits','Bingham County issued residential and commercial building permits in Permit Progress'],
   'Emmett':['emmett-approvals','City of Emmett','Building review approvals','City of Emmett monthly new-home building review approvals in Permit Progress'],

@@ -23,7 +23,8 @@ EXPECTED_COLLECTORS = (
     'Boise', 'Boise Issued Building Permits', 'Eagle', 'Canyon County', 'Caldwell',
     "Coeur d'Alene", 'Kootenai County', 'Post Falls', 'Meridian', 'Meridian New Construction GIS',
     'Nampa', 'Nampa Commercial',
-    'Garden City', 'Hailey', 'Blackfoot', 'Moscow', 'Bannock County', 'Hayden', 'Ada County', 'Twin Falls', 'Jerome',
+    'Garden City', 'Hailey', 'Blackfoot', 'Moscow', 'Bannock County', 'Hayden', 'Ada County', 'Twin Falls',
+    'Twin Falls Cityworks', 'Jerome',
     'Bingham County', 'Emmett', 'Jefferson County', 'Victor', 'Idaho Falls',
 )
 
