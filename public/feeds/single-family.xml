@@ -7,7 +7,35 @@
     <atom:link href="https://destrynielsen-maker.github.io/Idaho_Construction_Intelligence/feeds/single-family.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 09 Dec 2026 18:44:26 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 01:05:28 +0000</lastBuildDate>
+    <item>
+      <title>[20] Boise: 10461 Arnold — 10461 W ARNOLD RD, Boise ID 83714</title>
+      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00IC8&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
+      <description>Issued | SINGLE_FAMILY | KOUBA HOMES LLC | 350,000 | Official issue date: 2026-12-09</description>
+      <guid isPermaLink="false">ID:BOISE:BLD26-01752</guid>
+      <pubDate>Thu, 10 Dec 2026 00:44:26 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Boise: 10459 Arnold — 10459 W ARNOLD RD, Boise ID 83714</title>
+      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00IYE&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
+      <description>Issued | SINGLE_FAMILY | KOUBA HOMES LLC | 350,000 | Official issue date: 2026-12-09</description>
+      <guid isPermaLink="false">ID:BOISE:BLD26-01814</guid>
+      <pubDate>Thu, 10 Dec 2026 00:44:26 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Boise: 10453 Arnold — 10453 W ARNOLD RD, Boise ID 83714</title>
+      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00KCA&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
+      <description>Issued | SINGLE_FAMILY | KOUBA HOMES LLC | 0 | Official issue date: 2026-12-09</description>
+      <guid isPermaLink="false">ID:BOISE:BLD26-01927</guid>
+      <pubDate>Thu, 10 Dec 2026 00:44:26 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Boise: 1121 Leadville- SFD — 1121 S LEADVILLE AVE, Boise ID 83706</title>
+      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00UL8&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
+      <description>Issued | SINGLE_FAMILY | COOK BROTHERS CONSTRUCTION INC | 250,000 | Official issue date: 2026-12-09</description>
+      <guid isPermaLink="false">ID:BOISE:BLD26-03005</guid>
+      <pubDate>Thu, 10 Dec 2026 00:44:26 +0000</pubDate>
+    </item>
     <item>
       <title>[20] Nampa: NEW SFD LT44 BLK06 REFLECTIONS EDGE #4 — 4516 E Briscoe Dr Nampa ID 83687</title>
       <link>https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/e22a5643-0410-4d16-9b9c-cf8954c2569d</link>
@@ -1381,34 +1409,6 @@ NOTE:  Jay Gibbons, Director indicated to have the permit accepted without pavin
       <description>Issued | SINGLE_FAMILY | ZZ CONSTRUCTION | 366,714 | Official issue date: 2026-12-01</description>
       <guid isPermaLink="false">ID:CANYON COUNTY:BP2026-0848</guid>
       <pubDate>Mon, 09 Nov 2026 22:18:37 +0000</pubDate>
-    </item>
-    <item>
-      <title>[25] Kootenai County: NEW SFR w/ATTACHED GARAGE | Timbered Ridge — 4384 (TEMP) W GEMINI LN</title>
-      <link>https://kcgov.us/Archive/ViewFile/Item/3616</link>
-      <description>Issued | SINGLE_FAMILY | TIMBERED RIDGE HOMES LLC | 576,982 | Official issue date: 2026-11-05</description>
-      <guid isPermaLink="false">ID:KOOTENAI COUNTY:RES26-1853</guid>
-      <pubDate>Mon, 09 Nov 2026 22:18:37 +0000</pubDate>
-    </item>
-    <item>
-      <title>[20] Meridian: New Single Family Home — 3135 E MARDIA ST</title>
-      <link>https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf</link>
-      <description>Issued | SINGLE_FAMILY | HHS CONSTRUCTION LLC | 365,386 | Official issue date: 2026-11-05</description>
-      <guid isPermaLink="false">ID:MERIDIAN:R-NEW-2026-0989</guid>
-      <pubDate>Thu, 26 Nov 2026 09:25:03 +0000</pubDate>
-    </item>
-    <item>
-      <title>[20] Eagle: New Home — 6158 W Largo Ct</title>
-      <link>https://portal.iworq.net/EAGLE/permit/600/29905253</link>
-      <description>Issued | SINGLE_FAMILY | Core Building Co | 0 | Official issue date: 2026-12-03</description>
-      <guid isPermaLink="false">ID:EAGLE:269074</guid>
-      <pubDate>Fri, 06 Nov 2026 06:40:09 +0000</pubDate>
-    </item>
-    <item>
-      <title>[20] Eagle: New Home — 1711 W Deadwood Ct</title>
-      <link>https://portal.iworq.net/EAGLE/permit/600/29905085</link>
-      <description>Issued | SINGLE_FAMILY | Core Building Co | 0 | Official issue date: 2026-12-03</description>
-      <guid isPermaLink="false">ID:EAGLE:269072</guid>
-      <pubDate>Fri, 06 Nov 2026 06:40:09 +0000</pubDate>
     </item>
   </channel>
 </rss>

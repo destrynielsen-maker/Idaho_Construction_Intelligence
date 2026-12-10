@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-09T18:23:52+00:00",
+  "generated_at": "2026-12-10T00:44:26+00:00",
   "issuer": "Boise",
   "issue_date_start": "2026-09-11",
   "issue_date_end": "2026-12-09",
@@ -406,6 +406,26 @@
       ]
     },
     {
+      "key": "ID:BOISE:BLD26-01752",
+      "state": "ID",
+      "issuer": "Boise",
+      "permit_id": "BLD26-01752",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-09",
+      "project_name": "10461 Arnold",
+      "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00IC8&agencyCode=BOISE&IsToShowInspection=",
+      "named_parties": [
+        {
+          "name": "KOUBA HOMES LLC",
+          "role": "licensed_professional",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00IC8&agencyCode=BOISE&IsToShowInspection=",
+          "source_role": "Licensed Professional"
+        }
+      ]
+    },
+    {
       "key": "ID:BOISE:BLD26-01753",
       "state": "ID",
       "issuer": "Boise",
@@ -441,6 +461,46 @@
           "name": "ASIN HOMES LLC",
           "role": "licensed_professional",
           "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00IDI&agencyCode=BOISE&IsToShowInspection=",
+          "source_role": "Licensed Professional"
+        }
+      ]
+    },
+    {
+      "key": "ID:BOISE:BLD26-01814",
+      "state": "ID",
+      "issuer": "Boise",
+      "permit_id": "BLD26-01814",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-09",
+      "project_name": "10459 Arnold",
+      "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00IYE&agencyCode=BOISE&IsToShowInspection=",
+      "named_parties": [
+        {
+          "name": "KOUBA HOMES LLC",
+          "role": "licensed_professional",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00IYE&agencyCode=BOISE&IsToShowInspection=",
+          "source_role": "Licensed Professional"
+        }
+      ]
+    },
+    {
+      "key": "ID:BOISE:BLD26-01927",
+      "state": "ID",
+      "issuer": "Boise",
+      "permit_id": "BLD26-01927",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-09",
+      "project_name": "10453 Arnold",
+      "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00KCA&agencyCode=BOISE&IsToShowInspection=",
+      "named_parties": [
+        {
+          "name": "KOUBA HOMES LLC",
+          "role": "licensed_professional",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00KCA&agencyCode=BOISE&IsToShowInspection=",
           "source_role": "Licensed Professional"
         }
       ]
@@ -1161,6 +1221,46 @@
           "name": "Justin Cafferty",
           "role": "licensed_professional",
           "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00UKP&agencyCode=BOISE&IsToShowInspection=",
+          "source_role": "Licensed Professional"
+        }
+      ]
+    },
+    {
+      "key": "ID:BOISE:BLD26-03003",
+      "state": "ID",
+      "issuer": "Boise",
+      "permit_id": "BLD26-03003",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-09",
+      "project_name": "1119 Leadville SFD",
+      "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00UL1&agencyCode=BOISE&IsToShowInspection=",
+      "named_parties": [
+        {
+          "name": "COOK BROTHERS CONSTRUCTION INC",
+          "role": "licensed_professional",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00UL1&agencyCode=BOISE&IsToShowInspection=",
+          "source_role": "Licensed Professional"
+        }
+      ]
+    },
+    {
+      "key": "ID:BOISE:BLD26-03005",
+      "state": "ID",
+      "issuer": "Boise",
+      "permit_id": "BLD26-03005",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-09",
+      "project_name": "1121 Leadville- SFD",
+      "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00UL8&agencyCode=BOISE&IsToShowInspection=",
+      "named_parties": [
+        {
+          "name": "COOK BROTHERS CONSTRUCTION INC",
+          "role": "licensed_professional",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00UL8&agencyCode=BOISE&IsToShowInspection=",
           "source_role": "Licensed Professional"
         }
       ]

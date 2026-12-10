@@ -7,7 +7,42 @@
     <atom:link href="https://destrynielsen-maker.github.io/Idaho_Construction_Intelligence/feeds/verified-issued.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 09 Dec 2026 18:44:26 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 01:05:28 +0000</lastBuildDate>
+    <item>
+      <title>[45] Boise: 1119 Leadville SFD — 1119 S LEADVILLE AVE, Boise ID 83706</title>
+      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00UL1&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
+      <description>Issued | MULTIFAMILY | COOK BROTHERS CONSTRUCTION INC | 250,000 | Official issue date: 2026-12-09</description>
+      <guid isPermaLink="false">ID:BOISE:BLD26-03003</guid>
+      <pubDate>Thu, 10 Dec 2026 00:44:26 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Boise: 10461 Arnold — 10461 W ARNOLD RD, Boise ID 83714</title>
+      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00IC8&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
+      <description>Issued | SINGLE_FAMILY | KOUBA HOMES LLC | 350,000 | Official issue date: 2026-12-09</description>
+      <guid isPermaLink="false">ID:BOISE:BLD26-01752</guid>
+      <pubDate>Thu, 10 Dec 2026 00:44:26 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Boise: 10459 Arnold — 10459 W ARNOLD RD, Boise ID 83714</title>
+      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00IYE&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
+      <description>Issued | SINGLE_FAMILY | KOUBA HOMES LLC | 350,000 | Official issue date: 2026-12-09</description>
+      <guid isPermaLink="false">ID:BOISE:BLD26-01814</guid>
+      <pubDate>Thu, 10 Dec 2026 00:44:26 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Boise: 10453 Arnold — 10453 W ARNOLD RD, Boise ID 83714</title>
+      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00KCA&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
+      <description>Issued | SINGLE_FAMILY | KOUBA HOMES LLC | 0 | Official issue date: 2026-12-09</description>
+      <guid isPermaLink="false">ID:BOISE:BLD26-01927</guid>
+      <pubDate>Thu, 10 Dec 2026 00:44:26 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Boise: 1121 Leadville- SFD — 1121 S LEADVILLE AVE, Boise ID 83706</title>
+      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00UL8&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
+      <description>Issued | SINGLE_FAMILY | COOK BROTHERS CONSTRUCTION INC | 250,000 | Official issue date: 2026-12-09</description>
+      <guid isPermaLink="false">ID:BOISE:BLD26-03005</guid>
+      <pubDate>Thu, 10 Dec 2026 00:44:26 +0000</pubDate>
+    </item>
     <item>
       <title>[40] Idaho Falls: Com New Construction Permit — 1895 Woodruff Cir</title>
       <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27COM26-00002%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
@@ -30,9 +65,9 @@
       <pubDate>Tue, 08 Dec 2026 18:23:05 +0000</pubDate>
     </item>
     <item>
-      <title>[42] Boise: MICRON ID1 - B172 Wellhouse #11 — 3851 E COLUMBIA RD, Boise ID 83716</title>
+      <title>[35] Boise: MICRON ID1 - B172 Wellhouse #11 — 3851 E COLUMBIA RD, Boise ID 83716</title>
       <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00OK9&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
-      <description>Issued | COMMERCIAL | ANDERSEN CONSTRUCTION COMPANY OF IDAHO LLC | 2,322,364 | Official issue date: 2026-12-07</description>
+      <description>Issued | COMMERCIAL | ANDERSEN CONSTRUCTION COMPANY OF IDAHO LLC | 0 | Official issue date: 2026-12-07</description>
       <guid isPermaLink="false">ID:BOISE:BLD26-02299</guid>
       <pubDate>Mon, 07 Dec 2026 18:23:12 +0000</pubDate>
     </item>
@@ -135,17 +170,17 @@
       <pubDate>Mon, 07 Dec 2026 18:23:12 +0000</pubDate>
     </item>
     <item>
-      <title>[42] Boise: MICRON ID1 B170A Well #9 Wellhouse — 8000 S FEDERAL WAY, Boise ID 83716</title>
-      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00TID&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
-      <description>Issued | COMMERCIAL | ANDERSEN CONSTRUCTION COMPANY OF IDAHO LLC | 1,703,267 | Official issue date: 2026-12-04</description>
-      <guid isPermaLink="false">ID:BOISE:BLD26-02894</guid>
-      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
-    </item>
-    <item>
       <title>[40] Idaho Falls: Res New Construction Permit — 425 East River Ln</title>
       <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27RES26-00349%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
       <description>Issued | MULTIFAMILY | Contractor unknown | 0 | Official issue date: 2026-12-04</description>
       <guid isPermaLink="false">ID:IDAHO FALLS:RES26-00349</guid>
+      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[35] Boise: MICRON ID1 B170A Well #9 Wellhouse — 8000 S FEDERAL WAY, Boise ID 83716</title>
+      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00TID&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
+      <description>Issued | COMMERCIAL | ANDERSEN CONSTRUCTION COMPANY OF IDAHO LLC | 0 | Official issue date: 2026-12-04</description>
+      <guid isPermaLink="false">ID:BOISE:BLD26-02894</guid>
       <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
     </item>
     <item>
@@ -1371,41 +1406,6 @@
       <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00V7G&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
       <description>Issued | SINGLE_FAMILY | COREY BARTON HOMES INC | 0 | Official issue date: 2026-11-13</description>
       <guid isPermaLink="false">ID:BOISE:BLD26-03077</guid>
-      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
-    </item>
-    <item>
-      <title>[20] Boise: 33-5 Barnwood #3 — 7064 W SANDGROUSE ST, Boise ID 83709</title>
-      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00VC2&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
-      <description>Issued | SINGLE_FAMILY | COREY BARTON HOMES INC | 135,990 | Official issue date: 2026-11-13</description>
-      <guid isPermaLink="false">ID:BOISE:BLD26-03093</guid>
-      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
-    </item>
-    <item>
-      <title>[20] Boise: 1-15 Barnwood #3 — 7131 W SANDGROUSE ST, Boise ID 83709</title>
-      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00VLZ&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
-      <description>Issued | SINGLE_FAMILY | COREY BARTON HOMES INC | 159,490 | Official issue date: 2026-11-13</description>
-      <guid isPermaLink="false">ID:BOISE:BLD26-03135</guid>
-      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
-    </item>
-    <item>
-      <title>[20] Boise: 11-17 Barnwood #3 — 7150 S KANARA AVE, Boise ID 83709</title>
-      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00VMA&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
-      <description>Issued | SINGLE_FAMILY | COREY BARTON HOMES INC | 168,990 | Official issue date: 2026-11-13</description>
-      <guid isPermaLink="false">ID:BOISE:BLD26-03138</guid>
-      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
-    </item>
-    <item>
-      <title>[20] Hayden: SINGLE FAMILY RESIDENCE — 489 E SANDMYRTLE AVE</title>
-      <link>https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued11-2026.pdf?t=202612030754240#page=2</link>
-      <description>Issued | SINGLE_FAMILY | ANTHEM PACIFIC HOMES LLC | 440,130 | Official issue date: 2026-11-13</description>
-      <guid isPermaLink="false">ID:HAYDEN:PB26-0509</guid>
-      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
-    </item>
-    <item>
-      <title>[30] Idaho Falls: Com New Construction Permit — 220 S Woodruff Ave</title>
-      <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27COM26-00119%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
-      <description>Issued | COMMERCIAL | Contractor unknown | 0 | Official issue date: 2026-11-12</description>
-      <guid isPermaLink="false">ID:IDAHO FALLS:COM26-00119</guid>
       <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
     </item>
   </channel>

@@ -15,7 +15,7 @@
     "contractor": "ROUNDHOUSE CONSTRUCTION, LLC",
     "count": 15,
     "score_total": 905,
-    "valuation_total": 44850000.0
+    "valuation_total": 50250000.0
   },
   {
     "contractor": "TRESIDIO HOMES",
@@ -78,6 +78,12 @@
     "valuation_total": 4130000.0
   },
   {
+    "contractor": "COOK BROTHERS CONSTRUCTION INC",
+    "count": 10,
+    "score_total": 305,
+    "valuation_total": 2750000.0
+  },
+  {
     "contractor": "HUBBLE HOMES LLC",
     "count": 13,
     "score_total": 285,
@@ -124,12 +130,6 @@
     "count": 12,
     "score_total": 240,
     "valuation_total": 2634674.5799999996
-  },
-  {
-    "contractor": "COOK BROTHERS CONSTRUCTION INC",
-    "count": 8,
-    "score_total": 240,
-    "valuation_total": 2250000.0
   },
   {
     "contractor": "River valley framing llc",
@@ -282,10 +282,10 @@
     "valuation_total": 1247395.08
   },
   {
-    "contractor": "ENGINEERED STRUCTURES, INC.",
-    "count": 2,
-    "score_total": 97,
-    "valuation_total": 65881344.0
+    "contractor": "KOUBA HOMES LLC",
+    "count": 5,
+    "score_total": 100,
+    "valuation_total": 1400000.0
   },
   {
     "contractor": "ASPEN HOMES AND DEVELOPMENT",
@@ -298,6 +298,12 @@
     "count": 2,
     "score_total": 94,
     "valuation_total": 4618842.43
+  },
+  {
+    "contractor": "ENGINEERED STRUCTURES, INC.",
+    "count": 2,
+    "score_total": 90,
+    "valuation_total": 64481344.0
   },
   {
     "contractor": "FOOTHILLS PIS",
@@ -322,12 +328,6 @@
     "count": 2,
     "score_total": 90,
     "valuation_total": 411358.28
-  },
-  {
-    "contractor": "ANDERSEN CONSTRUCTION COMPANY OF IDAHO LLC",
-    "count": 2,
-    "score_total": 84,
-    "valuation_total": 4025631.0
   },
   {
     "contractor": "VISSER BUILDING COMPANY LLC",
@@ -412,6 +412,12 @@
     "count": 3,
     "score_total": 70,
     "valuation_total": 1569595.21
+  },
+  {
+    "contractor": "ANDERSEN CONSTRUCTION COMPANY OF IDAHO LLC",
+    "count": 2,
+    "score_total": 70,
+    "valuation_total": 0
   },
   {
     "contractor": "MCALVAIN CONSTRUCTION, INC",
@@ -621,7 +627,7 @@
     "contractor": "THE EWING COMPANY INC",
     "count": 1,
     "score_total": 42,
-    "valuation_total": 4854138.0
+    "valuation_total": 4090069.0
   },
   {
     "contractor": "Pro Builders General Contractors,",
@@ -810,12 +816,6 @@
     "valuation_total": 748223.95
   },
   {
-    "contractor": "KOUBA HOMES LLC",
-    "count": 2,
-    "score_total": 40,
-    "valuation_total": 700000.0
-  },
-  {
     "contractor": "WILLOW CREEK HOMES",
     "count": 2,
     "score_total": 40,
@@ -918,12 +918,6 @@
     "valuation_total": 327337.68
   },
   {
-    "contractor": "RRC CONTRACTORS INC",
-    "count": 1,
-    "score_total": 40,
-    "valuation_total": 650000.0
-  },
-  {
     "contractor": "PEARMAN CONTRACTING LLC",
     "count": 1,
     "score_total": 40,
@@ -940,6 +934,12 @@
     "count": 1,
     "score_total": 40,
     "valuation_total": 650000.0
+  },
+  {
+    "contractor": "RRC CONTRACTORS INC",
+    "count": 1,
+    "score_total": 35,
+    "valuation_total": 0
   },
   {
     "contractor": "Conger Management Group",
