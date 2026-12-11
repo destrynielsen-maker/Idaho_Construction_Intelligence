@@ -46,7 +46,7 @@ from .dashboard import write_public_data
 from .feeds import write_all_feeds
 from .progress import DATE_FIELDS, PermitProgress
 from .progress_exports import write_progress_exports
-from .reporting import prior_status, reporting_report
+from .reporting import SOURCES, prior_status, reporting_report
 from .storage import load_permits,save_permits
 
 
@@ -154,8 +154,11 @@ def run(root: Path):
             omitted_count = 0
             if getattr(c, 'replace_jurisdiction', False):
                 current_keys = {p.key for p in r.permits}
-                omitted_count = sum(p.jurisdiction == c.name and p.key not in current_keys for p in existing.values())
-            if c.name in {TWIN_FALLS_GIS, POST_FALLS_MONTHLY}:
+                source_names = SOURCES[POST_FALLS][3] if c.name == POST_FALLS else None
+                omitted_count = sum(p.jurisdiction == c.name and p.key not in current_keys
+                                    and (source_names is None or p.source_name in source_names)
+                                    for p in existing.values())
+            if c.name in {TWIN_FALLS_GIS, POST_FALLS, POST_FALLS_MONTHLY}:
                 for permit in r.permits:
                     prior = existing.get(permit.key)
                     stored = progress.permits.get(permit.key, {})
@@ -173,6 +176,8 @@ def run(root: Path):
                     continue  # retain richer, date-matched monthly report evidence
                 if old and c.name == POST_FALLS_MONTHLY:
                     continue  # append verified IDs while retaining existing evidence and publication identity
+                if old and c.name == POST_FALLS and old.source_name == POST_FALLS_MONTHLY_SOURCE:
+                    continue  # retain the verified monthly report and its published scope and named contractor
                 if old and c.name==p.jurisdiction=='Nampa':
                     # Narrow CSS evidence can add an ID, never replace prior full source evidence.
                     if p.source_name == 'City of Nampa Civic Access':
@@ -207,7 +212,8 @@ def run(root: Path):
                             if (old and old.get('source_name') != progress_source
                                     or prior and prior != row['source_evidence']['application_complete_date']):
                                 raise ValueError('Conflicting Ketchum milestone evidence requires review')
-                    if c.name in {NAMPA_COMMERCIAL_COLLECTOR, MERIDIAN_GIS_COLLECTOR, TWIN_FALLS_GIS, POST_FALLS_MONTHLY}:
+                    if c.name in {NAMPA_COMMERCIAL_COLLECTOR, MERIDIAN_GIS_COLLECTOR, TWIN_FALLS_GIS,
+                                  POST_FALLS, POST_FALLS_MONTHLY}:
                         # A narrower issue-date check cannot replace an existing verified source.
                         progress_rows = []
                         for row in r.progress:
