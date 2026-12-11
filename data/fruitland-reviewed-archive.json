@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "reviewed_at": "2026-12-11T08:49:28+00:00",
+  "reports": [
+    {
+      "period_start": "2026-10-01",
+      "period_end": "2026-10-31",
+      "url": "https://www.fruitland.org/vertical/sites/%7B0D05ADA3-D512-48E7-8B13-DA20B51EAD7F%7D/uploads/October_2026_Building_Report.pdf",
+      "sha256": "ecdca2e6448c5c8db34260f0d91086fa3b2cd9eb5bdb3a6574bc2327f82133c7",
+      "rows_reviewed": 13,
+      "report_categories": {"building": 7, "commercial": 2, "mechanical": 2, "sign": 2},
+      "issued_new_buildings": [
+        {"permit_id": "BLD2026-00077", "issue_date": "2026-10-08", "address": "2002 Allen Avenue", "scope": "new single-family dwelling", "page": 1},
+        {"permit_id": "COM2026-00008", "issue_date": "2026-10-26", "address": "2219 N Whitley Drive", "scope": "new commercial building", "page": 1}
+      ]
+    },
+    {
+      "period_start": "2026-11-01",
+      "period_end": "2026-11-30",
+      "url": "https://www.fruitland.org/vertical/sites/%7B0D05ADA3-D512-48E7-8B13-DA20B51EAD7F%7D/uploads/November_2026_Building_Report.pdf",
+      "sha256": "7124dec6b0d77613e438878f983a5042fdef90775697adef54ca705aabb4b419",
+      "rows_reviewed": 19,
+      "report_categories": {"building": 4, "mechanical": 12, "sign": 3},
+      "issued_new_buildings": []
+    }
+  ]
+}

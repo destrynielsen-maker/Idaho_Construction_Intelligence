@@ -348,6 +348,7 @@ function evidence(p){
   if(src==='City of Hayden issued building permit report')return p.jurisdiction==='Hayden'&&raw.issue_date_verified===true?'issued':'unverified';
   if(src==='City of Twin Falls monthly issued building permit report'||src==='City of Twin Falls issued building permits GIS')return p.jurisdiction==='Twin Falls'&&raw.issue_date_verified===true?'issued':'unverified';
   if(src==='City of Jerome monthly issued building permit report')return p.jurisdiction==='Jerome'&&raw.issue_date_verified===true?'issued':'unverified';
+  if(src==='City of Fruitland manually reviewed issued building reports')return p.jurisdiction==='Fruitland'&&raw.issue_date_verified===true?'issued':'unverified';
   if(src==='City of Boise Accela Citizen Access')return raw.source_issue_date_authoritative===true?'issued':'unverified';
   if(src==='Nampa weekly permit activity report'){
     const dates=[...(raw.context||'').matchAll(/Issue Date:\s*(\d{1,2}\/\d{1,2}\/20\d{2})/gi)];
@@ -546,6 +547,7 @@ const sourceProfiles={
   'Eagle':['eagle','Eagle','Issued building permits','City of Eagle building permits'],
   'Canyon County':['canyon-county','Canyon County','Application lead dates','Unincorporated Canyon County permit tracker'],
   'Caldwell':['caldwell','Caldwell','Planning only','Caldwell regional development review'],
+  'Fruitland':['fruitland-reviewed-issues','City of Fruitland reviewed reports','Issued building permits','Manually reviewed October and November 2026 City archive'],
   "Coeur d'Alene":['coeur-dalene','Coeur d’Alene','Issued building permits','City of Coeur d’Alene building permits'],
   'Kootenai County':['kootenai-county','Kootenai County','Issued building permits','Unincorporated Kootenai County weekly reports'],
   'Hayden':['hayden','Hayden','Issued building permits','City of Hayden monthly new-building permit reports'],
@@ -632,8 +634,8 @@ function sourceCard(item,snapshot){
   const diagnostics=status?.note? `<details class="source-diagnostic"><summary>Diagnostic details</summary><p>${esc(status.note)}</p></details>`:'';
   return `<article class="health-item" data-source-id="${esc(item.id)}"><div class="compact-health-title"><strong>${esc(item.label)}</strong><span class="badge source-${key==='failed'?'error':key==='ok'?'ok':'neutral'}">${esc(health)}</span></div>
   <div class="meta">${esc(item.coverage)}</div><dl class="source-metrics">${metric('Permit stage',item.stage)}${metric('Freshness',freshness,stale)}
-  ${metric(latestLabel,safeDate(latest)?latest:'Unknown')}${metric('Last successful collection',safeTimestamp(lastSuccess))}
-  ${metric('Observed this attempt',observations+qualifies)}${metric('Retained historical records',sourceCount(r?.retained_records))}</dl>
+  ${metric(latestLabel,safeDate(latest)?latest:'Unknown')}${metric(item.mode==='manual'?'Last manual review':'Last successful collection',safeTimestamp(lastSuccess))}
+  ${metric(item.mode==='manual'?'Reviewed archive rows':'Observed this attempt',observations+qualifies)}${metric('Retained historical records',sourceCount(r?.retained_records))}</dl>
   ${canyonIssueEvidence(item)}${key==='failed'?'<p class="meta source-evidence-gap">No successful observation in this run. That does not mean zero permits were issued.</p>':''}${diagnostics}</article>`;
 }
 
