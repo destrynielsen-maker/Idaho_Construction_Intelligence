@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T21:19:40+00:00",
+  "generated_at": "2026-12-11T00:43:34+00:00",
   "events": [
     {
       "event_id": "a3ae4f7c59ec5659f7ac66029b0da6190be5a670c6232a105147911adc3b3181",
@@ -137,12 +137,12 @@
       "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0627%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
       "source_status": "Active / In Progress",
       "source_evidence": {
-        "BP_ReceivedDate": "2026-08-11",
-        "BP_Building_Review_ResultDate": "2026-08-13",
-        "PermitIssuedDate": "2026-12-09",
-        "BP_DateClosed": null,
         "BP_Building_Review_Result": "Approved",
-        "PemitIssued": "Permit Issued"
+        "BP_Building_Review_ResultDate": "2026-08-13",
+        "BP_DateClosed": null,
+        "BP_ReceivedDate": "2026-08-11",
+        "PemitIssued": "Permit Issued",
+        "PermitIssuedDate": "2026-12-09"
       },
       "verified": true
     },
@@ -161,12 +161,12 @@
       "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0836%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
       "source_status": "Active / On Hold",
       "source_evidence": {
-        "BP_ReceivedDate": "2026-10-30",
-        "BP_Building_Review_ResultDate": "2026-11-02",
-        "PermitIssuedDate": "2026-12-09",
-        "BP_DateClosed": null,
         "BP_Building_Review_Result": "Approved",
-        "PemitIssued": "Permit Issued"
+        "BP_Building_Review_ResultDate": "2026-11-02",
+        "BP_DateClosed": null,
+        "BP_ReceivedDate": "2026-10-30",
+        "PemitIssued": "Permit Issued",
+        "PermitIssuedDate": "2026-12-09"
       },
       "verified": true
     },
@@ -185,12 +185,12 @@
       "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0906%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
       "source_status": "Active / In Progress",
       "source_evidence": {
-        "BP_ReceivedDate": "2026-12-01",
-        "BP_Building_Review_ResultDate": "2026-12-09",
-        "PermitIssuedDate": null,
-        "BP_DateClosed": null,
         "BP_Building_Review_Result": "Approved",
-        "PemitIssued": null
+        "BP_Building_Review_ResultDate": "2026-12-09",
+        "BP_DateClosed": null,
+        "BP_ReceivedDate": "2026-12-01",
+        "PemitIssued": null,
+        "PermitIssuedDate": null
       },
       "verified": true
     },
@@ -209,12 +209,12 @@
       "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2025-0926%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
       "source_status": "Closed / Approved",
       "source_evidence": {
-        "BP_ReceivedDate": "2025-11-04",
-        "BP_Building_Review_ResultDate": "2025-11-06",
-        "PermitIssuedDate": "2025-11-25",
-        "BP_DateClosed": "2026-12-09",
         "BP_Building_Review_Result": "Approved",
-        "PemitIssued": "Permit Issued"
+        "BP_Building_Review_ResultDate": "2025-11-06",
+        "BP_DateClosed": "2026-12-09",
+        "BP_ReceivedDate": "2025-11-04",
+        "PemitIssued": "Permit Issued",
+        "PermitIssuedDate": "2025-11-25"
       },
       "verified": true
     },
@@ -233,12 +233,12 @@
       "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0357%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
       "source_status": "Closed / Approved",
       "source_evidence": {
-        "BP_ReceivedDate": "2026-04-30",
-        "BP_Building_Review_ResultDate": "2026-04-30",
-        "PermitIssuedDate": "2026-05-21",
-        "BP_DateClosed": "2026-12-09",
         "BP_Building_Review_Result": "Approved",
-        "PemitIssued": "Permit Issued"
+        "BP_Building_Review_ResultDate": "2026-04-30",
+        "BP_DateClosed": "2026-12-09",
+        "BP_ReceivedDate": "2026-04-30",
+        "PemitIssued": "Permit Issued",
+        "PermitIssuedDate": "2026-05-21"
       },
       "verified": true
     },
@@ -257,12 +257,12 @@
       "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0635%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
       "source_status": "Active / In Progress",
       "source_evidence": {
-        "BP_ReceivedDate": "2026-08-13",
-        "BP_Building_Review_ResultDate": "2026-08-13",
-        "PermitIssuedDate": "2026-12-09",
-        "BP_DateClosed": null,
         "BP_Building_Review_Result": "Approved",
-        "PemitIssued": "Permit Issued"
+        "BP_Building_Review_ResultDate": "2026-08-13",
+        "BP_DateClosed": null,
+        "BP_ReceivedDate": "2026-08-13",
+        "PemitIssued": "Permit Issued",
+        "PermitIssuedDate": "2026-12-09"
       },
       "verified": true
     },
@@ -281,12 +281,12 @@
       "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0246%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
       "source_status": "Expired / Not Approved",
       "source_evidence": {
-        "BP_ReceivedDate": "2026-03-30",
-        "BP_Building_Review_ResultDate": "2026-03-30",
-        "PermitIssuedDate": null,
-        "BP_DateClosed": "2026-12-09",
         "BP_Building_Review_Result": "Approved",
-        "PemitIssued": null
+        "BP_Building_Review_ResultDate": "2026-03-30",
+        "BP_DateClosed": "2026-12-09",
+        "BP_ReceivedDate": "2026-03-30",
+        "PemitIssued": null,
+        "PermitIssuedDate": null
       },
       "verified": true
     },
@@ -305,12 +305,12 @@
       "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0385%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
       "source_status": "Expired / Not Approved",
       "source_evidence": {
-        "BP_ReceivedDate": "2026-05-11",
-        "BP_Building_Review_ResultDate": "2026-05-11",
-        "PermitIssuedDate": null,
-        "BP_DateClosed": "2026-12-09",
         "BP_Building_Review_Result": "Approved",
-        "PemitIssued": null
+        "BP_Building_Review_ResultDate": "2026-05-11",
+        "BP_DateClosed": "2026-12-09",
+        "BP_ReceivedDate": "2026-05-11",
+        "PemitIssued": null,
+        "PermitIssuedDate": null
       },
       "verified": true
     },
@@ -329,12 +329,12 @@
       "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0106%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
       "source_status": "Closed / Approved",
       "source_evidence": {
-        "BP_ReceivedDate": "2026-02-12",
-        "BP_Building_Review_ResultDate": "2026-02-12",
-        "PermitIssuedDate": "2026-03-05",
-        "BP_DateClosed": "2026-12-09",
         "BP_Building_Review_Result": "Approved",
-        "PemitIssued": "Permit Issued"
+        "BP_Building_Review_ResultDate": "2026-02-12",
+        "BP_DateClosed": "2026-12-09",
+        "BP_ReceivedDate": "2026-02-12",
+        "PemitIssued": "Permit Issued",
+        "PermitIssuedDate": "2026-03-05"
       },
       "verified": true
     },
@@ -353,12 +353,12 @@
       "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0499%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
       "source_status": "Closed / Approved",
       "source_evidence": {
-        "BP_ReceivedDate": "2026-06-15",
-        "BP_Building_Review_ResultDate": "2026-06-15",
-        "PermitIssuedDate": "2026-10-05",
-        "BP_DateClosed": "2026-12-09",
         "BP_Building_Review_Result": "Approved",
-        "PemitIssued": "Permit Issued"
+        "BP_Building_Review_ResultDate": "2026-06-15",
+        "BP_DateClosed": "2026-12-09",
+        "BP_ReceivedDate": "2026-06-15",
+        "PemitIssued": "Permit Issued",
+        "PermitIssuedDate": "2026-10-05"
       },
       "verified": true
     },
@@ -377,12 +377,12 @@
       "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0384%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
       "source_status": "Expired / Not Approved",
       "source_evidence": {
-        "BP_ReceivedDate": "2026-05-11",
-        "BP_Building_Review_ResultDate": "2026-05-11",
-        "PermitIssuedDate": null,
-        "BP_DateClosed": "2026-12-09",
         "BP_Building_Review_Result": "Approved",
-        "PemitIssued": null
+        "BP_Building_Review_ResultDate": "2026-05-11",
+        "BP_DateClosed": "2026-12-09",
+        "BP_ReceivedDate": "2026-05-11",
+        "PemitIssued": null,
+        "PermitIssuedDate": null
       },
       "verified": true
     },
@@ -401,12 +401,12 @@
       "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2024-0884%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
       "source_status": "Closed / Approved",
       "source_evidence": {
-        "BP_ReceivedDate": "2024-11-12",
-        "BP_Building_Review_ResultDate": "2024-11-12",
-        "PermitIssuedDate": "2025-01-21",
-        "BP_DateClosed": "2026-12-09",
         "BP_Building_Review_Result": "Approved",
-        "PemitIssued": "Permit Issued"
+        "BP_Building_Review_ResultDate": "2024-11-12",
+        "BP_DateClosed": "2026-12-09",
+        "BP_ReceivedDate": "2024-11-12",
+        "PemitIssued": "Permit Issued",
+        "PermitIssuedDate": "2025-01-21"
       },
       "verified": true
     },
@@ -425,12 +425,12 @@
       "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0854%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
       "source_status": "Active / On Hold",
       "source_evidence": {
-        "BP_ReceivedDate": "2026-11-09",
-        "BP_Building_Review_ResultDate": "2026-11-12",
-        "PermitIssuedDate": "2026-12-09",
-        "BP_DateClosed": null,
         "BP_Building_Review_Result": "Approved",
-        "PemitIssued": "Permit Issued"
+        "BP_Building_Review_ResultDate": "2026-11-12",
+        "BP_DateClosed": null,
+        "BP_ReceivedDate": "2026-11-09",
+        "PemitIssued": "Permit Issued",
+        "PermitIssuedDate": "2026-12-09"
       },
       "verified": true
     },
@@ -449,12 +449,12 @@
       "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2025-0788%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
       "source_status": "Expired / Not Approved",
       "source_evidence": {
-        "BP_ReceivedDate": "2025-09-23",
-        "BP_Building_Review_ResultDate": "2025-09-23",
-        "PermitIssuedDate": "2025-10-16",
-        "BP_DateClosed": "2026-12-10",
         "BP_Building_Review_Result": "Approved",
-        "PemitIssued": "Permit Issued"
+        "BP_Building_Review_ResultDate": "2025-09-23",
+        "BP_DateClosed": "2026-12-10",
+        "BP_ReceivedDate": "2025-09-23",
+        "PemitIssued": "Permit Issued",
+        "PermitIssuedDate": "2025-10-16"
       },
       "verified": true
     }
