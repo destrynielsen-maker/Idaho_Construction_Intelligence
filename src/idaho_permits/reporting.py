@@ -3,6 +3,7 @@ import json
 from datetime import date
 from pathlib import Path
 from .collectors.canyon_progress import LAYER_URL as CANYON_TRACKER, canyon_utc_civil
+from .collectors.fruitland_reviewed import ISSUER as FRUITLAND, SOURCE as FRUITLAND_SOURCE
 from .collectors.idaho_falls import SOURCE as IDAHO_FALLS_SOURCE
 from .collectors.meridian_gis import COLLECTOR as MERIDIAN_GIS_COLLECTOR
 from .collectors.nampa_commercial import COLLECTOR as NAMPA_COMMERCIAL_COLLECTOR
@@ -15,6 +16,7 @@ SOURCES = {
     'Eagle': ('eagle', 'Eagle', 'issued', {'Eagle iWorQ Permit Portal','City of Eagle weekly building permit report'}),
     'Canyon County': ('canyon-county', 'Canyon County', 'application', {'Canyon County DSD Building Permit Tracker'}),
     'Caldwell': ('caldwell', 'Caldwell', 'planning', {'COMPASS Development Review'}),
+    FRUITLAND: ('fruitland-reviewed-issues', 'City of Fruitland reviewed reports', 'issued', {FRUITLAND_SOURCE}),
     "Coeur d'Alene": ('coeur-dalene', "Coeur d’Alene", 'issued', {"Coeur d'Alene Issued Permits"}),
     'Kootenai County': ('kootenai-county', 'Kootenai County', 'issued', {'Kootenai County weekly building permit report'}),
     'Hayden': ('hayden', 'Hayden', 'issued', {'City of Hayden issued building permit report'}),
@@ -147,6 +149,15 @@ def reporting_report(statuses, observations, permits, original_ids, previous, no
         if name not in SOURCES:
             continue
         ident,label,kind,source_names=SOURCES[name]
+        if name == FRUITLAND:
+            last_issue = validated(status['latest_issued_date'], today)
+            reviewed = status['manual_review_at']
+            rows.append(dict(id=ident,label=label,mode='manual',coverage=status['note'],
+                last_attempt_at=reviewed,last_success_at=reviewed,latest_authoritative_date=last_issue.isoformat(),
+                latest_date_kind='issued',date_provenance='manual_review',source_age_days=(today-last_issue).days,
+                new_since_previous_success=None,retained_records=sum(p.source_name in source_names for p in permits),
+                observed_records=status['records_seen'],availability='not_attempted',collection_outcome='manual_only'))
+            continue
         old=previous.get(ident,{})
         observed={p.key:p for p in observations.get(name,()) if p.source_name in source_names}
         state=str(status.get('status','error')).lower()

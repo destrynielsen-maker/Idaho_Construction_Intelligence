@@ -1,4 +1,5 @@
 from .collectors.idaho_falls import LAYER_URL as IDAHO_FALLS_LAYER
+from .collectors.fruitland_reviewed import ARCHIVE_URL as FRUITLAND_ARCHIVE
 
 SOURCES = [
  {'market':'Meridian','grade':'A+','mode':'automated-report','url':'https://about.meridiancity.org/community-development/building/construction-reports/','use':'Weekly construction reports'},
@@ -27,6 +28,7 @@ SOURCES = [
  {'market':'Idaho Falls','grade':'B','mode':'rep-research','url':'https://cw.idahofalls.gov/','use':'Cityworks permit/project research'},
  {'market':'Idaho Falls Issued Building Permits','grade':'A','mode':'automated-gis','url':IDAHO_FALLS_LAYER,'use':'City-issued residential and commercial new-building permits with official issue dates; subtype evidence controls housing feed classification'},
  {'market':'Garden City','grade':'A','mode':'automated-report','url':'https://gardencityidaho.org/departments/development-services/activity-reports/','use':'Issued CSV records for explicit new commercial and single-family construction'},
+ {'market':'Fruitland','grade':'A reviewed archive','mode':'manual-review','url':FRUITLAND_ARCHIVE,'use':'Reviewed City October and November 2026 issued reports for new detached homes and commercial buildings'},
  {'market':'Hailey','grade':'A','mode':'automated-pdf','url':'https://haileycityhall.org/community-development/building-services/building-inspections-permit-reports/','use':'Detailed monthly reports with explicit issue date and new-building permit type'},
  {'market':'Blackfoot','grade':'A','mode':'automated-pdf','url':'https://www.cityofblackfoot.org/461/Monthly-Building-Permit-Reports','use':'Explicit detached new homes from city-issued reports; twin-home and accessory records require review'},
  {'market':'Moscow','grade':'A','mode':'automated-pdf','url':'https://www.ci.moscow.id.us/Archive.aspx?AMID=39','use':'City-issued new single-family and commercial building records'},

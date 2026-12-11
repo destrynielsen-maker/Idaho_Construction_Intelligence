@@ -14,6 +14,7 @@ from .collectors.coeur_dalene import CoeurDAleneCollector
 from .collectors.eagle import EaglePermitCollector
 from .collectors.eagle_reports import DIRECTORY as EAGLE_REPORT_DIRECTORY, SOURCE as EAGLE_REPORT_SOURCE
 from .collectors.emmett import EmmettApprovalCollector
+from .collectors.fruitland_reviewed import apply_reviewed_archive
 from .collectors.garden_city import GardenCityPermitCollector
 from .collectors.hailey import HaileyPermitCollector
 from .collectors.hayden import HaydenPermitCollector
@@ -233,6 +234,8 @@ def run(root: Path):
             if progress_only:
                 failure['progress_only'] = True
             statuses.append(failure)
+    if archive_status := apply_reviewed_archive(root, existing, progress, now):
+        statuses.append(archive_status)
     permits=list(existing.values())
     for p in permits: classify_permit(p)
     _verify_history(historic_first_seen,existing)
