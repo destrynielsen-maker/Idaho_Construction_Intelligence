@@ -1,10 +1,170 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T18:13:13+00:00",
+  "generated_at": "2026-12-11T18:55:13+00:00",
   "issuer": "Post Falls",
   "issue_date_start": "2026-09-13",
   "issue_date_end": "2026-12-11",
   "permits": [
+    {
+      "key": "ID:POST FALLS:BLDC-23-136",
+      "state": "ID",
+      "issuer": "Post Falls",
+      "permit_id": "BLDC-23-136",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-13",
+      "project_name": "Tullamore 9 Apartments - Building J (18 unit)",
+      "source_url": "https://controlpanel.opengov.com/transparency-reporting/postfalls/b15707c3-00f4-4ed1-aa25-5198c2f5cae5/4444c4c7-d3a4-43cf-a138-d4fb3278a2a8?savedViewId=bf31103d-9a2d-4d3c-918b-1d17f6e0925a",
+      "named_parties": [
+        {
+          "name": "Copper Basin Construction",
+          "role": "contractor",
+          "source_url": "https://controlpanel.opengov.com/transparency-reporting/postfalls/b15707c3-00f4-4ed1-aa25-5198c2f5cae5/4444c4c7-d3a4-43cf-a138-d4fb3278a2a8?savedViewId=bf31103d-9a2d-4d3c-918b-1d17f6e0925a",
+          "source_role": "Contractor Name"
+        }
+      ]
+    },
+    {
+      "key": "ID:POST FALLS:BLDC-23-137",
+      "state": "ID",
+      "issuer": "Post Falls",
+      "permit_id": "BLDC-23-137",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-13",
+      "project_name": "Tullamore 9 Apartments - Building K (18 unit)",
+      "source_url": "https://controlpanel.opengov.com/transparency-reporting/postfalls/b15707c3-00f4-4ed1-aa25-5198c2f5cae5/4444c4c7-d3a4-43cf-a138-d4fb3278a2a8?savedViewId=bf31103d-9a2d-4d3c-918b-1d17f6e0925a",
+      "named_parties": [
+        {
+          "name": "Copper Basin Construction",
+          "role": "contractor",
+          "source_url": "https://controlpanel.opengov.com/transparency-reporting/postfalls/b15707c3-00f4-4ed1-aa25-5198c2f5cae5/4444c4c7-d3a4-43cf-a138-d4fb3278a2a8?savedViewId=bf31103d-9a2d-4d3c-918b-1d17f6e0925a",
+          "source_role": "Contractor Name"
+        }
+      ]
+    },
+    {
+      "key": "ID:POST FALLS:BLDC-23-138",
+      "state": "ID",
+      "issuer": "Post Falls",
+      "permit_id": "BLDC-23-138",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-13",
+      "project_name": "Tullamore 9 Apartments - Building L (18 units)",
+      "source_url": "https://controlpanel.opengov.com/transparency-reporting/postfalls/b15707c3-00f4-4ed1-aa25-5198c2f5cae5/4444c4c7-d3a4-43cf-a138-d4fb3278a2a8?savedViewId=bf31103d-9a2d-4d3c-918b-1d17f6e0925a",
+      "named_parties": [
+        {
+          "name": "Copper Basin Construction",
+          "role": "contractor",
+          "source_url": "https://controlpanel.opengov.com/transparency-reporting/postfalls/b15707c3-00f4-4ed1-aa25-5198c2f5cae5/4444c4c7-d3a4-43cf-a138-d4fb3278a2a8?savedViewId=bf31103d-9a2d-4d3c-918b-1d17f6e0925a",
+          "source_role": "Contractor Name"
+        }
+      ]
+    },
+    {
+      "key": "ID:POST FALLS:BLDC-23-139",
+      "state": "ID",
+      "issuer": "Post Falls",
+      "permit_id": "BLDC-23-139",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-13",
+      "project_name": "Tullamore 9 Apartments - Building M (18 units)",
+      "source_url": "https://controlpanel.opengov.com/transparency-reporting/postfalls/b15707c3-00f4-4ed1-aa25-5198c2f5cae5/4444c4c7-d3a4-43cf-a138-d4fb3278a2a8?savedViewId=bf31103d-9a2d-4d3c-918b-1d17f6e0925a",
+      "named_parties": [
+        {
+          "name": "Copper Basin Construction",
+          "role": "contractor",
+          "source_url": "https://controlpanel.opengov.com/transparency-reporting/postfalls/b15707c3-00f4-4ed1-aa25-5198c2f5cae5/4444c4c7-d3a4-43cf-a138-d4fb3278a2a8?savedViewId=bf31103d-9a2d-4d3c-918b-1d17f6e0925a",
+          "source_role": "Contractor Name"
+        }
+      ]
+    },
+    {
+      "key": "ID:POST FALLS:BLDC-23-141",
+      "state": "ID",
+      "issuer": "Post Falls",
+      "permit_id": "BLDC-23-141",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-09",
+      "project_name": "Tullamore 9 Apartments - Building P (18 units)",
+      "source_url": "https://controlpanel.opengov.com/transparency-reporting/postfalls/b15707c3-00f4-4ed1-aa25-5198c2f5cae5/4444c4c7-d3a4-43cf-a138-d4fb3278a2a8?savedViewId=bf31103d-9a2d-4d3c-918b-1d17f6e0925a",
+      "named_parties": [
+        {
+          "name": "Copper Basin Construction",
+          "role": "contractor",
+          "source_url": "https://controlpanel.opengov.com/transparency-reporting/postfalls/b15707c3-00f4-4ed1-aa25-5198c2f5cae5/4444c4c7-d3a4-43cf-a138-d4fb3278a2a8?savedViewId=bf31103d-9a2d-4d3c-918b-1d17f6e0925a",
+          "source_role": "Contractor Name"
+        }
+      ]
+    },
+    {
+      "key": "ID:POST FALLS:BLDC-23-142",
+      "state": "ID",
+      "issuer": "Post Falls",
+      "permit_id": "BLDC-23-142",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-13",
+      "project_name": "Tullamore 9 Apartments - Building Q (18 units)",
+      "source_url": "https://controlpanel.opengov.com/transparency-reporting/postfalls/b15707c3-00f4-4ed1-aa25-5198c2f5cae5/4444c4c7-d3a4-43cf-a138-d4fb3278a2a8?savedViewId=bf31103d-9a2d-4d3c-918b-1d17f6e0925a",
+      "named_parties": [
+        {
+          "name": "Copper Basin Construction",
+          "role": "contractor",
+          "source_url": "https://controlpanel.opengov.com/transparency-reporting/postfalls/b15707c3-00f4-4ed1-aa25-5198c2f5cae5/4444c4c7-d3a4-43cf-a138-d4fb3278a2a8?savedViewId=bf31103d-9a2d-4d3c-918b-1d17f6e0925a",
+          "source_role": "Contractor Name"
+        }
+      ]
+    },
+    {
+      "key": "ID:POST FALLS:BLDC-23-143",
+      "state": "ID",
+      "issuer": "Post Falls",
+      "permit_id": "BLDC-23-143",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-13",
+      "project_name": "Tullamore 9 Apartments - Building R (18 units)",
+      "source_url": "https://controlpanel.opengov.com/transparency-reporting/postfalls/b15707c3-00f4-4ed1-aa25-5198c2f5cae5/4444c4c7-d3a4-43cf-a138-d4fb3278a2a8?savedViewId=bf31103d-9a2d-4d3c-918b-1d17f6e0925a",
+      "named_parties": [
+        {
+          "name": "Copper Basin Construction",
+          "role": "contractor",
+          "source_url": "https://controlpanel.opengov.com/transparency-reporting/postfalls/b15707c3-00f4-4ed1-aa25-5198c2f5cae5/4444c4c7-d3a4-43cf-a138-d4fb3278a2a8?savedViewId=bf31103d-9a2d-4d3c-918b-1d17f6e0925a",
+          "source_role": "Contractor Name"
+        }
+      ]
+    },
+    {
+      "key": "ID:POST FALLS:BLDC-23-144",
+      "state": "ID",
+      "issuer": "Post Falls",
+      "permit_id": "BLDC-23-144",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-13",
+      "project_name": "Tullamore 9 Apartments - Building S (12 units)",
+      "source_url": "https://controlpanel.opengov.com/transparency-reporting/postfalls/b15707c3-00f4-4ed1-aa25-5198c2f5cae5/4444c4c7-d3a4-43cf-a138-d4fb3278a2a8?savedViewId=bf31103d-9a2d-4d3c-918b-1d17f6e0925a",
+      "named_parties": [
+        {
+          "name": "Copper Basin COnstruction",
+          "role": "contractor",
+          "source_url": "https://controlpanel.opengov.com/transparency-reporting/postfalls/b15707c3-00f4-4ed1-aa25-5198c2f5cae5/4444c4c7-d3a4-43cf-a138-d4fb3278a2a8?savedViewId=bf31103d-9a2d-4d3c-918b-1d17f6e0925a",
+          "source_role": "Contractor Name"
+        }
+      ]
+    },
     {
       "key": "ID:POST FALLS:BLDC-25-75",
       "state": "ID",
@@ -17,6 +177,26 @@
       "project_name": null,
       "source_url": "https://gis.postfalls.gov/server/rest/services/Building_Permits/FeatureServer/17",
       "named_parties": []
+    },
+    {
+      "key": "ID:POST FALLS:BLDC-26-10",
+      "state": "ID",
+      "issuer": "Post Falls",
+      "permit_id": "BLDC-26-10",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-11-10",
+      "project_name": "Building B - Commercial retail shell building consisting of up to 3 future tenant spaces. (JACKLIN RANCH/HAYCROP LOT 3, BLOCK 1)",
+      "source_url": "https://controlpanel.opengov.com/transparency-reporting/postfalls/b15707c3-00f4-4ed1-aa25-5198c2f5cae5/4444c4c7-d3a4-43cf-a138-d4fb3278a2a8?savedViewId=bf31103d-9a2d-4d3c-918b-1d17f6e0925a",
+      "named_parties": [
+        {
+          "name": "Ginno Construction",
+          "role": "contractor",
+          "source_url": "https://controlpanel.opengov.com/transparency-reporting/postfalls/b15707c3-00f4-4ed1-aa25-5198c2f5cae5/4444c4c7-d3a4-43cf-a138-d4fb3278a2a8?savedViewId=bf31103d-9a2d-4d3c-918b-1d17f6e0925a",
+          "source_role": "Contractor Name"
+        }
+      ]
     },
     {
       "key": "ID:POST FALLS:BLDC-26-103",
@@ -84,6 +264,46 @@
       "named_parties": []
     },
     {
+      "key": "ID:POST FALLS:BLDC-26-47",
+      "state": "ID",
+      "issuer": "Post Falls",
+      "permit_id": "BLDC-26-47",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-16",
+      "project_name": "(602/606 E 4th Ave) Terrace West- Four-story multi-family, type V-A construction. Two buildings connected by sky bridge, 36 units each for a total of 72 units.",
+      "source_url": "https://controlpanel.opengov.com/transparency-reporting/postfalls/b15707c3-00f4-4ed1-aa25-5198c2f5cae5/4444c4c7-d3a4-43cf-a138-d4fb3278a2a8?savedViewId=bf31103d-9a2d-4d3c-918b-1d17f6e0925a",
+      "named_parties": [
+        {
+          "name": "A & A Construction and Development",
+          "role": "contractor",
+          "source_url": "https://controlpanel.opengov.com/transparency-reporting/postfalls/b15707c3-00f4-4ed1-aa25-5198c2f5cae5/4444c4c7-d3a4-43cf-a138-d4fb3278a2a8?savedViewId=bf31103d-9a2d-4d3c-918b-1d17f6e0925a",
+          "source_role": "Contractor Name"
+        }
+      ]
+    },
+    {
+      "key": "ID:POST FALLS:BLDC-26-8",
+      "state": "ID",
+      "issuer": "Post Falls",
+      "permit_id": "BLDC-26-8",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-11-10",
+      "project_name": "Building A - Commercial retail shell building consisting of up to 9 future tenant spaces. (JACKLIN RANCH/HAYCROP LOT 3, BLOCK 1)",
+      "source_url": "https://controlpanel.opengov.com/transparency-reporting/postfalls/b15707c3-00f4-4ed1-aa25-5198c2f5cae5/4444c4c7-d3a4-43cf-a138-d4fb3278a2a8?savedViewId=bf31103d-9a2d-4d3c-918b-1d17f6e0925a",
+      "named_parties": [
+        {
+          "name": "Ginno Construction",
+          "role": "contractor",
+          "source_url": "https://controlpanel.opengov.com/transparency-reporting/postfalls/b15707c3-00f4-4ed1-aa25-5198c2f5cae5/4444c4c7-d3a4-43cf-a138-d4fb3278a2a8?savedViewId=bf31103d-9a2d-4d3c-918b-1d17f6e0925a",
+          "source_role": "Contractor Name"
+        }
+      ]
+    },
+    {
       "key": "ID:POST FALLS:BLDC-26-84",
       "state": "ID",
       "issuer": "Post Falls",
@@ -107,6 +327,19 @@
       "issue_date": "2026-10-22",
       "project_name": null,
       "source_url": "https://gis.postfalls.gov/server/rest/services/Building_Permits/FeatureServer/17",
+      "named_parties": []
+    },
+    {
+      "key": "ID:POST FALLS:BLDC-26-91",
+      "state": "ID",
+      "issuer": "Post Falls",
+      "permit_id": "BLDC-26-91",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-11-23",
+      "project_name": "Office and maintenance facility for the City of Post Falls Water, Operations and Maintenance departments.",
+      "source_url": "https://controlpanel.opengov.com/transparency-reporting/postfalls/b15707c3-00f4-4ed1-aa25-5198c2f5cae5/4444c4c7-d3a4-43cf-a138-d4fb3278a2a8?savedViewId=bf31103d-9a2d-4d3c-918b-1d17f6e0925a",
       "named_parties": []
     },
     {
@@ -916,6 +1149,26 @@
       "named_parties": []
     },
     {
+      "key": "ID:POST FALLS:BLDR-26-875",
+      "state": "ID",
+      "issuer": "Post Falls",
+      "permit_id": "BLDR-26-875",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-11-09",
+      "project_name": "SFR W/ ATTACHED GARAGE",
+      "source_url": "https://controlpanel.opengov.com/transparency-reporting/postfalls/b15707c3-00f4-4ed1-aa25-5198c2f5cae5/51e825dc-1d13-42e3-babd-2a01b827fa4f?savedViewId=e0c8eb51-72b8-40ed-b552-21e831e8c360",
+      "named_parties": [
+        {
+          "name": "Architerra Homes",
+          "role": "contractor",
+          "source_url": "https://controlpanel.opengov.com/transparency-reporting/postfalls/b15707c3-00f4-4ed1-aa25-5198c2f5cae5/51e825dc-1d13-42e3-babd-2a01b827fa4f?savedViewId=e0c8eb51-72b8-40ed-b552-21e831e8c360",
+          "source_role": "Contractor Name"
+        }
+      ]
+    },
+    {
       "key": "ID:POST FALLS:BLDR-26-878",
       "state": "ID",
       "issuer": "Post Falls",
@@ -953,6 +1206,226 @@
       "project_name": null,
       "source_url": "https://gis.postfalls.gov/server/rest/services/Building_Permits/FeatureServer/17",
       "named_parties": []
+    },
+    {
+      "key": "ID:POST FALLS:BLDR-26-884",
+      "state": "ID",
+      "issuer": "Post Falls",
+      "permit_id": "BLDR-26-884",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-11-18",
+      "project_name": "SFR W/ ATTACHED GARAGE",
+      "source_url": "https://controlpanel.opengov.com/transparency-reporting/postfalls/b15707c3-00f4-4ed1-aa25-5198c2f5cae5/51e825dc-1d13-42e3-babd-2a01b827fa4f?savedViewId=e0c8eb51-72b8-40ed-b552-21e831e8c360",
+      "named_parties": [
+        {
+          "name": "Hallmark Homes II",
+          "role": "contractor",
+          "source_url": "https://controlpanel.opengov.com/transparency-reporting/postfalls/b15707c3-00f4-4ed1-aa25-5198c2f5cae5/51e825dc-1d13-42e3-babd-2a01b827fa4f?savedViewId=e0c8eb51-72b8-40ed-b552-21e831e8c360",
+          "source_role": "Contractor Name"
+        }
+      ]
+    },
+    {
+      "key": "ID:POST FALLS:BLDR-26-889",
+      "state": "ID",
+      "issuer": "Post Falls",
+      "permit_id": "BLDR-26-889",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-11-25",
+      "project_name": "SFR W/ ATTACHED GARAGE",
+      "source_url": "https://controlpanel.opengov.com/transparency-reporting/postfalls/b15707c3-00f4-4ed1-aa25-5198c2f5cae5/51e825dc-1d13-42e3-babd-2a01b827fa4f?savedViewId=e0c8eb51-72b8-40ed-b552-21e831e8c360",
+      "named_parties": [
+        {
+          "name": "Sorbonne Homes LLC",
+          "role": "contractor",
+          "source_url": "https://controlpanel.opengov.com/transparency-reporting/postfalls/b15707c3-00f4-4ed1-aa25-5198c2f5cae5/51e825dc-1d13-42e3-babd-2a01b827fa4f?savedViewId=e0c8eb51-72b8-40ed-b552-21e831e8c360",
+          "source_role": "Contractor Name"
+        }
+      ]
+    },
+    {
+      "key": "ID:POST FALLS:BLDR-26-913",
+      "state": "ID",
+      "issuer": "Post Falls",
+      "permit_id": "BLDR-26-913",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-11-17",
+      "project_name": "SFR W/ ATTACHED GARAGE",
+      "source_url": "https://controlpanel.opengov.com/transparency-reporting/postfalls/b15707c3-00f4-4ed1-aa25-5198c2f5cae5/51e825dc-1d13-42e3-babd-2a01b827fa4f?savedViewId=e0c8eb51-72b8-40ed-b552-21e831e8c360",
+      "named_parties": [
+        {
+          "name": "Northland Quality Homes",
+          "role": "contractor",
+          "source_url": "https://controlpanel.opengov.com/transparency-reporting/postfalls/b15707c3-00f4-4ed1-aa25-5198c2f5cae5/51e825dc-1d13-42e3-babd-2a01b827fa4f?savedViewId=e0c8eb51-72b8-40ed-b552-21e831e8c360",
+          "source_role": "Contractor Name"
+        }
+      ]
+    },
+    {
+      "key": "ID:POST FALLS:BLDR-26-914",
+      "state": "ID",
+      "issuer": "Post Falls",
+      "permit_id": "BLDR-26-914",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-11-18",
+      "project_name": "SFR W/ ATTACHED GARAGE",
+      "source_url": "https://controlpanel.opengov.com/transparency-reporting/postfalls/b15707c3-00f4-4ed1-aa25-5198c2f5cae5/51e825dc-1d13-42e3-babd-2a01b827fa4f?savedViewId=e0c8eb51-72b8-40ed-b552-21e831e8c360",
+      "named_parties": [
+        {
+          "name": "Hayden Homes",
+          "role": "contractor",
+          "source_url": "https://controlpanel.opengov.com/transparency-reporting/postfalls/b15707c3-00f4-4ed1-aa25-5198c2f5cae5/51e825dc-1d13-42e3-babd-2a01b827fa4f?savedViewId=e0c8eb51-72b8-40ed-b552-21e831e8c360",
+          "source_role": "Contractor Name"
+        }
+      ]
+    },
+    {
+      "key": "ID:POST FALLS:BLDR-26-915",
+      "state": "ID",
+      "issuer": "Post Falls",
+      "permit_id": "BLDR-26-915",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-11-25",
+      "project_name": "SFR W/ ATTACHED GARAGE",
+      "source_url": "https://controlpanel.opengov.com/transparency-reporting/postfalls/b15707c3-00f4-4ed1-aa25-5198c2f5cae5/51e825dc-1d13-42e3-babd-2a01b827fa4f?savedViewId=e0c8eb51-72b8-40ed-b552-21e831e8c360",
+      "named_parties": [
+        {
+          "name": "Sorbonne Homes LLC",
+          "role": "contractor",
+          "source_url": "https://controlpanel.opengov.com/transparency-reporting/postfalls/b15707c3-00f4-4ed1-aa25-5198c2f5cae5/51e825dc-1d13-42e3-babd-2a01b827fa4f?savedViewId=e0c8eb51-72b8-40ed-b552-21e831e8c360",
+          "source_role": "Contractor Name"
+        }
+      ]
+    },
+    {
+      "key": "ID:POST FALLS:BLDR-26-916",
+      "state": "ID",
+      "issuer": "Post Falls",
+      "permit_id": "BLDR-26-916",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-11-25",
+      "project_name": "SFR W/ ATTACHED GARAGE",
+      "source_url": "https://controlpanel.opengov.com/transparency-reporting/postfalls/b15707c3-00f4-4ed1-aa25-5198c2f5cae5/51e825dc-1d13-42e3-babd-2a01b827fa4f?savedViewId=e0c8eb51-72b8-40ed-b552-21e831e8c360",
+      "named_parties": [
+        {
+          "name": "Sorbonne Homes LLC",
+          "role": "contractor",
+          "source_url": "https://controlpanel.opengov.com/transparency-reporting/postfalls/b15707c3-00f4-4ed1-aa25-5198c2f5cae5/51e825dc-1d13-42e3-babd-2a01b827fa4f?savedViewId=e0c8eb51-72b8-40ed-b552-21e831e8c360",
+          "source_role": "Contractor Name"
+        }
+      ]
+    },
+    {
+      "key": "ID:POST FALLS:BLDR-26-918",
+      "state": "ID",
+      "issuer": "Post Falls",
+      "permit_id": "BLDR-26-918",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-11-25",
+      "project_name": "SFR W/ ATTACHED GARAGE",
+      "source_url": "https://controlpanel.opengov.com/transparency-reporting/postfalls/b15707c3-00f4-4ed1-aa25-5198c2f5cae5/51e825dc-1d13-42e3-babd-2a01b827fa4f?savedViewId=e0c8eb51-72b8-40ed-b552-21e831e8c360",
+      "named_parties": [
+        {
+          "name": "Sorbonne Homes LLC",
+          "role": "contractor",
+          "source_url": "https://controlpanel.opengov.com/transparency-reporting/postfalls/b15707c3-00f4-4ed1-aa25-5198c2f5cae5/51e825dc-1d13-42e3-babd-2a01b827fa4f?savedViewId=e0c8eb51-72b8-40ed-b552-21e831e8c360",
+          "source_role": "Contractor Name"
+        }
+      ]
+    },
+    {
+      "key": "ID:POST FALLS:BLDR-26-919",
+      "state": "ID",
+      "issuer": "Post Falls",
+      "permit_id": "BLDR-26-919",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-11-24",
+      "project_name": "SFR W/ATTACHED GARAGE",
+      "source_url": "https://controlpanel.opengov.com/transparency-reporting/postfalls/b15707c3-00f4-4ed1-aa25-5198c2f5cae5/51e825dc-1d13-42e3-babd-2a01b827fa4f?savedViewId=e0c8eb51-72b8-40ed-b552-21e831e8c360",
+      "named_parties": [
+        {
+          "name": "ISOLINE CONSTRUCTION LLC",
+          "role": "contractor",
+          "source_url": "https://controlpanel.opengov.com/transparency-reporting/postfalls/b15707c3-00f4-4ed1-aa25-5198c2f5cae5/51e825dc-1d13-42e3-babd-2a01b827fa4f?savedViewId=e0c8eb51-72b8-40ed-b552-21e831e8c360",
+          "source_role": "Contractor Name"
+        }
+      ]
+    },
+    {
+      "key": "ID:POST FALLS:BLDR-26-921",
+      "state": "ID",
+      "issuer": "Post Falls",
+      "permit_id": "BLDR-26-921",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-11-18",
+      "project_name": "SFR W/ ATTACHED GARAGE",
+      "source_url": "https://controlpanel.opengov.com/transparency-reporting/postfalls/b15707c3-00f4-4ed1-aa25-5198c2f5cae5/51e825dc-1d13-42e3-babd-2a01b827fa4f?savedViewId=e0c8eb51-72b8-40ed-b552-21e831e8c360",
+      "named_parties": [
+        {
+          "name": "Hayden Homes",
+          "role": "contractor",
+          "source_url": "https://controlpanel.opengov.com/transparency-reporting/postfalls/b15707c3-00f4-4ed1-aa25-5198c2f5cae5/51e825dc-1d13-42e3-babd-2a01b827fa4f?savedViewId=e0c8eb51-72b8-40ed-b552-21e831e8c360",
+          "source_role": "Contractor Name"
+        }
+      ]
+    },
+    {
+      "key": "ID:POST FALLS:BLDR-26-924",
+      "state": "ID",
+      "issuer": "Post Falls",
+      "permit_id": "BLDR-26-924",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-11-25",
+      "project_name": "SFR W/ ATTACHED GARAGE",
+      "source_url": "https://controlpanel.opengov.com/transparency-reporting/postfalls/b15707c3-00f4-4ed1-aa25-5198c2f5cae5/51e825dc-1d13-42e3-babd-2a01b827fa4f?savedViewId=e0c8eb51-72b8-40ed-b552-21e831e8c360",
+      "named_parties": [
+        {
+          "name": "Sorbonne Homes LLC",
+          "role": "contractor",
+          "source_url": "https://controlpanel.opengov.com/transparency-reporting/postfalls/b15707c3-00f4-4ed1-aa25-5198c2f5cae5/51e825dc-1d13-42e3-babd-2a01b827fa4f?savedViewId=e0c8eb51-72b8-40ed-b552-21e831e8c360",
+          "source_role": "Contractor Name"
+        }
+      ]
+    },
+    {
+      "key": "ID:POST FALLS:BLDR-26-928",
+      "state": "ID",
+      "issuer": "Post Falls",
+      "permit_id": "BLDR-26-928",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-11-23",
+      "project_name": "SFR W/ ATTACHED GARAGE",
+      "source_url": "https://controlpanel.opengov.com/transparency-reporting/postfalls/b15707c3-00f4-4ed1-aa25-5198c2f5cae5/51e825dc-1d13-42e3-babd-2a01b827fa4f?savedViewId=e0c8eb51-72b8-40ed-b552-21e831e8c360",
+      "named_parties": [
+        {
+          "name": "RYN Built Homes LLC",
+          "role": "contractor",
+          "source_url": "https://controlpanel.opengov.com/transparency-reporting/postfalls/b15707c3-00f4-4ed1-aa25-5198c2f5cae5/51e825dc-1d13-42e3-babd-2a01b827fa4f?savedViewId=e0c8eb51-72b8-40ed-b552-21e831e8c360",
+          "source_role": "Contractor Name"
+        }
+      ]
     }
   ]
 }
