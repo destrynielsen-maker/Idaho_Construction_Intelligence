@@ -7,6 +7,7 @@
 - Meridian: official Construction Reports page; discovers current report PDFs and conservatively extracts only explicit new-build records with recognizable permit/date/address context.
 - Nampa: official Permit Reports page; discovers weekly Permit Activity Type PDFs and uses the same conservative extraction rule.
 - Kootenai County: official weekly building permit archive and report PDFs.
+- Ketchum: the City publishes cumulative [Construction Activity Reports](https://ketchumidaho.gov/225/Construction-Activity-Report). Permit Progress retains the `Date Application Complete`, site, and explicit residential or multifamily new-construction type as printed. Issuance, inspection dates, and current stage remain unknown. For the November 2026 edition, the accepted annual scope is January–November. The November section contains one conflicting date for `26-KET-00399`, which is held for review. The automated source uses the published crawl delay and verifies the report counts or construction-cost totals by month.
 
 ## Expansion queue
 Canyon County is the next Treasure Valley target. Caldwell, Star, Middleton, Post Falls, Twin Falls and Pocatello remain in the public source directory and are intentionally not scraped until an unattended collection path is verified.

@@ -1,7 +1,9 @@
 from .collectors.idaho_falls import LAYER_URL as IDAHO_FALLS_LAYER
+from .collectors.ketchum import LANDING as KETCHUM_REPORTS
 from .collectors.fruitland_reviewed import ARCHIVE_URL as FRUITLAND_ARCHIVE
 
 SOURCES = [
+ {'market':'Ketchum','grade':'A applications','mode':'automated-pdf','url':KETCHUM_REPORTS,'use':'City application completion dates for primary buildings, in Permit Progress'},
  {'market':'Meridian','grade':'A+','mode':'automated-report','url':'https://about.meridiancity.org/community-development/building/construction-reports/','use':'Weekly construction reports'},
  {'market':'Nampa','grade':'A+','mode':'automated-report','url':'https://www.cityofnampa.us/427/Permit-Reports','use':'Weekly permit activity and commercial review status'},
  {'market':"Coeur d'Alene",'grade':'A+','mode':'automated-pdf','url':'https://building.cdaid.org/Reports/IssuedPermits','use':'City 45-day issued permit report; form submission returns a PDF'},

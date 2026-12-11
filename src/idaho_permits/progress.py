@@ -21,7 +21,8 @@ MOUNTAIN = ZoneInfo('America/Boise')
 PARTY_ROLES = {'owner', 'developer', 'builder', 'general_contractor', 'contractor',
                'licensed_professional', 'framing_contractor', 'manufacturer'}
 SOURCE_EVIDENCE_FIELDS = {'BP_ReceivedDate', 'BP_Building_Review_Result', 'BP_Building_Review_ResultDate',
-                          'PemitIssued', 'PermitIssuedDate', 'BP_DateClosed', 'pdf_page', 'pdf_sha256', 'permit_type'}
+                          'PemitIssued', 'PermitIssuedDate', 'BP_DateClosed', 'pdf_page', 'pdf_sha256', 'permit_type',
+                          'application_complete_date', 'site_address'}
 
 
 def _text(value):
@@ -115,6 +116,8 @@ def _permit(row, today):
     result['project_name'] = _text(row['project_name']) if row.get('project_name') is not None else None
     result['named_parties'] = _parties(row.get('named_parties', []))
     result['source_evidence'] = _evidence(row.get('source_evidence', {}))
+    if 'application_complete_date' in result['source_evidence']:
+        _iso_date(result['source_evidence']['application_complete_date'], today)
     conflicts = row.get('evidence_conflicts', [])
     if not isinstance(conflicts, list):
         raise ValueError('Expected a list of permit evidence conflicts')

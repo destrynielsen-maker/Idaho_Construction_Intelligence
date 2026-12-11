@@ -14,3 +14,4 @@ class CollectorResult:
     progress_source_name: str | None=None
     progress_coverage_end: str | None=None
     progress_coverage_start: str | None=None
+    progress_latest_record_date: str | None=None

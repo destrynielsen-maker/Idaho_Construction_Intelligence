@@ -234,6 +234,20 @@ test('permit progress pages rows but exports all issuer and stage matches', asyn
   assert.doesNotMatch(csv, /N-1/);
 });
 
+test('Ketchum application completion and jobsite are distinct from issuance', () => {
+  const { context } = runtime();
+  const permit = { ...approval, issuer: 'Ketchum', permit_id: '26-KET-90001', stage: 'unknown',
+    received_date: null, review_result: null, review_date: null, issued_flag: null, issue_date: null,
+    source_status: 'Application complete', source_evidence: { application_complete_date: '2026-10-20',
+      site_address: 'Sample Site', permit_type: 'New Construction Residential' } };
+  const row = context.progressRow(permit);
+  assert.match(row, /Issuance"><div>Unknown/);
+  assert.match(row, /Application complete[\s\S]+2026-10-20[\s\S]+Sample Site/);
+  const csv = context.permitProgressCsv([permit], []);
+  assert.match(csv, /"application_complete_date","site_address"/);
+  assert.match(csv, /"New Construction Residential","2026-10-20","Sample Site"/);
+});
+
 test('case-insensitive ID search filters the view and CSV and clearing restores matches', async () => {
   const { context, control, download } = runtime(async () => ({
     ok: true, json: async () => ({ sources: [source], permits: [approval, issuance] }),
