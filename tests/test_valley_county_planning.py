@@ -99,6 +99,9 @@ def hosted():
         assert published.keys() == export.keys() == by_id.keys()
         assert json.loads(export[CASE]['source_evidence']) == published[CASE]['source_evidence']
         assert not published[CASE]['issue_date']
+        sources = json.loads((data/'sources.json').read_text(encoding='utf-8'))['reporting_v1']['sources']
+        health, = [source for source in sources if source['id'] == 'valley-county-agendas']
+        assert health['latest_date_kind'] == 'planning' and health['latest_authoritative_date'] == '2026-12-10'
         snapshot = (data/'permit-progress.json').read_bytes()
         failed = pipeline.run(work)
         assert failed['sources'][0]['status'] == 'error' and (data/'permit-progress.json').read_bytes() == snapshot

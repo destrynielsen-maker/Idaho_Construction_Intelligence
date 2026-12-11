@@ -184,6 +184,8 @@ def reporting_report(statuses, observations, permits, original_ids, previous, no
                 report_date = validated(status.get('latest_application_date'), today)
             elif kind == 'approval':
                 report_date = validated(status.get('latest_review_date'), today)
+            elif kind == 'planning':
+                report_date = validated(status.get('latest_planning_date'), today)
             succeeded = state == 'ok' and bool(status.get('progress_success_at'))
             partial = not succeeded and state != 'error' and bool(status.get('records_seen') or scoped_success)
         # Meridian index discovery may fail while its official direct PDFs give

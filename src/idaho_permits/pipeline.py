@@ -237,6 +237,8 @@ def run(root: Path):
                                                                 for row in progress.permits.values())
                         if event_date:
                             status[PROGRESS_EVENTS[progress_kind][2]] = event_date
+                        if progress_kind == 'planning' and r.progress_latest_record_date:
+                            status['latest_planning_date'] = r.progress_latest_record_date
                         if r.progress_complete:
                             status['progress_success_at'] = observed_at
                             if progress_kind == 'application':
