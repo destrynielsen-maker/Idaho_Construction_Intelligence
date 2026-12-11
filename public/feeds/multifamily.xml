@@ -7,7 +7,7 @@
     <atom:link href="https://destrynielsen-maker.github.io/Idaho_Construction_Intelligence/feeds/multifamily.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Fri, 11 Dec 2026 12:48:14 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 18:33:32 +0000</lastBuildDate>
     <item>
       <title>[45] Boise: 1119 Leadville SFD — 1119 S LEADVILLE AVE, Boise ID 83706</title>
       <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00UL1&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
@@ -1354,6 +1354,13 @@ Charged for multi-family ($825) instead of single family ($1,984) fire impact fe
       <pubDate>Mon, 24 Aug 2026 23:58:20 +0000</pubDate>
     </item>
     <item>
+      <title>[40] Boise: 402 N ALLUMBAUGH ST - Incentives — 402 N ALLUMBAUGH ST</title>
+      <link>https://permits.cityofboise.org/CitizenAccess/Cap/GlobalSearchResults.aspx?QueryText=PLN26-00277</link>
+      <description>Planning case | MULTIFAMILY | Contractor unknown | 0</description>
+      <guid isPermaLink="false">ID:BOISE:PLN26-00277</guid>
+      <pubDate>Fri, 11 Dec 2026 18:13:13 +0000</pubDate>
+    </item>
+    <item>
       <title>[40] Boise: 9230 W USTICK RD — 9230 W USTICK RD</title>
       <link>https://permits.cityofboise.org/CitizenAccess/Cap/GlobalSearchResults.aspx?QueryText=PLN25-00638</link>
       <description>Planning case | MULTIFAMILY | Contractor unknown | 0</description>
@@ -1400,13 +1407,6 @@ Charged for multi-family ($825) instead of single family ($1,984) fire impact fe
       <link>https://permits.cityofboise.org/CitizenAccess/Cap/GlobalSearchResults.aspx?QueryText=PLN25-00809</link>
       <description>Planning case | MULTIFAMILY | Contractor unknown | 0</description>
       <guid isPermaLink="false">ID:BOISE:PLN25-00809</guid>
-      <pubDate>Mon, 24 Aug 2026 21:55:56 +0000</pubDate>
-    </item>
-    <item>
-      <title>[40] Boise: 1504 S MANITOU AVE — 1504 S MANITOU AVE</title>
-      <link>https://permits.cityofboise.org/CitizenAccess/Cap/GlobalSearchResults.aspx?QueryText=PLN25-00572</link>
-      <description>Planning case | MULTIFAMILY | Contractor unknown | 0</description>
-      <guid isPermaLink="false">ID:BOISE:PLN25-00572</guid>
       <pubDate>Mon, 24 Aug 2026 21:55:56 +0000</pubDate>
     </item>
   </channel>
