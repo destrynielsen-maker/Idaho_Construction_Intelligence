@@ -25,7 +25,7 @@ DAYS = 90
 MAX_MEETINGS = 16
 CASE = re.compile(
     r'^\s*[A-Z0-9]{1,2}[.)]\s+(?P<kind>P\.?U\.?D\.?|CUP|SUB|VAR)\s+'
-    r'(?P<year>\d{2})[-–](?P<sequence>\d{1,3})\b\s+(?P<title>\S.*)', re.IGNORECASE,
+    r'(?P<year>\d{2})\s*[-–]\s*(?P<sequence>\d{1,3})\b\s+(?P<title>\S.*)', re.IGNORECASE,
 )
 
 
@@ -81,6 +81,8 @@ def _case_rows(pages, meeting_date, url, digest):
                 continue
             kind = match['kind'].replace('.', '').upper()
             sequence = int(match['sequence'])
+            # The agenda uses two digits for legacy cases and three for current cases.
+            # The County's attached notices sometimes shorten or pad the same number.
             width = 3 if 25 <= int(match['year']) <= meeting_date.year % 100 else 2
             number = f'{kind} {match["year"]}-{sequence:0{width}d}'
             name = re.split(r'\s+[–—-]\s+|:', match['title'], maxsplit=1)[0].strip()

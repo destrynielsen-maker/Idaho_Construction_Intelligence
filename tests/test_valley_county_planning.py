@@ -44,6 +44,17 @@ class ValleyCountyPlanningTest(TestCase):
         with self.assertRaisesRegex(ValueError, 'authority, date or document type'):
             _case_rows([page], DECEMBER, NOVEMBER_URL, 'a'*64)
 
+    def test_public_notice_padding_variants_keep_the_same_legacy_identity(self):
+        header = 'Valley County Planning and Zoning Commission\nA G E N D A\nDecember 10, 2026\n'
+        rows = ('1. CUP 21-27 Timber Creek Reserve Subdivision Phase 2 & 3: extension.\n'
+                '2. CUP 21-027 Timber Creek Reserve Subdivision Phase 2 & 3: extension.\n'
+                '3. P.U.D 98-01 Tamarack Resort Planned Unit Development Amendment\n'
+                '4. PUD 98- 1 Tamarack Resort Planned Unit Development Amendment\n'
+                '5. SUB 26-013 Tamarack Resort Planned Unit Development Phase 4.1')
+        cases = _case_rows([header + rows], DECEMBER, DECEMBER_URL, 'a'*64)
+        self.assertEqual([case[0] for case in cases],
+                         ['CUP 21-27', 'CUP 21-27', 'PUD 98-01', 'PUD 98-01', 'SUB 26-013'])
+
     def test_replay_preserves_distinct_agenda_dates_and_same_date_pdf_revisions(self):
         previous = observation(NOVEMBER, NOVEMBER_URL, 'a'*64)
         current = observation(DECEMBER, DECEMBER_URL, 'b'*64)
@@ -81,6 +92,7 @@ def hosted():
     by_id = {r['permit_id']: r for r in report.progress}
     assert report.progress_complete and report.status == 'ok' and not report.permits and not report.latest_issued_date
     assert report.progress_latest_record_date == DECEMBER.isoformat()
+    assert {'CUP 21-27', 'PUD 98-01', 'SUB 25-013'} <= by_id.keys()
     control = by_id[CASE]['source_evidence']['planning_agendas']
     assert {document['meeting_date'] for document in control} >= {NOVEMBER.isoformat(), DECEMBER.isoformat()}
     assert any(row['source_url'].startswith(DECEMBER_URL) for row in by_id['SUB 26-013']['source_evidence']['planning_agendas'])
