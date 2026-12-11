@@ -7,7 +7,7 @@
     <atom:link href="https://destrynielsen-maker.github.io/Idaho_Construction_Intelligence/feeds/commercial.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Fri, 11 Dec 2026 06:54:02 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 09:04:56 +0000</lastBuildDate>
     <item>
       <title>[35] Boise: MICRON ID1 - B172 Wellhouse #11 — 3851 E COLUMBIA RD, Boise ID 83716</title>
       <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00OK9&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
@@ -161,6 +161,13 @@
       <description>Issued | COMMERCIAL | RRC CONTRACTORS INC | 0 | Official issue date: 2026-10-26</description>
       <guid isPermaLink="false">ID:BOISE:BLD26-01281</guid>
       <pubDate>Mon, 26 Oct 2026 22:38:25 +0000</pubDate>
+    </item>
+    <item>
+      <title>[30] Fruitland: New commercial building — 2219 N Whitley Drive</title>
+      <link>https://www.fruitland.org/vertical/sites/%7B0D05ADA3-D512-48E7-8B13-DA20B51EAD7F%7D/uploads/October_2026_Building_Report.pdf#page=1</link>
+      <description>Issued | COMMERCIAL | Contractor unknown | 0 | Official issue date: 2026-10-26</description>
+      <guid isPermaLink="false">ID:FRUITLAND:COM2026-00008</guid>
+      <pubDate>Fri, 11 Dec 2026 08:59:07 +0000</pubDate>
     </item>
     <item>
       <title>[37] Post Falls: New Commercial Building — 3334 E MULLAN AVE, POST FALLS ID 83854</title>

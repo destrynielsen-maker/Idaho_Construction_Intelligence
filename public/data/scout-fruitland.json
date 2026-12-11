@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-11T08:59:07+00:00",
+  "issuer": "Fruitland",
+  "issue_date_start": "2026-09-13",
+  "issue_date_end": "2026-12-11",
+  "permits": [
+    {
+      "key": "ID:FRUITLAND:BLD2026-00077",
+      "state": "ID",
+      "issuer": "Fruitland",
+      "permit_id": "BLD2026-00077",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-08",
+      "project_name": "New single-family dwelling",
+      "source_url": "https://www.fruitland.org/vertical/sites/%7B0D05ADA3-D512-48E7-8B13-DA20B51EAD7F%7D/uploads/October_2026_Building_Report.pdf#page=1",
+      "named_parties": []
+    },
+    {
+      "key": "ID:FRUITLAND:COM2026-00008",
+      "state": "ID",
+      "issuer": "Fruitland",
+      "permit_id": "COM2026-00008",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-26",
+      "project_name": "New commercial building",
+      "source_url": "https://www.fruitland.org/vertical/sites/%7B0D05ADA3-D512-48E7-8B13-DA20B51EAD7F%7D/uploads/October_2026_Building_Report.pdf#page=1",
+      "named_parties": []
+    }
+  ]
+}
