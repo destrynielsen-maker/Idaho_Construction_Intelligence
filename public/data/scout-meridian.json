@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T08:59:07+00:00",
+  "generated_at": "2026-12-11T12:29:14+00:00",
   "issuer": "Meridian",
   "issue_date_start": "2026-09-13",
   "issue_date_end": "2026-12-11",
@@ -2851,6 +2851,32 @@
       "named_parties": []
     },
     {
+      "key": "ID:MERIDIAN:R-NEW-2026-1042",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-1042",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-10",
+      "project_name": "New residential building at 4588 W QUINTALE ST",
+      "source_url": "https://gis.meridiancity.org/server/rest/services/CD/COMPASS_Tracking/FeatureServer/0/query?f=pjson&where=B1_ALT_ID+%3D+%27R-NEW-2026-1042%27&outFields=OBJECTID%2CB1_ALT_ID%2CB1_PER_TYPE%2CB1_PER_SUB_TYPE%2Cissue_date%2CPermit_Issued_Task%2CPermit_Issued_Status%2CPermit_Issued_Date%2Cjob_address%2Cunit_count&returnGeometry=false",
+      "named_parties": []
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-1043",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-1043",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-10",
+      "project_name": "New residential building at 4392 W QUINTALE ST",
+      "source_url": "https://gis.meridiancity.org/server/rest/services/CD/COMPASS_Tracking/FeatureServer/0/query?f=pjson&where=B1_ALT_ID+%3D+%27R-NEW-2026-1043%27&outFields=OBJECTID%2CB1_ALT_ID%2CB1_PER_TYPE%2CB1_PER_SUB_TYPE%2Cissue_date%2CPermit_Issued_Task%2CPermit_Issued_Status%2CPermit_Issued_Date%2Cjob_address%2Cunit_count&returnGeometry=false",
+      "named_parties": []
+    },
+    {
       "key": "ID:MERIDIAN:R-NEW-2026-1044",
       "state": "ID",
       "issuer": "Meridian",
@@ -2861,6 +2887,45 @@
       "issue_date": "2026-12-09",
       "project_name": "New residential building at 4384 W QUINTALE ST",
       "source_url": "https://gis.meridiancity.org/server/rest/services/CD/COMPASS_Tracking/FeatureServer/0/query?f=pjson&where=B1_ALT_ID+%3D+%27R-NEW-2026-1044%27&outFields=OBJECTID%2CB1_ALT_ID%2CB1_PER_TYPE%2CB1_PER_SUB_TYPE%2Cissue_date%2CPermit_Issued_Task%2CPermit_Issued_Status%2CPermit_Issued_Date%2Cjob_address%2Cunit_count&returnGeometry=false",
+      "named_parties": []
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-1045",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-1045",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-10",
+      "project_name": "New residential building at 4559 W TORANA ST",
+      "source_url": "https://gis.meridiancity.org/server/rest/services/CD/COMPASS_Tracking/FeatureServer/0/query?f=pjson&where=B1_ALT_ID+%3D+%27R-NEW-2026-1045%27&outFields=OBJECTID%2CB1_ALT_ID%2CB1_PER_TYPE%2CB1_PER_SUB_TYPE%2Cissue_date%2CPermit_Issued_Task%2CPermit_Issued_Status%2CPermit_Issued_Date%2Cjob_address%2Cunit_count&returnGeometry=false",
+      "named_parties": []
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-1047",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-1047",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-10",
+      "project_name": "New residential building at 4503 W TORANA ST",
+      "source_url": "https://gis.meridiancity.org/server/rest/services/CD/COMPASS_Tracking/FeatureServer/0/query?f=pjson&where=B1_ALT_ID+%3D+%27R-NEW-2026-1047%27&outFields=OBJECTID%2CB1_ALT_ID%2CB1_PER_TYPE%2CB1_PER_SUB_TYPE%2Cissue_date%2CPermit_Issued_Task%2CPermit_Issued_Status%2CPermit_Issued_Date%2Cjob_address%2Cunit_count&returnGeometry=false",
+      "named_parties": []
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-1050",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-1050",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-10",
+      "project_name": "New residential building at 4545 N SEPINO AVE",
+      "source_url": "https://gis.meridiancity.org/server/rest/services/CD/COMPASS_Tracking/FeatureServer/0/query?f=pjson&where=B1_ALT_ID+%3D+%27R-NEW-2026-1050%27&outFields=OBJECTID%2CB1_ALT_ID%2CB1_PER_TYPE%2CB1_PER_SUB_TYPE%2Cissue_date%2CPermit_Issued_Task%2CPermit_Issued_Status%2CPermit_Issued_Date%2Cjob_address%2Cunit_count&returnGeometry=false",
       "named_parties": []
     },
     {
@@ -2913,6 +2978,71 @@
       "issue_date": "2026-12-08",
       "project_name": "New residential building at 4524 W QUINTALE ST",
       "source_url": "https://gis.meridiancity.org/server/rest/services/CD/COMPASS_Tracking/FeatureServer/0/query?f=pjson&where=B1_ALT_ID+%3D+%27R-NEW-2026-1057%27&outFields=OBJECTID%2CB1_ALT_ID%2CB1_PER_TYPE%2CB1_PER_SUB_TYPE%2Cissue_date%2CPermit_Issued_Task%2CPermit_Issued_Status%2CPermit_Issued_Date%2Cjob_address%2Cunit_count&returnGeometry=false",
+      "named_parties": []
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-1059",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-1059",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-10",
+      "project_name": "New residential building at 4605 W TORANA ST",
+      "source_url": "https://gis.meridiancity.org/server/rest/services/CD/COMPASS_Tracking/FeatureServer/0/query?f=pjson&where=B1_ALT_ID+%3D+%27R-NEW-2026-1059%27&outFields=OBJECTID%2CB1_ALT_ID%2CB1_PER_TYPE%2CB1_PER_SUB_TYPE%2Cissue_date%2CPermit_Issued_Task%2CPermit_Issued_Status%2CPermit_Issued_Date%2Cjob_address%2Cunit_count&returnGeometry=false",
+      "named_parties": []
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-1060",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-1060",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-10",
+      "project_name": "New residential building at 4543 W TORANA ST",
+      "source_url": "https://gis.meridiancity.org/server/rest/services/CD/COMPASS_Tracking/FeatureServer/0/query?f=pjson&where=B1_ALT_ID+%3D+%27R-NEW-2026-1060%27&outFields=OBJECTID%2CB1_ALT_ID%2CB1_PER_TYPE%2CB1_PER_SUB_TYPE%2Cissue_date%2CPermit_Issued_Task%2CPermit_Issued_Status%2CPermit_Issued_Date%2Cjob_address%2Cunit_count&returnGeometry=false",
+      "named_parties": []
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-1062",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-1062",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-10",
+      "project_name": "New residential building at 4425 W TORANA ST",
+      "source_url": "https://gis.meridiancity.org/server/rest/services/CD/COMPASS_Tracking/FeatureServer/0/query?f=pjson&where=B1_ALT_ID+%3D+%27R-NEW-2026-1062%27&outFields=OBJECTID%2CB1_ALT_ID%2CB1_PER_TYPE%2CB1_PER_SUB_TYPE%2Cissue_date%2CPermit_Issued_Task%2CPermit_Issued_Status%2CPermit_Issued_Date%2Cjob_address%2Cunit_count&returnGeometry=false",
+      "named_parties": []
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-1064",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-1064",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-10",
+      "project_name": "New residential building at 4372 W QUINTALE ST",
+      "source_url": "https://gis.meridiancity.org/server/rest/services/CD/COMPASS_Tracking/FeatureServer/0/query?f=pjson&where=B1_ALT_ID+%3D+%27R-NEW-2026-1064%27&outFields=OBJECTID%2CB1_ALT_ID%2CB1_PER_TYPE%2CB1_PER_SUB_TYPE%2Cissue_date%2CPermit_Issued_Task%2CPermit_Issued_Status%2CPermit_Issued_Date%2Cjob_address%2Cunit_count&returnGeometry=false",
+      "named_parties": []
+    },
+    {
+      "key": "ID:MERIDIAN:R-NEW-2026-1066",
+      "state": "ID",
+      "issuer": "Meridian",
+      "permit_id": "R-NEW-2026-1066",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-10",
+      "project_name": "New residential building at 4294 W QUINTALE ST",
+      "source_url": "https://gis.meridiancity.org/server/rest/services/CD/COMPASS_Tracking/FeatureServer/0/query?f=pjson&where=B1_ALT_ID+%3D+%27R-NEW-2026-1066%27&outFields=OBJECTID%2CB1_ALT_ID%2CB1_PER_TYPE%2CB1_PER_SUB_TYPE%2Cissue_date%2CPermit_Issued_Task%2CPermit_Issued_Status%2CPermit_Issued_Date%2Cjob_address%2Cunit_count&returnGeometry=false",
       "named_parties": []
     },
     {
