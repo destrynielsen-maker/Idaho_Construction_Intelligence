@@ -7,7 +7,7 @@
     <atom:link href="https://destrynielsen-maker.github.io/Idaho_Construction_Intelligence/feeds/new-construction.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Fri, 11 Dec 2026 18:33:32 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 19:15:29 +0000</lastBuildDate>
     <item>
       <title>[27] Boise: Clarizio Build — 4691 N ACCIPITER PL, Boise ID 83703</title>
       <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00EG3&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
@@ -781,6 +781,41 @@ NOTE:  Jay Gibbons, Director indicated to have the permit accepted without pavin
       <pubDate>Sat, 05 Dec 2026 21:25:30 +0000</pubDate>
     </item>
     <item>
+      <title>[20] Post Falls: SFR W/ ATTACHED GARAGE — 2126 N SKAGIT DR, POST FALLS, ID 83854</title>
+      <link>https://controlpanel.opengov.com/transparency-reporting/postfalls/b15707c3-00f4-4ed1-aa25-5198c2f5cae5/51e825dc-1d13-42e3-babd-2a01b827fa4f?savedViewId=e0c8eb51-72b8-40ed-b552-21e831e8c360</link>
+      <description>Issued | SINGLE_FAMILY | Sorbonne Homes LLC | 188,744 | Official issue date: 2026-11-25</description>
+      <guid isPermaLink="false">ID:POST FALLS:BLDR-26-889</guid>
+      <pubDate>Fri, 11 Dec 2026 18:55:13 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Post Falls: SFR W/ ATTACHED GARAGE — 3646 N LEIGHTON ST, POST FALLS, ID 83854</title>
+      <link>https://controlpanel.opengov.com/transparency-reporting/postfalls/b15707c3-00f4-4ed1-aa25-5198c2f5cae5/51e825dc-1d13-42e3-babd-2a01b827fa4f?savedViewId=e0c8eb51-72b8-40ed-b552-21e831e8c360</link>
+      <description>Issued | SINGLE_FAMILY | Sorbonne Homes LLC | 113,578 | Official issue date: 2026-11-25</description>
+      <guid isPermaLink="false">ID:POST FALLS:BLDR-26-915</guid>
+      <pubDate>Fri, 11 Dec 2026 18:55:13 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Post Falls: SFR W/ ATTACHED GARAGE — 1464 W ALSEA LOOP, POST FALLS, ID 83854</title>
+      <link>https://controlpanel.opengov.com/transparency-reporting/postfalls/b15707c3-00f4-4ed1-aa25-5198c2f5cae5/51e825dc-1d13-42e3-babd-2a01b827fa4f?savedViewId=e0c8eb51-72b8-40ed-b552-21e831e8c360</link>
+      <description>Issued | SINGLE_FAMILY | Sorbonne Homes LLC | 396,681 | Official issue date: 2026-11-25</description>
+      <guid isPermaLink="false">ID:POST FALLS:BLDR-26-916</guid>
+      <pubDate>Fri, 11 Dec 2026 18:55:13 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Post Falls: SFR W/ ATTACHED GARAGE — 2074 N SKAGIT DR, POST FALLS, ID 83854</title>
+      <link>https://controlpanel.opengov.com/transparency-reporting/postfalls/b15707c3-00f4-4ed1-aa25-5198c2f5cae5/51e825dc-1d13-42e3-babd-2a01b827fa4f?savedViewId=e0c8eb51-72b8-40ed-b552-21e831e8c360</link>
+      <description>Issued | SINGLE_FAMILY | Sorbonne Homes LLC | 253,730 | Official issue date: 2026-11-25</description>
+      <guid isPermaLink="false">ID:POST FALLS:BLDR-26-918</guid>
+      <pubDate>Fri, 11 Dec 2026 18:55:13 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Post Falls: SFR W/ ATTACHED GARAGE — 2112 N SKAGIT DR, POST FALLS, ID 83854</title>
+      <link>https://controlpanel.opengov.com/transparency-reporting/postfalls/b15707c3-00f4-4ed1-aa25-5198c2f5cae5/51e825dc-1d13-42e3-babd-2a01b827fa4f?savedViewId=e0c8eb51-72b8-40ed-b552-21e831e8c360</link>
+      <description>Issued | SINGLE_FAMILY | Sorbonne Homes LLC | 328,672 | Official issue date: 2026-11-25</description>
+      <guid isPermaLink="false">ID:POST FALLS:BLDR-26-924</guid>
+      <pubDate>Fri, 11 Dec 2026 18:55:13 +0000</pubDate>
+    </item>
+    <item>
       <title>[15] Idaho Falls: Res New Construction Permit — 943 Walsh St</title>
       <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27RES26-00579%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
       <description>Issued | SINGLE_FAMILY | Contractor unknown | 0 | Official issue date: 2026-11-25</description>
@@ -1012,6 +1047,13 @@ NOTE:  Jay Gibbons, Director indicated to have the permit accepted without pavin
       <pubDate>Thu, 10 Dec 2026 18:25:46 +0000</pubDate>
     </item>
     <item>
+      <title>[20] Post Falls: SFR W/ATTACHED GARAGE — 2894 E RAVINE DR, POST FALLS, ID 83854</title>
+      <link>https://controlpanel.opengov.com/transparency-reporting/postfalls/b15707c3-00f4-4ed1-aa25-5198c2f5cae5/51e825dc-1d13-42e3-babd-2a01b827fa4f?savedViewId=e0c8eb51-72b8-40ed-b552-21e831e8c360</link>
+      <description>Issued | SINGLE_FAMILY | ISOLINE CONSTRUCTION LLC | 400,794 | Official issue date: 2026-11-24</description>
+      <guid isPermaLink="false">ID:POST FALLS:BLDR-26-919</guid>
+      <pubDate>Fri, 11 Dec 2026 18:55:13 +0000</pubDate>
+    </item>
+    <item>
       <title>[45] Eagle: New Townhome — 7050 W AMAZON DR</title>
       <link>https://portal.iworq.net/EAGLE/permit/600/29970802</link>
       <description>Stage unknown | MULTIFAMILY | TRESIDIO HOMES | 0</description>
@@ -1031,6 +1073,13 @@ NOTE:  Jay Gibbons, Director indicated to have the permit accepted without pavin
       <description>Stage unknown | MULTIFAMILY | TRESIDIO HOMES | 0</description>
       <guid isPermaLink="false">ID:EAGLE:269599</guid>
       <pubDate>Tue, 24 Nov 2026 00:35:47 +0000</pubDate>
+    </item>
+    <item>
+      <title>[45] Post Falls: Office and maintenance facility for the City of Post Falls Water, Operations and Maintenance departments. — 3663 W HARGRAVE AVE, POST FALLS, ID 83854</title>
+      <link>https://controlpanel.opengov.com/transparency-reporting/postfalls/b15707c3-00f4-4ed1-aa25-5198c2f5cae5/4444c4c7-d3a4-43cf-a138-d4fb3278a2a8?savedViewId=bf31103d-9a2d-4d3c-918b-1d17f6e0925a</link>
+      <description>Issued | COMMERCIAL | Contractor unknown | 15,825,000 | Official issue date: 2026-11-23</description>
+      <guid isPermaLink="false">ID:POST FALLS:BLDC-26-91</guid>
+      <pubDate>Fri, 11 Dec 2026 18:55:13 +0000</pubDate>
     </item>
     <item>
       <title>[30] Eagle: Mailbox structure for Mailboxes and Parcels — W Yellowstone St</title>
@@ -1115,6 +1164,13 @@ NOTE:  Jay Gibbons, Director indicated to have the permit accepted without pavin
       <description>Issued | SINGLE_FAMILY | BLUM CONSTRUCTION LLC | 331,416 | Official issue date: 2026-11-23</description>
       <guid isPermaLink="false">ID:MOSCOW:BLD2026-0837</guid>
       <pubDate>Thu, 10 Dec 2026 18:25:46 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Post Falls: SFR W/ ATTACHED GARAGE — 4237 N ARROWLEAF LOOP, POST FALLS, ID 83854</title>
+      <link>https://controlpanel.opengov.com/transparency-reporting/postfalls/b15707c3-00f4-4ed1-aa25-5198c2f5cae5/51e825dc-1d13-42e3-babd-2a01b827fa4f?savedViewId=e0c8eb51-72b8-40ed-b552-21e831e8c360</link>
+      <description>Issued | SINGLE_FAMILY | RYN Built Homes LLC | 182,975 | Official issue date: 2026-11-23</description>
+      <guid isPermaLink="false">ID:POST FALLS:BLDR-26-928</guid>
+      <pubDate>Fri, 11 Dec 2026 18:55:13 +0000</pubDate>
     </item>
     <item>
       <title>[15] Nampa: NEW SFD LT06 BLK01 Stoddard Crossing — 3723 S Anise Ave Nampa ID 83686</title>
@@ -1299,6 +1355,27 @@ NOTE:  Jay Gibbons, Director indicated to have the permit accepted without pavin
       <pubDate>Wed, 18 Nov 2026 18:20:11 +0000</pubDate>
     </item>
     <item>
+      <title>[20] Post Falls: SFR W/ ATTACHED GARAGE — 3727 N MAY ELLA LN, POST FALLS, ID 83854</title>
+      <link>https://controlpanel.opengov.com/transparency-reporting/postfalls/b15707c3-00f4-4ed1-aa25-5198c2f5cae5/51e825dc-1d13-42e3-babd-2a01b827fa4f?savedViewId=e0c8eb51-72b8-40ed-b552-21e831e8c360</link>
+      <description>Issued | SINGLE_FAMILY | Hallmark Homes II | 274,701 | Official issue date: 2026-11-18</description>
+      <guid isPermaLink="false">ID:POST FALLS:BLDR-26-884</guid>
+      <pubDate>Fri, 11 Dec 2026 18:55:13 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Post Falls: SFR W/ ATTACHED GARAGE — 12136 W KILKENNY DR, POST FALLS, ID 83854</title>
+      <link>https://controlpanel.opengov.com/transparency-reporting/postfalls/b15707c3-00f4-4ed1-aa25-5198c2f5cae5/51e825dc-1d13-42e3-babd-2a01b827fa4f?savedViewId=e0c8eb51-72b8-40ed-b552-21e831e8c360</link>
+      <description>Issued | SINGLE_FAMILY | Hayden Homes | 240,138 | Official issue date: 2026-11-18</description>
+      <guid isPermaLink="false">ID:POST FALLS:BLDR-26-914</guid>
+      <pubDate>Fri, 11 Dec 2026 18:55:13 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Post Falls: SFR W/ ATTACHED GARAGE — 12293 W KILKENNY DR, POST FALLS, ID 83854</title>
+      <link>https://controlpanel.opengov.com/transparency-reporting/postfalls/b15707c3-00f4-4ed1-aa25-5198c2f5cae5/51e825dc-1d13-42e3-babd-2a01b827fa4f?savedViewId=e0c8eb51-72b8-40ed-b552-21e831e8c360</link>
+      <description>Issued | SINGLE_FAMILY | Hayden Homes | 214,661 | Official issue date: 2026-11-18</description>
+      <guid isPermaLink="false">ID:POST FALLS:BLDR-26-921</guid>
+      <pubDate>Fri, 11 Dec 2026 18:55:13 +0000</pubDate>
+    </item>
+    <item>
       <title>[15] Idaho Falls: Res New Construction Permit — 5360 Rye Dr</title>
       <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27RES26-00452%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
       <description>Issued | SINGLE_FAMILY | Contractor unknown | 0 | Official issue date: 2026-11-18</description>
@@ -1332,83 +1409,6 @@ NOTE:  Jay Gibbons, Director indicated to have the permit accepted without pavin
       <description>Issued | MULTIFAMILY | TRINITY HOMES LLC | 400,000 | Official issue date: 2026-11-17</description>
       <guid isPermaLink="false">ID:BOISE:BLD26-03107</guid>
       <pubDate>Tue, 17 Nov 2026 20:52:43 +0000</pubDate>
-    </item>
-    <item>
-      <title>[40] Eagle: New Townhome — 216 N Morehouse Ave</title>
-      <link>https://portal.iworq.net/EAGLE/permit/600/29955681</link>
-      <description>Stage unknown | MULTIFAMILY | Contractor unknown | 0</description>
-      <guid isPermaLink="false">ID:EAGLE:269421</guid>
-      <pubDate>Tue, 17 Nov 2026 20:52:43 +0000</pubDate>
-    </item>
-    <item>
-      <title>[25] Kootenai County: NEW SFR | Tesky — 8979 [TEMP] E Morning Glory</title>
-      <link>https://kcgov.us/Archive/ViewFile/Item/3625</link>
-      <description>Issued | SINGLE_FAMILY | TRAILHEAD STRUCTURES | WENGER | 805,196 | Official issue date: 2026-11-17</description>
-      <guid isPermaLink="false">ID:KOOTENAI COUNTY:RES26-1693</guid>
-      <pubDate>Mon, 23 Nov 2026 18:21:19 +0000</pubDate>
-    </item>
-    <item>
-      <title>[25] Eagle: New Home — 7080 W BUCKLAND DR</title>
-      <link>https://lf.cityofeagle.org/WebLink/DocView.aspx?id=816425&amp;dbid=0&amp;repo=CityofEagle</link>
-      <description>Issued | SINGLE_FAMILY | Schaffner Homes LLC | 902,144 | Official issue date: 2026-11-17</description>
-      <guid isPermaLink="false">ID:EAGLE:265230</guid>
-      <pubDate>Sat, 28 Nov 2026 05:38:45 +0000</pubDate>
-    </item>
-    <item>
-      <title>[20] Meridian: single family dwelling — 2210 E DEEP PURPLE LN</title>
-      <link>https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf</link>
-      <description>Issued | SINGLE_FAMILY | CLAYTON PROPERTIES GROUP INC | 146,219 | Official issue date: 2026-11-17</description>
-      <guid isPermaLink="false">ID:MERIDIAN:R-NEW-2026-0908</guid>
-      <pubDate>Thu, 26 Nov 2026 09:25:03 +0000</pubDate>
-    </item>
-    <item>
-      <title>[20] Meridian: single family dwelling C ITY OF M ERIDIAN 17 P AGE # BUILDING PERMITS FOR THE WEEK (141) — 2200 E DEEP PURPLE LN</title>
-      <link>https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf</link>
-      <description>Issued | SINGLE_FAMILY | CLAYTON PROPERTIES GROUP INC | 166,010 | Official issue date: 2026-11-17</description>
-      <guid isPermaLink="false">ID:MERIDIAN:R-NEW-2026-0907</guid>
-      <pubDate>Thu, 26 Nov 2026 09:25:03 +0000</pubDate>
-    </item>
-    <item>
-      <title>[20] Kootenai County: NEW SFR | Cox — 6813 [TEMP] E Yellowbank</title>
-      <link>https://kcgov.us/Archive/ViewFile/Item/3625</link>
-      <description>Issued | SINGLE_FAMILY | Contractor unknown | 802,468 | Official issue date: 2026-11-17</description>
-      <guid isPermaLink="false">ID:KOOTENAI COUNTY:RES26-1595</guid>
-      <pubDate>Mon, 23 Nov 2026 18:21:19 +0000</pubDate>
-    </item>
-    <item>
-      <title>[20] Kootenai County: NEW SFR w/  ATTACHED GARAGE|  Indigo Delta — 5759 S Lakeside Dr</title>
-      <link>https://kcgov.us/Archive/ViewFile/Item/3625</link>
-      <description>Issued | SINGLE_FAMILY | Highline Construction Co. LLC | 318,759 | Official issue date: 2026-11-17</description>
-      <guid isPermaLink="false">ID:KOOTENAI COUNTY:RES26-1573</guid>
-      <pubDate>Mon, 23 Nov 2026 18:21:19 +0000</pubDate>
-    </item>
-    <item>
-      <title>[20] Kootenai County: NEW SFR | Sauther residence — 5773 S Lakeside Dr</title>
-      <link>https://kcgov.us/Archive/ViewFile/Item/3625</link>
-      <description>Issued | SINGLE_FAMILY | Highline Construction Co. LLC | 497,352 | Official issue date: 2026-11-17</description>
-      <guid isPermaLink="false">ID:KOOTENAI COUNTY:RES26-1572</guid>
-      <pubDate>Mon, 23 Nov 2026 18:21:19 +0000</pubDate>
-    </item>
-    <item>
-      <title>[20] Kootenai County: NEW SFR w/ATTACHED GARAGE | Wendt — 2546 [TEMP] E Sundown Dr</title>
-      <link>https://kcgov.us/Archive/ViewFile/Item/3625</link>
-      <description>Issued | SINGLE_FAMILY | PINNACLE GENERAL CONTRACTING | 271,040 | Official issue date: 2026-11-17</description>
-      <guid isPermaLink="false">ID:KOOTENAI COUNTY:RES26-1241</guid>
-      <pubDate>Mon, 23 Nov 2026 18:21:19 +0000</pubDate>
-    </item>
-    <item>
-      <title>[20] Eagle: New Home — 7402 Vittrup St</title>
-      <link>https://portal.iworq.net/EAGLE/permit/600/29957876</link>
-      <description>Stage unknown | SINGLE_FAMILY | CLAYTON PROPERTIES GROUP INC DBA BERKELEY BUILDING | 0</description>
-      <guid isPermaLink="false">ID:EAGLE:269444</guid>
-      <pubDate>Wed, 18 Nov 2026 00:39:24 +0000</pubDate>
-    </item>
-    <item>
-      <title>[20] Eagle: New Home — 7260 W BUCKLAND DR</title>
-      <link>https://portal.iworq.net/EAGLE/permit/600/29957705</link>
-      <description>Stage unknown | SINGLE_FAMILY | Solitude Homes Inc | 0</description>
-      <guid isPermaLink="false">ID:EAGLE:269441</guid>
-      <pubDate>Wed, 18 Nov 2026 00:39:24 +0000</pubDate>
     </item>
   </channel>
 </rss>

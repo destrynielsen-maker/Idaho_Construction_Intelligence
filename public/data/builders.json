@@ -72,6 +72,12 @@
     "valuation_total": 11520206.039999997
   },
   {
+    "contractor": "Copper Basin Construction",
+    "count": 7,
+    "score_total": 364,
+    "valuation_total": 12600000.0
+  },
+  {
     "contractor": "CHAMNESS CONSTRUCTION AND DESIGN, LLC",
     "count": 7,
     "score_total": 335,
@@ -294,6 +300,12 @@
     "valuation_total": 1400000.0
   },
   {
+    "contractor": "Sorbonne Homes LLC",
+    "count": 5,
+    "score_total": 100,
+    "valuation_total": 1281405.19
+  },
+  {
     "contractor": "ASPEN HOMES AND DEVELOPMENT",
     "count": 4,
     "score_total": 95,
@@ -328,6 +340,12 @@
     "count": 2,
     "score_total": 90,
     "valuation_total": 411358.28
+  },
+  {
+    "contractor": "Ginno Construction",
+    "count": 2,
+    "score_total": 82,
+    "valuation_total": 2950000.0
   },
   {
     "contractor": "VISSER BUILDING COMPANY LLC",
@@ -382,6 +400,12 @@
     "count": 3,
     "score_total": 75,
     "valuation_total": 1650000.0
+  },
+  {
+    "contractor": "A & A Construction and Development",
+    "count": 1,
+    "score_total": 75,
+    "valuation_total": 10100000.0
   },
   {
     "contractor": "PLEASANT VIEW CONSTRUCTION LLC",
@@ -508,6 +532,12 @@
     "count": 3,
     "score_total": 60,
     "valuation_total": 0
+  },
+  {
+    "contractor": "Copper Basin COnstruction",
+    "count": 1,
+    "score_total": 57,
+    "valuation_total": 1200000.0
   },
   {
     "contractor": "SCHWEITZER ENGINEERING LABORATORIES INC",
@@ -916,6 +946,12 @@
     "count": 2,
     "score_total": 40,
     "valuation_total": 327337.68
+  },
+  {
+    "contractor": "Hayden Homes",
+    "count": 2,
+    "score_total": 40,
+    "valuation_total": 454799.47
   },
   {
     "contractor": "PEARMAN CONTRACTING LLC",
@@ -2446,5 +2482,35 @@
     "count": 1,
     "score_total": 20,
     "valuation_total": 0
+  },
+  {
+    "contractor": "Architerra Homes",
+    "count": 1,
+    "score_total": 20,
+    "valuation_total": 287900.66
+  },
+  {
+    "contractor": "Hallmark Homes II",
+    "count": 1,
+    "score_total": 20,
+    "valuation_total": 274700.62
+  },
+  {
+    "contractor": "ISOLINE CONSTRUCTION LLC",
+    "count": 1,
+    "score_total": 20,
+    "valuation_total": 400794.47
+  },
+  {
+    "contractor": "Northland Quality Homes",
+    "count": 1,
+    "score_total": 20,
+    "valuation_total": 332402.66
+  },
+  {
+    "contractor": "RYN Built Homes LLC",
+    "count": 1,
+    "score_total": 20,
+    "valuation_total": 182974.95
   }
 ]
