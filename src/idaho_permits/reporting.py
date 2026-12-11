@@ -9,6 +9,7 @@ from .collectors.ketchum import ISSUER as KETCHUM
 from .collectors.meridian_gis import COLLECTOR as MERIDIAN_GIS_COLLECTOR
 from .collectors.nampa_commercial import COLLECTOR as NAMPA_COMMERCIAL_COLLECTOR
 from .collectors.twin_falls_city_gis import COLLECTOR as TWIN_FALLS_GIS, SOURCE as TWIN_FALLS_GIS_SOURCE
+from .collectors.valley_county import ISSUER as VALLEY_COUNTY
 
 SOURCES = {
     'Boise': ('boise-planning', 'Boise Development Tracker', 'planning', {'Boise Development Tracker'}),
@@ -40,6 +41,7 @@ SOURCES = {
     'Emmett': ('emmett-approvals', 'City of Emmett', 'approval', set()),
     'Jefferson County': ('jefferson-county-applications', 'Jefferson County', 'application', set()),
     'Victor': ('victor-planning', 'City of Victor', 'planning', set()),
+    VALLEY_COUNTY: ('valley-county-agendas', 'Valley County Planning and Zoning Commission', 'planning', set()),
     'Idaho Falls': ('idaho-falls-issued', 'City of Idaho Falls', 'issued', {IDAHO_FALLS_SOURCE}),
     KETCHUM: ('ketchum-application-complete', 'City of Ketchum', 'application', set()),
 }
@@ -72,6 +74,7 @@ COVERAGE = {
     'Emmett': 'City of Emmett · monthly new-home building review approvals in Permit Progress',
     'Jefferson County': 'Jefferson County · county-administered structural building applications in Permit Progress',
     'Victor': 'City of Victor · published land-use and subdivision case status in Permit Progress',
+    VALLEY_COUNTY: 'Valley County · official county planning agenda listings during the preceding 90 days',
     'Idaho Falls': 'City of Idaho Falls · 30-day Cityworks issued new buildings',
     KETCHUM: 'City of Ketchum · year-to-date application completion dates for primary buildings',
 }

@@ -41,6 +41,7 @@ from .collectors.twin_falls_city_gis import (
     COLLECTOR as TWIN_FALLS_GIS, ISSUER as TWIN_FALLS_ISSUER,
     SOURCE as TWIN_FALLS_GIS_SOURCE, TwinFallsCityGISCollector,
 )
+from .collectors.valley_county import ISSUER as VALLEY_COUNTY, SOURCE as VALLEY_COUNTY_SOURCE, ValleyCountyPlanningCollector
 from .collectors.victor import VictorPlanningCollector
 from .dashboard import write_public_data
 from .feeds import write_all_feeds
@@ -82,6 +83,7 @@ SCOPED_PROGRESS_SOURCES = {
     TWIN_FALLS_GIS: (TWIN_FALLS_ISSUER, TWIN_FALLS_GIS_SOURCE),
     POST_FALLS_MONTHLY: (POST_FALLS, POST_FALLS_MONTHLY_SOURCE),
     KETCHUM: (KETCHUM, KETCHUM_SOURCE),
+    VALLEY_COUNTY: (VALLEY_COUNTY, VALLEY_COUNTY_SOURCE),
 }
 
 
@@ -127,7 +129,7 @@ def _verify_progress_only(issuer, result, kind):
     return latest_date
 
 
-COLLECTORS=[BoiseDevelopmentCollector(),BoiseIssuedPermitCollector(),EaglePermitCollector(),CanyonCountyPermitCollector(),CaldwellCompassCollector(),CoeurDAleneCollector(),KootenaiCountyCollector(),PostFallsPermitCollector(),PostFallsMonthlyReportCollector(),MeridianCollector(),MeridianGISCollector(),NampaPermitCollector(),NampaCommercialCollector(),GardenCityPermitCollector(),HaileyPermitCollector(),BlackfootPermitCollector(),MoscowPermitCollector(),BannockCountyPermitCollector(),HaydenPermitCollector(),AdaCountyApplicationCollector(),TwinFallsCityPermitCollector(),TwinFallsCityGISCollector(),JeromePermitCollector(),BinghamCountyPermitCollector(),EmmettApprovalCollector(),JeffersonCountyApplicationCollector(),VictorPlanningCollector(),IdahoFallsPermitCollector(),KetchumApplicationCollector()]
+COLLECTORS=[BoiseDevelopmentCollector(),BoiseIssuedPermitCollector(),EaglePermitCollector(),CanyonCountyPermitCollector(),CaldwellCompassCollector(),CoeurDAleneCollector(),KootenaiCountyCollector(),PostFallsPermitCollector(),PostFallsMonthlyReportCollector(),MeridianCollector(),MeridianGISCollector(),NampaPermitCollector(),NampaCommercialCollector(),GardenCityPermitCollector(),HaileyPermitCollector(),BlackfootPermitCollector(),MoscowPermitCollector(),BannockCountyPermitCollector(),HaydenPermitCollector(),AdaCountyApplicationCollector(),TwinFallsCityPermitCollector(),TwinFallsCityGISCollector(),JeromePermitCollector(),BinghamCountyPermitCollector(),EmmettApprovalCollector(),JeffersonCountyApplicationCollector(),VictorPlanningCollector(),IdahoFallsPermitCollector(),KetchumApplicationCollector(),ValleyCountyPlanningCollector()]
 
 def _site_base_url():
     x=os.getenv('SITE_BASE_URL','').strip()
