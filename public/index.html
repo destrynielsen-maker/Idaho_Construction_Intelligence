@@ -354,7 +354,7 @@ function evidence(p){
     const dates=[...(raw.context||'').matchAll(/Issue Date:\s*(\d{1,2}\/\d{1,2}\/20\d{2})/gi)];
     return dates.length===1&&dateValue(dates[0][1])===dateValue(d)?'issued':'unverified';
   }
-  return ["Coeur d'Alene Issued Permits",'Kootenai County weekly building permit report','City of Post Falls Building Permits GIS','Meridian permit report'].includes(src)?'issued':'unverified';
+  return ["Coeur d'Alene Issued Permits",'Kootenai County weekly building permit report','City of Post Falls Building Permits GIS','City of Post Falls Monthly Issued Building Reports','Meridian permit report'].includes(src)?'issued':'unverified';
 }
 function evidenceDate(p, kind){
   return evidence(p)===kind ? (p.issued_date||'') : '';
@@ -564,6 +564,7 @@ const sourceProfiles={
   'Jefferson County':['jefferson-county-applications','Jefferson County','Building applications','Jefferson County administered structural building applications in Permit Progress'],
   'Victor':['victor-planning','City of Victor','Planning only','City of Victor land-use and subdivision case statuses in Permit Progress'],
   'Post Falls':['post-falls','Post Falls','Issued building permits','City of Post Falls rolling 90-day building permit window'],
+  'Post Falls monthly reports':['post-falls-monthly-reports','City of Post Falls monthly reports','Issued building permits','City monthly issued residential, multifamily and commercial primary buildings'],
   'Meridian':['meridian','Meridian','Issued building permits','City of Meridian building permit reports'],
   'Meridian New Construction GIS':['meridian-new-construction-gis','City of Meridian new construction GIS','Issued building permits','Verified city GIS issue dates in Permit Progress'],
   'Nampa':['nampa','Nampa','Issued building permits','City of Nampa weekly building permit reports'],

@@ -31,6 +31,10 @@ from .collectors.nampa_commercial import (
     SOURCE as NAMPA_COMMERCIAL_SOURCE, NampaCommercialCollector,
 )
 from .collectors.post_falls import PostFallsPermitCollector
+from .collectors.post_falls_reports import (
+    COLLECTOR as POST_FALLS_MONTHLY, ISSUER as POST_FALLS, SOURCE as POST_FALLS_MONTHLY_SOURCE,
+    PostFallsMonthlyReportCollector,
+)
 from .collectors.report_pages import MeridianCollector
 from .collectors.twin_falls_city import TwinFallsCityPermitCollector
 from .collectors.twin_falls_city_gis import (
@@ -76,6 +80,7 @@ SCOPED_PROGRESS_SOURCES = {
     NAMPA_COMMERCIAL_COLLECTOR: (NAMPA_ISSUER, NAMPA_COMMERCIAL_SOURCE),
     'Idaho Falls': ('Idaho Falls', IDAHO_FALLS_SOURCE),
     TWIN_FALLS_GIS: (TWIN_FALLS_ISSUER, TWIN_FALLS_GIS_SOURCE),
+    POST_FALLS_MONTHLY: (POST_FALLS, POST_FALLS_MONTHLY_SOURCE),
     KETCHUM: (KETCHUM, KETCHUM_SOURCE),
 }
 
@@ -122,7 +127,7 @@ def _verify_progress_only(issuer, result, kind):
     return latest_date
 
 
-COLLECTORS=[BoiseDevelopmentCollector(),BoiseIssuedPermitCollector(),EaglePermitCollector(),CanyonCountyPermitCollector(),CaldwellCompassCollector(),CoeurDAleneCollector(),KootenaiCountyCollector(),PostFallsPermitCollector(),MeridianCollector(),MeridianGISCollector(),NampaPermitCollector(),NampaCommercialCollector(),GardenCityPermitCollector(),HaileyPermitCollector(),BlackfootPermitCollector(),MoscowPermitCollector(),BannockCountyPermitCollector(),HaydenPermitCollector(),AdaCountyApplicationCollector(),TwinFallsCityPermitCollector(),TwinFallsCityGISCollector(),JeromePermitCollector(),BinghamCountyPermitCollector(),EmmettApprovalCollector(),JeffersonCountyApplicationCollector(),VictorPlanningCollector(),IdahoFallsPermitCollector(),KetchumApplicationCollector()]
+COLLECTORS=[BoiseDevelopmentCollector(),BoiseIssuedPermitCollector(),EaglePermitCollector(),CanyonCountyPermitCollector(),CaldwellCompassCollector(),CoeurDAleneCollector(),KootenaiCountyCollector(),PostFallsPermitCollector(),PostFallsMonthlyReportCollector(),MeridianCollector(),MeridianGISCollector(),NampaPermitCollector(),NampaCommercialCollector(),GardenCityPermitCollector(),HaileyPermitCollector(),BlackfootPermitCollector(),MoscowPermitCollector(),BannockCountyPermitCollector(),HaydenPermitCollector(),AdaCountyApplicationCollector(),TwinFallsCityPermitCollector(),TwinFallsCityGISCollector(),JeromePermitCollector(),BinghamCountyPermitCollector(),EmmettApprovalCollector(),JeffersonCountyApplicationCollector(),VictorPlanningCollector(),IdahoFallsPermitCollector(),KetchumApplicationCollector()]
 
 def _site_base_url():
     x=os.getenv('SITE_BASE_URL','').strip()
@@ -150,13 +155,13 @@ def run(root: Path):
             if getattr(c, 'replace_jurisdiction', False):
                 current_keys = {p.key for p in r.permits}
                 omitted_count = sum(p.jurisdiction == c.name and p.key not in current_keys for p in existing.values())
-            if c.name == TWIN_FALLS_GIS:
+            if c.name in {TWIN_FALLS_GIS, POST_FALLS_MONTHLY}:
                 for permit in r.permits:
                     prior = existing.get(permit.key)
                     stored = progress.permits.get(permit.key, {})
                     if ((prior and prior.issued_date != permit.issued_date)
                             or (stored.get('issue_date') and stored['issue_date'] != permit.issued_date)):
-                        raise ValueError('Twin Falls Cityworks conflicts with retained issuance evidence')
+                        raise ValueError(f'{c.name} conflicts with retained issuance evidence')
             total+=len(r.permits); qual=0
             for p in r.permits:
                 classify_permit(p); qual+=int(p.qualifies); old=existing.get(p.key)
@@ -166,6 +171,8 @@ def run(root: Path):
                     continue
                 if old and c.name == TWIN_FALLS_GIS and old.source_name != TWIN_FALLS_GIS_SOURCE:
                     continue  # retain richer, date-matched monthly report evidence
+                if old and c.name == POST_FALLS_MONTHLY:
+                    continue  # append verified IDs while retaining existing evidence and publication identity
                 if old and c.name==p.jurisdiction=='Nampa':
                     # Narrow CSS evidence can add an ID, never replace prior full source evidence.
                     if p.source_name == 'City of Nampa Civic Access':
@@ -200,7 +207,7 @@ def run(root: Path):
                             if (old and old.get('source_name') != progress_source
                                     or prior and prior != row['source_evidence']['application_complete_date']):
                                 raise ValueError('Conflicting Ketchum milestone evidence requires review')
-                    if c.name in {NAMPA_COMMERCIAL_COLLECTOR, MERIDIAN_GIS_COLLECTOR, TWIN_FALLS_GIS}:
+                    if c.name in {NAMPA_COMMERCIAL_COLLECTOR, MERIDIAN_GIS_COLLECTOR, TWIN_FALLS_GIS, POST_FALLS_MONTHLY}:
                         # A narrower issue-date check cannot replace an existing verified source.
                         progress_rows = []
                         for row in r.progress:

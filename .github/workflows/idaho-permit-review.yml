@@ -175,3 +175,25 @@ jobs:
         env:
           PYTHONPATH: src
         run: python tests/test_ketchum_collector.py --official
+  post-falls-report-controls:
+    name: Post Falls official monthly reports and retained publication
+    if: >-
+      github.event.pull_request.head.repo.full_name == github.repository &&
+      github.head_ref == 'feat/post-falls-city-report'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements.txt playwright==1.57.0
+      - run: command -v google-chrome
+      - run: node --test tests/test_permit_progress_ui.cjs
+      - name: Reconcile two read-only City export collections and replay failure
+        env:
+          PYTHONPATH: src
+          POST_FALLS_REPORTS_ENABLED: '1'
+        run: python tests/test_post_falls_monthly_reports.py --official
