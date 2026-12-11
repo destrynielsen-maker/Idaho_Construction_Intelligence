@@ -6,16 +6,19 @@ import shutil
 from collections import Counter
 from pathlib import Path
 import tempfile
+from types import SimpleNamespace
 import unittest
-from unittest.mock import patch
+from unittest.mock import Mock, patch
 import xml.etree.ElementTree as ET
 
 from idaho_permits import pipeline
 from idaho_permits.collectors.base import CollectorResult
+from idaho_permits.collectors.issued_progress import issued_progress
+from idaho_permits.collectors.post_falls_reports import COLLECTOR as POST_FALLS_MONTHLY, SOURCE as POST_FALLS_MONTHLY_SOURCE
 from idaho_permits.feeds import ISSUED_FEED
 from idaho_permits.models import Permit
 from idaho_permits.reporting import SOURCES
-from idaho_permits.storage import load_permits
+from idaho_permits.storage import load_permits, save_permits
 
 WORKTREE = Path(__file__).resolve().parents[1]
 FROZEN = WORKTREE / 'data/permits.json'
@@ -83,11 +86,11 @@ class HistoryGateTest(unittest.TestCase):
         return out
 
     def test_frozen_ledger_survives_both_omissions_and_source_errors(self):
-        post=sorted((p for p in self.seed.values() if p.jurisdiction=='Post Falls'),key=lambda p:p.issued_date)
+        post=sorted((p for p in self.seed.values() if p.source_name in SOURCES['Post Falls'][3]),key=lambda p:p.issued_date)
         county=[p for p in self.seed.values() if p.jurisdiction=='Canyon County' and p.qualifies]
         self.assertTrue(len(post)>12 and len(county)>0)
         omitted={p.key for p in post[:12]+county[:3]}
-        failed={'Eagle','Nampa'}
+        failed={'Eagle','Nampa',POST_FALLS_MONTHLY}
         with tempfile.TemporaryDirectory() as d:
             a,b=Path(d)/'full',Path(d)/'omission'
             self.replay(a,failed=failed)
@@ -117,7 +120,7 @@ class HistoryGateTest(unittest.TestCase):
                 self.assertEqual(row['first_seen_at'],prior.first_seen_at)
                 self.assertEqual((row['qualifies'],row['score'],row['sales_score']),
                                  (prior.qualifies,prior.score,prior.sales_score))
-                if key in omitted:
+                if key in omitted or prior.source_name == POST_FALLS_MONTHLY_SOURCE:
                     self.assertEqual(row,prior.to_dict())
             latest={x['source']:x for x in outcome['sources']}
             self.assertEqual(latest['Post Falls']['retained_not_observed_in_latest_pull'],12)
@@ -126,11 +129,45 @@ class HistoryGateTest(unittest.TestCase):
             by_id={row['id']: row for row in report['sources']}
             self.assertEqual(by_id['post-falls']['retained_records']-by_id['post-falls']['observed_records'],12)
             self.assertEqual(by_id['canyon-county']['retained_records']-by_id['canyon-county']['observed_records'],3)
-            for target in ('nampa','eagle'):
+            for target in ('nampa','eagle','post-falls-monthly-reports'):
                 self.assertIsNone(by_id[target]['observed_records'])
                 self.assertEqual(by_id[target]['collection_outcome'],'error')
             print(f'{len(EXPECTED_COLLECTORS)}-source frozen replay:',len(output),'retained;',len(leads),'published;',len(omitted),'omitted preserved;',
                    {k:len(v) for k,v in feeds.items()},'source hashes SHA-256',self.seed_digest)
+
+    def test_post_falls_gis_overlap_preserves_prior_monthly_evidence_on_omission_and_failure(self):
+        gis_name = next(iter(SOURCES['Post Falls'][3]))
+        prior_gis = next(p for p in self.seed.values() if p.source_name == gis_name)
+        prior_monthly = self.seed['ID:POST FALLS:BLDC-26-91']
+        self.assertEqual(prior_monthly.source_name, POST_FALLS_MONTHLY_SOURCE)
+        gis_view = copy.deepcopy(prior_monthly)
+        gis_view.source_name = gis_name
+        gis_view.source_url = 'https://example.test/gis'
+        conflict = copy.deepcopy(gis_view)
+        conflict.issued_date = '2026-10-01'
+        gis = SimpleNamespace(name='Post Falls', replace_jurisdiction=True, collect=Mock(side_effect=[
+            CollectorResult('Post Falls', gis_view.source_url, [gis_view], progress=[issued_progress(gis_view)],
+                            progress_source_name=gis_name, progress_complete=True),
+            CollectorResult('Post Falls', conflict.source_url, [conflict], progress=[issued_progress(conflict)],
+                            progress_source_name=gis_name, progress_complete=True),
+        ]))
+        monthly = SimpleNamespace(name=POST_FALLS_MONTHLY, collect=Mock(side_effect=TimeoutError('Fixture offline')))
+        expected = {p.key: p.to_dict() for p in (prior_gis, prior_monthly)}
+        with tempfile.TemporaryDirectory() as directory:
+            root=Path(directory)
+            store=root/'data'/'permits.json'
+            save_permits(store, [prior_gis, prior_monthly], '2026-12-11T12:00:00+00:00')
+            shutil.copy2(WORKTREE/'data'/'permit-progress.json', root/'data'/'permit-progress.json')
+            with patch.object(pipeline, 'COLLECTORS', [gis, monthly]):
+                completed = pipeline.run(root)
+                self.assertEqual(completed['sources'][0]['retained_not_observed_in_latest_pull'], 1)
+                self.assertEqual(completed['sources'][1]['status'], 'error')
+                failed = pipeline.run(root)
+                self.assertEqual([source['status'] for source in failed['sources']], ['error', 'error'])
+            self.assertEqual({key: p.to_dict() for key,p in load_permits(store).items()}, expected)
+            progress = keyed(read_docs(root/'public'/'data'/'permit-progress.json')['permits'])
+            self.assertEqual(progress[prior_monthly.key]['source_url'], prior_monthly.source_url)
+            self.assertEqual(progress[prior_monthly.key]['issue_date'], prior_monthly.issued_date)
 
     def test_duplicate_ledger_fails_before_any_generated_write(self):
         p=next(iter(self.seed.values())).to_dict()
