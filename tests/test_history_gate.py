@@ -21,7 +21,7 @@ WORKTREE = Path(__file__).resolve().parents[1]
 FROZEN = WORKTREE / 'data/permits.json'
 EXPECTED_COLLECTORS = (
     'Boise', 'Boise Issued Building Permits', 'Eagle', 'Canyon County', 'Caldwell',
-    "Coeur d'Alene", 'Kootenai County', 'Post Falls', 'Meridian', 'Meridian New Construction GIS',
+    "Coeur d'Alene", 'Kootenai County', 'Post Falls', 'Post Falls monthly reports', 'Meridian', 'Meridian New Construction GIS',
     'Nampa', 'Nampa Commercial',
     'Garden City', 'Hailey', 'Blackfoot', 'Moscow', 'Bannock County', 'Hayden', 'Ada County', 'Twin Falls',
     'Twin Falls Cityworks', 'Jerome',

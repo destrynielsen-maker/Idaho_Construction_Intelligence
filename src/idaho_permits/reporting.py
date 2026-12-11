@@ -25,6 +25,8 @@ SOURCES = {
     TWIN_FALLS_GIS: ('twin-falls-city-gis', 'City of Twin Falls Cityworks', 'issued', {TWIN_FALLS_GIS_SOURCE}),
     'Jerome': ('jerome', 'City of Jerome', 'issued', {'City of Jerome monthly issued building permit report'}),
     'Post Falls': ('post-falls', 'Post Falls', 'issued', {'City of Post Falls Building Permits GIS'}),
+    'Post Falls monthly reports': ('post-falls-monthly-reports', 'City of Post Falls monthly reports', 'issued',
+                                  {'City of Post Falls Monthly Issued Building Reports'}),
     'Meridian': ('meridian', 'Meridian', 'issued', {'Meridian permit report'}),
     MERIDIAN_GIS_COLLECTOR: ('meridian-new-construction-gis', 'City of Meridian new construction GIS', 'issued', set()),
     'Nampa': ('nampa', 'Nampa', 'issued', {'Nampa weekly permit activity report','Nampa permit report'}),
@@ -56,6 +58,7 @@ COVERAGE = {
     TWIN_FALLS_GIS: 'City of Twin Falls · previous-month primary building permits and current-month open commercial and multifamily permits',
     'Jerome': 'City of Jerome · monthly issued new single-family homes and commercial or industrial buildings',
     'Post Falls': 'City of Post Falls · rolling 90-day building permit window',
+    'Post Falls monthly reports': 'City of Post Falls · completed monthly reports for issued residential, multifamily and commercial primary buildings',
     'Meridian': 'City of Meridian · building permit reports',
     MERIDIAN_GIS_COLLECTOR: 'City of Meridian · verified GIS new-building issuance in Permit Progress',
     'Nampa': 'City of Nampa · weekly building permit reports',
@@ -76,7 +79,7 @@ EASTERN_GAPS = (
     ('eastern-idaho-issued-gap', 'Eastern Idaho coverage gaps', 'uncovered',
      'Rexburg and Pocatello city-issued permits not collected here'),
 )
-EXPLICIT_REPORT_DATES = {'Meridian','Nampa','Post Falls','Eagle','Garden City','Hailey','Blackfoot','Moscow','Bannock County','Hayden','Twin Falls','Jerome','Bingham County','Idaho Falls', NAMPA_COMMERCIAL_COLLECTOR, MERIDIAN_GIS_COLLECTOR, TWIN_FALLS_GIS}
+EXPLICIT_REPORT_DATES = {'Meridian','Nampa','Post Falls','Post Falls monthly reports','Eagle','Garden City','Hailey','Blackfoot','Moscow','Bannock County','Hayden','Twin Falls','Jerome','Bingham County','Idaho Falls', NAMPA_COMMERCIAL_COLLECTOR, MERIDIAN_GIS_COLLECTOR, TWIN_FALLS_GIS}
 
 def prior_status(path: Path):
     try:
@@ -198,7 +201,7 @@ def reporting_report(statuses, observations, permits, original_ids, previous, no
         if progress_only:
             retained = status.get('progress_retained_records', old.get('retained_records'))
         retained_date = None
-        if name in {'Eagle', 'Post Falls', 'Idaho Falls', TWIN_FALLS_GIS}:
+        if name in {'Eagle', 'Post Falls', 'Post Falls monthly reports', 'Idaho Falls', TWIN_FALLS_GIS}:
             retained_dates = [d for p in retained_rows.values() if (d := authoritative_date(name, p, today))]
             if name == 'Eagle':
                 # An incomplete official PDF may establish a date without

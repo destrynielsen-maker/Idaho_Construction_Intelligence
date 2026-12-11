@@ -10,7 +10,7 @@
 - Ketchum: the City publishes cumulative [Construction Activity Reports](https://ketchumidaho.gov/225/Construction-Activity-Report). Permit Progress retains the `Date Application Complete`, site, and explicit residential or multifamily new-construction type as printed. Issuance, inspection dates, and current stage remain unknown. For the November 2026 edition, the accepted annual scope is January–November. The November section contains one conflicting date for `26-KET-00399`, which is held for review. The automated source uses the published crawl delay and verifies the report counts or construction-cost totals by month.
 
 ## Expansion queue
-Canyon County is the next Treasure Valley target. Caldwell, Star, Middleton, Post Falls, Twin Falls and Pocatello remain in the public source directory and are intentionally not scraped until an unattended collection path is verified.
+Canyon County is the next Treasure Valley target. Caldwell, Star, Middleton, Twin Falls and Pocatello remain in the public source directory for qualifying sources without verified unattended collection.
 
 ## Prospecting rules
 Keep: new single-family, duplex/fourplex/townhome, multifamily/apartments, commercial new construction, shells, warehouse/industrial, hotel/hospitality, mixed-use.
@@ -40,3 +40,8 @@ deduplicate by permit key. Recovery is fixture-tested, not live-confirmed.
 - Nampa: use City Permit Activity Type PDFs with matching issue-report periods and in-period dates. A City-linked fallback can still be stale. Contractor organization requires a single explicit registered-building-contractor/Associated Company pairing, not the applicant or owner or independent GC verification. Permit history and first-seen timestamps are retained.
 
 Idaho Falls uses the city's public Cityworks GIS layer for a rolling 30-day window of issued residential and commercial new-construction permits. Dates come from the explicit issue timestamp in Mountain time, and each record links to its official case. Residential records without a verified housing subtype appear in Permit Progress. Source coverage follows the city issuing authority.
+### Post Falls monthly issued building reports
+
+The [City building department](https://postfalls.gov/175/Building) posts the latest monthly OpenGov report. Its residential and commercial new-construction tables link to permit-level public exports through **Details → Export CSV → Records**. The collector uses the latest two completed months present in the edition and reconciles every exported row in those months against the edition’s printed building-type totals. The prior edition can point to the same live export, so the edition counts set the verified window.
+
+The November 2026 edition reconciles 62 October and November rows, including 58 primary residential, multifamily, and commercial buildings. The latest primary issue date is November 25. Use the official record ID, issue date, work type, building type, and address to match an exported record. The City records some multifamily work under the commercial permit record type. City-reported contractor names carry that label, and inspection, supplying-dealer, and procurement details remain unknown. The rolling City GIS and the monthly exports remain independently reported under the same permit-issuing authority. Existing keys and issue evidence stay intact when the sources overlap or the new source fails.
