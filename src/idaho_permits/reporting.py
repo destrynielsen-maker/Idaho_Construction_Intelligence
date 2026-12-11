@@ -5,6 +5,7 @@ from pathlib import Path
 from .collectors.canyon_progress import LAYER_URL as CANYON_TRACKER, canyon_utc_civil
 from .collectors.fruitland_reviewed import ISSUER as FRUITLAND, SOURCE as FRUITLAND_SOURCE
 from .collectors.idaho_falls import SOURCE as IDAHO_FALLS_SOURCE
+from .collectors.ketchum import ISSUER as KETCHUM
 from .collectors.meridian_gis import COLLECTOR as MERIDIAN_GIS_COLLECTOR
 from .collectors.nampa_commercial import COLLECTOR as NAMPA_COMMERCIAL_COLLECTOR
 from .collectors.twin_falls_city_gis import COLLECTOR as TWIN_FALLS_GIS, SOURCE as TWIN_FALLS_GIS_SOURCE
@@ -38,6 +39,7 @@ SOURCES = {
     'Jefferson County': ('jefferson-county-applications', 'Jefferson County', 'application', set()),
     'Victor': ('victor-planning', 'City of Victor', 'planning', set()),
     'Idaho Falls': ('idaho-falls-issued', 'City of Idaho Falls', 'issued', {IDAHO_FALLS_SOURCE}),
+    KETCHUM: ('ketchum-application-complete', 'City of Ketchum', 'application', set()),
 }
 
 COVERAGE = {
@@ -68,6 +70,7 @@ COVERAGE = {
     'Jefferson County': 'Jefferson County · county-administered structural building applications in Permit Progress',
     'Victor': 'City of Victor · published land-use and subdivision case status in Permit Progress',
     'Idaho Falls': 'City of Idaho Falls · 30-day Cityworks issued new buildings',
+    KETCHUM: 'City of Ketchum · year-to-date application completion dates for primary buildings',
 }
 EASTERN_GAPS = (
     ('eastern-idaho-issued-gap', 'Eastern Idaho coverage gaps', 'uncovered',
@@ -165,7 +168,8 @@ def reporting_report(statuses, observations, permits, original_ids, previous, no
         progress_only = status.get('progress_only') is True
         has_evidence=bool(observed or report_date or (name == 'Idaho Falls' and status.get('progress_success_at'))
                           or (name == TWIN_FALLS_GIS and status.get('report_period_end')))
-        scoped_success = (name == NAMPA_COMMERCIAL_COLLECTOR and state == 'degraded'
+        scoped_success = ((name == NAMPA_COMMERCIAL_COLLECTOR and state == 'degraded'
+                           or name == KETCHUM and state in {'degraded', 'stale'})
                           and bool(status.get('progress_success_at')))
         partial=state in {'degraded','stale'} and has_evidence
         succeeded=state=='ok' and has_evidence

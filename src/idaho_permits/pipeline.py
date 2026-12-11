@@ -19,6 +19,7 @@ from .collectors.garden_city import GardenCityPermitCollector
 from .collectors.hailey import HaileyPermitCollector
 from .collectors.hayden import HaydenPermitCollector
 from .collectors.idaho_falls import IdahoFallsPermitCollector, SOURCE as IDAHO_FALLS_SOURCE
+from .collectors.ketchum import ISSUER as KETCHUM, SOURCE as KETCHUM_SOURCE, KetchumApplicationCollector
 from .collectors.jefferson_county import JeffersonCountyApplicationCollector
 from .collectors.jerome import JeromePermitCollector
 from .collectors.kootenai_county import KootenaiCountyCollector
@@ -75,6 +76,7 @@ SCOPED_PROGRESS_SOURCES = {
     NAMPA_COMMERCIAL_COLLECTOR: (NAMPA_ISSUER, NAMPA_COMMERCIAL_SOURCE),
     'Idaho Falls': ('Idaho Falls', IDAHO_FALLS_SOURCE),
     TWIN_FALLS_GIS: (TWIN_FALLS_ISSUER, TWIN_FALLS_GIS_SOURCE),
+    KETCHUM: (KETCHUM, KETCHUM_SOURCE),
 }
 
 
@@ -120,7 +122,7 @@ def _verify_progress_only(issuer, result, kind):
     return latest_date
 
 
-COLLECTORS=[BoiseDevelopmentCollector(),BoiseIssuedPermitCollector(),EaglePermitCollector(),CanyonCountyPermitCollector(),CaldwellCompassCollector(),CoeurDAleneCollector(),KootenaiCountyCollector(),PostFallsPermitCollector(),MeridianCollector(),MeridianGISCollector(),NampaPermitCollector(),NampaCommercialCollector(),GardenCityPermitCollector(),HaileyPermitCollector(),BlackfootPermitCollector(),MoscowPermitCollector(),BannockCountyPermitCollector(),HaydenPermitCollector(),AdaCountyApplicationCollector(),TwinFallsCityPermitCollector(),TwinFallsCityGISCollector(),JeromePermitCollector(),BinghamCountyPermitCollector(),EmmettApprovalCollector(),JeffersonCountyApplicationCollector(),VictorPlanningCollector(),IdahoFallsPermitCollector()]
+COLLECTORS=[BoiseDevelopmentCollector(),BoiseIssuedPermitCollector(),EaglePermitCollector(),CanyonCountyPermitCollector(),CaldwellCompassCollector(),CoeurDAleneCollector(),KootenaiCountyCollector(),PostFallsPermitCollector(),MeridianCollector(),MeridianGISCollector(),NampaPermitCollector(),NampaCommercialCollector(),GardenCityPermitCollector(),HaileyPermitCollector(),BlackfootPermitCollector(),MoscowPermitCollector(),BannockCountyPermitCollector(),HaydenPermitCollector(),AdaCountyApplicationCollector(),TwinFallsCityPermitCollector(),TwinFallsCityGISCollector(),JeromePermitCollector(),BinghamCountyPermitCollector(),EmmettApprovalCollector(),JeffersonCountyApplicationCollector(),VictorPlanningCollector(),IdahoFallsPermitCollector(),KetchumApplicationCollector()]
 
 def _site_base_url():
     x=os.getenv('SITE_BASE_URL','').strip()
@@ -190,6 +192,14 @@ def run(root: Path):
                     coverage_end = coverage_end or r.latest_issued_date  # legacy latest-date display only
                 try:
                     progress_rows = r.progress
+                    if c.name == KETCHUM:
+                        for row in progress_rows:
+                            key = f"ID:{issuer.upper()}:{row['permit_id']}"
+                            old = progress.permits.get(key, {})
+                            prior = old.get('source_evidence', {}).get('application_complete_date')
+                            if (old and old.get('source_name') != progress_source
+                                    or prior and prior != row['source_evidence']['application_complete_date']):
+                                raise ValueError('Conflicting Ketchum milestone evidence requires review')
                     if c.name in {NAMPA_COMMERCIAL_COLLECTOR, MERIDIAN_GIS_COLLECTOR, TWIN_FALLS_GIS}:
                         # A narrower issue-date check cannot replace an existing verified source.
                         progress_rows = []
@@ -204,7 +214,7 @@ def run(root: Path):
                         complete=r.progress_complete,
                         coverage_end=coverage_end,
                         coverage_start=r.progress_coverage_start,
-                        latest_official_record_date=r.latest_issued_date,
+                        latest_official_record_date=r.progress_latest_record_date or r.latest_issued_date,
                         default_issuer=('ID', issuer))
                 except ValueError:
                     status['progress_error'] = 'The source returned invalid or conflicting progress evidence.'
@@ -221,7 +231,7 @@ def run(root: Path):
                         if r.progress_complete:
                             status['progress_success_at'] = observed_at
                             if progress_kind == 'application':
-                                status['latest_application_date'] = r.progress_coverage_end
+                                status['latest_application_date'] = r.progress_latest_record_date or r.progress_coverage_end
             statuses.append(status); observations[r.source]=r.permits
         except Exception as e:
             failure = {'source':c.name,'status':'error','records_seen':0,'qualifying_records':0,'source_url':getattr(c,'pdf_url',getattr(c,'landing_url','')),'note':f'{type(e).__name__}: {e}'}
