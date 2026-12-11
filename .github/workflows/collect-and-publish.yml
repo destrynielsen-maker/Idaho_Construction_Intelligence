@@ -29,6 +29,13 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: refs/heads/main
+      - name: Record the collection baseline
+        id: collection-base
+        run: |
+          revision=$(git rev-parse HEAD)
+          printf 'revision=%s\n' "$revision" >> "$GITHUB_OUTPUT"
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -59,6 +66,8 @@ jobs:
         run: python -m idaho_permits.main
       - name: Collection results
         shell: python
+        env:
+          COLLECTION_BASE: ${{ steps.collection-base.outputs.revision }}
         run: |
           import json
           import os
@@ -78,6 +87,7 @@ jobs:
               '# Idaho Construction Intelligence — Collection Results',
               '',
               f'**Generated:** {generated}',
+              f'**Collection revision:** `{os.environ["COLLECTION_BASE"]}`',
               '',
               f'**Qualifying permits:** {len(permits):,}  ',
               f'**Single family:** {counts.get("SINGLE_FAMILY",0):,}  ',
@@ -105,7 +115,10 @@ jobs:
 
           Path(os.environ['GITHUB_STEP_SUMMARY']).write_text('\n'.join(lines) + '\n', encoding='utf-8')
       - name: Persist permit history and generated site
+        env:
+          COLLECTION_BASE: ${{ steps.collection-base.outputs.revision }}
         run: |
+          python scripts/check_refresh_base.py "$COLLECTION_BASE"
           test -s public/data/permit-progress.json
           git config user.name github-actions[bot]
           git config user.email 41898282+github-actions[bot]@users.noreply.github.com
@@ -119,9 +132,7 @@ jobs:
             exit 0
           fi
           git commit -m "Update Idaho permit intelligence"
-          git fetch origin main
-          git rebase origin/main
-          git push origin HEAD:main
+          git push origin HEAD:refs/heads/main
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
       - name: Upload Pages artifact
