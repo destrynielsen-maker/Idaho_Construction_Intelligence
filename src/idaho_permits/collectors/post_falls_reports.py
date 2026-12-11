@@ -100,13 +100,14 @@ def _source_data():
         try:
             page = browser.new_page()
             _open(page, LANDING, re.compile(re.escape(LANDING)))
-            first = page.get_by_role('link', name=MONTH_LINK).first
-            title = first.inner_text(timeout=15_000)
+            links = page.locator('a[href^="https://stories.opengov.com/postfalls/published/"]').filter(has_text=MONTH_LINK)
+            first = links.first
+            title = ' '.join((first.text_content(timeout=15_000) or '').split())
             story = first.get_attribute('href') or ''
             _open(page, story, STORY)
             source_title = page.title()
             edition = re.fullmatch(r'CDV Monthly Report (' + '|'.join(calendar.month_name[1:]) + r') (20\d{2})', source_title)
-            if not edition or MONTH_LINK.fullmatch(title).group(1) != edition.group(1):
+            if not edition or not MONTH_LINK.fullmatch(title) or MONTH_LINK.fullmatch(title).group(1) != edition.group(1):
                 raise ValueError('Post Falls City report month disagrees with its archive label')
             page.get_by_text(_view_title('Commercial'), exact=True).first.wait_for(timeout=25_000)
             tables = [_report_grid(page, group) for group in REPORTS]
