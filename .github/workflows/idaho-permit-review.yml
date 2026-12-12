@@ -25,6 +25,11 @@ jobs:
       - run: python -m unittest discover -s tests -v
         env:
           PYTHONPATH: src
+      - name: Verify Idaho dashboard geography and CSV behavior
+        if: github.head_ref == 'feat/idaho-county-city-autocomplete'
+        run: |
+          node --check public/assets/permit-geography-v1.js
+          node --test tests/test_permit_progress_ui.cjs
   review-exact-drafts:
     # Run the immutable sibling-draft snapshots on this review PR only.
     if: github.head_ref == 'scout/idaho-meridian-only'
