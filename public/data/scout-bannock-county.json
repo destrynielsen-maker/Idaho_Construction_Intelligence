@@ -1,10 +1,23 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T06:53:56+00:00",
+  "generated_at": "2026-12-12T07:20:40+00:00",
   "issuer": "Bannock County",
-  "issue_date_start": "2026-09-13",
-  "issue_date_end": "2026-12-11",
+  "issue_date_start": "2026-09-14",
+  "issue_date_end": "2026-12-12",
   "permits": [
+    {
+      "key": "ID:BANNOCK COUNTY:A-26-2",
+      "state": "ID",
+      "issuer": "Bannock County",
+      "permit_id": "A-26-2",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-06",
+      "project_name": null,
+      "source_url": "https://www.bannockcounty.gov/wp-content/uploads/2026/11/OCTOBER-2026-MONTHLY-BUILDING-PERMIT-REPORT.pdf#page=1",
+      "named_parties": []
+    },
     {
       "key": "ID:BANNOCK COUNTY:RDP-26-61",
       "state": "ID",
