@@ -1,9 +1,11 @@
+from .collectors.elmore_county import LANDING as ELMORE_PLANNING
 from .collectors.idaho_falls import LAYER_URL as IDAHO_FALLS_LAYER
 from .collectors.ketchum import LANDING as KETCHUM_REPORTS
 from .collectors.fruitland_reviewed import ARCHIVE_URL as FRUITLAND_ARCHIVE
 from .collectors.valley_county import LANDING as VALLEY_PLANNING
 
 SOURCES = [
+ {'market':'Elmore County','grade':'A current planning agenda','mode':'automated-pdf','url':ELMORE_PLANNING,'use':'County agenda case IDs and meeting schedules in Permit Progress; current bulletin with retained history and partial archive coverage'},
  {'market':'Valley County','grade':'A planning agenda','mode':'automated-report','url':VALLEY_PLANNING,'use':'County Planning and Zoning Commission agenda case IDs and meeting observations in Permit Progress'},
  {'market':'Ketchum','grade':'A applications','mode':'automated-pdf','url':KETCHUM_REPORTS,'use':'City application completion dates for primary buildings, in Permit Progress'},
  {'market':'Meridian','grade':'A+','mode':'automated-report','url':'https://about.meridiancity.org/community-development/building/construction-reports/','use':'Weekly construction reports'},
