@@ -1,5 +1,9 @@
 # Idaho source notes
 
+## Bonneville County Planning and Zoning hearings
+
+Bonneville County links its [public hearings app](https://www.bonnevillecountyidaho.gov/public-hearings) from the County department. Permit Progress records the exact case IDs for preliminary plats and rezonings on dated Planning and Zoning agenda tabs. The app rotates its current notices. Several views can describe the same case and agenda date, so the cleaner official case view supplies the evidence for one observation. The County's [December 2 Ellis Acres case](https://experience.arcgis.com/experience/9934db3a91a440769439fd1053046d4a/?views=PLT26-1985%3A-Ellis-Acres-Subdivision-pg-1-of-2) is the initial control, alongside two rezones. The December 9 agenda was reviewed and supplied no eligible preliminary plat or rezone. The County hearing page is the place to check for the next edition. These titles and hearing dates convey published agenda listings. County-issued building permits require a separate source.
+
 ## Automated sources
 - Boise Development Tracker: official City of Boise `Development_Tracker_Open_Data` FeatureServer. Updated daily and treated as an **early-lead planning source**, not an issued-building-permit source. Records retain Boise's stable record ID, project name, planning status, address, planning type, description, area and direct Accela link when available. These records are stored with `stage=PLANNING` so downstream users can distinguish pre-permit opportunities from issued permits.
 - Eagle: official City of Eagle iWorQ public permit portal. The live collector reads the current permit listing, keeps only `Building Residential` / `Building Commercial` records, and checks permit-detail scope before the shared classifier can promote a record as new construction. Trade permits remain excluded. Eagle's Laserfiche weekly reports remain the official historical/backfill path.

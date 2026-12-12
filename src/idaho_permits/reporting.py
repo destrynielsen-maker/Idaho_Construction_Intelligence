@@ -5,6 +5,7 @@ from pathlib import Path
 from .collectors.canyon_progress import LAYER_URL as CANYON_TRACKER, canyon_utc_civil
 from .collectors.fruitland_reviewed import ISSUER as FRUITLAND, SOURCE as FRUITLAND_SOURCE
 from .collectors.elmore_county import ISSUER as ELMORE_COUNTY
+from .collectors.bonneville import ISSUER as BONNEVILLE
 from .collectors.rexburg import ISSUER as REXBURG
 from .collectors.idaho_falls import SOURCE as IDAHO_FALLS_SOURCE
 from .collectors.ketchum import ISSUER as KETCHUM
@@ -47,6 +48,7 @@ SOURCES = {
     VALLEY_COUNTY: ('valley-county-agendas', 'Valley County Planning and Zoning Commission', 'planning', set()),
     ELMORE_COUNTY: ('elmore-county-agenda', 'Elmore County Planning and Zoning Commission', 'planning', set()),
     MCCALL: ('mccall-planning-agendas', 'City of McCall Planning and Zoning Commission', 'planning', set()),
+    BONNEVILLE: ('bonneville-county-hearings', 'Bonneville County Planning and Zoning hearings', 'planning', set()),
     REXBURG: ('rexburg-council-agendas', 'City of Rexburg Council agenda listings', 'planning', set()),
     'Idaho Falls': ('idaho-falls-issued', 'City of Idaho Falls', 'issued', {IDAHO_FALLS_SOURCE}),
     KETCHUM: ('ketchum-application-complete', 'City of Ketchum', 'application', set()),
@@ -83,6 +85,7 @@ COVERAGE = {
     VALLEY_COUNTY: 'Valley County · official county planning agenda listings during the preceding 90 days',
     ELMORE_COUNTY: 'Elmore County · official current County meeting agenda and individually retained prior cases',
     MCCALL: 'City of McCall · Planning and Zoning agenda case listings within city limits',
+    BONNEVILLE: 'Bonneville County · current Planning and Zoning preliminary plat and rezone listings',
     REXBURG: 'City of Rexburg · explicit planning case IDs in linked City Council agendas',
     'Idaho Falls': 'City of Idaho Falls · 30-day Cityworks issued new buildings',
     KETCHUM: 'City of Ketchum · year-to-date application completion dates for primary buildings',
@@ -184,7 +187,7 @@ def reporting_report(statuses, observations, permits, original_ids, previous, no
         has_evidence=bool(observed or report_date or (name == 'Idaho Falls' and status.get('progress_success_at'))
                           or (name == TWIN_FALLS_GIS and status.get('report_period_end')))
         scoped_success = ((name == NAMPA_COMMERCIAL_COLLECTOR and state == 'degraded'
-                           or name in {KETCHUM, ELMORE_COUNTY, MCCALL} and state in {'degraded', 'stale'})
+                           or name in {KETCHUM, ELMORE_COUNTY, MCCALL, BONNEVILLE} and state in {'degraded', 'stale'})
                           and bool(status.get('progress_success_at')))
         partial=state in {'degraded','stale'} and has_evidence
         succeeded=state=='ok' and has_evidence

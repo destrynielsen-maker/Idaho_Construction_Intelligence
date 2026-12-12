@@ -9,6 +9,7 @@ from tempfile import NamedTemporaryFile
 from urllib.parse import urlsplit
 from zoneinfo import ZoneInfo
 
+from .collectors.bonneville import AGENDA_URL as BONNEVILLE_AGENDA_URL
 from .collectors.rexburg import AGENDA_URL as REXBURG_AGENDA_URL
 
 DATE_FIELDS = ('received_date', 'review_date', 'issue_date', 'closed_date')
@@ -26,6 +27,7 @@ AGENDA_EVIDENCE = {
     'Elmore County': ELMORE_AGENDA_PDF + r'#page=[1-9]\d*',
     'McCall': r'https://www\.mccall\.id\.us/AgendaCenter/ViewFile/Item/\d+\?fileID=\d+#page=[1-9]\d*',
     'Rexburg': REXBURG_AGENDA_URL,
+    'Bonneville County': BONNEVILLE_AGENDA_URL,
 }
 PARTY_ROLES = {'owner', 'developer', 'builder', 'general_contractor', 'contractor',
                'licensed_professional', 'framing_contractor', 'manufacturer'}
@@ -110,7 +112,8 @@ def _agenda_history(values):
             raise ValueError('Unexpected official planning agenda observation')
         day = _iso_date(observation.get('meeting_date'))
         link = _source_url(observation.get('source_url'))
-        field = 'content_sha256' if re.fullmatch(REXBURG_AGENDA_URL, link) else 'pdf_sha256'
+        html_agendas = re.fullmatch(REXBURG_AGENDA_URL, link) or re.fullmatch(BONNEVILLE_AGENDA_URL, link)
+        field = 'content_sha256' if html_agendas else 'pdf_sha256'
         digest = observation.get(field)
         if set(observation) != {'meeting_date', 'source_url', field}:
             raise ValueError('Unexpected official planning agenda observation')

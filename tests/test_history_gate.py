@@ -29,6 +29,7 @@ EXPECTED_COLLECTORS = (
     'Garden City', 'Hailey', 'Blackfoot', 'Moscow', 'Bannock County', 'Hayden', 'Ada County', 'Twin Falls',
     'Twin Falls Cityworks', 'Jerome',
     'Bingham County', 'Emmett', 'Jefferson County', 'Victor', 'Idaho Falls', 'Ketchum', 'Valley County', 'Elmore County', 'McCall', 'Rexburg',
+    'Bonneville County',
 )
 
 def keyed(rows):
