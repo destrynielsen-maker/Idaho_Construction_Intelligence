@@ -4,6 +4,7 @@ from .collectors.ketchum import LANDING as KETCHUM_REPORTS
 from .collectors.rexburg import LANDING as REXBURG_AGENDAS
 from .collectors.fruitland_reviewed import ARCHIVE_URL as FRUITLAND_ARCHIVE
 from .collectors.mccall import LANDING as MCCALL_PLANNING
+from .collectors.driggs import INDEX as DRIGGS_PLANNING
 from .collectors.valley_county import LANDING as VALLEY_PLANNING
 
 SOURCES = [
@@ -48,6 +49,7 @@ SOURCES = [
  {'market':'Emmett','grade':'A','mode':'automated-pdf','url':'https://www.cityofemmett.org/building-permits-issued','use':'City monthly new-home building approvals for Permit Progress, with explicit approval dates'},
  {'market':'Jefferson County','grade':'A','mode':'automated-pdf','url':'https://www.jcgov.us/571/Monthly-Building-Statistic-Reports','use':'County-administered structural building application receipts, including selected Menan and Lewisville records'},
  {'market':'Victor','grade':'A','mode':'automated-planning','url':'https://victoridaho.gov/departments/planning-building/pending-applications-projects','use':'City land-use and subdivision case status in Permit Progress; official event dates are unavailable'},
+ {'market':'Driggs','grade':'A','mode':'automated-planning','url':DRIGGS_PLANNING,'use':'City project IDs and selected official planning status updates. The project index does not supply a complete official activity window.'},
  {'market':'Twin Falls County','grade':'A issued preview','mode':'rep-report','url':'https://twinfallscounty.org/building_department/monthly_permits/','use':'Known issued PDFs are accessible; monthly report index returns HTTP 406 from GitHub Actions'},
  {'market':'Kuna','grade':'B manual-detail','mode':'rep-report','url':'https://www.kunacity.id.gov/242/Building-Permit-Reports','use':'Monthly permit reports; confirm authoritative issue date and status before automation'},
  {'market':'Teton County, ID','grade':'B manual-detail','mode':'rep-report','url':'https://tetoncountyidaho.gov/departments/building_department/monthly_permit_reports.php','use':'Monthly permit data; confirm issuance and distinguish county permits from municipality rows'},
