@@ -6,54 +6,153 @@ const vm = require('node:vm');
 const root = path.resolve(__dirname, '..');
 const html = fs.readFileSync(path.join(root, 'public/index.html'), 'utf8');
 const script = html.match(/<script>([\s\S]+)<\/script>/)[1].replace(/\nboot\(\)[\s\S]*$/, '');
+const model = require('../public/assets/idaho-dashboard-records.js');
 const payload = JSON.parse(fs.readFileSync(path.join(root, 'public/data/permits.json')));
 const progress = JSON.parse(fs.readFileSync(path.join(root, 'public/data/permit-progress.json')));
+const today = payload.generated_at.slice(0, 10);
+
+function selectedValue(id) {
+  const menu = html.match(new RegExp('<select id="' + id + '"[^>]*>([\\s\\S]*?)</select>'))?.[1];
+  return menu?.match(/<option value="([^"]*)"[^>]*\bselected\b/)?.[1] || '';
+}
+
+function fixture(url) {
+  if (url.startsWith('data/permits.json')) return payload;
+  if (url.startsWith('data/permit-progress.json')) return progress;
+  return {collector_status: [], directory: []};
+}
 
 function runner({withDetails = false, fetcher} = {}) {
   const elements = new Map();
   let geoRestricted = false;
   const element = id => {
-    if (!elements.has(id)) elements.set(id, {value: id === 'days' ? '30' : id === 'minScore' ? '30' : '',
+    if (!elements.has(id)) elements.set(id, {value: selectedValue(id),
       innerHTML: '', textContent: '', events: {}, addEventListener(name, cb) {this.events[name] = cb;}, insertAdjacentHTML() {}});
     return elements.get(id);
   };
   const document = {querySelector: s => element(s.slice(1)), querySelectorAll: () => []};
-  const D = Date; class FixedDate extends D {constructor(...args) {super(...(args.length ? args : ['2026-12-12T16:00:00Z']));}}
-  const window = {PermitGeography: {mount: () => ({setRecords() {}, clear() {geoRestricted = false;}, matches: p => !geoRestricted || p.jurisdiction === 'Boise'})}};
+  const D = Date; class FixedDate extends D {constructor(...args) {super(...(args.length ? args : [today+'T16:00:00Z']));}}
+  const window = {IdahoDashboardRecords: model,
+    PermitGeography: {mount: () => ({setRecords() {}, clear() {geoRestricted = false;}, matches: p => !geoRestricted || p.jurisdiction === 'Boise'})}};
   if (withDetails) window.IdahoPermitDetails = detailsRuntime().api;
   const context = vm.createContext({window, document, Date: FixedDate, URL, Intl,
-    fetch: fetcher || (async url => ({ok: true, json: async () => url.startsWith('data/permits.json') ? payload : {collector_status: [], directory: []}}))});
+    fetch: fetcher || (async url => ({ok: true, json: async () => fixture(url)}))});
   vm.runInContext(script, context);
   return {context, element, restrict: () => {geoRestricted = true;}};
 }
 
-test('every published opportunity is reachable and the full filtered export equals matching rows', async () => {
+function matching(context) {
+  return JSON.parse(vm.runInContext('JSON.stringify(matchingRows.map(p=>p.key))', context));
+}
+
+function exported(context) {
+  const rows = [];
+  let cells = [];
+  const csv = vm.runInContext('csvText(matchingRows)', context);
+  for (const [, field, separator] of csv.matchAll(/"((?:[^"]|"")*)"([,\r])/g)) {
+    cells.push(field.replaceAll('""', '"'));
+    if (separator === '\r') {
+      rows.push(cells);
+      cells = [];
+    }
+  }
+  const headers = rows.shift();
+  assert.ok(headers);
+  assert.equal(cells.length, 0);
+  return rows.map(row => {
+    assert.equal(row.length, headers.length);
+    return Object.fromEntries(headers.map((header, index) => [header, row[index]]));
+  });
+}
+
+function choose(element, id, value) {
+  element(id).value = value;
+  element(id).events.change();
+}
+
+const numberText = element => Number(element.textContent.replaceAll(',', ''));
+
+test('the complete building ledger opens by default while source and progress sections start collapsed', async () => {
+  for (const id of ['source-coverage', 'collector-health', 'permit-progress', 'data-notes']) {
+    const summary = html.match(new RegExp('<details id="' + id + '"[^>]*>'))?.[0];
+    assert.ok(summary && !/\bopen\b/.test(summary), id);
+    assert.ok(html.indexOf(summary) > html.indexOf('id="permit-results"'), id);
+  }
+  const {context, element} = runner();
+  await context.boot();
+  const building = progress.permits.filter(row => row.record_kind === 'building_permit');
+  assert.equal(element('record-view').value, 'building');
+  assert.equal(element('days').value, '0');
+  assert.equal(element('minScore').value, '0');
+  assert.deepEqual(matching(context).sort(), building.map(row => row.key).sort());
+  assert.equal(numberText(element('total')), building.length);
+  assert.match(element('summaryScope').textContent, /^Published building permits: .*Matching filters: .*Showing 1–100$/);
+  const types = ['single','multi','commercial','other'];
+  assert.equal(types.reduce((sum, id) => sum + numberText(element(id)), 0), building.length);
+  const csv = exported(context);
+  assert.deepEqual(csv.map(row => row.key).sort(), building.map(row => row.key).sort());
+  assert.ok(csv.every(row => row.record_kind === 'building_permit'));
+  const value = csv.filter(row => row.valuation !== '');
+  const cents = value.reduce((sum, row) => sum + Math.round(Number(row.valuation) * 100), 0);
+  assert.equal(element('valuationCoverage').textContent,
+    `Value reported for ${value.length.toLocaleString('en-US')} of ${building.length.toLocaleString('en-US')} records`);
+  assert.equal(Math.round(Number(element('valuation').textContent.replace(/[^0-9.]/g, '')) * 100), cents);
+  assert.ok(value.every(row => row.valuation_currency === 'USD' && row.valuation_origin));
+  const before = ['total',...types,'valuation','valuationCoverage'].map(id => element(id).textContent);
+  element('nextPage').events.click();
+  assert.match(element('summaryScope').textContent, /Showing 101–200$/);
+  assert.deepEqual(['total',...types,'valuation','valuationCoverage'].map(id => element(id).textContent), before);
+  assert.deepEqual(exported(context), csv);
+  choose(element, 'evidence', 'issued');
+  const verified = building.filter(row => row.issued_flag === true && context.strictSourceDay(row.issue_date));
+  assert.deepEqual(matching(context).sort(), verified.map(row => row.key).sort());
+  assert.ok(exported(context).every(row => Boolean(row.verified_issue_date)));
+});
+
+test('all published opportunities and planning records remain reachable and reset returns to building', async () => {
   const {context, element, restrict} = runner();
   await context.boot();
-  assert.match(element('summaryScope').textContent, /Last 30 calendar days.*Score 30\+/);
-  restrict(); element('jurisdiction').value = 'Boise'; element('search').value = 'BLD';
-  element('showAll').events.click();
-  const keys = JSON.parse(vm.runInContext('JSON.stringify(matchingRows.map(p=>p.key))', context));
-  assert.equal(keys.length, payload.permits.length);
-  assert.deepEqual([...keys].sort(), payload.permits.map(p => p.key).sort());
-  assert.equal(Number(element('total').textContent.replaceAll(',', '')), keys.length);
-  assert.match(element('count').textContent, /published opportunities.*showing 1–100/);
-  assert.match(element('summaryScope').textContent, /All dates.*Any score/);
+  choose(element, 'record-view', 'opportunities');
+  const keys = matching(context);
+  assert.deepEqual([...keys].sort(), payload.permits.map(row => row.key).sort());
+  assert.equal(element('days').value, '0');
+  assert.equal(element('minScore').value, '0');
+  assert.match(element('summaryScope').textContent, /^Published sales opportunities: /);
   const pages = Math.ceil(keys.length / 100);
-  let seen = 0;
   for (let page = 0; page < pages; page++) {
-    const rows = (element('rows').innerHTML.match(/<tr>/g) || []).length;
-    assert.equal(rows, Math.min(100, keys.length - page * 100));
-    seen += rows;
+    const visible = (element('rows').innerHTML.match(/<tr data-record-key=/g) || []).length;
+    assert.equal(visible, Math.min(100, keys.length - page * 100));
     assert.equal(element('nextPage').disabled, page === pages - 1);
     if (page < pages - 1) element('nextPage').events.click();
   }
-  assert.equal(seen, keys.length);
-  assert.equal(vm.runInContext('csvText(matchingRows).split("\\r\\n").length-2', context), keys.length);
-  element('search').value = 'this-record-cannot-exist-938723'; element('search').events.input();
-  assert.match(element('count').textContent, /^0 matching.*showing 0–0/);
+  assert.deepEqual(exported(context).map(row => row.key), keys);
+  choose(element, 'days', '30');
+  choose(element, 'minScore', '30');
+  const end = context.mountainToday(), start = context.dateCutoff(30, end);
+  const expected = payload.permits.filter(row => {
+    const day = context.strictSourceDay(row.issued_date);
+    return day && day >= start && day <= end && row.score >= 30;
+  });
+  assert.deepEqual(matching(context).sort(), expected.map(row => row.key).sort());
+  const value = expected.filter(row => Number.isFinite(row.valuation));
+  assert.equal(element('valuationCoverage').textContent,
+    `Value reported for ${value.length.toLocaleString('en-US')} of ${expected.length.toLocaleString('en-US')} records`);
+  const total = value.reduce((sum, row) => sum + Math.round(row.valuation * 100), 0);
+  assert.equal(Math.round(Number(element('valuation').textContent.replace(/[^0-9.]/g, '')) * 100), total);
+  choose(element, 'record-view', 'planning');
+  const plans = progress.permits.filter(row => row.record_kind === 'planning');
+  assert.deepEqual(matching(context).sort(), plans.map(row => row.key).sort());
+  assert.ok(exported(context).every(row => row.record_kind === 'planning' && !row.verified_issue_date));
+  element('search').value = 'this-record-cannot-exist-938723';
+  element('search').events.input();
+  assert.match(element('count').textContent, /No records match these filters/);
   assert.equal(element('total').textContent, '0');
   assert.equal(element('export').disabled, true);
+  restrict();
+  element('showAll').events.click();
+  assert.equal(element('record-view').value, 'building');
+  assert.equal(element('search').value, '');
+  assert.equal(numberText(element('total')), progress.permits.length - plans.length);
 });
 
 test('recent date windows use inclusive Mountain calendar days and reject invalid/future dates', () => {
@@ -67,6 +166,7 @@ test('recent date windows use inclusive Mountain calendar days and reject invali
 test('strict legacy listing dates remain filterable without becoming verified issuance', async () => {
   const {context, element} = runner();
   await context.boot();
+  choose(element, 'record-view', 'opportunities');
   assert.equal(context.strictSourceDay('08/17/2026'), '2026-08-17');
   assert.equal(context.strictSourceDay('02/30/2026'), null);
   assert.equal(context.strictSourceDay('13/01/2026'), null);

@@ -1,0 +1,192 @@
+(function (root) {
+  'use strict';
+
+  const classifications = ['SINGLE_FAMILY', 'MULTIFAMILY', 'COMMERCIAL', 'OTHER', 'UNKNOWN'];
+  const opportunityDateKinds = ['issued', 'application received', 'planning'];
+  const contractorRoles = ['registered_contractor', 'general_contractor', 'builder', 'contractor', 'licensed_professional'];
+
+  function officialDay(value) {
+    if (typeof value !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(value)) return '';
+    const day = new Date(value + 'T00:00:00Z');
+    return Number.isFinite(day.getTime()) && day.toISOString().slice(0, 10) === value ? value : '';
+  }
+
+  function sourceDay(value) {
+    if (typeof value !== 'string') return '';
+    const legacy = value.trim().match(/^(\d{2})\/(\d{2})\/(\d{4})$/);
+    return officialDay(legacy ? `${legacy[3]}-${legacy[1]}-${legacy[2]}` : value.trim());
+  }
+
+  function reportedValue(value) {
+    return Number.isFinite(value) && value >= 0 ? value : null;
+  }
+
+  function officialLink(value) {
+    if (root.PermitUI?.safeExternalUrl) return root.PermitUI.safeExternalUrl(value) || '';
+    if (typeof value !== 'string') return '';
+    try {
+      const url = new URL(value);
+      return ['https:', 'http:'].includes(url.protocol) && !url.username && !url.password ? url.href : '';
+    } catch {
+      return '';
+    }
+  }
+
+  function knownClassification(value) {
+    return classifications.includes(value) && value !== 'UNKNOWN' ? value : '';
+  }
+
+  function classificationFromType(type) {
+    if (/\b(?:multi[- ]family|duplex|triplex|fourplex)\b/i.test(type)) return 'MULTIFAMILY';
+    if (/\bsingle[- ]family\b/i.test(type)) return 'SINGLE_FAMILY';
+    if (/\bcommercial\b/i.test(type)) return 'COMMERCIAL';
+    return '';
+  }
+
+  function firstOfficialDate(facts) {
+    const match = facts.find(([, day]) => day);
+    return match ? {date_kind: match[0], source_date: match[1]} : {date_kind: 'unknown', source_date: ''};
+  }
+
+  function ledgerDates(record) {
+    const received = officialDay(record.received_date);
+    const review = officialDay(record.review_date);
+    const closed = officialDay(record.closed_date);
+    const issued = record.issued_flag === true ? officialDay(record.issue_date) : '';
+    const completed = officialDay(record.source_evidence?.application_complete_date);
+    const agenda = record.source_evidence?.planning_agendas;
+    const meeting = Array.isArray(agenda)
+      ? agenda.map(item => officialDay(item?.meeting_date)).filter(Boolean).sort().at(-1) || ''
+      : '';
+    const date = firstOfficialDate([
+      ['closed', record.stage === 'closed' && closed],
+      ['issued', issued],
+      ['review approved', record.stage === 'review_approved_no_issue' && review],
+      ['planning meeting', record.record_kind === 'planning' && meeting],
+      ['application completed', completed],
+      ['application received', received],
+    ]);
+    return {
+      received_date: received, review_date: review, closed_date: closed, issue_date: issued,
+      verified_issued: Boolean(issued), ...date,
+    };
+  }
+
+  function contractorFromLedger(parties) {
+    if (!Array.isArray(parties)) return null;
+    for (const role of contractorRoles) {
+      const party = parties.find(item => item?.role === role && item.name);
+      if (party) return party;
+    }
+    return null;
+  }
+
+  function projectLedgerRecord(record, candidate, options) {
+    const isBuilding = record.record_kind === 'building_permit';
+    const matchingKind = candidate && (candidate.stage === 'PLANNING') === !isBuilding;
+    const match = matchingKind ? candidate : null;
+    const sourceEvidence = record.source_evidence || {};
+    const ledgerType = record.permit_type || sourceEvidence.permit_type || '';
+    const permitType = ledgerType || match?.permit_type || '';
+    const namedParty = contractorFromLedger(record.named_parties);
+    const ledgerValue = isBuilding ? reportedValue(record.valuation) : null;
+    const opportunityValue = isBuilding ? reportedValue(match?.valuation) : null;
+    const valuation = ledgerValue ?? opportunityValue;
+    const valuationOrigin = ledgerValue !== null ? record.source_name
+      : opportunityValue !== null ? match.source_name : '';
+    return {
+      ...record,
+      original: record,
+      jurisdiction: record.issuer,
+      permit_number: record.permit_id,
+      project_name: record.project_name || match?.project_name || '',
+      address: record.address || sourceEvidence.site_address || match?.address || '',
+      county: record.county || match?.county || '',
+      city: record.city || match?.city || '',
+      permit_type: permitType,
+      classification: isBuilding
+        ? knownClassification(record.classification) || classificationFromType(ledgerType)
+          || knownClassification(match?.classification) || 'UNKNOWN'
+        : 'UNKNOWN',
+      contractor: namedParty?.name || match?.contractor || '',
+      contractor_evidence: namedParty
+        ? namedParty.source_role || namedParty.role.replaceAll('_', ' ')
+        : match?.contractor ? options.contractorEvidence?.(match) || '' : '',
+      contractor_source_url: officialLink(namedParty?.source_url || match?.source_url),
+      valuation,
+      valuation_origin: valuation === null ? '' : valuationOrigin || 'Published source',
+      source_url: officialLink(record.source_url),
+      ...ledgerDates(record),
+    };
+  }
+
+  function projectOpportunity(record, options) {
+    const date = sourceDay(record.issued_date);
+    const kind = options.evidence?.(record);
+    const dateKind = date && opportunityDateKinds.includes(kind) ? kind : 'unverified';
+    const valuation = reportedValue(record.valuation);
+    return {
+      ...record,
+      original: record,
+      record_kind: record.stage === 'PLANNING' ? 'planning' : 'building_permit',
+      source_date: date,
+      date_kind: dateKind,
+      issue_date: dateKind === 'issued' ? date : '',
+      received_date: dateKind === 'application received' ? date : '',
+      review_date: '',
+      closed_date: '',
+      verified_issued: dateKind === 'issued',
+      classification: knownClassification(record.classification) || 'UNKNOWN',
+      valuation,
+      valuation_origin: valuation === null ? '' : record.source_name || 'Published source',
+      contractor_evidence: record.contractor ? options.contractorEvidence?.(record) || '' : '',
+      source_url: officialLink(record.source_url),
+    };
+  }
+
+  function datasets(progressPayload, opportunityPayload, options = {}) {
+    const opportunities = Array.isArray(opportunityPayload?.permits) ? opportunityPayload.permits : [];
+    const byKey = new Map(opportunities.filter(row => typeof row.key === 'string' && row.key)
+      .map(row => [row.key, row]));
+    const building = [], planning = [];
+    const ledger = Array.isArray(progressPayload?.permits) ? progressPayload.permits : [];
+    for (const row of ledger) {
+      const records = row.record_kind === 'building_permit' ? building
+        : row.record_kind === 'planning' ? planning : null;
+      if (records) records.push(projectLedgerRecord(row, byKey.get(row.key), options));
+    }
+    return {building, planning, opportunities: opportunities.map(record => projectOpportunity(record, options))};
+  }
+
+  function summarize(rows) {
+    const counts = Object.fromEntries(classifications.map(type => [type, 0]));
+    let issuedCents = 0, otherCents = 0, issuedValueReported = 0, otherValueReported = 0;
+    for (const row of rows) {
+      counts[knownClassification(row.classification) || 'UNKNOWN'] += 1;
+      const value = reportedValue(row.valuation);
+      if (value === null) continue;
+      const cents = Math.round(value * 100);
+      if (row.verified_issued === true) {
+        issuedCents += cents;
+        issuedValueReported += 1;
+      } else {
+        otherCents += cents;
+        otherValueReported += 1;
+      }
+    }
+    return {
+      matching: rows.length,
+      counts,
+      valueReported: issuedValueReported + otherValueReported,
+      valuation: (issuedCents + otherCents) / 100,
+      issuedValueReported,
+      issuedValuation: issuedCents / 100,
+      otherValueReported,
+      otherValuation: otherCents / 100,
+    };
+  }
+
+  const model = {datasets, summarize};
+  if (typeof module === 'object' && module.exports) module.exports = model;
+  else root.IdahoDashboardRecords = model;
+})(typeof window === 'object' ? window : globalThis);
