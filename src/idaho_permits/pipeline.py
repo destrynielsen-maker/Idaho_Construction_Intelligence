@@ -10,6 +10,7 @@ from .collectors.blackfoot import BlackfootPermitCollector
 from .collectors.boise import BoiseDevelopmentCollector,BoiseIssuedPermitCollector
 from .collectors.caldwell import CaldwellCompassCollector
 from .collectors.canyon_county import CanyonCountyPermitCollector
+from .collectors.driggs import ISSUER as DRIGGS, SOURCE as DRIGGS_SOURCE, DriggsPlanningCollector
 from .collectors.coeur_dalene import CoeurDAleneCollector
 from .collectors.eagle import EaglePermitCollector
 from .collectors.eagle_reports import DIRECTORY as EAGLE_REPORT_DIRECTORY, SOURCE as EAGLE_REPORT_SOURCE
@@ -79,6 +80,7 @@ PROGRESS_EVENTS = {
 SCOPED_PROGRESS_SOURCES = {
     'Canyon County': ('Canyon County', 'Canyon County DSD Building Permit Tracker'),
     'Boise': ('Boise', 'Boise Development Tracker (planning cases)'),
+    DRIGGS: (DRIGGS, DRIGGS_SOURCE),
     'Boise Issued Building Permits': ('Boise', 'Boise Accela (issued new buildings, 45-day window)'),
     'Meridian': ('Meridian', 'Meridian permit report'),
     MERIDIAN_GIS_COLLECTOR: ('Meridian', MERIDIAN_GIS_SOURCE),
@@ -138,6 +140,7 @@ def _verify_progress_only(issuer, result, kind):
 
 
 COLLECTORS=[BoiseDevelopmentCollector(),BoiseIssuedPermitCollector(),EaglePermitCollector(),CanyonCountyPermitCollector(),CaldwellCompassCollector(),CoeurDAleneCollector(),KootenaiCountyCollector(),PostFallsPermitCollector(),PostFallsMonthlyReportCollector(),MeridianCollector(),MeridianGISCollector(),NampaPermitCollector(),NampaCommercialCollector(),GardenCityPermitCollector(),HaileyPermitCollector(),BlackfootPermitCollector(),MoscowPermitCollector(),BannockCountyPermitCollector(),HaydenPermitCollector(),AdaCountyApplicationCollector(),TwinFallsCityPermitCollector(),TwinFallsCityGISCollector(),JeromePermitCollector(),BinghamCountyPermitCollector(),EmmettApprovalCollector(),JeffersonCountyApplicationCollector(),VictorPlanningCollector(),IdahoFallsPermitCollector(),KetchumApplicationCollector(),ValleyCountyPlanningCollector(),ElmoreCountyPlanningCollector(),McCallPlanningCollector(),RexburgCouncilPlanningCollector(),BonnevillePlanningCollector()]
+COLLECTORS.append(DriggsPlanningCollector())
 
 def _site_base_url():
     x=os.getenv('SITE_BASE_URL','').strip()

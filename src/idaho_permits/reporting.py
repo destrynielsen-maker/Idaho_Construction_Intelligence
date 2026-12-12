@@ -3,6 +3,7 @@ import json
 from datetime import date
 from pathlib import Path
 from .collectors.canyon_progress import LAYER_URL as CANYON_TRACKER, canyon_utc_civil
+from .collectors.driggs import ISSUER as DRIGGS
 from .collectors.fruitland_reviewed import ISSUER as FRUITLAND, SOURCE as FRUITLAND_SOURCE
 from .collectors.elmore_county import ISSUER as ELMORE_COUNTY
 from .collectors.bonneville import ISSUER as BONNEVILLE
@@ -45,6 +46,7 @@ SOURCES = {
     'Emmett': ('emmett-approvals', 'City of Emmett', 'approval', set()),
     'Jefferson County': ('jefferson-county-applications', 'Jefferson County', 'application', set()),
     'Victor': ('victor-planning', 'City of Victor', 'planning', set()),
+    DRIGGS: ('driggs-planning-projects', 'City of Driggs planning and zoning projects', 'planning', set()),
     VALLEY_COUNTY: ('valley-county-agendas', 'Valley County Planning and Zoning Commission', 'planning', set()),
     ELMORE_COUNTY: ('elmore-county-agenda', 'Elmore County Planning and Zoning Commission', 'planning', set()),
     MCCALL: ('mccall-planning-agendas', 'City of McCall Planning and Zoning Commission', 'planning', set()),
@@ -82,6 +84,7 @@ COVERAGE = {
     'Emmett': 'City of Emmett · monthly new-home building review approvals in Permit Progress',
     'Jefferson County': 'Jefferson County · county-administered structural building applications in Permit Progress',
     'Victor': 'City of Victor · published land-use and subdivision case status in Permit Progress',
+    DRIGGS: 'City of Driggs · published planning cases and selected official status updates',
     VALLEY_COUNTY: 'Valley County · official county planning agenda listings during the preceding 90 days',
     ELMORE_COUNTY: 'Elmore County · official current County meeting agenda and individually retained prior cases',
     MCCALL: 'City of McCall · Planning and Zoning agenda case listings within city limits',
