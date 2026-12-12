@@ -5,6 +5,7 @@ from pathlib import Path
 from .collectors.canyon_progress import LAYER_URL as CANYON_TRACKER, canyon_utc_civil
 from .collectors.fruitland_reviewed import ISSUER as FRUITLAND, SOURCE as FRUITLAND_SOURCE
 from .collectors.elmore_county import ISSUER as ELMORE_COUNTY
+from .collectors.rexburg import ISSUER as REXBURG
 from .collectors.idaho_falls import SOURCE as IDAHO_FALLS_SOURCE
 from .collectors.ketchum import ISSUER as KETCHUM
 from .collectors.meridian_gis import COLLECTOR as MERIDIAN_GIS_COLLECTOR
@@ -44,6 +45,7 @@ SOURCES = {
     'Victor': ('victor-planning', 'City of Victor', 'planning', set()),
     VALLEY_COUNTY: ('valley-county-agendas', 'Valley County Planning and Zoning Commission', 'planning', set()),
     ELMORE_COUNTY: ('elmore-county-agenda', 'Elmore County Planning and Zoning Commission', 'planning', set()),
+    REXBURG: ('rexburg-council-agendas', 'City of Rexburg Council agenda listings', 'planning', set()),
     'Idaho Falls': ('idaho-falls-issued', 'City of Idaho Falls', 'issued', {IDAHO_FALLS_SOURCE}),
     KETCHUM: ('ketchum-application-complete', 'City of Ketchum', 'application', set()),
 }
@@ -78,6 +80,7 @@ COVERAGE = {
     'Victor': 'City of Victor · published land-use and subdivision case status in Permit Progress',
     VALLEY_COUNTY: 'Valley County · official county planning agenda listings during the preceding 90 days',
     ELMORE_COUNTY: 'Elmore County · official current County meeting agenda and individually retained prior cases',
+    REXBURG: 'City of Rexburg · explicit planning case IDs in linked City Council agendas',
     'Idaho Falls': 'City of Idaho Falls · 30-day Cityworks issued new buildings',
     KETCHUM: 'City of Ketchum · year-to-date application completion dates for primary buildings',
 }
