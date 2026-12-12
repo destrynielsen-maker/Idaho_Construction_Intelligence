@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light dark">
   <title>Idaho Construction Intelligence</title>
+  <link rel="stylesheet" href="assets/permit-geography-v1.css">
   <script id="appearance-initializer">
     (() => {
       const key = 'idaho-dashboard-appearance';
@@ -98,7 +99,7 @@
     .card .label { color: var(--muted); font-size: .9375rem; }
     .card .value { font-size: 1.5rem; font-weight: 700; margin-top: 4px; overflow-wrap: anywhere; }
     .panel { padding: 16px; margin-bottom: 16px; }
-    .filters { display: grid; grid-template-columns: 1.3fr repeat(5, minmax(0, .7fr)); gap: 10px; }
+    .filters { display: grid; grid-template-columns: 1.3fr repeat(7, minmax(0, 1fr)); gap: 10px; align-items: end; }
     input, select, button { font: inherit; color: var(--text); }
     input:not([type="radio"]), select, button {
       min-height: 44px; min-width: 0; max-width: 100%; padding: .5rem .625rem;
@@ -154,6 +155,7 @@
     .source-diagnostic p { margin: 0 0 8px; }
     .source-evidence-gap { color: var(--muted); }
     .health-summary { display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap; align-items:center; }
+    @media (max-width: 72rem) { .filters { grid-template-columns: repeat(4,minmax(0,1fr)); } }
     @media (max-width: 56.25rem) { .cards, .filters { grid-template-columns: repeat(2,minmax(0,1fr)); } }
     .filters > * { min-width: 0; width: 100%; }
     .report-pager { display:flex; gap:8px; flex-wrap:wrap; align-items:center; margin:8px 0; }
@@ -285,6 +287,8 @@
       <select id="evidence" aria-label="Date evidence"><option value="">All date evidence</option><option value="issued">Issued</option><option value="application received">Application received</option><option value="planning">Planning</option><option value="unverified">Unverified legacy</option></select>
       <select id="classification" aria-label="Permit type"><option value="">All types</option><option>MULTIFAMILY</option><option>SINGLE_FAMILY</option><option>COMMERCIAL</option></select>
       <select id="jurisdiction" aria-label="Jurisdiction"><option value="">All jurisdictions</option></select>
+      <div id="jobsite-county"></div>
+      <div id="jobsite-city"></div>
       <select id="days" aria-label="Date range"><option value="0">All dates</option><option value="7">Last 7 days</option><option value="30" selected>Last 30 days</option><option value="90">Last 90 days</option><option value="365">Last year</option></select>
       <select id="minScore" aria-label="Minimum score"><option value="0">Any score</option><option value="20">Score 20+</option><option value="30" selected>Score 30+</option><option value="40">Score 40+</option><option value="50">Score 50+</option></select>
     </div>
@@ -327,6 +331,7 @@
   </section>
 
 </main>
+<script src="assets/permit-geography-v1.js"></script>
 <script>
 const money = n => n == null ? '—' : new Intl.NumberFormat('en-US',{style:'currency',currency:'USD',maximumFractionDigits:0}).format(n);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -335,6 +340,7 @@ let generatedAt='';
 let sortKey='score';
 let sortDirection='desc';
 let matchingRows=[], resultPage=0;
+let permitGeography=null;
 const PAGE_SIZE=100;
 const MT='America/Boise';
 function mt(s){return s?new Date(s).toLocaleString('en-US',{timeZone:MT})+' MT':'Unknown'}
@@ -680,6 +686,33 @@ function updateSortHeaders(){
     th.setAttribute('aria-sort',active?(sortDirection==='asc'?'ascending':'descending'):'none');
   });
 }
+// The fallback requires the exact accepted collector and its issuing area.
+// Municipal county containment agrees in both official geographic sources:
+// https://www2.census.gov/geo/docs/reference/codes2020/place/st16_id_place2020.txt
+// https://gisp.itd.idaho.gov/server/rest/services/GDWarehouse/PoliticalBoundaries/FeatureServer/1
+const verifiedJobsiteSources=new Map([
+  ['City of Blackfoot issued building permit report',['Blackfoot','Bingham','Blackfoot']],
+  ["Coeur d'Alene Issued Permits",["Coeur d'Alene",'Kootenai',"Coeur d'Alene"]],
+  ['City of Fruitland manually reviewed issued building reports',['Fruitland','Payette','Fruitland']],
+  ['Garden City issued building permit CSV',['Garden City','Ada','Garden City']],
+  ['City of Hailey detailed issued building permit report',['Hailey','Blaine','Hailey']],
+  ['City of Idaho Falls Cityworks GIS',['Idaho Falls','Bonneville','Idaho Falls']],
+  ['Meridian permit report',['Meridian','Ada','Meridian']],
+  ['Nampa permit report',['Nampa','Canyon','Nampa']],
+  ['Nampa weekly permit activity report',['Nampa','Canyon','Nampa']],
+  // The County limits the source to county territory outside city limits.
+  // https://www.kcgov.us/220/Building
+  ['Kootenai County weekly building permit report',['Kootenai County','Kootenai','']],
+]);
+function getJobsiteGeography(permit){
+  const county=String(permit.county??'').trim().replace(/\s+County$/i,'');
+  const city=String(permit.city??'').trim();
+  const scope=permit.state==='ID'?verifiedJobsiteSources.get(permit.source_name):null;
+  const matchesScope=(value,boundary)=>!value||value.toLowerCase()===boundary.toLowerCase();
+  const consistent=scope&&scope[0]===permit.jurisdiction&&matchesScope(county,scope[1])&&matchesScope(city,scope[2]);
+  const confirmedCounty=county||(consistent?scope[1]:'');
+  return {county:confirmedCounty?confirmedCounty+' County':'',city:city||(consistent?scope[2]:'')};
+}
 function render(){
   const q=document.querySelector('#search').value.toLowerCase();
   const cls=document.querySelector('#classification').value;
@@ -690,7 +723,7 @@ function render(){
   const rows=permits.filter(p => {
     const hay=[p.address,p.contractor,p.project_name,p.permit_number,p.permit_type].join(' ').toLowerCase();
     const issuedIso=new Date(dateValue(p.issued_date)).toISOString().slice(0,10);
-    return (!dateKind || evidence(p)===dateKind) && (!q || hay.includes(q)) && (!cls || p.classification===cls) && (!jur || p.jurisdiction===jur) && (!cutoff || issuedIso>=cutoff) && (p.score>=score);
+    return (!dateKind || evidence(p)===dateKind) && (!q || hay.includes(q)) && (!cls || p.classification===cls) && (!jur || p.jurisdiction===jur) && (!permitGeography || permitGeography.matches(p)) && (!cutoff || issuedIso>=cutoff) && (p.score>=score);
   }).sort(compareRows);
   updateSortHeaders();
   matchingRows=rows;
@@ -720,6 +753,15 @@ function render(){
 async function boot(){
   const permitPayload=await fetch('data/permits.json?'+Date.now()).then(r=>r.json());
   permits=permitPayload.permits||[]; generatedAt=permitPayload.generated_at||'';
+  permitGeography=window.PermitGeography?.mount({
+    countyHost:document.querySelector('#jobsite-county'),
+    cityHost:document.querySelector('#jobsite-city'),
+    getCounty:record=>getJobsiteGeography(record).county,
+    getCity:record=>getJobsiteGeography(record).city,
+    getState:record=>record.state,
+    onChange:()=>{resultPage=0;render()},
+  });
+  permitGeography?.setRecords(permits);
   document.querySelector('#total').textContent=permits.length.toLocaleString();
   document.querySelector('#single').textContent=permits.filter(p=>p.classification==='SINGLE_FAMILY').length.toLocaleString();
   document.querySelector('#multi').textContent=permits.filter(p=>p.classification==='MULTIFAMILY').length.toLocaleString();
