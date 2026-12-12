@@ -327,3 +327,19 @@ test('permit progress coverage cards use the matching planning or issued report'
                                        : /Issued building permits[\s\S]+Latest issued date<\/dt><dd>2026-11-24/);
   }
 });
+
+
+test('jobsite geography uses explicit fields and verified single-county collection scope', () => {
+  const location = runtime().context.getJobsiteGeography;
+  const find = row => ({...location(row)});
+  const meridian = {state:'ID', jurisdiction:'Meridian', source_name:'Meridian permit report'};
+  assert.deepEqual(find(meridian), {county:'Ada County', city:'Meridian'});
+  assert.deepEqual(find({...meridian, jurisdiction:'Kuna'}), {county:'', city:''});
+  assert.deepEqual(find({...meridian, county:'Canyon County'}), {county:'Canyon County', city:''});
+  assert.deepEqual(find({...meridian, city:'Other city'}), {county:'', city:'Other city'});
+  assert.deepEqual(find({...meridian, state:'NV'}), {county:'', city:''});
+  const countyReport = {state:'ID', jurisdiction:'Kootenai County', source_name:'Kootenai County weekly building permit report'};
+  assert.deepEqual(find(countyReport), {county:'Kootenai County', city:''});
+  assert.deepEqual(find({...countyReport, county:' Kootenai ', city:'Hayden'}), {county:'Kootenai County', city:'Hayden'});
+  assert.deepEqual(find({state:'ID', jurisdiction:'Burley', city:'Burley'}), {county:'', city:'Burley'});
+});
