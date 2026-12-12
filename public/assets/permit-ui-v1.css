@@ -33,3 +33,13 @@
 
 .permit-detail button {min-height:44px;padding:.5rem .75rem;font:inherit;color:var(--text);background:var(--panel);border:1px solid var(--line);border-radius:8px;}
 .permit-collected-fields summary {cursor:pointer;min-height:44px;}
+
+/* Keep permit actions one solid click/tap target, including narrow columns. */
+#rows td[data-label="Permit"] a,
+#progress-building-rows td:first-child a,
+#progress-planning-rows td:first-child a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  white-space: nowrap;
+}
