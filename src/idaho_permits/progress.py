@@ -9,6 +9,7 @@ from tempfile import NamedTemporaryFile
 from urllib.parse import urlsplit
 from zoneinfo import ZoneInfo
 
+from .collectors.rexburg import AGENDA_URL as REXBURG_AGENDA_URL
 
 DATE_FIELDS = ('received_date', 'review_date', 'issue_date', 'closed_date')
 TEXT_FIELDS = ('review_result', 'source_status', 'inspection_status')
@@ -24,6 +25,7 @@ AGENDA_EVIDENCE = {
     'Valley County': r'https://www\.valleycountyid\.gov/meetingfiles/\d+/agendas/[\da-f]+\.pdf#page=[1-9]\d*',
     'Elmore County': ELMORE_AGENDA_PDF + r'#page=[1-9]\d*',
     'McCall': r'https://www\.mccall\.id\.us/AgendaCenter/ViewFile/Item/\d+\?fileID=\d+#page=[1-9]\d*',
+    'Rexburg': REXBURG_AGENDA_URL,
 }
 PARTY_ROLES = {'owner', 'developer', 'builder', 'general_contractor', 'contractor',
                'licensed_professional', 'framing_contractor', 'manufacturer'}
@@ -104,15 +106,18 @@ def _agenda_history(values):
         raise ValueError('Expected a list of official planning agenda observations')
     unique = {}
     for observation in values:
-        if not isinstance(observation, dict) or set(observation) != {'meeting_date', 'source_url', 'pdf_sha256'}:
+        if not isinstance(observation, dict):
             raise ValueError('Unexpected official planning agenda observation')
-        day = _iso_date(observation['meeting_date'])
-        link = _source_url(observation['source_url'])
-        digest = observation['pdf_sha256']
+        day = _iso_date(observation.get('meeting_date'))
+        link = _source_url(observation.get('source_url'))
+        field = 'content_sha256' if re.fullmatch(REXBURG_AGENDA_URL, link) else 'pdf_sha256'
+        digest = observation.get(field)
+        if set(observation) != {'meeting_date', 'source_url', field}:
+            raise ValueError('Unexpected official planning agenda observation')
         if (day is None or not isinstance(digest, str) or not re.fullmatch(r'[\da-f]{64}', digest)
                 or not any(re.fullmatch(pattern, link) for pattern in AGENDA_EVIDENCE.values())):
             raise ValueError('Invalid date, fingerprint or evidence URL for an official planning agenda observation')
-        unique[(day, link, digest)] = dict(meeting_date=day, source_url=link, pdf_sha256=digest)
+        unique[(day, link, digest)] = {'meeting_date': day, 'source_url': link, field: digest}
     return [unique[key] for key in sorted(unique)]
 
 
@@ -147,7 +152,7 @@ def _permit(row, today):
         _iso_date(result['source_evidence']['application_complete_date'], today)
     if 'planning_agendas' in result['source_evidence']:
         if kind != 'planning' or issuer not in AGENDA_EVIDENCE:
-            raise ValueError('Planning agenda evidence belongs only to supported County planning cases')
+            raise ValueError('Planning agenda evidence belongs only to supported planning cases')
         latest_agenda_date = today + timedelta(days=ELMORE_UPCOMING_DAYS) if issuer == 'Elmore County' else today
         for document in result['source_evidence']['planning_agendas']:
             if not re.fullmatch(AGENDA_EVIDENCE[issuer], document['source_url']):
