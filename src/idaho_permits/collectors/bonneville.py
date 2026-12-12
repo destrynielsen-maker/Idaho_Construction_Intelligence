@@ -117,8 +117,8 @@ class BonnevillePlanningCollector:
                 'source_evidence': {'planning_agendas': [dates[day][2] for day in sorted(dates)]},
             })
         latest_case = max((day for dates in cases.values() for day in dates), default=None)
-        note = (f'{len(days)} current public agenda tabs reviewed, {days[0]} through {days[-1]}; '
-                f'{len(rows)} explicit preliminary plat and rezone case IDs. The public app rotates its visible notices. '
+        note = (f'Reviewed {len(days)} current public agenda tabs from {days[0]} through {days[-1]}. '
+                f'The tabs list {len(rows)} explicit preliminary plat and rezone case IDs. The public app rotates its visible notices. '
                 'Dates identify scheduled agendas. Decisions, building issuance and future meetings are outside this scope.')
         return CollectorResult(
             ISSUER, LANDING, [], note, 'stale' if today - days[-1] > timedelta(days=45) else 'ok',
