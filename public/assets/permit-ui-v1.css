@@ -1,0 +1,35 @@
+.permit-detail {
+  width: min(42rem, calc(100% - 1.5rem));
+  max-width: 100%;
+  max-height: calc(100% - 1.5rem);
+  padding: clamp(.875rem, 4vw, 1.5rem);
+  overflow: auto;
+  overscroll-behavior: contain;
+  border: 1px solid var(--control-edge);
+  border-radius: 12px;
+  background: var(--panel);
+  color: var(--text);
+  line-height: 1.5;
+}
+.permit-detail::backdrop { background: rgb(15 23 42 / 65%); }
+.permit-detail-heading { display: flex; justify-content: space-between; align-items: start; gap: .75rem; }
+.permit-detail h2, .permit-detail h3 { margin: 0; overflow-wrap: anywhere; }
+.permit-detail h2 { font-size: clamp(1.25rem, 5vw, 1.625rem); }
+.permit-detail h3 { font-size: 1rem; }
+.permit-detail-heading button { flex: none; cursor: pointer; }
+.permit-detail-facts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr));
+  gap: .625rem 1rem;
+  margin: 1rem 0;
+}
+.permit-detail-facts dt { color: var(--muted); font-weight: 600; }
+.permit-detail-facts dd { margin: 0; overflow-wrap: anywhere; }
+.permit-detail-list { padding-inline-start: 1.25rem; }
+.permit-detail-list li { overflow-wrap: anywhere; }
+.permit-detail-links { display: flex; flex-wrap: wrap; gap: .5rem 1rem; margin-block-start: 1rem; }
+.permit-detail-links a { display: inline-flex; align-items: center; min-height: 44px; }
+
+
+.permit-detail button {min-height:44px;padding:.5rem .75rem;font:inherit;color:var(--text);background:var(--panel);border:1px solid var(--line);border-radius:8px;}
+.permit-collected-fields summary {cursor:pointer;min-height:44px;}

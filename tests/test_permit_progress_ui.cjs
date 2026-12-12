@@ -7,7 +7,7 @@ const test = require('node:test');
 const vm = require('node:vm');
 
 const html = fs.readFileSync(path.join(__dirname, '../public/index.html'), 'utf8');
-const script = html.match(/<script>([\s\S]+)<\/script>/)[1].replace(/^boot\(\);\s*bootPermitProgress\(\);\s*$/m, '');
+const script = html.match(/<script>([\s\S]+)<\/script>/)[1].replace(/\nboot\(\)[\s\S]*$/, '');
 const appearanceScript = html.match(/<script id="appearance-initializer">([\s\S]*?)<\/script>/);
 
 function appearanceRuntime({ saved, dark = false, storageDenied = false } = {}) {
