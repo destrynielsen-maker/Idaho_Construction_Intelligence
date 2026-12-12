@@ -139,6 +139,21 @@ test('Hayden issue evidence requires the city report flag and appears in the lea
   assert.equal(context.contractorEvidence({ ...permit, contractor: null }), 'Not reported');
 });
 
+test('verified Garden City and Bannock dates appear as issued in opportunities and CSV', () => {
+  const { context } = runtime();
+  for (const [jurisdiction, source_name, permit_number] of [
+    ['Garden City', 'Garden City issued building permit CSV', 'BLDFY2027-0016'],
+    ['Bannock County', 'Bannock County monthly issued building permits', 'A-26-2'],
+  ]) {
+    const permit = { jurisdiction, source_name, permit_number, issued_date: '2026-11-24',
+      stage: 'PERMITTED', raw: { issue_date_verified: true } };
+    assert.equal(context.evidence(permit), 'issued');
+    assert.equal(context.evidence({ ...permit, jurisdiction: 'Another issuer' }), 'unverified');
+    assert.equal(context.evidence({ ...permit, raw: {} }), 'unverified');
+    assert.match(context.csvText([permit]), /"2026-11-24","issued","2026-11-24"/);
+  }
+});
+
 test('Twin Falls issue evidence and attribution stay with the city issuer', () => {
   const { context } = runtime();
   const permit = {
