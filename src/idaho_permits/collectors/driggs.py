@@ -102,12 +102,17 @@ def read_status(html, number, today):
                 for tag, text, _ in blocks if tag == 'p' and 'Current Status' in text]
     if len(statuses) != 1 or not statuses[0]:
         raise ValueError(f'Driggs case {number} has no single published current status')
+    status = statuses[0]
     day = None
-    if match := EVENT_DATE.search(statuses[0]):
+    if match := EVENT_DATE.search(status):
         day = datetime.strptime(match[1], '%B %d, %Y').date()
         if day > today:
             raise ValueError(f'Driggs case {number} reported an action dated in the future')
-    return statuses[0], day
+    if len(status) > 240:
+        status = re.split(r'(?<=[.!?])\s+', status, maxsplit=1)[0]
+    if len(status) > 240:
+        raise ValueError(f'Driggs case {number} has no short status sentence for Permit Progress')
+    return status, day
 
 
 class DriggsPlanningCollector:

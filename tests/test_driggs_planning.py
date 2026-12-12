@@ -59,7 +59,8 @@ def hosted():
     with TemporaryDirectory() as directory, patch.object(pipeline, 'COLLECTORS', [frozen]):
         destination = Path(directory)
         for _ in range(2):
-            assert pipeline.run(destination)['sources'][0]['status'] == 'ok'
+            source = pipeline.run(destination)['sources'][0]
+            assert source['status'] == 'ok', source['note']
         data = destination / 'public' / 'data'
         progress = (data / 'permit-progress.json').read_bytes()
         published = {row['permit_id']: row for row in json.loads((data / 'planning.json').read_bytes())['planning']}
