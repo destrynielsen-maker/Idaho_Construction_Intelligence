@@ -1,3 +1,4 @@
+from .collectors.bonneville import LANDING as BONNEVILLE_HEARINGS
 from .collectors.elmore_county import LANDING as ELMORE_PLANNING
 from .collectors.idaho_falls import LAYER_URL as IDAHO_FALLS_LAYER
 from .collectors.ketchum import LANDING as KETCHUM_REPORTS
@@ -8,6 +9,7 @@ from .collectors.driggs import INDEX as DRIGGS_PLANNING
 from .collectors.valley_county import LANDING as VALLEY_PLANNING
 
 SOURCES = [
+ {'market':'Bonneville County','grade':'A published planning hearings','mode':'automated-planning','url':BONNEVILLE_HEARINGS,'use':'Current county preliminary plat and rezoning agenda case IDs in Permit Progress'},
  {'market':'McCall','grade':'A City planning agenda','mode':'automated-pdf','url':MCCALL_PLANNING,'use':'City planning case IDs and docket observations within City limits in Permit Progress'},
  {'market':'Elmore County','grade':'A current planning agenda','mode':'automated-pdf','url':ELMORE_PLANNING,'use':'County agenda case IDs and meeting schedules in Permit Progress; current bulletin with retained history and partial archive coverage'},
  {'market':'Rexburg','grade':'A Council planning agendas','mode':'automated-planning','url':REXBURG_AGENDAS,'use':'Official City Council agenda listings for site-specific planning case IDs in Permit Progress; separate from structural issuance'},

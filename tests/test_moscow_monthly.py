@@ -48,16 +48,29 @@ class MoscowMonthlyTest(unittest.TestCase):
 
 
 class BannockMonthlyTest(unittest.TestCase):
-    def test_separates_county_dwellings_from_municipal_and_accessory_rows(self):
+    def test_keeps_arimo_jobsite_and_county_issuer_separate(self):
         collector = BannockCountyPermitCollector()
         pages = ['\n'.join((
             'Record Type    Record #    Issued Date    Applicant    Parcel    Project Description',
             'Residential    RDP-26-80    10/1/2026    Example    Parcel    New Dwelling    Single-Family    $700,000.00',
             'City of Arimo    A-26-2    10/6/2026    Example    Parcel    New Dwelling    Single-Family    $120,000.00',
+            'City of Other    A-26-3    10/6/2026    Example    Parcel    New Dwelling    Single-Family    $120,000.00',
+            'City of Arimo    A-26-4    10/6/2026    Example    Parcel    Accessory Building    Shop    $30,000.00',
             'Accessory    RAS-26-85    10/6/2026    Example    Parcel    Accessory Building    Shop    $30,000.00',
         ))]
         permits, observed = collector.parse_pages(pages, OCTOBER, TODAY, collector.landing_url)
-        self.assertEqual(set(observed), {'RDP-26-80', 'RAS-26-85'})
-        permit, = permits
-        self.assertEqual(permit.address, '')
-        self.assertEqual(permit.valuation, 700000.0)
+        self.assertEqual(set(observed), {'RDP-26-80', 'A-26-2', 'A-26-4', 'RAS-26-85'})
+        detached, arimo = permits
+        self.assertEqual(detached.address, '')
+        self.assertEqual(detached.valuation, 700000.0)
+        self.assertEqual((arimo.key, arimo.county, arimo.city, arimo.issued_date),
+                         ('ID:BANNOCK COUNTY:A-26-2', 'Bannock', 'Arimo', '2026-10-06'))
+        self.assertEqual(arimo.source_url, collector.landing_url + '#page=1')
+        self.assertFalse(any((arimo.owner, arimo.contractor, arimo.address)))
+
+    def test_older_city_record_requires_effective_county_agreement(self):
+        collector = BannockCountyPermitCollector()
+        period = date(2024, 12, 1)
+        lines = ['Record Type    Record #    Issued Date    Applicant    Parcel    Project Description',
+                 'City of Arimo    A-24-2    12/16/2024    Example    Parcel    New Dwelling    Single-Family    $100,000']
+        self.assertEqual(collector.parse_pages(['\n'.join(lines)], period, TODAY, collector.landing_url), ([], {}))
