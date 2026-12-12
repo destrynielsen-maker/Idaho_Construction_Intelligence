@@ -1,6 +1,7 @@
 """Garden City's monthly CSV, limited to explicit new-building codes."""
 
 import csv
+from datetime import date, timedelta
 from io import StringIO
 import re
 from urllib.parse import unquote, urlsplit
@@ -12,7 +13,10 @@ from .monthly_reports import MonthlyReportCollector, month_from_label, report_da
 TYPES = {'CommNewConst': 'New commercial building', 'ResSFH': 'New single-family building'}
 REQUIRED = {'Permit Type', 'Permit No.', 'Issue Date', 'Description', 'Address', 'Project Value'}
 STATUS_FIELDS = {'Permit Status', 'Issue Status'}
-NEW_HOUSE = re.compile(r'\bnew (?:sfh|single[- ]family)\b', re.I)
+NEW_HOUSE = re.compile(
+    r'\bnew (?:sfh|single[- ]family)\b|'
+    r'\bresidential new construction\s*[-–—]\s*single[- ]family home\b', re.I,
+)
 EXCLUDED = re.compile(r'\b(?:existing building|shell finish|tenant improvement|remodel|alteration|addition|demolition)\b', re.I)
 
 
@@ -23,21 +27,33 @@ class GardenCityPermitCollector(MonthlyReportCollector):
     source_name = 'Garden City issued building permit CSV'
     landing_url = 'https://gardencityidaho.org/departments/development-services/activity-reports/'
 
+    def collect(self, today=None):
+        result = super().collect(today)
+        period_end = date.fromisoformat(result.report_period_end)
+        if result.progress_coverage_end == result.report_period_end:
+            result.progress_coverage_start = period_end.replace(day=1).isoformat()
+            next_edition = (period_end + timedelta(days=1)).strftime('%B %Y')
+            result.note += (f' Latest reviewed report ends {result.report_period_end}. '
+                            f'Next monthly edition to check is {next_edition}.')
+        return result
+
     def report_month(self, label, url):
         asset = urlsplit(url)
         path = unquote(asset.path)
         match = re.fullmatch(r'/juniper-media-library/464/20\d{2}/\d{2}/(.+)\.csv', path)
         if (asset.scheme == 'https' and asset.netloc == 'storage.googleapis.com' and not asset.query
-                and not asset.fragment and match and match[1] == label):
+                and not asset.fragment and match and re.fullmatch(re.escape(label) + r'(?:-[1-9]\d?)?', match[1])):
             return month_from_label(label)
         return None
 
     def parse_report(self, data, period, today, url):
         rows = csv.DictReader(StringIO(data.decode('utf-8-sig')))
-        fields = set(rows.fieldnames or ())
+        headings = [field.strip().removesuffix(':').strip() for field in rows.fieldnames or ()]
+        fields = set(headings)
         statuses = STATUS_FIELDS & fields
-        if not REQUIRED.issubset(fields) or len(statuses) != 1:
-            raise ValueError('Unrecognized Garden City monthly CSV header')
+        if len(fields) != len(headings) or not REQUIRED.issubset(fields) or len(statuses) != 1:
+            raise ValueError('Unrecognized or duplicate Garden City monthly CSV header')
+        rows.fieldnames = headings
         status = statuses.pop()
 
         permits, observed = [], {}

@@ -64,6 +64,26 @@ class IdahoMonthlyCollectorTests(TestCase):
         self.assertTrue(all(row['issued_flag'] is True and row['inspection_status'] == 'unknown'
                             for row in result.progress))
 
+    def test_garden_reads_revision_suffix_and_public_november_headers(self):
+        collector = GardenCityPermitCollector()
+        month = date(2026, 11, 1)
+        published = 'https://storage.googleapis.com/juniper-media-library/464/2026/12/November%202026-1.csv'
+        self.assertEqual(collector.report_month('November 2026', published), month)
+        self.assertIsNone(collector.report_month('October 2026', published))
+        self.assertIsNone(collector.report_month('November 2026', published.replace('-1.csv', '-old.csv')))
+        source = (
+            b'Permit Type: ,Permit No.,Issue Status:,Issue Date:,Description:,Project Value:,Contractor:,Address:,Parcel:\n'
+            b'ResSFH,BLDFY2027-0016,Issued,11/24/2026,RESIDENTIAL NEW CONSTRUCTION - SINGLE FAMILY HOME,'
+            b'$100000,Private text,100 Example St,PARCEL-1\n'
+        )
+        permits, observed = collector.parse_report(source, month, TODAY, published)
+        self.assertEqual(observed, {'BLDFY2027-0016': date(2026, 11, 24)})
+        self.assertEqual(len(permits), 1)
+        self.assertIsNone(permits[0].contractor)
+        self.assertEqual(permits[0].issued_date, '2026-11-24')
+        with self.assertRaisesRegex(ValueError, 'duplicate'):
+            collector.parse_report(source.replace(b'Contractor:,Address:', b'Address,Address:'), month, TODAY, published)
+
     def test_garden_rejects_out_of_period_issued_record_and_duplicate_identity(self):
         collector = GardenCityPermitCollector()
         for source in (GARDEN_CSV.replace(b'10/7/2026', b'9/7/2026'),
