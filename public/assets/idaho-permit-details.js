@@ -1,5 +1,6 @@
 (() => {
   const registry = new Map();
+  const subscribers = new Set();
   let refresh = null;
   let labels = {};
   const text = value => String(value ?? '').trim();
@@ -10,33 +11,56 @@
 
   function evidenceLink(record) {
     const id = idOf(record), raw = record.raw || {};
-    let href = safe(record.source_status_url) || safe(record.source_url);
+    const issuer = text(record.jurisdiction || record.issuer);
+    const canonicalKey = [text(record.state), issuer, id].join(':').toUpperCase();
+    const identityAgrees = !record.key || text(record.key).toUpperCase() === canonicalKey;
+    const href = safe(record.source_status_url) || safe(record.source_url);
     if (!href) return {url: null, label: 'Official link unavailable', rank: 0};
-    const url = new URL(href);
-    // These field names and endpoints are already used by the accepted collectors.
-    // Scope a stored layer to its exact recorded permit number; never guess a portal ID.
-    let field = null;
-    if (url.hostname === 'maps.canyonco.org' && /\/DSD\/Building_Permits_NEW_2023\/FeatureServer\/1\/?$/i.test(url.pathname)
-        && text(raw.BP_PermitNumber) === id) field = 'BP_PermitNumber';
-    if (url.hostname === 'gis.postfalls.gov' && /\/Building_Permits\/FeatureServer\/17\/?$/i.test(url.pathname)
-        && text(raw.USER_Record__) === id) field = 'USER_Record__';
-    if (field && id) {
-      url.pathname = url.pathname.replace(/\/$/, '') + '/query';
-      url.search = new URLSearchParams({where: `${field} = '${id.replaceAll("'", "''")}'`, outFields: '*', returnGeometry: 'false', f: 'pjson'}).toString();
-      return {url: url.href, label: 'Open official record data', rank: 4};
+    const url = new URL(href), route = url.pathname.toLowerCase();
+    const stableOrigin = url.protocol === 'https:' && !url.port && record.state === 'ID';
+    const once = name => [...url.searchParams.keys()].filter(key => key.toLowerCase() === name.toLowerCase()).length === 1;
+    // These exact fields and endpoints are already used by the accepted collectors.
+    // A matching literal within a broader OR query does not identify one record.
+    const querySources = [
+      {issuer:'Canyon County',host:'maps.canyonco.org',layer:'/arcgisserver/rest/services/dsd/building_permits_new_2023/featureserver/1',field:'BP_PermitNumber',rawField:'BP_PermitNumber'},
+      {issuer:'Post Falls',host:'gis.postfalls.gov',layer:'/server/rest/services/building_permits/featureserver/17',field:'USER_Record__',rawField:'USER_Record__'},
+      {issuer:'Idaho Falls',host:'app04.cityworksonline.com',layer:'/client_idahofallsid/gis/1/1/rest/services/qe/featureserver/52',field:'CaseNumber'},
+      {issuer:'Twin Falls',host:'cityworks.tfid.org',layer:'/cityworks/gis/2/1/rest/services/qe/featureserver/112',field:'CaseNumber'},
+      {issuer:'Twin Falls',host:'cityworks.tfid.org',layer:'/cityworks/gis/2/1/rest/services/qe/featureserver/57',field:'CaseNumber'},
+      {issuer:'Ada County',host:'gisprodapi.adacounty.id.gov',layer:'/arcgis/rest/services/developmentservices/planning_and_building/mapserver/0',field:'APPFILE',suffix:" AND AppDivision = 'BL'"},
+      {issuer:'Meridian',host:'gis.meridiancity.org',layer:'/server/rest/services/cd/compass_tracking/featureserver/0',field:'B1_ALT_ID'},
+    ];
+    const querySource = stableOrigin && identityAgrees && id && querySources.find(source =>
+      source.issuer === issuer && source.host === url.hostname &&
+      [source.layer,source.layer+'/',source.layer+'/query'].includes(route));
+    if (querySource && !url.hash) {
+      const expected = `${querySource.field} = '${id.replaceAll("'", "''")}'${querySource.suffix || ''}`;
+      if (route.endsWith('/query') && once('where') && url.searchParams.get('where') === expected) {
+        return {url: href, label: 'Open official record data', rank: 4};
+      }
+      if (!route.endsWith('/query') && !url.search && querySource.rawField && text(raw[querySource.rawField]) === id) {
+        url.pathname = url.pathname.replace(/\/$/, '') + '/query';
+        url.search = new URLSearchParams({where:expected,outFields:'*',returnGeometry:'false',f:'pjson'}).toString();
+        return {url:url.href,label:'Open official record data',rank:4};
+      }
     }
-    const where = url.searchParams.get('where') || '';
-    const predicates = [...where.matchAll(/\b[A-Za-z_][A-Za-z_0-9]*\s*=\s*'((?:''|[^'])*)'/g)];
-    if (/\/(?:MapServer|FeatureServer)\/\d+\/query$/i.test(url.pathname)
-        && id && predicates.some(match => match[1].replaceAll("''", "'") === id)) {
-      return {url: href, label: 'Open official record data', rank: 4};
-    }
-    const uuid = /#\/permit\/[0-9a-f]{8}-[0-9a-f-]{27}(?:\/|$|\?)/i;
-    if ((url.hostname === 'permits.cityofboise.org' && /\/CapDetail\.aspx$/i.test(url.pathname)
-          && ['capID1','capID2','capID3'].every(key => url.searchParams.get(key)))
-        || (url.hostname === 'nampaid-energovpub.tylerhost.net' && uuid.test(url.hash))
-        || (url.hostname === 'portal.iworq.net' && /^\/EAGLE\/permit\/600\/\d+\/?$/i.test(url.pathname)
-          && text(raw.listing?.permit_number) === id && safe(raw.listing?.detail_url) === href)) {
+    const nativeCase = /^#\/permit\/([0-9a-f]{8}(?:-[0-9a-f]{4}){3}-[0-9a-f]{12})$/i.exec(url.hash);
+    const suppliedCase = text(raw.source_case_id || raw.case_id || record.source_evidence?.case_id);
+    const suppliedDetail = safe(raw.detail_url || record.source_evidence?.detail_url);
+    const nativeBinding = !suppliedDetail || suppliedDetail === href;
+    if (stableOrigin && identityAgrees && nativeBinding && (
+        (issuer === 'Boise' && url.hostname === 'permits.cityofboise.org' &&
+          route === '/citizenaccess/cap/capdetail.aspx' && !url.hash &&
+          once('agencyCode') && url.searchParams.get('agencyCode') === 'BOISE' &&
+          once('Module') && url.searchParams.get('Module') === 'Building' &&
+          ['capID1','capID2','capID3'].every(key => once(key) && /^[a-z0-9]+$/i.test(url.searchParams.get(key) || '') &&
+            (!raw[key] || text(raw[key]) === url.searchParams.get(key))))
+        || (issuer === 'Nampa' && url.hostname === 'nampaid-energovpub.tylerhost.net' && !url.search &&
+          /^\/apps\/selfservice(?:\/nampaidprod)?\/?$/.test(route) && nativeCase &&
+          (!suppliedCase || suppliedCase.toLowerCase() === nativeCase[1].toLowerCase()))
+        || (issuer === 'Eagle' && url.hostname === 'portal.iworq.net' && !url.search && !url.hash &&
+          /^\/eagle\/permit\/600\/\d+\/?$/.test(route) && text(raw.listing?.permit_number) === id &&
+          safe(raw.listing?.detail_url) === href))) {
       return {url: href, label: 'Open official permit record', rank: 5};
     }
     if (/\.(?:csv|xlsx?)(?:$|\/)/i.test(url.pathname)) return {url: href, label: 'Open official source data', rank: 2};
@@ -103,6 +127,11 @@
     }
     if (!refresh) refresh = window.PermitUI.installDetails(details);
     else refresh();
+    for (const listener of [...subscribers]) listener();
   }
-  window.IdahoPermitDetails = {register, actions, evidenceLink, details};
+  function subscribe(listener) {
+    subscribers.add(listener);
+    return () => subscribers.delete(listener);
+  }
+  window.IdahoPermitDetails = {register, subscribe, actions, evidenceLink, details};
 })();
