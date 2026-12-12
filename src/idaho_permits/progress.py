@@ -3,7 +3,7 @@
 from hashlib import sha256
 import json
 import re
-from datetime import date, datetime, timezone
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from tempfile import NamedTemporaryFile
 from urllib.parse import urlsplit
@@ -18,6 +18,12 @@ BUILDING_STAGES = {'application_under_review', 'review_approved_no_issue', 'issu
 TERMINAL_DISPOSITIONS = {'closed', 'expired', 'withdrawn', 'void'}
 STAGE_DATE_FIELD = {'review_approved_no_issue': 'review_date', 'issued': 'issue_date', 'closed': 'closed_date'}
 MOUNTAIN = ZoneInfo('America/Boise')
+ELMORE_AGENDA_PDF = r'https://elmorecounty\.org/wp-content/uploads/(?:20\d{2}/\d{2}/)?[a-zA-Z0-9._%-]+\.pdf'
+ELMORE_UPCOMING_DAYS = 45
+AGENDA_EVIDENCE = {
+    'Valley County': r'https://www\.valleycountyid\.gov/meetingfiles/\d+/agendas/[\da-f]+\.pdf#page=[1-9]\d*',
+    'Elmore County': ELMORE_AGENDA_PDF + r'#page=[1-9]\d*',
+}
 PARTY_ROLES = {'owner', 'developer', 'builder', 'general_contractor', 'contractor',
                'licensed_professional', 'framing_contractor', 'manufacturer'}
 SOURCE_EVIDENCE_FIELDS = {'BP_ReceivedDate', 'BP_Building_Review_Result', 'BP_Building_Review_ResultDate',
@@ -103,7 +109,7 @@ def _agenda_history(values):
         link = _source_url(observation['source_url'])
         digest = observation['pdf_sha256']
         if (day is None or not isinstance(digest, str) or not re.fullmatch(r'[\da-f]{64}', digest)
-                or not re.fullmatch(r'https://www\.valleycountyid\.gov/meetingfiles/\d+/agendas/[\da-f]+\.pdf#page=[1-9]\d*', link)):
+                or not any(re.fullmatch(pattern, link) for pattern in AGENDA_EVIDENCE.values())):
             raise ValueError('Invalid date, fingerprint or evidence URL for an official planning agenda observation')
         unique[(day, link, digest)] = dict(meeting_date=day, source_url=link, pdf_sha256=digest)
     return [unique[key] for key in sorted(unique)]
@@ -139,10 +145,13 @@ def _permit(row, today):
     if 'application_complete_date' in result['source_evidence']:
         _iso_date(result['source_evidence']['application_complete_date'], today)
     if 'planning_agendas' in result['source_evidence']:
-        if kind != 'planning' or issuer != 'Valley County':
-            raise ValueError('Planning agenda evidence belongs only to County planning cases')
+        if kind != 'planning' or issuer not in AGENDA_EVIDENCE:
+            raise ValueError('Planning agenda evidence belongs only to supported County planning cases')
+        latest_agenda_date = today + timedelta(days=ELMORE_UPCOMING_DAYS) if issuer == 'Elmore County' else today
         for document in result['source_evidence']['planning_agendas']:
-            _iso_date(document['meeting_date'], today)
+            if not re.fullmatch(AGENDA_EVIDENCE[issuer], document['source_url']):
+                raise ValueError('Planning agenda evidence URL does not belong to its issuer')
+            _iso_date(document['meeting_date'], latest_agenda_date)
     conflicts = row.get('evidence_conflicts', [])
     if not isinstance(conflicts, list):
         raise ValueError('Expected a list of permit evidence conflicts')
@@ -212,21 +221,21 @@ def _refresh_row(old, row, now, *, complete):
     for field in TRACKED_FIELDS:
         if row[field] is not None and not (field == 'inspection_status' and row[field] == 'unknown'):
             stored[field] = row[field]
+    if row['source_status'] is not None:
+        stored['source_status_url'] = row['source_status_url']
     incoming_agendas = row['source_evidence'].get('planning_agendas')
     prior_agendas = old['source_evidence'].get('planning_agendas')
     if incoming_agendas and prior_agendas:
         stored['source_evidence'] = {**stored['source_evidence'],
                                      'planning_agendas': _agenda_history(prior_agendas + incoming_agendas)}
         if prior_agendas[-1]['meeting_date'] > incoming_agendas[-1]['meeting_date']:
-            for field in ('source_status', 'source_url', 'project_name'):
+            for field in ('source_status', 'source_status_url', 'source_url', 'project_name'):
                 stored[field] = old[field]
     if row['progress_evidence_version'] and old['issue_date'] and row['issue_date'] not in (None, old['issue_date']):
         stored['issue_date'] = old['issue_date']
         stored['evidence_conflicts'] = sorted({*stored['evidence_conflicts'], 'Official issue date differs between observations'})
     if stored['review_result'] != old['review_result']:
         stored['review_date'] = row['review_date']
-    if row['source_status'] is not None:
-        stored['source_status_url'] = row['source_status_url']
     disposition = row['source_disposition']
     if disposition is not None:
         stored['source_disposition'] = disposition
