@@ -3,9 +3,11 @@ from .collectors.idaho_falls import LAYER_URL as IDAHO_FALLS_LAYER
 from .collectors.ketchum import LANDING as KETCHUM_REPORTS
 from .collectors.rexburg import LANDING as REXBURG_AGENDAS
 from .collectors.fruitland_reviewed import ARCHIVE_URL as FRUITLAND_ARCHIVE
+from .collectors.mccall import LANDING as MCCALL_PLANNING
 from .collectors.valley_county import LANDING as VALLEY_PLANNING
 
 SOURCES = [
+ {'market':'McCall','grade':'A City planning agenda','mode':'automated-pdf','url':MCCALL_PLANNING,'use':'City planning case IDs and docket observations within City limits in Permit Progress'},
  {'market':'Elmore County','grade':'A current planning agenda','mode':'automated-pdf','url':ELMORE_PLANNING,'use':'County agenda case IDs and meeting schedules in Permit Progress; current bulletin with retained history and partial archive coverage'},
  {'market':'Rexburg','grade':'A Council planning agendas','mode':'automated-planning','url':REXBURG_AGENDAS,'use':'Official City Council agenda listings for site-specific planning case IDs in Permit Progress; separate from structural issuance'},
  {'market':'Valley County','grade':'A planning agenda','mode':'automated-report','url':VALLEY_PLANNING,'use':'County Planning and Zoning Commission agenda case IDs and meeting observations in Permit Progress'},

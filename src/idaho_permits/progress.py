@@ -24,6 +24,7 @@ ELMORE_UPCOMING_DAYS = 45
 AGENDA_EVIDENCE = {
     'Valley County': r'https://www\.valleycountyid\.gov/meetingfiles/\d+/agendas/[\da-f]+\.pdf#page=[1-9]\d*',
     'Elmore County': ELMORE_AGENDA_PDF + r'#page=[1-9]\d*',
+    'McCall': r'https://www\.mccall\.id\.us/AgendaCenter/ViewFile/Item/\d+\?fileID=\d+#page=[1-9]\d*',
     'Rexburg': REXBURG_AGENDA_URL,
 }
 PARTY_ROLES = {'owner', 'developer', 'builder', 'general_contractor', 'contractor',
