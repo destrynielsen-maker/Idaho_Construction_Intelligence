@@ -31,6 +31,8 @@ jobs:
         env:
           PYTHONPATH: src
         run: python scripts/verify-bannock-arimo-source.py
+      - name: Verify issued evidence labels and dashboard CSV
+        run: node --test tests/test_permit_progress_ui.cjs
   rexburg-council-planning-controls:
     name: Rexburg Council planning and retained publication
     if: >-
