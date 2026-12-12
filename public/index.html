@@ -218,13 +218,16 @@
   </div>
 </header>
 <main>
-  <section class="cards">
-    <div class="card"><div class="label">Qualifying permits</div><div class="value" id="total">—</div></div>
+  <p class="muted" id="summaryScope" aria-live="polite">Loading matching construction opportunities…</p>
+  <section class="cards" aria-label="Matching construction opportunities">
+    <div class="card"><div class="label">Matching opportunities</div><div class="value" id="total">—</div></div>
     <div class="card"><div class="label">Single family</div><div class="value" id="single">—</div></div>
     <div class="card"><div class="label">Multifamily</div><div class="value" id="multi">—</div></div>
     <div class="card"><div class="label">Commercial</div><div class="value" id="commercial">—</div></div>
-    <div class="card"><div class="label">Known valuation</div><div class="value" id="valuation">—</div></div>
+    <div class="card"><div class="label">Reported valuation (matching)</div><div class="value" id="valuation">—</div></div>
   </section>
+  <p class="muted" id="evidenceSummary" aria-live="polite"></p>
+  <p class="muted">Permit progress below includes the published building-permit ledger and separate planning records. Construction opportunities use the existing qualifying criteria and may overlap that ledger; the two totals must not be added together. Counts describe published coverage, not every permit issued in Idaho.</p>
 
   <section class="panel">
     <div class="health-summary">
@@ -260,6 +263,7 @@
       <label for="progress-stage">Permit stage<select id="progress-stage"><option value="">All stages</option></select></label>
       <label for="progress-search">Official record ID<input id="progress-search" type="search" autocomplete="off"></label>
       <button id="progress-export" type="button" disabled>Export permit progress CSV</button>
+      <button id="progress-show-all" type="button">Show all in this ledger</button>
     </div>
     <p id="progress-count" class="muted" role="status">Loading permit progress…</p>
     <nav id="progress-pager" class="report-pager" aria-label="Permit progress pages" hidden>
@@ -282,7 +286,7 @@
   </section>
 
   <section class="panel">
-    <p class="muted">Published under existing qualification; inclusion does not prove a project is active or available to buy. Date window uses the legacy listing date. Use Date evidence to separate actual issuance, applications, planning and unverified records.</p><div class="filters">
+    <p class="muted">Summary, results and CSV use the same filters. The initial view is the last 30 days at score 30+. Use Show all published opportunities to remove those filters. Date windows use the source listing date; choose Issued for verified issuance. Inclusion does not prove a project is active or available to buy.</p><div class="filters">
       <input id="search" type="search" aria-label="Search construction opportunities" placeholder="Search address, builder, project, permit…">
       <select id="evidence" aria-label="Date evidence"><option value="">All date evidence</option><option value="issued">Issued</option><option value="application received">Application received</option><option value="planning">Planning</option><option value="unverified">Unverified legacy</option></select>
       <select id="classification" aria-label="Permit type"><option value="">All types</option><option>MULTIFAMILY</option><option>SINGLE_FAMILY</option><option>COMMERCIAL</option></select>
@@ -291,6 +295,7 @@
       <div id="jobsite-city"></div>
       <select id="days" aria-label="Date range"><option value="0">All dates</option><option value="7">Last 7 days</option><option value="30" selected>Last 30 days</option><option value="90">Last 90 days</option><option value="365">Last year</option></select>
       <select id="minScore" aria-label="Minimum score"><option value="0">Any score</option><option value="20">Score 20+</option><option value="30" selected>Score 30+</option><option value="40">Score 40+</option><option value="50">Score 50+</option></select>
+      <button id="showAll" type="button">Show all published opportunities</button>
     </div>
   </section>
 
@@ -331,7 +336,10 @@
   </section>
 
 </main>
+<link rel="stylesheet" href="assets/permit-ui-v1.css">
 <script src="assets/permit-geography-v1.js"></script>
+<script src="assets/permit-ui-v1.js"></script>
+<script src="assets/idaho-permit-details.js"></script>
 <script>
 const money = n => n == null ? '—' : new Intl.NumberFormat('en-US',{style:'currency',currency:'USD',maximumFractionDigits:0}).format(n);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -470,7 +478,8 @@ function progressRow(permit){
   const application=complete?`<div class="muted">${esc(progressDate(complete))}</div>`:'';
   const location=site?`<div class="muted">${esc(site)}</div>`:'';
   const sourceStatus=cell('Source status',statusText+application+permitType+location+progressConflicts(permit));
-  return `<tr>${cell(planning?'Planning record':'Permit',progressLink(permit.source_url,permit.permit_id))}
+  const actions=typeof window!=='undefined'&&window.IdahoPermitDetails?window.IdahoPermitDetails.actions(permit):progressLink(permit.source_url,permit.permit_id);
+  return `<tr>${cell(planning?'Planning record':'Permit',actions)}
     ${text('Issuer',`${permit.issuer} · ${permit.state}`)}
     ${planning?received:stage+received+review+issued+text('Closed',progressDate(permit.closed_date))}
     ${sourceStatus}${planning?'':text('Inspection',progressText(permit.inspection_status))}
@@ -504,7 +513,7 @@ function permitProgressCsv(rows,sources){
 }
 async function bootPermitProgress(){
   const view=Object.fromEntries(['sources','issuer','stage','search','export','count','pager','prev','page','next','building-kind','planning-kind','building',
-    'planning','building-rows','planning-rows'].map(id=>[id,document.querySelector('#progress-'+id)]));
+    'planning','building-rows','planning-rows','show-all'].map(id=>[id,document.querySelector('#progress-'+id)]));
   let payload;
   try {
     const response=await fetch('data/permit-progress.json',{cache:'no-cache'});
@@ -515,6 +524,7 @@ async function bootPermitProgress(){
     view.count.textContent='Published permit progress is unavailable.';
     return;
   }
+  if(typeof window!=='undefined')window.IdahoPermitDetails?.register('progress',payload.permits,{stages:progressStages});
   const issuers=new Map([...payload.sources,...payload.permits].map(row=>[progressIssuerKey(row),`${row.issuer} · ${row.state}`]));
   const option=([value,label])=>`<option value="${esc(value)}">${esc(label)}</option>`;
   view.issuer.insertAdjacentHTML('beforeend',[...issuers].sort((a,b)=>a[1].localeCompare(b[1])).map(option).join(''));
@@ -535,8 +545,9 @@ async function bootPermitProgress(){
     view['building-rows'].innerHTML=planning?'':rows;
     view['planning-rows'].innerHTML=planning?rows:'';
     const noun=planning?'planning record':'building permit';
-    view.count.textContent=selected.length?`${sourceCount(selected.length)} matching ${noun}${selected.length===1?'':'s'} · CSV includes all matches`:
-      `No matching ${planning?'planning records':'building permits'}.`;
+    const published=payload.permits.filter(row=>row.record_kind===kind).length;
+    const start=selected.length?page*PAGE_SIZE+1:0, end=Math.min((page+1)*PAGE_SIZE,selected.length);
+    view.count.textContent=`${sourceCount(selected.length)} matching ${noun}${selected.length===1?'':'s'} of ${sourceCount(published)} published in this ledger · showing ${sourceCount(start)}–${sourceCount(end)} · CSV includes all matches`;
     view.export.disabled=!selected.length;
     view.pager.hidden=pages===1;
     view.prev.disabled=page===0;
@@ -544,6 +555,7 @@ async function bootPermitProgress(){
     view.page.textContent=`Page ${page+1} of ${pages}`;
   }
   for(const id of ['issuer','stage','building-kind','planning-kind'])view[id].addEventListener('change',()=>{page=0;renderProgress();});
+  view['show-all'].addEventListener('click',()=>{view.issuer.value='';view.stage.value='';view.search.value='';page=0;renderProgress();});
   view.search.addEventListener('input',()=>{page=0;renderProgress();});
   view.prev.addEventListener('click',()=>{page--;renderProgress();});
   view.next.addEventListener('click',()=>{page++;renderProgress();});
@@ -553,6 +565,7 @@ async function bootPermitProgress(){
     const link=document.createElement('a');link.href=url;link.download='idaho-permit-progress.csv';
     document.body.append(link);link.click();link.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);
   });
+  if(typeof window!=='undefined')window.IdahoPermitDetails?.subscribe(renderProgress);
   renderProgress();
 }
 const sourceProfiles={
@@ -662,7 +675,43 @@ function sourceCard(item,snapshot){
   ${canyonIssueEvidence(item)}${key==='failed'?'<p class="meta source-evidence-gap">No successful observation in this run. That does not mean zero permits were issued.</p>':''}${diagnostics}</article>`;
 }
 
-function dateCutoff(days){ if(!days) return null; const d=new Date(); d.setDate(d.getDate()-days); return d.toISOString().slice(0,10); }
+// Reconciles the matching-summary work proposed in PR #44 with the current
+// geography controls and permit-progress ledger. Collector criteria are unchanged.
+function mountainToday(now=new Date()){
+  const parts=new Intl.DateTimeFormat('en-US',{timeZone:MT,year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(now);
+  const part=k=>parts.find(p=>p.type===k).value;
+  return [part('year'),part('month'),part('day')].join('-');
+}
+function dateCutoff(days,today=mountainToday()){
+  if(!days)return null;
+  const d=new Date(today+'T00:00:00Z');d.setUTCDate(d.getUTCDate()-(days-1));
+  return d.toISOString().slice(0,10);
+}
+function strictSourceDay(value){
+  let s=String(value??'').trim();
+  // Retained source listings include MM/DD/YYYY. Normalize the filter date
+  // without promoting their separate issuance-evidence classification.
+  const legacy=s.match(/^(\d{2})\/(\d{2})\/(\d{4})$/);
+  if(legacy)s=`${legacy[3]}-${legacy[1]}-${legacy[2]}`;
+  if(!/^\d{4}-\d{2}-\d{2}$/.test(s))return null;
+  const d=new Date(s+'T00:00:00Z');
+  return Number.isFinite(d.getTime())&&d.toISOString().slice(0,10)===s?s:null;
+}
+function renderMatchingSummary(rows,days,score){
+  const summary={total:rows.length,single:0,multi:0,commercial:0,valuation:0,valuationCount:0};
+  const kinds={'issued':0,'application received':0,'planning':0,'unverified':0};
+  for(const p of rows){
+    kinds[evidence(p)]++;
+    if(p.classification==='SINGLE_FAMILY')summary.single++;
+    if(p.classification==='MULTIFAMILY')summary.multi++;
+    if(p.classification==='COMMERCIAL')summary.commercial++;
+    if(p.valuation!=null&&p.valuation!==''&&Number.isFinite(Number(p.valuation))){summary.valuation+=Number(p.valuation);summary.valuationCount++;}
+  }
+  for(const id of ['total','single','multi','commercial'])document.querySelector('#'+id).textContent=sourceCount(summary[id]);
+  document.querySelector('#valuation').textContent=summary.valuationCount?money(summary.valuation):'—';
+  document.querySelector('#summaryScope').textContent=`${sourceCount(rows.length)} matching construction opportunities of ${sourceCount(permits.length)} published · ${days?'Last '+days+' calendar days (Mountain time)':'All dates'} · ${score?'Score '+score+'+':'Any score'}`;
+  document.querySelector('#evidenceSummary').textContent=`Matching date evidence: ${sourceCount(kinds.issued)} issued · ${sourceCount(kinds['application received'])} application received · ${sourceCount(kinds.planning)} planning · ${sourceCount(kinds.unverified)} unverified. These counts partition the matching opportunities.`;
+}
 function dateValue(value){
   if(!value) return 0;
   const s=String(value).trim();
@@ -728,12 +777,13 @@ function render(){
   const jur=document.querySelector('#jurisdiction').value;
   const days=Number(document.querySelector('#days').value);
   const score=Number(document.querySelector('#minScore').value);
-  const cutoff=dateCutoff(days), dateKind=document.querySelector('#evidence').value;
+  const today=mountainToday(), cutoff=dateCutoff(days,today), dateKind=document.querySelector('#evidence').value;
   const rows=permits.filter(p => {
     const hay=[p.address,p.contractor,p.project_name,p.permit_number,p.permit_type].join(' ').toLowerCase();
-    const issuedIso=new Date(dateValue(p.issued_date)).toISOString().slice(0,10);
-    return (!dateKind || evidence(p)===dateKind) && (!q || hay.includes(q)) && (!cls || p.classification===cls) && (!jur || p.jurisdiction===jur) && (!permitGeography || permitGeography.matches(p)) && (!cutoff || issuedIso>=cutoff) && (p.score>=score);
+    const issuedIso=strictSourceDay(p.issued_date);
+    return (!dateKind || evidence(p)===dateKind) && (!q || hay.includes(q)) && (!cls || p.classification===cls) && (!jur || p.jurisdiction===jur) && (!permitGeography || permitGeography.matches(p)) && (!cutoff || (issuedIso&&issuedIso>=cutoff&&issuedIso<=today)) && (Number(p.score??0)>=score);
   }).sort(compareRows);
+  renderMatchingSummary(rows,days,score);
   updateSortHeaders();
   matchingRows=rows;
   document.querySelector('#mobileSort').value=sortKey;
@@ -745,8 +795,8 @@ function render(){
   document.querySelector('#prevPage').disabled=resultPage===0;
   document.querySelector('#nextPage').disabled=resultPage>=pages-1;
   document.querySelector('#pageSummary').textContent=rows.length?`Page ${resultPage+1} of ${pages}`:'No pages';
-  const range=rows.length?`${(lo+1).toLocaleString()}–${hi.toLocaleString()}`:'0';
-  document.querySelector('#count').textContent=`${rows.length.toLocaleString()} matching records · showing ${range} · CSV includes all matches`;
+  const range=rows.length?`${(lo+1).toLocaleString()}–${hi.toLocaleString()}`:'0–0';
+  document.querySelector('#count').textContent=`${rows.length.toLocaleString()} matching records of ${permits.length.toLocaleString()} published opportunities · showing ${range} · CSV includes all matches`;
   document.querySelector('#rows').innerHTML=rows.slice(lo,hi).map(p=>`<tr>
     <td class="score" data-label="Score"><span><strong>${p.score}</strong></span></td>
     <td class="date" data-label="Source date"><span>${esc(p.issued_date)}<br><span class="muted">${esc(evidence(p))}</span></span></td>
@@ -756,12 +806,14 @@ function render(){
     <td data-label="Contractor"><span>${esc(p.contractor||'—')}<br><span class="muted">${esc(contractorEvidence(p))}</span></span></td>
     <td class="units" data-label="Units"><span>${p.units ?? '—'}</span></td>
     <td class="money" data-label="Valuation"><span>${money(p.valuation)}</span></td>
-    <td data-label="Permit"><span><a href="${esc(p.source_url)}" target="_blank" rel="noopener">${esc(p.permit_number)}</a><br><span class="muted">${esc(p.new_construction_confidence||'')}</span></span></td>
+    <td data-label="Permit"><span>${typeof window!=='undefined'&&window.IdahoPermitDetails?window.IdahoPermitDetails.actions(p):progressLink(p.source_url,p.permit_number)}<br><span class="muted">${esc(p.new_construction_confidence||'')}</span></span></td>
   </tr>`).join('');
 }
 async function boot(){
-  const permitPayload=await fetch('data/permits.json?'+Date.now()).then(r=>r.json());
-  permits=permitPayload.permits||[]; generatedAt=permitPayload.generated_at||'';
+  const permitPayload=await fetch('data/permits.json?'+Date.now()).then(r=>{if(!r.ok)throw Error('Permit snapshot HTTP '+r.status);return r.json()});
+  if(!Array.isArray(permitPayload.permits))throw Error('Invalid permit snapshot');
+  permits=permitPayload.permits; generatedAt=permitPayload.generated_at||'';
+  window.IdahoPermitDetails?.register('opportunity',permits,{evidence,evidenceDate,contractorEvidence});
   permitGeography=window.PermitGeography?.mount({
     countyHost:document.querySelector('#jobsite-county'),
     cityHost:document.querySelector('#jobsite-city'),
@@ -771,14 +823,14 @@ async function boot(){
     onChange:()=>{resultPage=0;render()},
   });
   permitGeography?.setRecords(permits);
-  document.querySelector('#total').textContent=permits.length.toLocaleString();
-  document.querySelector('#single').textContent=permits.filter(p=>p.classification==='SINGLE_FAMILY').length.toLocaleString();
-  document.querySelector('#multi').textContent=permits.filter(p=>p.classification==='MULTIFAMILY').length.toLocaleString();
-  document.querySelector('#commercial').textContent=permits.filter(p=>p.classification==='COMMERCIAL').length.toLocaleString();
-  document.querySelector('#valuation').textContent=money(permits.reduce((s,p)=>s+(p.valuation||0),0));
   document.querySelector('#updated').textContent=generatedAt ? `Published snapshot ${mt(generatedAt)}` : '';
   [...new Set(permits.map(p=>p.jurisdiction))].sort().forEach(j=>document.querySelector('#jurisdiction').insertAdjacentHTML('beforeend',`<option>${esc(j)}</option>`));
   ['search','classification','jurisdiction','days','minScore','evidence'].forEach(id=>document.querySelector('#'+id).addEventListener(id==='search'?'input':'change',()=>{resultPage=0;render()}));
+  document.querySelector('#showAll').addEventListener('click',()=>{
+    for(const id of ['search','classification','jurisdiction','evidence'])document.querySelector('#'+id).value='';
+    document.querySelector('#days').value='0';document.querySelector('#minScore').value='0';
+    permitGeography?.clear();resultPage=0;render();
+  });
   document.querySelectorAll('th.sortable').forEach(th=>th.addEventListener('click',()=>{
     const next=th.dataset.sort;
     if(sortKey===next) sortDirection=sortDirection==='asc'?'desc':'asc';
@@ -790,6 +842,7 @@ async function boot(){
   document.querySelector('#nextPage').addEventListener('click',()=>{resultPage++;render()});
   document.querySelector('#mobileSort').addEventListener('change',e=>{sortKey=e.target.value;sortDirection=['score','issued_date','units','valuation'].includes(sortKey)?'desc':'asc';resultPage=0;render()});
   document.querySelector('#mobileDirection').addEventListener('click',()=>{sortDirection=sortDirection==='asc'?'desc':'asc';resultPage=0;render()});
+  window.IdahoPermitDetails?.subscribe(render);
   render();
   try {
     const status=await fetch('data/sources.json?'+Date.now()).then(r=>r.json());
@@ -807,7 +860,11 @@ async function boot(){
     document.querySelector('#sourceCards').textContent='Source status could not be loaded. This does not mean zero permits were issued.';
   }
 }
-boot();
+boot().catch(()=>{
+  document.querySelector('#summaryScope').textContent='Published opportunity snapshot unavailable or invalid. Counts are unknown.';
+  document.querySelector('#count').textContent='Published opportunity snapshot unavailable.';
+  document.querySelector('#export').disabled=true;
+});
 bootPermitProgress();
 </script>
 
