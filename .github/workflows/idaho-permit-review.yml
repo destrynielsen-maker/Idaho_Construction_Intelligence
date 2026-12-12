@@ -70,7 +70,7 @@ jobs:
         env:
           PYTHONPATH: src
       - name: Verify published counts, details and official evidence links
-        run: node --test tests/test_permit_progress_ui.cjs tests/test_dashboard_records.cjs tests/test_permit_ui.cjs
+        run: node --test tests/test_permit_progress_ui.cjs tests/test_dashboard_records.cjs tests/test_dashboard_projection.cjs tests/test_permit_ui.cjs
       - name: Verify Idaho dashboard geography and CSV behavior
         if: github.head_ref == 'feat/idaho-county-city-autocomplete'
         run: |
