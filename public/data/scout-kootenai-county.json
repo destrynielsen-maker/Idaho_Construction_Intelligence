@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T03:51:37+00:00",
+  "generated_at": "2026-12-13T04:14:29+00:00",
   "issuer": "Kootenai County",
   "issue_date_start": "2026-09-14",
   "issue_date_end": "2026-12-12",
@@ -35,7 +35,9 @@
           "source_url": "https://kcgov.us/Archive/ViewFile/Item/3620",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:KOOTENAI COUNTY:RES26-0189",
@@ -67,7 +69,9 @@
           "source_url": "https://kcgov.us/Archive/ViewFile/Item/3605",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:KOOTENAI COUNTY:RES26-0473",
@@ -99,7 +103,9 @@
           "source_url": "https://kcgov.us/Archive/ViewFile/Item/3616",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:KOOTENAI COUNTY:RES26-0726",
@@ -131,7 +137,9 @@
           "source_url": "https://kcgov.us/Archive/ViewFile/Item/3601",
           "basis": "exact_opportunity_match"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:KOOTENAI COUNTY:RES26-0747",
@@ -163,7 +171,9 @@
           "source_url": "https://kcgov.us/Archive/ViewFile/Item/3616",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:KOOTENAI COUNTY:RES26-0791",
@@ -195,7 +205,9 @@
           "source_url": "https://kcgov.us/Archive/ViewFile/Item/3601",
           "basis": "exact_opportunity_match"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:KOOTENAI COUNTY:RES26-0925",
@@ -227,7 +239,9 @@
           "source_url": "https://kcgov.us/Archive/ViewFile/Item/3605",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:KOOTENAI COUNTY:RES26-1241",
@@ -259,7 +273,9 @@
           "source_url": "https://kcgov.us/Archive/ViewFile/Item/3625",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:KOOTENAI COUNTY:RES26-1263",
@@ -291,7 +307,9 @@
           "source_url": "https://kcgov.us/Archive/ViewFile/Item/3601",
           "basis": "exact_opportunity_match"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:KOOTENAI COUNTY:RES26-1271",
@@ -323,7 +341,9 @@
           "source_url": "https://kcgov.us/Archive/ViewFile/Item/3613",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:KOOTENAI COUNTY:RES26-1286",
@@ -355,7 +375,9 @@
           "source_url": "https://kcgov.us/Archive/ViewFile/Item/3605",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:KOOTENAI COUNTY:RES26-1321",
@@ -387,7 +409,9 @@
           "source_url": "https://kcgov.us/Archive/ViewFile/Item/3601",
           "basis": "exact_opportunity_match"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:KOOTENAI COUNTY:RES26-1343",
@@ -419,7 +443,9 @@
           "source_url": "https://kcgov.us/Archive/ViewFile/Item/3625",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:KOOTENAI COUNTY:RES26-1368",
@@ -451,7 +477,9 @@
           "source_url": "https://kcgov.us/Archive/ViewFile/Item/3605",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:KOOTENAI COUNTY:RES26-1413",
@@ -483,7 +511,9 @@
           "source_url": "https://kcgov.us/Archive/ViewFile/Item/3613",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:KOOTENAI COUNTY:RES26-1421",
@@ -515,7 +545,9 @@
           "source_url": "https://kcgov.us/Archive/ViewFile/Item/3625",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:KOOTENAI COUNTY:RES26-1424",
@@ -547,7 +579,9 @@
           "source_url": "https://kcgov.us/Archive/ViewFile/Item/3601",
           "basis": "exact_opportunity_match"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:KOOTENAI COUNTY:RES26-1451",
@@ -579,7 +613,9 @@
           "source_url": "https://kcgov.us/Archive/ViewFile/Item/3601",
           "basis": "exact_opportunity_match"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:KOOTENAI COUNTY:RES26-1473",
@@ -611,7 +647,9 @@
           "source_url": "https://kcgov.us/Archive/ViewFile/Item/3620",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:KOOTENAI COUNTY:RES26-1475",
@@ -643,7 +681,9 @@
           "source_url": "https://kcgov.us/Archive/ViewFile/Item/3605",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:KOOTENAI COUNTY:RES26-1488",
@@ -675,7 +715,9 @@
           "source_url": "https://kcgov.us/Archive/ViewFile/Item/3605",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:KOOTENAI COUNTY:RES26-1489",
@@ -707,7 +749,9 @@
           "source_url": "https://kcgov.us/Archive/ViewFile/Item/3630",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:KOOTENAI COUNTY:RES26-1493",
@@ -739,7 +783,9 @@
           "source_url": "https://kcgov.us/Archive/ViewFile/Item/3613",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:KOOTENAI COUNTY:RES26-1496",
@@ -771,7 +817,9 @@
           "source_url": "https://kcgov.us/Archive/ViewFile/Item/3620",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:KOOTENAI COUNTY:RES26-1501",
@@ -803,7 +851,9 @@
           "source_url": "https://kcgov.us/Archive/ViewFile/Item/3605",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:KOOTENAI COUNTY:RES26-1519",
@@ -835,7 +885,9 @@
           "source_url": "https://kcgov.us/Archive/ViewFile/Item/3620",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:KOOTENAI COUNTY:RES26-1527",
@@ -867,7 +919,9 @@
           "source_url": "https://kcgov.us/Archive/ViewFile/Item/3601",
           "basis": "exact_opportunity_match"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:KOOTENAI COUNTY:RES26-1550",
@@ -899,7 +953,9 @@
           "source_url": "https://kcgov.us/Archive/ViewFile/Item/3613",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:KOOTENAI COUNTY:RES26-1563",
@@ -931,7 +987,9 @@
           "source_url": "https://kcgov.us/Archive/ViewFile/Item/3605",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:KOOTENAI COUNTY:RES26-1568",
@@ -963,7 +1021,9 @@
           "source_url": "https://kcgov.us/Archive/ViewFile/Item/3625",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:KOOTENAI COUNTY:RES26-1571",
@@ -995,7 +1055,9 @@
           "source_url": "https://kcgov.us/Archive/ViewFile/Item/3625",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:KOOTENAI COUNTY:RES26-1572",
@@ -1027,7 +1089,9 @@
           "source_url": "https://kcgov.us/Archive/ViewFile/Item/3625",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:KOOTENAI COUNTY:RES26-1573",
@@ -1059,7 +1123,9 @@
           "source_url": "https://kcgov.us/Archive/ViewFile/Item/3625",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:KOOTENAI COUNTY:RES26-1583",
@@ -1091,7 +1157,9 @@
           "source_url": "https://kcgov.us/Archive/ViewFile/Item/3613",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:KOOTENAI COUNTY:RES26-1595",
@@ -1123,7 +1191,9 @@
           "source_url": "https://kcgov.us/Archive/ViewFile/Item/3625",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:KOOTENAI COUNTY:RES26-1634",
@@ -1155,7 +1225,9 @@
           "source_url": "https://kcgov.us/Archive/ViewFile/Item/3630",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:KOOTENAI COUNTY:RES26-1642",
@@ -1182,7 +1254,9 @@
           "source_url": "https://kcgov.us/Archive/ViewFile/Item/3605",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:KOOTENAI COUNTY:RES26-1665",
@@ -1214,7 +1288,9 @@
           "source_url": "https://kcgov.us/Archive/ViewFile/Item/3630",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:KOOTENAI COUNTY:RES26-1668",
@@ -1246,7 +1322,9 @@
           "source_url": "https://kcgov.us/Archive/ViewFile/Item/3625",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:KOOTENAI COUNTY:RES26-1680",
@@ -1278,7 +1356,9 @@
           "source_url": "https://kcgov.us/Archive/ViewFile/Item/3620",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:KOOTENAI COUNTY:RES26-1693",
@@ -1310,7 +1390,9 @@
           "source_url": "https://kcgov.us/Archive/ViewFile/Item/3625",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:KOOTENAI COUNTY:RES26-1694",
@@ -1342,7 +1424,9 @@
           "source_url": "https://kcgov.us/Archive/ViewFile/Item/3601",
           "basis": "exact_opportunity_match"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:KOOTENAI COUNTY:RES26-1698",
@@ -1369,7 +1453,9 @@
           "source_url": "https://kcgov.us/Archive/ViewFile/Item/3620",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:KOOTENAI COUNTY:RES26-1705",
@@ -1401,7 +1487,9 @@
           "source_url": "https://kcgov.us/Archive/ViewFile/Item/3620",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:KOOTENAI COUNTY:RES26-1734",
@@ -1433,7 +1521,9 @@
           "source_url": "https://kcgov.us/Archive/ViewFile/Item/3625",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:KOOTENAI COUNTY:RES26-1776",
@@ -1465,7 +1555,9 @@
           "source_url": "https://kcgov.us/Archive/ViewFile/Item/3620",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:KOOTENAI COUNTY:RES26-1786",
@@ -1497,7 +1589,9 @@
           "source_url": "https://kcgov.us/Archive/ViewFile/Item/3605",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:KOOTENAI COUNTY:RES26-1791",
@@ -1529,7 +1623,9 @@
           "source_url": "https://kcgov.us/Archive/ViewFile/Item/3616",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:KOOTENAI COUNTY:RES26-1795",
@@ -1561,7 +1657,9 @@
           "source_url": "https://kcgov.us/Archive/ViewFile/Item/3613",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:KOOTENAI COUNTY:RES26-1799",
@@ -1593,7 +1691,9 @@
           "source_url": "https://kcgov.us/Archive/ViewFile/Item/3630",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:KOOTENAI COUNTY:RES26-1819",
@@ -1625,7 +1725,9 @@
           "source_url": "https://kcgov.us/Archive/ViewFile/Item/3630",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:KOOTENAI COUNTY:RES26-1846",
@@ -1657,7 +1759,9 @@
           "source_url": "https://kcgov.us/Archive/ViewFile/Item/3625",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:KOOTENAI COUNTY:RES26-1853",
@@ -1689,7 +1793,9 @@
           "source_url": "https://kcgov.us/Archive/ViewFile/Item/3616",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:KOOTENAI COUNTY:RES26-1902",
@@ -1721,7 +1827,9 @@
           "source_url": "https://kcgov.us/Archive/ViewFile/Item/3630",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:KOOTENAI COUNTY:RES26-1912",
@@ -1753,7 +1861,9 @@
           "source_url": "https://kcgov.us/Archive/ViewFile/Item/3630",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     }
   ]
 }

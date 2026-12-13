@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T03:51:37+00:00",
+  "generated_at": "2026-12-13T04:14:29+00:00",
   "issuer": "Jerome",
   "issue_date_start": "2026-09-14",
   "issue_date_end": "2026-12-12",
@@ -35,7 +35,9 @@
           "source_url": "https://ci.jerome.id.us/DocumentCenter/View/1810/October-2026-Permit-Report#page=1",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:JEROME:BLD-26-00163",
@@ -67,7 +69,9 @@
           "source_url": "https://ci.jerome.id.us/DocumentCenter/View/1799/September-2026-Issued-Permits#page=1",
           "basis": "exact_opportunity_match"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:JEROME:BLD-26-00171",
@@ -99,7 +103,9 @@
           "source_url": "https://ci.jerome.id.us/DocumentCenter/View/1799/September-2026-Issued-Permits#page=1",
           "basis": "exact_opportunity_match"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:JEROME:BLD-26-00172",
@@ -131,7 +137,9 @@
           "source_url": "https://ci.jerome.id.us/DocumentCenter/View/1799/September-2026-Issued-Permits#page=1",
           "basis": "exact_opportunity_match"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:JEROME:BLD-26-00173",
@@ -163,7 +171,9 @@
           "source_url": "https://ci.jerome.id.us/DocumentCenter/View/1799/September-2026-Issued-Permits#page=1",
           "basis": "exact_opportunity_match"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:JEROME:BLD-26-00174",
@@ -195,7 +205,9 @@
           "source_url": "https://ci.jerome.id.us/DocumentCenter/View/1799/September-2026-Issued-Permits#page=1",
           "basis": "exact_opportunity_match"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:JEROME:BLD-26-00175",
@@ -227,7 +239,9 @@
           "source_url": "https://ci.jerome.id.us/DocumentCenter/View/1799/September-2026-Issued-Permits#page=1",
           "basis": "exact_opportunity_match"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:JEROME:BLD-26-00176",
@@ -259,7 +273,9 @@
           "source_url": "https://ci.jerome.id.us/DocumentCenter/View/1799/September-2026-Issued-Permits#page=1",
           "basis": "exact_opportunity_match"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:JEROME:BLD-26-00178",
@@ -291,7 +307,9 @@
           "source_url": "https://ci.jerome.id.us/DocumentCenter/View/1799/September-2026-Issued-Permits#page=1",
           "basis": "exact_opportunity_match"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:JEROME:BLD-26-00179",
@@ -323,7 +341,9 @@
           "source_url": "https://ci.jerome.id.us/DocumentCenter/View/1799/September-2026-Issued-Permits#page=1",
           "basis": "exact_opportunity_match"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:JEROME:BLD-26-00180",
@@ -355,7 +375,9 @@
           "source_url": "https://ci.jerome.id.us/DocumentCenter/View/1799/September-2026-Issued-Permits#page=1",
           "basis": "exact_opportunity_match"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:JEROME:BLD-26-00182",
@@ -387,7 +409,9 @@
           "source_url": "https://ci.jerome.id.us/DocumentCenter/View/1799/September-2026-Issued-Permits#page=1",
           "basis": "exact_opportunity_match"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:JEROME:BLD-26-00183",
@@ -419,7 +443,9 @@
           "source_url": "https://ci.jerome.id.us/DocumentCenter/View/1799/September-2026-Issued-Permits#page=1",
           "basis": "exact_opportunity_match"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:JEROME:BLD-26-00192",
@@ -451,7 +477,9 @@
           "source_url": "https://ci.jerome.id.us/DocumentCenter/View/1799/September-2026-Issued-Permits#page=1",
           "basis": "exact_opportunity_match"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:JEROME:BLD-26-00197",
@@ -483,7 +511,9 @@
           "source_url": "https://ci.jerome.id.us/DocumentCenter/View/1799/September-2026-Issued-Permits#page=1",
           "basis": "exact_opportunity_match"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:JEROME:BLD-26-00203",
@@ -515,7 +545,9 @@
           "source_url": "https://ci.jerome.id.us/DocumentCenter/View/1799/September-2026-Issued-Permits#page=1",
           "basis": "exact_opportunity_match"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:JEROME:BLD-26-00204",
@@ -547,7 +579,9 @@
           "source_url": "https://ci.jerome.id.us/DocumentCenter/View/1799/September-2026-Issued-Permits#page=1",
           "basis": "exact_opportunity_match"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:JEROME:BLD-27-00007",
@@ -579,7 +613,9 @@
           "source_url": "https://ci.jerome.id.us/DocumentCenter/View/1817/November-2026-Issued-permits#page=1",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:JEROME:BLD-27-00012",
@@ -611,7 +647,9 @@
           "source_url": "https://ci.jerome.id.us/DocumentCenter/View/1817/November-2026-Issued-permits#page=1",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:JEROME:BLD-27-00017",
@@ -643,7 +681,9 @@
           "source_url": "https://ci.jerome.id.us/DocumentCenter/View/1817/November-2026-Issued-permits#page=1",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     }
   ]
 }

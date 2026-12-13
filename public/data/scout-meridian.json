@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T03:51:37+00:00",
+  "generated_at": "2026-12-13T04:14:29+00:00",
   "issuer": "Meridian",
   "issue_date_start": "2026-09-14",
   "issue_date_end": "2026-12-12",
@@ -47,7 +47,9 @@
           "source_url": "https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:C-MULTI-2025-0020",
@@ -91,7 +93,9 @@
           "source_url": "https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:C-NEW-2026-0041",
@@ -130,7 +134,9 @@
           "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:C-NEW-2026-0042",
@@ -162,7 +168,9 @@
           "source_url": "https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:C-NEW-2026-0045",
@@ -189,7 +197,9 @@
           "source_url": "https://gis.meridiancity.org/server/rest/services/CD/COMPASS_Tracking/FeatureServer/0/query?f=pjson&where=B1_ALT_ID+%3D+%27C-NEW-2026-0045%27&outFields=OBJECTID%2CB1_ALT_ID%2CB1_PER_TYPE%2CB1_PER_SUB_TYPE%2Cissue_date%2CPermit_Issued_Task%2CPermit_Issued_Status%2CPermit_Issued_Date%2Cjob_address%2Cunit_count&returnGeometry=false",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:C-NEW-2026-0051",
@@ -210,7 +220,9 @@
       "city": "Meridian",
       "jobsite_area": "municipal",
       "geography_source_url": "https://about.meridiancity.org/community-development/building/",
-      "field_evidence": null
+      "field_evidence": null,
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:C-NEW-2026-0053",
@@ -249,7 +261,9 @@
           "source_url": "https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:C-SHELL-2026-0023",
@@ -288,7 +302,9 @@
           "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-0088",
@@ -327,7 +343,9 @@
           "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-0091",
@@ -366,7 +384,9 @@
           "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-0144",
@@ -405,7 +425,9 @@
           "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-0546",
@@ -444,7 +466,9 @@
           "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-0547",
@@ -483,7 +507,9 @@
           "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-0739",
@@ -522,7 +548,9 @@
           "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-0740",
@@ -561,7 +589,9 @@
           "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-0753",
@@ -600,7 +630,9 @@
           "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-0754",
@@ -639,7 +671,9 @@
           "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-0776",
@@ -678,7 +712,9 @@
           "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-0777",
@@ -717,7 +753,9 @@
           "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-0778",
@@ -756,7 +794,9 @@
           "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-0779",
@@ -795,7 +835,9 @@
           "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-0781",
@@ -834,7 +876,9 @@
           "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-0782",
@@ -873,7 +917,9 @@
           "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-0783",
@@ -912,7 +958,9 @@
           "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-0784",
@@ -951,7 +999,9 @@
           "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-0789",
@@ -990,7 +1040,9 @@
           "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-0798",
@@ -1029,7 +1081,9 @@
           "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-0853",
@@ -1068,7 +1122,9 @@
           "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-0857",
@@ -1107,7 +1163,9 @@
           "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-0858",
@@ -1146,7 +1204,9 @@
           "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-0863",
@@ -1185,7 +1245,9 @@
           "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-0865",
@@ -1224,7 +1286,9 @@
           "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-0866",
@@ -1263,7 +1327,9 @@
           "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-0869",
@@ -1302,7 +1368,9 @@
           "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-0870",
@@ -1341,7 +1409,9 @@
           "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-0871",
@@ -1380,7 +1450,9 @@
           "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-0874",
@@ -1419,7 +1491,9 @@
           "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-0875",
@@ -1458,7 +1532,9 @@
           "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-0876",
@@ -1497,7 +1573,9 @@
           "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-0877",
@@ -1536,7 +1614,9 @@
           "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-0878",
@@ -1575,7 +1655,9 @@
           "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-0879",
@@ -1614,7 +1696,9 @@
           "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-0880",
@@ -1653,7 +1737,9 @@
           "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-0881",
@@ -1692,7 +1778,9 @@
           "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-0882",
@@ -1731,7 +1819,9 @@
           "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-0883",
@@ -1770,7 +1860,9 @@
           "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-0884",
@@ -1809,7 +1901,9 @@
           "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-0885",
@@ -1848,7 +1942,9 @@
           "source_url": "https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-0886",
@@ -1887,7 +1983,9 @@
           "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-0887",
@@ -1926,7 +2024,9 @@
           "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-0888",
@@ -1965,7 +2065,9 @@
           "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-0889",
@@ -2004,7 +2106,9 @@
           "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-0890",
@@ -2043,7 +2147,9 @@
           "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-0892",
@@ -2082,7 +2188,9 @@
           "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-0893",
@@ -2121,7 +2229,9 @@
           "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-0894",
@@ -2160,7 +2270,9 @@
           "source_url": "https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-0895",
@@ -2199,7 +2311,9 @@
           "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-0896",
@@ -2238,7 +2352,9 @@
           "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-0897",
@@ -2277,7 +2393,9 @@
           "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-0898",
@@ -2316,7 +2434,9 @@
           "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-0899",
@@ -2355,7 +2475,9 @@
           "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-0900",
@@ -2394,7 +2516,9 @@
           "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-0901",
@@ -2433,7 +2557,9 @@
           "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-0902",
@@ -2472,7 +2598,9 @@
           "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-0903",
@@ -2511,7 +2639,9 @@
           "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-0904",
@@ -2550,7 +2680,9 @@
           "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-0906",
@@ -2589,7 +2721,9 @@
           "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-0907",
@@ -2628,7 +2762,9 @@
           "source_url": "https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-0908",
@@ -2667,7 +2803,9 @@
           "source_url": "https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-0909",
@@ -2706,7 +2844,9 @@
           "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-0910",
@@ -2745,7 +2885,9 @@
           "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-0912",
@@ -2784,7 +2926,9 @@
           "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-0913",
@@ -2823,7 +2967,9 @@
           "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-0914",
@@ -2862,7 +3008,9 @@
           "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-0916",
@@ -2901,7 +3049,9 @@
           "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-0917",
@@ -2940,7 +3090,9 @@
           "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-0918",
@@ -2979,7 +3131,9 @@
           "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-0919",
@@ -3018,7 +3172,9 @@
           "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-0920",
@@ -3057,7 +3213,9 @@
           "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-0921",
@@ -3096,7 +3254,9 @@
           "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-0922",
@@ -3135,7 +3295,9 @@
           "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-0923",
@@ -3174,7 +3336,9 @@
           "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-0924",
@@ -3213,7 +3377,9 @@
           "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-0925",
@@ -3252,7 +3418,9 @@
           "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-0926",
@@ -3291,7 +3459,9 @@
           "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-0927",
@@ -3330,7 +3500,9 @@
           "source_url": "https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-0928",
@@ -3369,7 +3541,9 @@
           "source_url": "https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-0929",
@@ -3408,7 +3582,9 @@
           "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-0930",
@@ -3447,7 +3623,9 @@
           "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-0931",
@@ -3486,7 +3664,9 @@
           "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-0932",
@@ -3525,7 +3705,9 @@
           "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-0933",
@@ -3564,7 +3746,9 @@
           "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-0934",
@@ -3603,7 +3787,9 @@
           "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-0935",
@@ -3642,7 +3828,9 @@
           "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-0936",
@@ -3681,7 +3869,9 @@
           "source_url": "https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-0937",
@@ -3720,7 +3910,9 @@
           "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-0938",
@@ -3759,7 +3951,9 @@
           "source_url": "https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-0939",
@@ -3798,7 +3992,9 @@
           "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-0940",
@@ -3837,7 +4033,9 @@
           "source_url": "https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-0941",
@@ -3876,7 +4074,9 @@
           "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-0942",
@@ -3915,7 +4115,9 @@
           "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-0943",
@@ -3942,7 +4144,9 @@
           "source_url": "https://gis.meridiancity.org/server/rest/services/CD/COMPASS_Tracking/FeatureServer/0/query?f=pjson&where=B1_ALT_ID+%3D+%27R-NEW-2026-0943%27&outFields=OBJECTID%2CB1_ALT_ID%2CB1_PER_TYPE%2CB1_PER_SUB_TYPE%2Cissue_date%2CPermit_Issued_Task%2CPermit_Issued_Status%2CPermit_Issued_Date%2Cjob_address%2Cunit_count&returnGeometry=false",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-0947",
@@ -3981,7 +4185,9 @@
           "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-0948",
@@ -4020,7 +4226,9 @@
           "source_url": "https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-0949",
@@ -4059,7 +4267,9 @@
           "source_url": "https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-0950",
@@ -4098,7 +4308,9 @@
           "source_url": "https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-0951",
@@ -4137,7 +4349,9 @@
           "source_url": "https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-0952",
@@ -4176,7 +4390,9 @@
           "source_url": "https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-0953",
@@ -4215,7 +4431,9 @@
           "source_url": "https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-0954",
@@ -4254,7 +4472,9 @@
           "source_url": "https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-0955",
@@ -4293,7 +4513,9 @@
           "source_url": "https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-0957",
@@ -4332,7 +4554,9 @@
           "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-0958",
@@ -4371,7 +4595,9 @@
           "source_url": "https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-0959",
@@ -4410,7 +4636,9 @@
           "source_url": "https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-0960",
@@ -4449,7 +4677,9 @@
           "source_url": "https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-0961",
@@ -4488,7 +4718,9 @@
           "source_url": "https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-0962",
@@ -4527,7 +4759,9 @@
           "source_url": "https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-0963",
@@ -4566,7 +4800,9 @@
           "source_url": "https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-0964",
@@ -4605,7 +4841,9 @@
           "source_url": "https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-0965",
@@ -4644,7 +4882,9 @@
           "source_url": "https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-0966",
@@ -4683,7 +4923,9 @@
           "source_url": "https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-0987",
@@ -4722,7 +4964,9 @@
           "source_url": "https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-0988",
@@ -4761,7 +5005,9 @@
           "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-0989",
@@ -4800,7 +5046,9 @@
           "source_url": "https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-0990",
@@ -4839,7 +5087,9 @@
           "source_url": "https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-0991",
@@ -4866,7 +5116,9 @@
           "source_url": "https://gis.meridiancity.org/server/rest/services/CD/COMPASS_Tracking/FeatureServer/0/query?f=pjson&where=B1_ALT_ID+%3D+%27R-NEW-2026-0991%27&outFields=OBJECTID%2CB1_ALT_ID%2CB1_PER_TYPE%2CB1_PER_SUB_TYPE%2Cissue_date%2CPermit_Issued_Task%2CPermit_Issued_Status%2CPermit_Issued_Date%2Cjob_address%2Cunit_count&returnGeometry=false",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-0992",
@@ -4893,7 +5145,9 @@
           "source_url": "https://gis.meridiancity.org/server/rest/services/CD/COMPASS_Tracking/FeatureServer/0/query?f=pjson&where=B1_ALT_ID+%3D+%27R-NEW-2026-0992%27&outFields=OBJECTID%2CB1_ALT_ID%2CB1_PER_TYPE%2CB1_PER_SUB_TYPE%2Cissue_date%2CPermit_Issued_Task%2CPermit_Issued_Status%2CPermit_Issued_Date%2Cjob_address%2Cunit_count&returnGeometry=false",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-0994",
@@ -4932,7 +5186,9 @@
           "source_url": "https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-0996",
@@ -4959,7 +5215,9 @@
           "source_url": "https://gis.meridiancity.org/server/rest/services/CD/COMPASS_Tracking/FeatureServer/0/query?f=pjson&where=B1_ALT_ID+%3D+%27R-NEW-2026-0996%27&outFields=OBJECTID%2CB1_ALT_ID%2CB1_PER_TYPE%2CB1_PER_SUB_TYPE%2Cissue_date%2CPermit_Issued_Task%2CPermit_Issued_Status%2CPermit_Issued_Date%2Cjob_address%2Cunit_count&returnGeometry=false",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-0997",
@@ -4998,7 +5256,9 @@
           "source_url": "https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-0998",
@@ -5025,7 +5285,9 @@
           "source_url": "https://gis.meridiancity.org/server/rest/services/CD/COMPASS_Tracking/FeatureServer/0/query?f=pjson&where=B1_ALT_ID+%3D+%27R-NEW-2026-0998%27&outFields=OBJECTID%2CB1_ALT_ID%2CB1_PER_TYPE%2CB1_PER_SUB_TYPE%2Cissue_date%2CPermit_Issued_Task%2CPermit_Issued_Status%2CPermit_Issued_Date%2Cjob_address%2Cunit_count&returnGeometry=false",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-0999",
@@ -5052,7 +5314,9 @@
           "source_url": "https://gis.meridiancity.org/server/rest/services/CD/COMPASS_Tracking/FeatureServer/0/query?f=pjson&where=B1_ALT_ID+%3D+%27R-NEW-2026-0999%27&outFields=OBJECTID%2CB1_ALT_ID%2CB1_PER_TYPE%2CB1_PER_SUB_TYPE%2Cissue_date%2CPermit_Issued_Task%2CPermit_Issued_Status%2CPermit_Issued_Date%2Cjob_address%2Cunit_count&returnGeometry=false",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-1000",
@@ -5073,7 +5337,9 @@
       "city": "Meridian",
       "jobsite_area": "municipal",
       "geography_source_url": "https://about.meridiancity.org/community-development/building/",
-      "field_evidence": null
+      "field_evidence": null,
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-1002",
@@ -5100,7 +5366,9 @@
           "source_url": "https://gis.meridiancity.org/server/rest/services/CD/COMPASS_Tracking/FeatureServer/0/query?f=pjson&where=B1_ALT_ID+%3D+%27R-NEW-2026-1002%27&outFields=OBJECTID%2CB1_ALT_ID%2CB1_PER_TYPE%2CB1_PER_SUB_TYPE%2Cissue_date%2CPermit_Issued_Task%2CPermit_Issued_Status%2CPermit_Issued_Date%2Cjob_address%2Cunit_count&returnGeometry=false",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-1003",
@@ -5139,7 +5407,9 @@
           "source_url": "https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-1006",
@@ -5166,7 +5436,9 @@
           "source_url": "https://gis.meridiancity.org/server/rest/services/CD/COMPASS_Tracking/FeatureServer/0/query?f=pjson&where=B1_ALT_ID+%3D+%27R-NEW-2026-1006%27&outFields=OBJECTID%2CB1_ALT_ID%2CB1_PER_TYPE%2CB1_PER_SUB_TYPE%2Cissue_date%2CPermit_Issued_Task%2CPermit_Issued_Status%2CPermit_Issued_Date%2Cjob_address%2Cunit_count&returnGeometry=false",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-1013",
@@ -5193,7 +5465,9 @@
           "source_url": "https://gis.meridiancity.org/server/rest/services/CD/COMPASS_Tracking/FeatureServer/0/query?f=pjson&where=B1_ALT_ID+%3D+%27R-NEW-2026-1013%27&outFields=OBJECTID%2CB1_ALT_ID%2CB1_PER_TYPE%2CB1_PER_SUB_TYPE%2Cissue_date%2CPermit_Issued_Task%2CPermit_Issued_Status%2CPermit_Issued_Date%2Cjob_address%2Cunit_count&returnGeometry=false",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-1014",
@@ -5232,7 +5506,9 @@
           "source_url": "https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-1015",
@@ -5271,7 +5547,9 @@
           "source_url": "https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-1016",
@@ -5298,7 +5576,9 @@
           "source_url": "https://gis.meridiancity.org/server/rest/services/CD/COMPASS_Tracking/FeatureServer/0/query?f=pjson&where=B1_ALT_ID+%3D+%27R-NEW-2026-1016%27&outFields=OBJECTID%2CB1_ALT_ID%2CB1_PER_TYPE%2CB1_PER_SUB_TYPE%2Cissue_date%2CPermit_Issued_Task%2CPermit_Issued_Status%2CPermit_Issued_Date%2Cjob_address%2Cunit_count&returnGeometry=false",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-1017",
@@ -5325,7 +5605,9 @@
           "source_url": "https://gis.meridiancity.org/server/rest/services/CD/COMPASS_Tracking/FeatureServer/0/query?f=pjson&where=B1_ALT_ID+%3D+%27R-NEW-2026-1017%27&outFields=OBJECTID%2CB1_ALT_ID%2CB1_PER_TYPE%2CB1_PER_SUB_TYPE%2Cissue_date%2CPermit_Issued_Task%2CPermit_Issued_Status%2CPermit_Issued_Date%2Cjob_address%2Cunit_count&returnGeometry=false",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-1018",
@@ -5352,7 +5634,9 @@
           "source_url": "https://gis.meridiancity.org/server/rest/services/CD/COMPASS_Tracking/FeatureServer/0/query?f=pjson&where=B1_ALT_ID+%3D+%27R-NEW-2026-1018%27&outFields=OBJECTID%2CB1_ALT_ID%2CB1_PER_TYPE%2CB1_PER_SUB_TYPE%2Cissue_date%2CPermit_Issued_Task%2CPermit_Issued_Status%2CPermit_Issued_Date%2Cjob_address%2Cunit_count&returnGeometry=false",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-1019",
@@ -5379,7 +5663,9 @@
           "source_url": "https://gis.meridiancity.org/server/rest/services/CD/COMPASS_Tracking/FeatureServer/0/query?f=pjson&where=B1_ALT_ID+%3D+%27R-NEW-2026-1019%27&outFields=OBJECTID%2CB1_ALT_ID%2CB1_PER_TYPE%2CB1_PER_SUB_TYPE%2Cissue_date%2CPermit_Issued_Task%2CPermit_Issued_Status%2CPermit_Issued_Date%2Cjob_address%2Cunit_count&returnGeometry=false",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-1022",
@@ -5406,7 +5692,9 @@
           "source_url": "https://gis.meridiancity.org/server/rest/services/CD/COMPASS_Tracking/FeatureServer/0/query?f=pjson&where=B1_ALT_ID+%3D+%27R-NEW-2026-1022%27&outFields=OBJECTID%2CB1_ALT_ID%2CB1_PER_TYPE%2CB1_PER_SUB_TYPE%2Cissue_date%2CPermit_Issued_Task%2CPermit_Issued_Status%2CPermit_Issued_Date%2Cjob_address%2Cunit_count&returnGeometry=false",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-1023",
@@ -5433,7 +5721,9 @@
           "source_url": "https://gis.meridiancity.org/server/rest/services/CD/COMPASS_Tracking/FeatureServer/0/query?f=pjson&where=B1_ALT_ID+%3D+%27R-NEW-2026-1023%27&outFields=OBJECTID%2CB1_ALT_ID%2CB1_PER_TYPE%2CB1_PER_SUB_TYPE%2Cissue_date%2CPermit_Issued_Task%2CPermit_Issued_Status%2CPermit_Issued_Date%2Cjob_address%2Cunit_count&returnGeometry=false",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-1024",
@@ -5460,7 +5750,9 @@
           "source_url": "https://gis.meridiancity.org/server/rest/services/CD/COMPASS_Tracking/FeatureServer/0/query?f=pjson&where=B1_ALT_ID+%3D+%27R-NEW-2026-1024%27&outFields=OBJECTID%2CB1_ALT_ID%2CB1_PER_TYPE%2CB1_PER_SUB_TYPE%2Cissue_date%2CPermit_Issued_Task%2CPermit_Issued_Status%2CPermit_Issued_Date%2Cjob_address%2Cunit_count&returnGeometry=false",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-1025",
@@ -5487,7 +5779,9 @@
           "source_url": "https://gis.meridiancity.org/server/rest/services/CD/COMPASS_Tracking/FeatureServer/0/query?f=pjson&where=B1_ALT_ID+%3D+%27R-NEW-2026-1025%27&outFields=OBJECTID%2CB1_ALT_ID%2CB1_PER_TYPE%2CB1_PER_SUB_TYPE%2Cissue_date%2CPermit_Issued_Task%2CPermit_Issued_Status%2CPermit_Issued_Date%2Cjob_address%2Cunit_count&returnGeometry=false",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-1026",
@@ -5514,7 +5808,9 @@
           "source_url": "https://gis.meridiancity.org/server/rest/services/CD/COMPASS_Tracking/FeatureServer/0/query?f=pjson&where=B1_ALT_ID+%3D+%27R-NEW-2026-1026%27&outFields=OBJECTID%2CB1_ALT_ID%2CB1_PER_TYPE%2CB1_PER_SUB_TYPE%2Cissue_date%2CPermit_Issued_Task%2CPermit_Issued_Status%2CPermit_Issued_Date%2Cjob_address%2Cunit_count&returnGeometry=false",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-1027",
@@ -5541,7 +5837,9 @@
           "source_url": "https://gis.meridiancity.org/server/rest/services/CD/COMPASS_Tracking/FeatureServer/0/query?f=pjson&where=B1_ALT_ID+%3D+%27R-NEW-2026-1027%27&outFields=OBJECTID%2CB1_ALT_ID%2CB1_PER_TYPE%2CB1_PER_SUB_TYPE%2Cissue_date%2CPermit_Issued_Task%2CPermit_Issued_Status%2CPermit_Issued_Date%2Cjob_address%2Cunit_count&returnGeometry=false",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-1028",
@@ -5568,7 +5866,9 @@
           "source_url": "https://gis.meridiancity.org/server/rest/services/CD/COMPASS_Tracking/FeatureServer/0/query?f=pjson&where=B1_ALT_ID+%3D+%27R-NEW-2026-1028%27&outFields=OBJECTID%2CB1_ALT_ID%2CB1_PER_TYPE%2CB1_PER_SUB_TYPE%2Cissue_date%2CPermit_Issued_Task%2CPermit_Issued_Status%2CPermit_Issued_Date%2Cjob_address%2Cunit_count&returnGeometry=false",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-1029",
@@ -5595,7 +5895,9 @@
           "source_url": "https://gis.meridiancity.org/server/rest/services/CD/COMPASS_Tracking/FeatureServer/0/query?f=pjson&where=B1_ALT_ID+%3D+%27R-NEW-2026-1029%27&outFields=OBJECTID%2CB1_ALT_ID%2CB1_PER_TYPE%2CB1_PER_SUB_TYPE%2Cissue_date%2CPermit_Issued_Task%2CPermit_Issued_Status%2CPermit_Issued_Date%2Cjob_address%2Cunit_count&returnGeometry=false",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-1030",
@@ -5622,7 +5924,9 @@
           "source_url": "https://gis.meridiancity.org/server/rest/services/CD/COMPASS_Tracking/FeatureServer/0/query?f=pjson&where=B1_ALT_ID+%3D+%27R-NEW-2026-1030%27&outFields=OBJECTID%2CB1_ALT_ID%2CB1_PER_TYPE%2CB1_PER_SUB_TYPE%2Cissue_date%2CPermit_Issued_Task%2CPermit_Issued_Status%2CPermit_Issued_Date%2Cjob_address%2Cunit_count&returnGeometry=false",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-1042",
@@ -5649,7 +5953,9 @@
           "source_url": "https://gis.meridiancity.org/server/rest/services/CD/COMPASS_Tracking/FeatureServer/0/query?f=pjson&where=B1_ALT_ID+%3D+%27R-NEW-2026-1042%27&outFields=OBJECTID%2CB1_ALT_ID%2CB1_PER_TYPE%2CB1_PER_SUB_TYPE%2Cissue_date%2CPermit_Issued_Task%2CPermit_Issued_Status%2CPermit_Issued_Date%2Cjob_address%2Cunit_count&returnGeometry=false",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-1043",
@@ -5676,7 +5982,9 @@
           "source_url": "https://gis.meridiancity.org/server/rest/services/CD/COMPASS_Tracking/FeatureServer/0/query?f=pjson&where=B1_ALT_ID+%3D+%27R-NEW-2026-1043%27&outFields=OBJECTID%2CB1_ALT_ID%2CB1_PER_TYPE%2CB1_PER_SUB_TYPE%2Cissue_date%2CPermit_Issued_Task%2CPermit_Issued_Status%2CPermit_Issued_Date%2Cjob_address%2Cunit_count&returnGeometry=false",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-1044",
@@ -5703,7 +6011,9 @@
           "source_url": "https://gis.meridiancity.org/server/rest/services/CD/COMPASS_Tracking/FeatureServer/0/query?f=pjson&where=B1_ALT_ID+%3D+%27R-NEW-2026-1044%27&outFields=OBJECTID%2CB1_ALT_ID%2CB1_PER_TYPE%2CB1_PER_SUB_TYPE%2Cissue_date%2CPermit_Issued_Task%2CPermit_Issued_Status%2CPermit_Issued_Date%2Cjob_address%2Cunit_count&returnGeometry=false",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-1045",
@@ -5730,7 +6040,9 @@
           "source_url": "https://gis.meridiancity.org/server/rest/services/CD/COMPASS_Tracking/FeatureServer/0/query?f=pjson&where=B1_ALT_ID+%3D+%27R-NEW-2026-1045%27&outFields=OBJECTID%2CB1_ALT_ID%2CB1_PER_TYPE%2CB1_PER_SUB_TYPE%2Cissue_date%2CPermit_Issued_Task%2CPermit_Issued_Status%2CPermit_Issued_Date%2Cjob_address%2Cunit_count&returnGeometry=false",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-1047",
@@ -5757,7 +6069,9 @@
           "source_url": "https://gis.meridiancity.org/server/rest/services/CD/COMPASS_Tracking/FeatureServer/0/query?f=pjson&where=B1_ALT_ID+%3D+%27R-NEW-2026-1047%27&outFields=OBJECTID%2CB1_ALT_ID%2CB1_PER_TYPE%2CB1_PER_SUB_TYPE%2Cissue_date%2CPermit_Issued_Task%2CPermit_Issued_Status%2CPermit_Issued_Date%2Cjob_address%2Cunit_count&returnGeometry=false",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-1050",
@@ -5784,7 +6098,9 @@
           "source_url": "https://gis.meridiancity.org/server/rest/services/CD/COMPASS_Tracking/FeatureServer/0/query?f=pjson&where=B1_ALT_ID+%3D+%27R-NEW-2026-1050%27&outFields=OBJECTID%2CB1_ALT_ID%2CB1_PER_TYPE%2CB1_PER_SUB_TYPE%2Cissue_date%2CPermit_Issued_Task%2CPermit_Issued_Status%2CPermit_Issued_Date%2Cjob_address%2Cunit_count&returnGeometry=false",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-1051",
@@ -5811,7 +6127,9 @@
           "source_url": "https://gis.meridiancity.org/server/rest/services/CD/COMPASS_Tracking/FeatureServer/0/query?f=pjson&where=B1_ALT_ID+%3D+%27R-NEW-2026-1051%27&outFields=OBJECTID%2CB1_ALT_ID%2CB1_PER_TYPE%2CB1_PER_SUB_TYPE%2Cissue_date%2CPermit_Issued_Task%2CPermit_Issued_Status%2CPermit_Issued_Date%2Cjob_address%2Cunit_count&returnGeometry=false",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-1054",
@@ -5838,7 +6156,9 @@
           "source_url": "https://gis.meridiancity.org/server/rest/services/CD/COMPASS_Tracking/FeatureServer/0/query?f=pjson&where=B1_ALT_ID+%3D+%27R-NEW-2026-1054%27&outFields=OBJECTID%2CB1_ALT_ID%2CB1_PER_TYPE%2CB1_PER_SUB_TYPE%2Cissue_date%2CPermit_Issued_Task%2CPermit_Issued_Status%2CPermit_Issued_Date%2Cjob_address%2Cunit_count&returnGeometry=false",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-1056",
@@ -5865,7 +6185,9 @@
           "source_url": "https://gis.meridiancity.org/server/rest/services/CD/COMPASS_Tracking/FeatureServer/0/query?f=pjson&where=B1_ALT_ID+%3D+%27R-NEW-2026-1056%27&outFields=OBJECTID%2CB1_ALT_ID%2CB1_PER_TYPE%2CB1_PER_SUB_TYPE%2Cissue_date%2CPermit_Issued_Task%2CPermit_Issued_Status%2CPermit_Issued_Date%2Cjob_address%2Cunit_count&returnGeometry=false",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-1057",
@@ -5892,7 +6214,9 @@
           "source_url": "https://gis.meridiancity.org/server/rest/services/CD/COMPASS_Tracking/FeatureServer/0/query?f=pjson&where=B1_ALT_ID+%3D+%27R-NEW-2026-1057%27&outFields=OBJECTID%2CB1_ALT_ID%2CB1_PER_TYPE%2CB1_PER_SUB_TYPE%2Cissue_date%2CPermit_Issued_Task%2CPermit_Issued_Status%2CPermit_Issued_Date%2Cjob_address%2Cunit_count&returnGeometry=false",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-1059",
@@ -5919,7 +6243,9 @@
           "source_url": "https://gis.meridiancity.org/server/rest/services/CD/COMPASS_Tracking/FeatureServer/0/query?f=pjson&where=B1_ALT_ID+%3D+%27R-NEW-2026-1059%27&outFields=OBJECTID%2CB1_ALT_ID%2CB1_PER_TYPE%2CB1_PER_SUB_TYPE%2Cissue_date%2CPermit_Issued_Task%2CPermit_Issued_Status%2CPermit_Issued_Date%2Cjob_address%2Cunit_count&returnGeometry=false",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-1060",
@@ -5946,7 +6272,9 @@
           "source_url": "https://gis.meridiancity.org/server/rest/services/CD/COMPASS_Tracking/FeatureServer/0/query?f=pjson&where=B1_ALT_ID+%3D+%27R-NEW-2026-1060%27&outFields=OBJECTID%2CB1_ALT_ID%2CB1_PER_TYPE%2CB1_PER_SUB_TYPE%2Cissue_date%2CPermit_Issued_Task%2CPermit_Issued_Status%2CPermit_Issued_Date%2Cjob_address%2Cunit_count&returnGeometry=false",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-1062",
@@ -5973,7 +6301,9 @@
           "source_url": "https://gis.meridiancity.org/server/rest/services/CD/COMPASS_Tracking/FeatureServer/0/query?f=pjson&where=B1_ALT_ID+%3D+%27R-NEW-2026-1062%27&outFields=OBJECTID%2CB1_ALT_ID%2CB1_PER_TYPE%2CB1_PER_SUB_TYPE%2Cissue_date%2CPermit_Issued_Task%2CPermit_Issued_Status%2CPermit_Issued_Date%2Cjob_address%2Cunit_count&returnGeometry=false",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-1064",
@@ -6000,7 +6330,9 @@
           "source_url": "https://gis.meridiancity.org/server/rest/services/CD/COMPASS_Tracking/FeatureServer/0/query?f=pjson&where=B1_ALT_ID+%3D+%27R-NEW-2026-1064%27&outFields=OBJECTID%2CB1_ALT_ID%2CB1_PER_TYPE%2CB1_PER_SUB_TYPE%2Cissue_date%2CPermit_Issued_Task%2CPermit_Issued_Status%2CPermit_Issued_Date%2Cjob_address%2Cunit_count&returnGeometry=false",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-1066",
@@ -6027,7 +6359,9 @@
           "source_url": "https://gis.meridiancity.org/server/rest/services/CD/COMPASS_Tracking/FeatureServer/0/query?f=pjson&where=B1_ALT_ID+%3D+%27R-NEW-2026-1066%27&outFields=OBJECTID%2CB1_ALT_ID%2CB1_PER_TYPE%2CB1_PER_SUB_TYPE%2Cissue_date%2CPermit_Issued_Task%2CPermit_Issued_Status%2CPermit_Issued_Date%2Cjob_address%2Cunit_count&returnGeometry=false",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-1068",
@@ -6054,7 +6388,9 @@
           "source_url": "https://gis.meridiancity.org/server/rest/services/CD/COMPASS_Tracking/FeatureServer/0/query?f=pjson&where=B1_ALT_ID+%3D+%27R-NEW-2026-1068%27&outFields=OBJECTID%2CB1_ALT_ID%2CB1_PER_TYPE%2CB1_PER_SUB_TYPE%2Cissue_date%2CPermit_Issued_Task%2CPermit_Issued_Status%2CPermit_Issued_Date%2Cjob_address%2Cunit_count&returnGeometry=false",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-1070",
@@ -6081,7 +6417,9 @@
           "source_url": "https://gis.meridiancity.org/server/rest/services/CD/COMPASS_Tracking/FeatureServer/0/query?f=pjson&where=B1_ALT_ID+%3D+%27R-NEW-2026-1070%27&outFields=OBJECTID%2CB1_ALT_ID%2CB1_PER_TYPE%2CB1_PER_SUB_TYPE%2Cissue_date%2CPermit_Issued_Task%2CPermit_Issued_Status%2CPermit_Issued_Date%2Cjob_address%2Cunit_count&returnGeometry=false",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-1072",
@@ -6108,7 +6446,9 @@
           "source_url": "https://gis.meridiancity.org/server/rest/services/CD/COMPASS_Tracking/FeatureServer/0/query?f=pjson&where=B1_ALT_ID+%3D+%27R-NEW-2026-1072%27&outFields=OBJECTID%2CB1_ALT_ID%2CB1_PER_TYPE%2CB1_PER_SUB_TYPE%2Cissue_date%2CPermit_Issued_Task%2CPermit_Issued_Status%2CPermit_Issued_Date%2Cjob_address%2Cunit_count&returnGeometry=false",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-1074",
@@ -6135,7 +6475,9 @@
           "source_url": "https://gis.meridiancity.org/server/rest/services/CD/COMPASS_Tracking/FeatureServer/0/query?f=pjson&where=B1_ALT_ID+%3D+%27R-NEW-2026-1074%27&outFields=OBJECTID%2CB1_ALT_ID%2CB1_PER_TYPE%2CB1_PER_SUB_TYPE%2Cissue_date%2CPermit_Issued_Task%2CPermit_Issued_Status%2CPermit_Issued_Date%2Cjob_address%2Cunit_count&returnGeometry=false",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-1076",
@@ -6162,7 +6504,9 @@
           "source_url": "https://gis.meridiancity.org/server/rest/services/CD/COMPASS_Tracking/FeatureServer/0/query?f=pjson&where=B1_ALT_ID+%3D+%27R-NEW-2026-1076%27&outFields=OBJECTID%2CB1_ALT_ID%2CB1_PER_TYPE%2CB1_PER_SUB_TYPE%2Cissue_date%2CPermit_Issued_Task%2CPermit_Issued_Status%2CPermit_Issued_Date%2Cjob_address%2Cunit_count&returnGeometry=false",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-1078",
@@ -6189,7 +6533,9 @@
           "source_url": "https://gis.meridiancity.org/server/rest/services/CD/COMPASS_Tracking/FeatureServer/0/query?f=pjson&where=B1_ALT_ID+%3D+%27R-NEW-2026-1078%27&outFields=OBJECTID%2CB1_ALT_ID%2CB1_PER_TYPE%2CB1_PER_SUB_TYPE%2Cissue_date%2CPermit_Issued_Task%2CPermit_Issued_Status%2CPermit_Issued_Date%2Cjob_address%2Cunit_count&returnGeometry=false",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-PATIO-2026-0116",
@@ -6228,7 +6574,9 @@
           "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-PATIO-2026-0117",
@@ -6267,7 +6615,9 @@
           "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-PATIO-2026-0118",
@@ -6306,7 +6656,9 @@
           "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-PATIO-2026-0119",
@@ -6345,7 +6697,9 @@
           "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-PATIO-2026-0120",
@@ -6384,7 +6738,9 @@
           "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-PATIO-2026-0121",
@@ -6423,7 +6779,9 @@
           "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-PATIO-2026-0123",
@@ -6462,7 +6820,9 @@
           "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-PATIO-2026-0126",
@@ -6501,7 +6861,9 @@
           "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-PATIO-2026-0127",
@@ -6540,7 +6902,9 @@
           "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MERIDIAN:R-PATIO-2026-0128",
@@ -6579,7 +6943,9 @@
           "source_url": "https://about.meridiancity.org/media/radihw1g/bldgmonthlypermits.pdf",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     }
   ]
 }

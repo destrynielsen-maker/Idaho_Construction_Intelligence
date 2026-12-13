@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T03:51:37+00:00",
+  "generated_at": "2026-12-13T04:14:29+00:00",
   "issuer": "Post Falls",
   "issue_date_start": "2026-09-14",
   "issue_date_end": "2026-12-12",
@@ -42,7 +42,9 @@
           "source_url": "https://controlpanel.opengov.com/transparency-reporting/postfalls/b15707c3-00f4-4ed1-aa25-5198c2f5cae5/4444c4c7-d3a4-43cf-a138-d4fb3278a2a8?savedViewId=bf31103d-9a2d-4d3c-918b-1d17f6e0925a",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:POST FALLS:BLDC-23-137",
@@ -81,7 +83,9 @@
           "source_url": "https://controlpanel.opengov.com/transparency-reporting/postfalls/b15707c3-00f4-4ed1-aa25-5198c2f5cae5/4444c4c7-d3a4-43cf-a138-d4fb3278a2a8?savedViewId=bf31103d-9a2d-4d3c-918b-1d17f6e0925a",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:POST FALLS:BLDC-23-138",
@@ -120,7 +124,9 @@
           "source_url": "https://controlpanel.opengov.com/transparency-reporting/postfalls/b15707c3-00f4-4ed1-aa25-5198c2f5cae5/4444c4c7-d3a4-43cf-a138-d4fb3278a2a8?savedViewId=bf31103d-9a2d-4d3c-918b-1d17f6e0925a",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:POST FALLS:BLDC-23-139",
@@ -159,7 +165,9 @@
           "source_url": "https://controlpanel.opengov.com/transparency-reporting/postfalls/b15707c3-00f4-4ed1-aa25-5198c2f5cae5/4444c4c7-d3a4-43cf-a138-d4fb3278a2a8?savedViewId=bf31103d-9a2d-4d3c-918b-1d17f6e0925a",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:POST FALLS:BLDC-23-141",
@@ -198,7 +206,9 @@
           "source_url": "https://controlpanel.opengov.com/transparency-reporting/postfalls/b15707c3-00f4-4ed1-aa25-5198c2f5cae5/4444c4c7-d3a4-43cf-a138-d4fb3278a2a8?savedViewId=bf31103d-9a2d-4d3c-918b-1d17f6e0925a",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:POST FALLS:BLDC-23-142",
@@ -237,7 +247,9 @@
           "source_url": "https://controlpanel.opengov.com/transparency-reporting/postfalls/b15707c3-00f4-4ed1-aa25-5198c2f5cae5/4444c4c7-d3a4-43cf-a138-d4fb3278a2a8?savedViewId=bf31103d-9a2d-4d3c-918b-1d17f6e0925a",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:POST FALLS:BLDC-23-143",
@@ -276,7 +288,9 @@
           "source_url": "https://controlpanel.opengov.com/transparency-reporting/postfalls/b15707c3-00f4-4ed1-aa25-5198c2f5cae5/4444c4c7-d3a4-43cf-a138-d4fb3278a2a8?savedViewId=bf31103d-9a2d-4d3c-918b-1d17f6e0925a",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:POST FALLS:BLDC-23-144",
@@ -320,7 +334,9 @@
           "source_url": "https://controlpanel.opengov.com/transparency-reporting/postfalls/b15707c3-00f4-4ed1-aa25-5198c2f5cae5/4444c4c7-d3a4-43cf-a138-d4fb3278a2a8?savedViewId=bf31103d-9a2d-4d3c-918b-1d17f6e0925a",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:POST FALLS:BLDC-25-75",
@@ -352,7 +368,9 @@
           "source_url": "https://gis.postfalls.gov/server/rest/services/Building_Permits/FeatureServer/17",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:POST FALLS:BLDC-26-10",
@@ -391,7 +409,9 @@
           "source_url": "https://controlpanel.opengov.com/transparency-reporting/postfalls/b15707c3-00f4-4ed1-aa25-5198c2f5cae5/4444c4c7-d3a4-43cf-a138-d4fb3278a2a8?savedViewId=bf31103d-9a2d-4d3c-918b-1d17f6e0925a",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:POST FALLS:BLDC-26-103",
@@ -423,7 +443,9 @@
           "source_url": "https://gis.postfalls.gov/server/rest/services/Building_Permits/FeatureServer/17",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:POST FALLS:BLDC-26-104",
@@ -455,7 +477,9 @@
           "source_url": "https://gis.postfalls.gov/server/rest/services/Building_Permits/FeatureServer/17",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:POST FALLS:BLDC-26-123",
@@ -487,7 +511,9 @@
           "source_url": "https://gis.postfalls.gov/server/rest/services/Building_Permits/FeatureServer/17",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:POST FALLS:BLDC-26-125",
@@ -519,7 +545,9 @@
           "source_url": "https://gis.postfalls.gov/server/rest/services/Building_Permits/FeatureServer/17",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:POST FALLS:BLDC-26-23",
@@ -551,7 +579,9 @@
           "source_url": "https://gis.postfalls.gov/server/rest/services/Building_Permits/FeatureServer/17",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:POST FALLS:BLDC-26-47",
@@ -595,7 +625,9 @@
           "source_url": "https://controlpanel.opengov.com/transparency-reporting/postfalls/b15707c3-00f4-4ed1-aa25-5198c2f5cae5/4444c4c7-d3a4-43cf-a138-d4fb3278a2a8?savedViewId=bf31103d-9a2d-4d3c-918b-1d17f6e0925a",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:POST FALLS:BLDC-26-8",
@@ -634,7 +666,9 @@
           "source_url": "https://controlpanel.opengov.com/transparency-reporting/postfalls/b15707c3-00f4-4ed1-aa25-5198c2f5cae5/4444c4c7-d3a4-43cf-a138-d4fb3278a2a8?savedViewId=bf31103d-9a2d-4d3c-918b-1d17f6e0925a",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:POST FALLS:BLDC-26-84",
@@ -666,7 +700,9 @@
           "source_url": "https://gis.postfalls.gov/server/rest/services/Building_Permits/FeatureServer/17",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:POST FALLS:BLDC-26-85",
@@ -698,7 +734,9 @@
           "source_url": "https://gis.postfalls.gov/server/rest/services/Building_Permits/FeatureServer/17",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:POST FALLS:BLDC-26-91",
@@ -730,7 +768,9 @@
           "source_url": "https://controlpanel.opengov.com/transparency-reporting/postfalls/b15707c3-00f4-4ed1-aa25-5198c2f5cae5/4444c4c7-d3a4-43cf-a138-d4fb3278a2a8?savedViewId=bf31103d-9a2d-4d3c-918b-1d17f6e0925a",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:POST FALLS:BLDR-26-331",
@@ -767,7 +807,9 @@
           "source_url": "https://gis.postfalls.gov/server/rest/services/Building_Permits/FeatureServer/17",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:POST FALLS:BLDR-26-454",
@@ -804,7 +846,9 @@
           "source_url": "https://gis.postfalls.gov/server/rest/services/Building_Permits/FeatureServer/17",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:POST FALLS:BLDR-26-609",
@@ -841,7 +885,9 @@
           "source_url": "https://gis.postfalls.gov/server/rest/services/Building_Permits/FeatureServer/17",
           "basis": "exact_opportunity_match"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:POST FALLS:BLDR-26-610",
@@ -878,7 +924,9 @@
           "source_url": "https://gis.postfalls.gov/server/rest/services/Building_Permits/FeatureServer/17",
           "basis": "exact_opportunity_match"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:POST FALLS:BLDR-26-614",
@@ -915,7 +963,9 @@
           "source_url": "https://gis.postfalls.gov/server/rest/services/Building_Permits/FeatureServer/17",
           "basis": "exact_opportunity_match"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:POST FALLS:BLDR-26-615",
@@ -952,7 +1002,9 @@
           "source_url": "https://gis.postfalls.gov/server/rest/services/Building_Permits/FeatureServer/17",
           "basis": "exact_opportunity_match"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:POST FALLS:BLDR-26-616",
@@ -989,7 +1041,9 @@
           "source_url": "https://gis.postfalls.gov/server/rest/services/Building_Permits/FeatureServer/17",
           "basis": "exact_opportunity_match"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:POST FALLS:BLDR-26-617",
@@ -1026,7 +1080,9 @@
           "source_url": "https://gis.postfalls.gov/server/rest/services/Building_Permits/FeatureServer/17",
           "basis": "exact_opportunity_match"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:POST FALLS:BLDR-26-618",
@@ -1063,7 +1119,9 @@
           "source_url": "https://gis.postfalls.gov/server/rest/services/Building_Permits/FeatureServer/17",
           "basis": "exact_opportunity_match"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:POST FALLS:BLDR-26-619",
@@ -1100,7 +1158,9 @@
           "source_url": "https://gis.postfalls.gov/server/rest/services/Building_Permits/FeatureServer/17",
           "basis": "exact_opportunity_match"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:POST FALLS:BLDR-26-689",
@@ -1137,7 +1197,9 @@
           "source_url": "https://gis.postfalls.gov/server/rest/services/Building_Permits/FeatureServer/17",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:POST FALLS:BLDR-26-693",
@@ -1174,7 +1236,9 @@
           "source_url": "https://gis.postfalls.gov/server/rest/services/Building_Permits/FeatureServer/17",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:POST FALLS:BLDR-26-699",
@@ -1211,7 +1275,9 @@
           "source_url": "https://gis.postfalls.gov/server/rest/services/Building_Permits/FeatureServer/17",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:POST FALLS:BLDR-26-705",
@@ -1248,7 +1314,9 @@
           "source_url": "https://gis.postfalls.gov/server/rest/services/Building_Permits/FeatureServer/17",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:POST FALLS:BLDR-26-711",
@@ -1285,7 +1353,9 @@
           "source_url": "https://gis.postfalls.gov/server/rest/services/Building_Permits/FeatureServer/17",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:POST FALLS:BLDR-26-745",
@@ -1322,7 +1392,9 @@
           "source_url": "https://gis.postfalls.gov/server/rest/services/Building_Permits/FeatureServer/17",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:POST FALLS:BLDR-26-746",
@@ -1359,7 +1431,9 @@
           "source_url": "https://gis.postfalls.gov/server/rest/services/Building_Permits/FeatureServer/17",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:POST FALLS:BLDR-26-747",
@@ -1396,7 +1470,9 @@
           "source_url": "https://gis.postfalls.gov/server/rest/services/Building_Permits/FeatureServer/17",
           "basis": "exact_opportunity_match"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:POST FALLS:BLDR-26-748",
@@ -1433,7 +1509,9 @@
           "source_url": "https://gis.postfalls.gov/server/rest/services/Building_Permits/FeatureServer/17",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:POST FALLS:BLDR-26-749",
@@ -1470,7 +1548,9 @@
           "source_url": "https://gis.postfalls.gov/server/rest/services/Building_Permits/FeatureServer/17",
           "basis": "exact_opportunity_match"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:POST FALLS:BLDR-26-759",
@@ -1507,7 +1587,9 @@
           "source_url": "https://gis.postfalls.gov/server/rest/services/Building_Permits/FeatureServer/17",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:POST FALLS:BLDR-26-760",
@@ -1544,7 +1626,9 @@
           "source_url": "https://gis.postfalls.gov/server/rest/services/Building_Permits/FeatureServer/17",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:POST FALLS:BLDR-26-763",
@@ -1581,7 +1665,9 @@
           "source_url": "https://gis.postfalls.gov/server/rest/services/Building_Permits/FeatureServer/17",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:POST FALLS:BLDR-26-765",
@@ -1618,7 +1704,9 @@
           "source_url": "https://gis.postfalls.gov/server/rest/services/Building_Permits/FeatureServer/17",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:POST FALLS:BLDR-26-766",
@@ -1655,7 +1743,9 @@
           "source_url": "https://gis.postfalls.gov/server/rest/services/Building_Permits/FeatureServer/17",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:POST FALLS:BLDR-26-767",
@@ -1692,7 +1782,9 @@
           "source_url": "https://gis.postfalls.gov/server/rest/services/Building_Permits/FeatureServer/17",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:POST FALLS:BLDR-26-770",
@@ -1729,7 +1821,9 @@
           "source_url": "https://gis.postfalls.gov/server/rest/services/Building_Permits/FeatureServer/17",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:POST FALLS:BLDR-26-782",
@@ -1766,7 +1860,9 @@
           "source_url": "https://gis.postfalls.gov/server/rest/services/Building_Permits/FeatureServer/17",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:POST FALLS:BLDR-26-783",
@@ -1803,7 +1899,9 @@
           "source_url": "https://gis.postfalls.gov/server/rest/services/Building_Permits/FeatureServer/17",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:POST FALLS:BLDR-26-784",
@@ -1840,7 +1938,9 @@
           "source_url": "https://gis.postfalls.gov/server/rest/services/Building_Permits/FeatureServer/17",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:POST FALLS:BLDR-26-785",
@@ -1877,7 +1977,9 @@
           "source_url": "https://gis.postfalls.gov/server/rest/services/Building_Permits/FeatureServer/17",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:POST FALLS:BLDR-26-786",
@@ -1914,7 +2016,9 @@
           "source_url": "https://gis.postfalls.gov/server/rest/services/Building_Permits/FeatureServer/17",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:POST FALLS:BLDR-26-787",
@@ -1951,7 +2055,9 @@
           "source_url": "https://gis.postfalls.gov/server/rest/services/Building_Permits/FeatureServer/17",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:POST FALLS:BLDR-26-788",
@@ -1988,7 +2094,9 @@
           "source_url": "https://gis.postfalls.gov/server/rest/services/Building_Permits/FeatureServer/17",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:POST FALLS:BLDR-26-789",
@@ -2025,7 +2133,9 @@
           "source_url": "https://gis.postfalls.gov/server/rest/services/Building_Permits/FeatureServer/17",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:POST FALLS:BLDR-26-790",
@@ -2062,7 +2172,9 @@
           "source_url": "https://gis.postfalls.gov/server/rest/services/Building_Permits/FeatureServer/17",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:POST FALLS:BLDR-26-791",
@@ -2099,7 +2211,9 @@
           "source_url": "https://gis.postfalls.gov/server/rest/services/Building_Permits/FeatureServer/17",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:POST FALLS:BLDR-26-792",
@@ -2136,7 +2250,9 @@
           "source_url": "https://gis.postfalls.gov/server/rest/services/Building_Permits/FeatureServer/17",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:POST FALLS:BLDR-26-797",
@@ -2173,7 +2289,9 @@
           "source_url": "https://gis.postfalls.gov/server/rest/services/Building_Permits/FeatureServer/17",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:POST FALLS:BLDR-26-798",
@@ -2210,7 +2328,9 @@
           "source_url": "https://gis.postfalls.gov/server/rest/services/Building_Permits/FeatureServer/17",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:POST FALLS:BLDR-26-799",
@@ -2247,7 +2367,9 @@
           "source_url": "https://gis.postfalls.gov/server/rest/services/Building_Permits/FeatureServer/17",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:POST FALLS:BLDR-26-800",
@@ -2284,7 +2406,9 @@
           "source_url": "https://gis.postfalls.gov/server/rest/services/Building_Permits/FeatureServer/17",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:POST FALLS:BLDR-26-801",
@@ -2321,7 +2445,9 @@
           "source_url": "https://gis.postfalls.gov/server/rest/services/Building_Permits/FeatureServer/17",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:POST FALLS:BLDR-26-802",
@@ -2358,7 +2484,9 @@
           "source_url": "https://gis.postfalls.gov/server/rest/services/Building_Permits/FeatureServer/17",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:POST FALLS:BLDR-26-803",
@@ -2395,7 +2523,9 @@
           "source_url": "https://gis.postfalls.gov/server/rest/services/Building_Permits/FeatureServer/17",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:POST FALLS:BLDR-26-806",
@@ -2432,7 +2562,9 @@
           "source_url": "https://gis.postfalls.gov/server/rest/services/Building_Permits/FeatureServer/17",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:POST FALLS:BLDR-26-807",
@@ -2469,7 +2601,9 @@
           "source_url": "https://gis.postfalls.gov/server/rest/services/Building_Permits/FeatureServer/17",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:POST FALLS:BLDR-26-809",
@@ -2506,7 +2640,9 @@
           "source_url": "https://gis.postfalls.gov/server/rest/services/Building_Permits/FeatureServer/17",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:POST FALLS:BLDR-26-815",
@@ -2543,7 +2679,9 @@
           "source_url": "https://gis.postfalls.gov/server/rest/services/Building_Permits/FeatureServer/17",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:POST FALLS:BLDR-26-817",
@@ -2580,7 +2718,9 @@
           "source_url": "https://gis.postfalls.gov/server/rest/services/Building_Permits/FeatureServer/17",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:POST FALLS:BLDR-26-821",
@@ -2617,7 +2757,9 @@
           "source_url": "https://gis.postfalls.gov/server/rest/services/Building_Permits/FeatureServer/17",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:POST FALLS:BLDR-26-822",
@@ -2654,7 +2796,9 @@
           "source_url": "https://gis.postfalls.gov/server/rest/services/Building_Permits/FeatureServer/17",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:POST FALLS:BLDR-26-824",
@@ -2691,7 +2835,9 @@
           "source_url": "https://gis.postfalls.gov/server/rest/services/Building_Permits/FeatureServer/17",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:POST FALLS:BLDR-26-827",
@@ -2728,7 +2874,9 @@
           "source_url": "https://gis.postfalls.gov/server/rest/services/Building_Permits/FeatureServer/17",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:POST FALLS:BLDR-26-828",
@@ -2765,7 +2913,9 @@
           "source_url": "https://gis.postfalls.gov/server/rest/services/Building_Permits/FeatureServer/17",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:POST FALLS:BLDR-26-834",
@@ -2802,7 +2952,9 @@
           "source_url": "https://gis.postfalls.gov/server/rest/services/Building_Permits/FeatureServer/17",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:POST FALLS:BLDR-26-846",
@@ -2839,7 +2991,9 @@
           "source_url": "https://gis.postfalls.gov/server/rest/services/Building_Permits/FeatureServer/17",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:POST FALLS:BLDR-26-855",
@@ -2876,7 +3030,9 @@
           "source_url": "https://gis.postfalls.gov/server/rest/services/Building_Permits/FeatureServer/17",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:POST FALLS:BLDR-26-856",
@@ -2913,7 +3069,9 @@
           "source_url": "https://gis.postfalls.gov/server/rest/services/Building_Permits/FeatureServer/17",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:POST FALLS:BLDR-26-857",
@@ -2950,7 +3108,9 @@
           "source_url": "https://gis.postfalls.gov/server/rest/services/Building_Permits/FeatureServer/17",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:POST FALLS:BLDR-26-863",
@@ -2987,7 +3147,9 @@
           "source_url": "https://gis.postfalls.gov/server/rest/services/Building_Permits/FeatureServer/17",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:POST FALLS:BLDR-26-866",
@@ -3024,7 +3186,9 @@
           "source_url": "https://gis.postfalls.gov/server/rest/services/Building_Permits/FeatureServer/17",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:POST FALLS:BLDR-26-875",
@@ -3068,7 +3232,9 @@
           "source_url": "https://controlpanel.opengov.com/transparency-reporting/postfalls/b15707c3-00f4-4ed1-aa25-5198c2f5cae5/51e825dc-1d13-42e3-babd-2a01b827fa4f?savedViewId=e0c8eb51-72b8-40ed-b552-21e831e8c360",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:POST FALLS:BLDR-26-878",
@@ -3105,7 +3271,9 @@
           "source_url": "https://gis.postfalls.gov/server/rest/services/Building_Permits/FeatureServer/17",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:POST FALLS:BLDR-26-879",
@@ -3142,7 +3310,9 @@
           "source_url": "https://gis.postfalls.gov/server/rest/services/Building_Permits/FeatureServer/17",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:POST FALLS:BLDR-26-882",
@@ -3179,7 +3349,9 @@
           "source_url": "https://gis.postfalls.gov/server/rest/services/Building_Permits/FeatureServer/17",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:POST FALLS:BLDR-26-884",
@@ -3223,7 +3395,9 @@
           "source_url": "https://controlpanel.opengov.com/transparency-reporting/postfalls/b15707c3-00f4-4ed1-aa25-5198c2f5cae5/51e825dc-1d13-42e3-babd-2a01b827fa4f?savedViewId=e0c8eb51-72b8-40ed-b552-21e831e8c360",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:POST FALLS:BLDR-26-889",
@@ -3267,7 +3441,9 @@
           "source_url": "https://controlpanel.opengov.com/transparency-reporting/postfalls/b15707c3-00f4-4ed1-aa25-5198c2f5cae5/51e825dc-1d13-42e3-babd-2a01b827fa4f?savedViewId=e0c8eb51-72b8-40ed-b552-21e831e8c360",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:POST FALLS:BLDR-26-913",
@@ -3306,7 +3482,9 @@
           "source_url": "https://controlpanel.opengov.com/transparency-reporting/postfalls/b15707c3-00f4-4ed1-aa25-5198c2f5cae5/51e825dc-1d13-42e3-babd-2a01b827fa4f?savedViewId=e0c8eb51-72b8-40ed-b552-21e831e8c360",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:POST FALLS:BLDR-26-914",
@@ -3345,7 +3523,9 @@
           "source_url": "https://controlpanel.opengov.com/transparency-reporting/postfalls/b15707c3-00f4-4ed1-aa25-5198c2f5cae5/51e825dc-1d13-42e3-babd-2a01b827fa4f?savedViewId=e0c8eb51-72b8-40ed-b552-21e831e8c360",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:POST FALLS:BLDR-26-915",
@@ -3389,7 +3569,9 @@
           "source_url": "https://controlpanel.opengov.com/transparency-reporting/postfalls/b15707c3-00f4-4ed1-aa25-5198c2f5cae5/51e825dc-1d13-42e3-babd-2a01b827fa4f?savedViewId=e0c8eb51-72b8-40ed-b552-21e831e8c360",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:POST FALLS:BLDR-26-916",
@@ -3433,7 +3615,9 @@
           "source_url": "https://controlpanel.opengov.com/transparency-reporting/postfalls/b15707c3-00f4-4ed1-aa25-5198c2f5cae5/51e825dc-1d13-42e3-babd-2a01b827fa4f?savedViewId=e0c8eb51-72b8-40ed-b552-21e831e8c360",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:POST FALLS:BLDR-26-918",
@@ -3477,7 +3661,9 @@
           "source_url": "https://controlpanel.opengov.com/transparency-reporting/postfalls/b15707c3-00f4-4ed1-aa25-5198c2f5cae5/51e825dc-1d13-42e3-babd-2a01b827fa4f?savedViewId=e0c8eb51-72b8-40ed-b552-21e831e8c360",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:POST FALLS:BLDR-26-919",
@@ -3521,7 +3707,9 @@
           "source_url": "https://controlpanel.opengov.com/transparency-reporting/postfalls/b15707c3-00f4-4ed1-aa25-5198c2f5cae5/51e825dc-1d13-42e3-babd-2a01b827fa4f?savedViewId=e0c8eb51-72b8-40ed-b552-21e831e8c360",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:POST FALLS:BLDR-26-921",
@@ -3565,7 +3753,9 @@
           "source_url": "https://controlpanel.opengov.com/transparency-reporting/postfalls/b15707c3-00f4-4ed1-aa25-5198c2f5cae5/51e825dc-1d13-42e3-babd-2a01b827fa4f?savedViewId=e0c8eb51-72b8-40ed-b552-21e831e8c360",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:POST FALLS:BLDR-26-924",
@@ -3609,7 +3799,9 @@
           "source_url": "https://controlpanel.opengov.com/transparency-reporting/postfalls/b15707c3-00f4-4ed1-aa25-5198c2f5cae5/51e825dc-1d13-42e3-babd-2a01b827fa4f?savedViewId=e0c8eb51-72b8-40ed-b552-21e831e8c360",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:POST FALLS:BLDR-26-928",
@@ -3653,7 +3845,9 @@
           "source_url": "https://controlpanel.opengov.com/transparency-reporting/postfalls/b15707c3-00f4-4ed1-aa25-5198c2f5cae5/51e825dc-1d13-42e3-babd-2a01b827fa4f?savedViewId=e0c8eb51-72b8-40ed-b552-21e831e8c360",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     }
   ]
 }

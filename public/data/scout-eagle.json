@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T03:51:37+00:00",
+  "generated_at": "2026-12-13T04:14:29+00:00",
   "issuer": "Eagle",
   "issue_date_start": "2026-09-14",
   "issue_date_end": "2026-12-12",
@@ -42,7 +42,9 @@
           "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=816425&dbid=0&repo=CityofEagle",
           "basis": "exact_opportunity_match"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:EAGLE:265230",
@@ -81,7 +83,9 @@
           "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=816425&dbid=0&repo=CityofEagle",
           "basis": "exact_opportunity_match"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:EAGLE:266611",
@@ -120,7 +124,9 @@
           "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=816425&dbid=0&repo=CityofEagle",
           "basis": "exact_opportunity_match"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:EAGLE:267765",
@@ -154,7 +160,9 @@
           "source_url": "https://portal.iworq.net/EAGLE/permit/600/29732469",
           "basis": "exact_opportunity_match"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:EAGLE:267766",
@@ -182,7 +190,9 @@
       "city": "Eagle",
       "jobsite_area": "municipal",
       "geography_source_url": "https://www.cityofeagle.org/DocumentCenter/View/6164#page=1",
-      "field_evidence": null
+      "field_evidence": null,
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:EAGLE:267767",
@@ -210,7 +220,9 @@
       "city": "Eagle",
       "jobsite_area": "municipal",
       "geography_source_url": "https://www.cityofeagle.org/DocumentCenter/View/6164#page=1",
-      "field_evidence": null
+      "field_evidence": null,
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:EAGLE:268012",
@@ -244,7 +256,9 @@
           "source_url": "https://portal.iworq.net/EAGLE/permit/600/29769679",
           "basis": "exact_opportunity_match"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:EAGLE:268199",
@@ -278,7 +292,9 @@
           "source_url": "https://portal.iworq.net/EAGLE/permit/600/29784238",
           "basis": "exact_opportunity_match"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:EAGLE:268200",
@@ -312,7 +328,9 @@
           "source_url": "https://portal.iworq.net/EAGLE/permit/600/29784299",
           "basis": "exact_opportunity_match"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:EAGLE:268215",
@@ -346,7 +364,9 @@
           "source_url": "https://portal.iworq.net/EAGLE/permit/600/29785562",
           "basis": "exact_opportunity_match"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:EAGLE:268221",
@@ -380,7 +400,9 @@
           "source_url": "https://portal.iworq.net/EAGLE/permit/600/29785988",
           "basis": "exact_opportunity_match"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:EAGLE:268314",
@@ -414,7 +436,9 @@
           "source_url": "https://portal.iworq.net/EAGLE/permit/600/29798099",
           "basis": "exact_opportunity_match"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:EAGLE:268341",
@@ -448,7 +472,9 @@
           "source_url": "https://portal.iworq.net/EAGLE/permit/600/29799654",
           "basis": "exact_opportunity_match"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:EAGLE:268352",
@@ -482,7 +508,9 @@
           "source_url": "https://portal.iworq.net/EAGLE/permit/600/29800530",
           "basis": "exact_opportunity_match"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:EAGLE:268355",
@@ -516,7 +544,9 @@
           "source_url": "https://portal.iworq.net/EAGLE/permit/600/29800857",
           "basis": "exact_opportunity_match"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:EAGLE:268440",
@@ -550,7 +580,9 @@
           "source_url": "https://portal.iworq.net/EAGLE/permit/600/29809054",
           "basis": "exact_opportunity_match"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:EAGLE:268443",
@@ -584,7 +616,9 @@
           "source_url": "https://portal.iworq.net/EAGLE/permit/600/29809115",
           "basis": "exact_opportunity_match"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:EAGLE:268459",
@@ -618,7 +652,9 @@
           "source_url": "https://portal.iworq.net/EAGLE/permit/600/29820758",
           "basis": "exact_opportunity_match"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:EAGLE:268476",
@@ -652,7 +688,9 @@
           "source_url": "https://portal.iworq.net/EAGLE/permit/600/29821766",
           "basis": "exact_opportunity_match"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:EAGLE:268477",
@@ -686,7 +724,9 @@
           "source_url": "https://portal.iworq.net/EAGLE/permit/600/29821785",
           "basis": "exact_opportunity_match"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:EAGLE:268478",
@@ -720,7 +760,9 @@
           "source_url": "https://portal.iworq.net/EAGLE/permit/600/29821799",
           "basis": "exact_opportunity_match"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:EAGLE:268499",
@@ -754,7 +796,9 @@
           "source_url": "https://portal.iworq.net/EAGLE/permit/600/29822769",
           "basis": "exact_opportunity_match"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:EAGLE:268583",
@@ -788,7 +832,9 @@
           "source_url": "https://portal.iworq.net/EAGLE/permit/600/29827711",
           "basis": "exact_opportunity_match"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:EAGLE:268588",
@@ -822,7 +868,9 @@
           "source_url": "https://portal.iworq.net/EAGLE/permit/600/29828091",
           "basis": "exact_opportunity_match"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:EAGLE:268629",
@@ -856,7 +904,9 @@
           "source_url": "https://portal.iworq.net/EAGLE/permit/600/29834477",
           "basis": "exact_opportunity_match"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:EAGLE:268697",
@@ -890,7 +940,9 @@
           "source_url": "https://portal.iworq.net/EAGLE/permit/600/29843121",
           "basis": "exact_opportunity_match"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:EAGLE:268757",
@@ -924,7 +976,9 @@
           "source_url": "https://portal.iworq.net/EAGLE/permit/600/29867285",
           "basis": "exact_opportunity_match"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:EAGLE:268801",
@@ -958,7 +1012,9 @@
           "source_url": "https://portal.iworq.net/EAGLE/permit/600/29870696",
           "basis": "exact_opportunity_match"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:EAGLE:268866",
@@ -992,7 +1048,9 @@
           "source_url": "https://portal.iworq.net/EAGLE/permit/600/29886664",
           "basis": "exact_opportunity_match"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:EAGLE:268874",
@@ -1026,7 +1084,9 @@
           "source_url": "https://portal.iworq.net/EAGLE/permit/600/29887548",
           "basis": "exact_opportunity_match"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:EAGLE:268949",
@@ -1060,7 +1120,9 @@
           "source_url": "https://portal.iworq.net/EAGLE/permit/600/29892463",
           "basis": "exact_opportunity_match"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:EAGLE:268993",
@@ -1094,7 +1156,9 @@
           "source_url": "https://portal.iworq.net/EAGLE/permit/600/29898656",
           "basis": "exact_opportunity_match"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:EAGLE:269029",
@@ -1128,7 +1192,9 @@
           "source_url": "https://portal.iworq.net/EAGLE/permit/600/29901270",
           "basis": "exact_opportunity_match"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:EAGLE:269072",
@@ -1162,7 +1228,9 @@
           "source_url": "https://portal.iworq.net/EAGLE/permit/600/29905085",
           "basis": "exact_opportunity_match"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:EAGLE:269074",
@@ -1196,7 +1264,9 @@
           "source_url": "https://portal.iworq.net/EAGLE/permit/600/29905253",
           "basis": "exact_opportunity_match"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:EAGLE:269089",
@@ -1230,7 +1300,9 @@
           "source_url": "https://portal.iworq.net/EAGLE/permit/600/29906433",
           "basis": "exact_opportunity_match"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:EAGLE:269101",
@@ -1264,7 +1336,9 @@
           "source_url": "https://portal.iworq.net/EAGLE/permit/600/29907451",
           "basis": "exact_opportunity_match"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:EAGLE:269111",
@@ -1298,7 +1372,9 @@
           "source_url": "https://portal.iworq.net/EAGLE/permit/600/29909319",
           "basis": "exact_opportunity_match"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:EAGLE:269126",
@@ -1332,7 +1408,9 @@
           "source_url": "https://portal.iworq.net/EAGLE/permit/600/29910463",
           "basis": "exact_opportunity_match"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:EAGLE:269287",
@@ -1366,7 +1444,9 @@
           "source_url": "https://portal.iworq.net/EAGLE/permit/600/29946182",
           "basis": "exact_opportunity_match"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:EAGLE:269468",
@@ -1400,7 +1480,9 @@
           "source_url": "https://portal.iworq.net/EAGLE/permit/600/29959514",
           "basis": "exact_opportunity_match"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     }
   ]
 }

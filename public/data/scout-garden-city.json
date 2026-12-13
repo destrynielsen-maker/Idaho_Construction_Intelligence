@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T03:51:37+00:00",
+  "generated_at": "2026-12-13T04:14:29+00:00",
   "issuer": "Garden City",
   "issue_date_start": "2026-09-14",
   "issue_date_end": "2026-12-12",
@@ -35,7 +35,9 @@
           "source_url": "https://storage.googleapis.com/juniper-media-library/464/2026/11/October 2026.csv",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:GARDEN CITY:BLDFY2026-0072",
@@ -67,7 +69,9 @@
           "source_url": "https://storage.googleapis.com/juniper-media-library/464/2026/11/October 2026.csv",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:GARDEN CITY:BLDFY2026-0148",
@@ -99,7 +103,9 @@
           "source_url": "https://storage.googleapis.com/juniper-media-library/464/2026/12/November 2026-1.csv",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:GARDEN CITY:BLDFY2026-0202",
@@ -131,7 +137,9 @@
           "source_url": "https://storage.googleapis.com/juniper-media-library/464/2026/10/September 2026.csv",
           "basis": "exact_opportunity_match"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:GARDEN CITY:BLDFY2026-0203",
@@ -163,7 +171,9 @@
           "source_url": "https://storage.googleapis.com/juniper-media-library/464/2026/10/September 2026.csv",
           "basis": "exact_opportunity_match"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:GARDEN CITY:BLDFY2026-0204",
@@ -195,7 +205,9 @@
           "source_url": "https://storage.googleapis.com/juniper-media-library/464/2026/10/September 2026.csv",
           "basis": "exact_opportunity_match"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:GARDEN CITY:BLDFY2027-0009",
@@ -227,7 +239,9 @@
           "source_url": "https://storage.googleapis.com/juniper-media-library/464/2026/12/November 2026-1.csv",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:GARDEN CITY:BLDFY2027-0010",
@@ -259,7 +273,9 @@
           "source_url": "https://storage.googleapis.com/juniper-media-library/464/2026/12/November 2026-1.csv",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:GARDEN CITY:BLDFY2027-0011",
@@ -291,7 +307,9 @@
           "source_url": "https://storage.googleapis.com/juniper-media-library/464/2026/12/November 2026-1.csv",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:GARDEN CITY:BLDFY2027-0012",
@@ -323,7 +341,9 @@
           "source_url": "https://storage.googleapis.com/juniper-media-library/464/2026/12/November 2026-1.csv",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:GARDEN CITY:BLDFY2027-0013",
@@ -355,7 +375,9 @@
           "source_url": "https://storage.googleapis.com/juniper-media-library/464/2026/12/November 2026-1.csv",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:GARDEN CITY:BLDFY2027-0014",
@@ -387,7 +409,9 @@
           "source_url": "https://storage.googleapis.com/juniper-media-library/464/2026/12/November 2026-1.csv",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:GARDEN CITY:BLDFY2027-0015",
@@ -419,7 +443,9 @@
           "source_url": "https://storage.googleapis.com/juniper-media-library/464/2026/12/November 2026-1.csv",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:GARDEN CITY:BLDFY2027-0016",
@@ -451,7 +477,9 @@
           "source_url": "https://storage.googleapis.com/juniper-media-library/464/2026/12/November 2026-1.csv",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     }
   ]
 }

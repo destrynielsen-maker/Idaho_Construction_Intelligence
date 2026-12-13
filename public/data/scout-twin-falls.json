@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T03:51:37+00:00",
+  "generated_at": "2026-12-13T04:14:29+00:00",
   "issuer": "Twin Falls",
   "issue_date_start": "2026-09-14",
   "issue_date_end": "2026-12-12",
@@ -30,7 +30,9 @@
           "source_url": "https://cityworks.tfid.org/Cityworks/gis/2/1/rest/services/qe/FeatureServer/57/query?where=CaseNumber%20%3D%20%2725-2918%27&outFields=CaObjectId%2CCaseNumber%2CDateIssued%2CIsIssued%2CCaseStatus%2CLocation%2CCaseTypeDesc%2CSubTypeDesc%2CBusCaseDesc%2CCaseName%2CProjectDesc&returnGeometry=false&f=pjson",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:TWIN FALLS:26-0994",
@@ -57,7 +59,9 @@
           "source_url": "https://cityworks.tfid.org/Cityworks/gis/2/1/rest/services/qe/FeatureServer/57/query?where=CaseNumber%20%3D%20%2726-0994%27&outFields=CaObjectId%2CCaseNumber%2CDateIssued%2CIsIssued%2CCaseStatus%2CLocation%2CCaseTypeDesc%2CSubTypeDesc%2CBusCaseDesc%2CCaseName%2CProjectDesc&returnGeometry=false&f=pjson",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:TWIN FALLS:26-1642",
@@ -84,7 +88,9 @@
           "source_url": "https://cityworks.tfid.org/Cityworks/gis/2/1/rest/services/qe/FeatureServer/57/query?where=CaseNumber%20%3D%20%2726-1642%27&outFields=CaObjectId%2CCaseNumber%2CDateIssued%2CIsIssued%2CCaseStatus%2CLocation%2CCaseTypeDesc%2CSubTypeDesc%2CBusCaseDesc%2CCaseName%2CProjectDesc&returnGeometry=false&f=pjson",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:TWIN FALLS:26-2214",
@@ -111,7 +117,9 @@
           "source_url": "https://cityworks.tfid.org/Cityworks/gis/2/1/rest/services/qe/FeatureServer/57/query?where=CaseNumber%20%3D%20%2726-2214%27&outFields=CaObjectId%2CCaseNumber%2CDateIssued%2CIsIssued%2CCaseStatus%2CLocation%2CCaseTypeDesc%2CSubTypeDesc%2CBusCaseDesc%2CCaseName%2CProjectDesc&returnGeometry=false&f=pjson",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:TWIN FALLS:26-2345",
@@ -143,7 +151,9 @@
           "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=3",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:TWIN FALLS:26-2355",
@@ -175,7 +185,9 @@
           "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3492#page=6",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:TWIN FALLS:26-2356",
@@ -207,7 +219,9 @@
           "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3492#page=6",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:TWIN FALLS:26-2454",
@@ -234,7 +248,9 @@
           "source_url": "https://cityworks.tfid.org/Cityworks/gis/2/1/rest/services/qe/FeatureServer/57/query?where=CaseNumber%20%3D%20%2726-2454%27&outFields=CaObjectId%2CCaseNumber%2CDateIssued%2CIsIssued%2CCaseStatus%2CLocation%2CCaseTypeDesc%2CSubTypeDesc%2CBusCaseDesc%2CCaseName%2CProjectDesc&returnGeometry=false&f=pjson",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:TWIN FALLS:26-2499",
@@ -261,7 +277,9 @@
           "source_url": "https://cityworks.tfid.org/Cityworks/gis/2/1/rest/services/qe/FeatureServer/57/query?where=CaseNumber%20%3D%20%2726-2499%27&outFields=CaObjectId%2CCaseNumber%2CDateIssued%2CIsIssued%2CCaseStatus%2CLocation%2CCaseTypeDesc%2CSubTypeDesc%2CBusCaseDesc%2CCaseName%2CProjectDesc&returnGeometry=false&f=pjson",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:TWIN FALLS:26-2500",
@@ -288,7 +306,9 @@
           "source_url": "https://cityworks.tfid.org/Cityworks/gis/2/1/rest/services/qe/FeatureServer/57/query?where=CaseNumber%20%3D%20%2726-2500%27&outFields=CaObjectId%2CCaseNumber%2CDateIssued%2CIsIssued%2CCaseStatus%2CLocation%2CCaseTypeDesc%2CSubTypeDesc%2CBusCaseDesc%2CCaseName%2CProjectDesc&returnGeometry=false&f=pjson",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:TWIN FALLS:26-2502",
@@ -320,7 +340,9 @@
           "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3492#page=7",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:TWIN FALLS:26-2513",
@@ -352,7 +374,9 @@
           "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3492#page=7",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:TWIN FALLS:26-2514",
@@ -384,7 +408,9 @@
           "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3492#page=7",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:TWIN FALLS:26-2526",
@@ -416,7 +442,9 @@
           "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3492#page=7",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:TWIN FALLS:26-2527",
@@ -448,7 +476,9 @@
           "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=3",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:TWIN FALLS:26-2574",
@@ -480,7 +510,9 @@
           "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3492#page=7",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:TWIN FALLS:26-2646",
@@ -512,7 +544,9 @@
           "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=3",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:TWIN FALLS:26-2647",
@@ -544,7 +578,9 @@
           "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=3",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:TWIN FALLS:26-2690",
@@ -576,7 +612,9 @@
           "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=3",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:TWIN FALLS:26-2692",
@@ -608,7 +646,9 @@
           "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=4",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:TWIN FALLS:26-2693",
@@ -640,7 +680,9 @@
           "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=4",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:TWIN FALLS:26-2694",
@@ -672,7 +714,9 @@
           "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=4",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:TWIN FALLS:26-2700",
@@ -704,7 +748,9 @@
           "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=4",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:TWIN FALLS:26-2701",
@@ -736,7 +782,9 @@
           "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=4",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:TWIN FALLS:26-2708",
@@ -768,7 +816,9 @@
           "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=4",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:TWIN FALLS:26-2715",
@@ -800,7 +850,9 @@
           "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=5",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:TWIN FALLS:26-2716",
@@ -832,7 +884,9 @@
           "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=5",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:TWIN FALLS:26-2732",
@@ -864,7 +918,9 @@
           "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=5",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:TWIN FALLS:26-2734",
@@ -896,7 +952,9 @@
           "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=5",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:TWIN FALLS:26-2738",
@@ -928,7 +986,9 @@
           "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=5",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:TWIN FALLS:26-2787",
@@ -955,7 +1015,9 @@
           "source_url": "https://cityworks.tfid.org/Cityworks/gis/2/1/rest/services/qe/FeatureServer/57/query?where=CaseNumber%20%3D%20%2726-2787%27&outFields=CaObjectId%2CCaseNumber%2CDateIssued%2CIsIssued%2CCaseStatus%2CLocation%2CCaseTypeDesc%2CSubTypeDesc%2CBusCaseDesc%2CCaseName%2CProjectDesc&returnGeometry=false&f=pjson",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:TWIN FALLS:26-2905",
@@ -987,7 +1049,9 @@
           "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=6",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:TWIN FALLS:26-2908",
@@ -1019,7 +1083,9 @@
           "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=6",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:TWIN FALLS:26-2918",
@@ -1051,7 +1117,9 @@
           "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=6",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:TWIN FALLS:26-2933",
@@ -1083,7 +1151,9 @@
           "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=6",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:TWIN FALLS:26-2948",
@@ -1110,7 +1180,9 @@
           "source_url": "https://cityworks.tfid.org/Cityworks/gis/2/1/rest/services/qe/FeatureServer/57/query?where=CaseNumber%20%3D%20%2726-2948%27&outFields=CaObjectId%2CCaseNumber%2CDateIssued%2CIsIssued%2CCaseStatus%2CLocation%2CCaseTypeDesc%2CSubTypeDesc%2CBusCaseDesc%2CCaseName%2CProjectDesc&returnGeometry=false&f=pjson",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:TWIN FALLS:26-2949",
@@ -1137,7 +1209,9 @@
           "source_url": "https://cityworks.tfid.org/Cityworks/gis/2/1/rest/services/qe/FeatureServer/57/query?where=CaseNumber%20%3D%20%2726-2949%27&outFields=CaObjectId%2CCaseNumber%2CDateIssued%2CIsIssued%2CCaseStatus%2CLocation%2CCaseTypeDesc%2CSubTypeDesc%2CBusCaseDesc%2CCaseName%2CProjectDesc&returnGeometry=false&f=pjson",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:TWIN FALLS:26-2950",
@@ -1164,7 +1238,9 @@
           "source_url": "https://cityworks.tfid.org/Cityworks/gis/2/1/rest/services/qe/FeatureServer/57/query?where=CaseNumber%20%3D%20%2726-2950%27&outFields=CaObjectId%2CCaseNumber%2CDateIssued%2CIsIssued%2CCaseStatus%2CLocation%2CCaseTypeDesc%2CSubTypeDesc%2CBusCaseDesc%2CCaseName%2CProjectDesc&returnGeometry=false&f=pjson",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:TWIN FALLS:26-2963",
@@ -1191,7 +1267,9 @@
           "source_url": "https://cityworks.tfid.org/Cityworks/gis/2/1/rest/services/qe/FeatureServer/57/query?where=CaseNumber%20%3D%20%2726-2963%27&outFields=CaObjectId%2CCaseNumber%2CDateIssued%2CIsIssued%2CCaseStatus%2CLocation%2CCaseTypeDesc%2CSubTypeDesc%2CBusCaseDesc%2CCaseName%2CProjectDesc&returnGeometry=false&f=pjson",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:TWIN FALLS:26-2964",
@@ -1218,7 +1296,9 @@
           "source_url": "https://cityworks.tfid.org/Cityworks/gis/2/1/rest/services/qe/FeatureServer/57/query?where=CaseNumber%20%3D%20%2726-2964%27&outFields=CaObjectId%2CCaseNumber%2CDateIssued%2CIsIssued%2CCaseStatus%2CLocation%2CCaseTypeDesc%2CSubTypeDesc%2CBusCaseDesc%2CCaseName%2CProjectDesc&returnGeometry=false&f=pjson",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:TWIN FALLS:26-2965",
@@ -1245,7 +1325,9 @@
           "source_url": "https://cityworks.tfid.org/Cityworks/gis/2/1/rest/services/qe/FeatureServer/57/query?where=CaseNumber%20%3D%20%2726-2965%27&outFields=CaObjectId%2CCaseNumber%2CDateIssued%2CIsIssued%2CCaseStatus%2CLocation%2CCaseTypeDesc%2CSubTypeDesc%2CBusCaseDesc%2CCaseName%2CProjectDesc&returnGeometry=false&f=pjson",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:TWIN FALLS:26-2966",
@@ -1272,7 +1354,9 @@
           "source_url": "https://cityworks.tfid.org/cityworks/gis/2/1/rest/services/qe/FeatureServer/112/query?where=CaseNumber%20%3D%20%2726-2966%27&outFields=CaObjectId%2CCaseNumber%2CDateIssued%2CIsIssued%2CCaseStatus%2CLocation%2CCaseTypeDesc%2CSubTypeDesc%2CBusCaseDesc%2CCaseName%2CProjectDesc&returnGeometry=false&f=pjson",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:TWIN FALLS:26-2967",
@@ -1299,7 +1383,9 @@
           "source_url": "https://cityworks.tfid.org/cityworks/gis/2/1/rest/services/qe/FeatureServer/112/query?where=CaseNumber%20%3D%20%2726-2967%27&outFields=CaObjectId%2CCaseNumber%2CDateIssued%2CIsIssued%2CCaseStatus%2CLocation%2CCaseTypeDesc%2CSubTypeDesc%2CBusCaseDesc%2CCaseName%2CProjectDesc&returnGeometry=false&f=pjson",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:TWIN FALLS:26-2968",
@@ -1326,7 +1412,9 @@
           "source_url": "https://cityworks.tfid.org/cityworks/gis/2/1/rest/services/qe/FeatureServer/112/query?where=CaseNumber%20%3D%20%2726-2968%27&outFields=CaObjectId%2CCaseNumber%2CDateIssued%2CIsIssued%2CCaseStatus%2CLocation%2CCaseTypeDesc%2CSubTypeDesc%2CBusCaseDesc%2CCaseName%2CProjectDesc&returnGeometry=false&f=pjson",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:TWIN FALLS:26-2969",
@@ -1353,7 +1441,9 @@
           "source_url": "https://cityworks.tfid.org/Cityworks/gis/2/1/rest/services/qe/FeatureServer/57/query?where=CaseNumber%20%3D%20%2726-2969%27&outFields=CaObjectId%2CCaseNumber%2CDateIssued%2CIsIssued%2CCaseStatus%2CLocation%2CCaseTypeDesc%2CSubTypeDesc%2CBusCaseDesc%2CCaseName%2CProjectDesc&returnGeometry=false&f=pjson",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:TWIN FALLS:26-2970",
@@ -1380,7 +1470,9 @@
           "source_url": "https://cityworks.tfid.org/Cityworks/gis/2/1/rest/services/qe/FeatureServer/57/query?where=CaseNumber%20%3D%20%2726-2970%27&outFields=CaObjectId%2CCaseNumber%2CDateIssued%2CIsIssued%2CCaseStatus%2CLocation%2CCaseTypeDesc%2CSubTypeDesc%2CBusCaseDesc%2CCaseName%2CProjectDesc&returnGeometry=false&f=pjson",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:TWIN FALLS:26-2976",
@@ -1412,7 +1504,9 @@
           "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=6",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:TWIN FALLS:26-3003",
@@ -1444,7 +1538,9 @@
           "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=6",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:TWIN FALLS:26-3045",
@@ -1471,7 +1567,9 @@
           "source_url": "https://cityworks.tfid.org/Cityworks/gis/2/1/rest/services/qe/FeatureServer/57/query?where=CaseNumber%20%3D%20%2726-3045%27&outFields=CaObjectId%2CCaseNumber%2CDateIssued%2CIsIssued%2CCaseStatus%2CLocation%2CCaseTypeDesc%2CSubTypeDesc%2CBusCaseDesc%2CCaseName%2CProjectDesc&returnGeometry=false&f=pjson",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:TWIN FALLS:26-3076",
@@ -1498,7 +1596,9 @@
           "source_url": "https://cityworks.tfid.org/Cityworks/gis/2/1/rest/services/qe/FeatureServer/57/query?where=CaseNumber%20%3D%20%2726-3076%27&outFields=CaObjectId%2CCaseNumber%2CDateIssued%2CIsIssued%2CCaseStatus%2CLocation%2CCaseTypeDesc%2CSubTypeDesc%2CBusCaseDesc%2CCaseName%2CProjectDesc&returnGeometry=false&f=pjson",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:TWIN FALLS:26-3090",
@@ -1525,7 +1625,9 @@
           "source_url": "https://cityworks.tfid.org/Cityworks/gis/2/1/rest/services/qe/FeatureServer/57/query?where=CaseNumber%20%3D%20%2726-3090%27&outFields=CaObjectId%2CCaseNumber%2CDateIssued%2CIsIssued%2CCaseStatus%2CLocation%2CCaseTypeDesc%2CSubTypeDesc%2CBusCaseDesc%2CCaseName%2CProjectDesc&returnGeometry=false&f=pjson",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:TWIN FALLS:26-3159",
@@ -1552,7 +1654,9 @@
           "source_url": "https://cityworks.tfid.org/Cityworks/gis/2/1/rest/services/qe/FeatureServer/57/query?where=CaseNumber%20%3D%20%2726-3159%27&outFields=CaObjectId%2CCaseNumber%2CDateIssued%2CIsIssued%2CCaseStatus%2CLocation%2CCaseTypeDesc%2CSubTypeDesc%2CBusCaseDesc%2CCaseName%2CProjectDesc&returnGeometry=false&f=pjson",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:TWIN FALLS:26-3190",
@@ -1579,7 +1683,9 @@
           "source_url": "https://cityworks.tfid.org/Cityworks/gis/2/1/rest/services/qe/FeatureServer/57/query?where=CaseNumber%20%3D%20%2726-3190%27&outFields=CaObjectId%2CCaseNumber%2CDateIssued%2CIsIssued%2CCaseStatus%2CLocation%2CCaseTypeDesc%2CSubTypeDesc%2CBusCaseDesc%2CCaseName%2CProjectDesc&returnGeometry=false&f=pjson",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:TWIN FALLS:26-3238",
@@ -1606,7 +1712,9 @@
           "source_url": "https://cityworks.tfid.org/Cityworks/gis/2/1/rest/services/qe/FeatureServer/57/query?where=CaseNumber%20%3D%20%2726-3238%27&outFields=CaObjectId%2CCaseNumber%2CDateIssued%2CIsIssued%2CCaseStatus%2CLocation%2CCaseTypeDesc%2CSubTypeDesc%2CBusCaseDesc%2CCaseName%2CProjectDesc&returnGeometry=false&f=pjson",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     }
   ]
 }

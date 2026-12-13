@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T03:51:37+00:00",
+  "generated_at": "2026-12-13T04:14:29+00:00",
   "issuer": "Blackfoot",
   "issue_date_start": "2026-09-14",
   "issue_date_end": "2026-12-12",
@@ -30,7 +30,9 @@
           "source_url": "https://www.cityofblackfoot.org/DocumentCenter/View/2344/Building-Permit-Report-October-2026#page=1",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:BLACKFOOT:RES-26-50",
@@ -57,7 +59,9 @@
           "source_url": "https://www.cityofblackfoot.org/DocumentCenter/View/2360/Building-Permit-Report-November-2026#page=1",
           "basis": "source_reported"
         }
-      }
+      },
+      "building_subtype": null,
+      "work_scope": null
     }
   ]
 }
