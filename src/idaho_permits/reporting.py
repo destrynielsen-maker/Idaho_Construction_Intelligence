@@ -8,6 +8,7 @@ from .collectors.driggs import ISSUER as DRIGGS
 from .collectors.fruitland_reviewed import ISSUER as FRUITLAND, SOURCE as FRUITLAND_SOURCE
 from .collectors.elmore_county import ISSUER as ELMORE_COUNTY
 from .collectors.bonneville import ISSUER as BONNEVILLE
+from .collectors.bonner_planning_reviewed import ISSUER as BONNER
 from .collectors.rexburg import ISSUER as REXBURG
 from .collectors.idaho_falls import SOURCE as IDAHO_FALLS_SOURCE
 from .collectors.ketchum import ISSUER as KETCHUM
@@ -54,6 +55,7 @@ SOURCES = {
     ELMORE_COUNTY: ('elmore-county-agenda', 'Elmore County Planning and Zoning Commission', 'planning', set()),
     MCCALL: ('mccall-planning-agendas', 'City of McCall Planning and Zoning Commission', 'planning', set()),
     BONNEVILLE: ('bonneville-county-hearings', 'Bonneville County Planning and Zoning hearings', 'planning', set()),
+    BONNER: ('bonner-reviewed-planning', 'Bonner County reviewed subdivision case', 'planning', set()),
     REXBURG: ('rexburg-council-agendas', 'City of Rexburg Council agenda listings', 'planning', set()),
     'Idaho Falls': ('idaho-falls-issued', 'City of Idaho Falls', 'issued', {IDAHO_FALLS_SOURCE}),
     KETCHUM: ('ketchum-application-complete', 'City of Ketchum', 'application', set()),
@@ -176,14 +178,19 @@ def reporting_report(statuses, observations, permits, original_ids, previous, no
         if name not in SOURCES:
             continue
         ident,label,kind,source_names=SOURCES[name]
-        if name in {CALDWELL_REVIEWED, FRUITLAND}:
-            last_issue = validated(status['latest_issued_date'], today)
+        if name in {CALDWELL_REVIEWED, FRUITLAND, BONNER}:
+            date_field = 'latest_planning_date' if kind == 'planning' else 'latest_issued_date'
+            official_date = validated(status[date_field], today)
             reviewed = status['manual_review_at']
+            if kind == 'planning':
+                retained = status['records_seen']
+            else:
+                retained = status.get('progress_retained_records',
+                                      sum(p.source_name in source_names for p in permits))
             rows.append(dict(id=ident,label=label,mode='manual',coverage=status['note'],
-                last_attempt_at=reviewed,last_success_at=reviewed,latest_authoritative_date=last_issue.isoformat(),
-                latest_date_kind='issued',date_provenance='manual_review',source_age_days=(today-last_issue).days,
-                new_since_previous_success=None,retained_records=status.get('progress_retained_records',
-                    sum(p.source_name in source_names for p in permits)),
+                last_attempt_at=reviewed,last_success_at=reviewed,latest_authoritative_date=official_date.isoformat(),
+                latest_date_kind=kind,date_provenance='manual_review',source_age_days=(today-official_date).days,
+                new_since_previous_success=None,retained_records=retained,
                 observed_records=status['records_seen'],availability='not_attempted',collection_outcome='manual_only'))
             continue
         old=previous.get(ident,{})

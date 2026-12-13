@@ -1,4 +1,5 @@
 from .collectors.bonneville import LANDING as BONNEVILLE_HEARINGS
+from .collectors.bonner_planning_reviewed import LANDING as BONNER_CASE
 from .collectors.elmore_county import LANDING as ELMORE_PLANNING
 from .collectors.idaho_falls import LAYER_URL as IDAHO_FALLS_LAYER
 from .collectors.ketchum import LANDING as KETCHUM_REPORTS
@@ -10,6 +11,7 @@ from .collectors.driggs import INDEX as DRIGGS_PLANNING
 from .collectors.valley_county import LANDING as VALLEY_PLANNING
 
 SOURCES = [
+ {'market':'Bonner County','grade':'A reviewed planning case','mode':'manual-review','url':BONNER_CASE,'use':'Coverage limited to the reviewed Golden Tee Estates preliminary plat and appeal chronology.'},
  {'market':'Bonneville County','grade':'A published planning hearings','mode':'automated-planning','url':BONNEVILLE_HEARINGS,'use':'Current county preliminary plat and rezoning agenda case IDs in Permit Progress'},
  {'market':'McCall','grade':'A City planning agenda','mode':'automated-pdf','url':MCCALL_PLANNING,'use':'City planning case IDs and docket observations within City limits in Permit Progress'},
  {'market':'Elmore County','grade':'A current planning agenda','mode':'automated-pdf','url':ELMORE_PLANNING,'use':'County agenda case IDs and meeting schedules in Permit Progress; current bulletin with retained history and partial archive coverage'},
