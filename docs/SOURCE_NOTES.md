@@ -71,3 +71,27 @@ The published calendars, meeting agendas, and decisions cover different evidence
 ### Bannock County-issued detached homes in Arimo
 
 The County's monthly register publishes Arimo jobsites under the `City of Arimo` building permit type. The December 17, 2024 [County board decision](https://www.bannockcounty.gov/wp-content/uploads/2024/12/20241217-Minutes-Final.pdf#page=2) approved the [agreement](https://www.bannockcounty.gov/wp-content/uploads/2024/12/20241217-BOCC-Business-Meeting-Information-Packet.pdf#page=44), which assigns building permit issuance to Bannock County and renews annually unless terminated. The source preserves Bannock County as issuer and Arimo as jobsite city for the exact matching `A-` permit series when the report explicitly identifies a new detached dwelling. The [September report](https://www.bannockcounty.gov/wp-content/uploads/2026/11/SEPTEMBER-2026-MONTHLY-BUILDING-PERMIT-REPORT.pdf#page=1) lists `A-26-1` issued September 10. The [October report](https://www.bannockcounty.gov/wp-content/uploads/2026/11/OCTOBER-2026-MONTHLY-BUILDING-PERMIT-REPORT.pdf#page=1) lists `A-26-2` issued October 6. The source health export distinguishes the latest reviewed complete month, the latest explicit issue date and the next [monthly edition](https://www.bannockcounty.gov/planning/).
+
+### Caldwell November 2026 reviewed scope
+
+The saved City report has 691 row positions across 42 reconciled sections. The
+New Residential section on pages 16–18 reconciles 75 individual rows, 75 reported
+units, 189,759 square feet and $18,196,532.68 in reported valuation. The loader
+keeps the six original permits and adds 54 detached homes and six townhomes, with
+the latest reviewed new-building issue dated November 30. Nine townhome rows
+with plan, firewall or administrative revisions stay withheld. The separate
+Structure Type column controls attached and detached use even when a townhome
+description says NEW SFD.
+
+The 24 other building-work records cover additions, alterations, accessory work,
+repairs, tenant improvements and two utility pump houses. They retain issue dates,
+page evidence and the printed work classes. The printed count column on those
+rows can count fixtures instead of dwellings. Construction units stay unknown.
+Twenty-two of these rows and all 60 new-building additions have an unambiguous
+contractor organization in the cited City column.
+
+The 90 accepted building records appear in Permit Progress and the Scout issued
+exports. The 60 detached homes qualify for existing opportunity and RSS rules.
+Townhomes, secondary building work, other trades, fire and administrative rows
+stay outside those new-building feeds. November remains a partial reviewed
+edition, and scheduled runs replay the reviewed files offline.

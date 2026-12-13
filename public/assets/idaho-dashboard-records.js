@@ -10,6 +10,7 @@
   const workScopeLabels = Object.freeze({
     new_construction: 'New construction', addition: 'Addition', remodel_alteration: 'Remodel or alteration',
     tenant_improvement: 'Tenant improvement', trade_work: 'Trade work', accessory_structure: 'Accessory structure',
+    utility_structure: 'Utility structure', repair: 'Repair',
     demolition: 'Demolition', unspecified: 'Unspecified',
   });
   const useClassifications = {
