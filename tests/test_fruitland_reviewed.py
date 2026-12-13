@@ -110,8 +110,9 @@ class FruitlandReviewedTest(TestCase):
                             'address', 'city', 'county', 'jobsite_area', 'geography_source_url',
                             'units', 'valuation', 'field_evidence',
                         } if row['record_kind'] == 'building_permit' else set()
-                        if (row['record_kind'] == 'building_permit' and row['issuer'] == 'Canyon County'
-                                and row.get('progress_evidence_version') == 'canyon-tracker-v1'):
+                        if row['record_kind'] == 'building_permit' and (
+                                row['issuer'], row.get('progress_evidence_version')) in {
+                                    ('Canyon County', 'canyon-tracker-v1'), ('Caldwell', 'caldwell-reviewed-v1')}:
                             permitted_additions.update({'building_subtype', 'work_scope'})
                         if key == 'ID:VALLEY COUNTY:PUD 26-001' and row['record_kind'] == 'planning':
                             permitted_additions.add('matched_case_evidence')

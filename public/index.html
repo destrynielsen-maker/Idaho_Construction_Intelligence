@@ -378,6 +378,7 @@ function evidence(p){
   if(src==='City of Twin Falls monthly issued building permit report'||src==='City of Twin Falls issued building permits GIS')return p.jurisdiction==='Twin Falls'&&raw.issue_date_verified===true?'issued':'unverified';
   if(src==='City of Jerome monthly issued building permit report')return p.jurisdiction==='Jerome'&&raw.issue_date_verified===true?'issued':'unverified';
   if(src==='City of Fruitland manually reviewed issued building reports')return p.jurisdiction==='Fruitland'&&raw.issue_date_verified===true?'issued':'unverified';
+  if(src==='City of Caldwell manually reviewed issued building reports')return p.jurisdiction==='Caldwell'&&raw.issue_date_verified===true?'issued':'unverified';
   if(src==='City of Boise Accela Citizen Access')return raw.source_issue_date_authoritative===true?'issued':'unverified';
   if(src==='Nampa weekly permit activity report'){
     const dates=[...(raw.context||'').matchAll(/Issue Date:\s*(\d{1,2}\/\d{1,2}\/20\d{2})/gi)];
@@ -394,6 +395,7 @@ function contractorEvidence(p){
   if(['registered building contractor','general contractor','builder','Registered Building Contractor / Associated Company','City report Contractor field; GC unverified'].includes(label))return 'Source-labeled: '+label;
   if(p.source_name==='City of Hayden issued building permit report'&&p.jurisdiction==='Hayden'&&label==='City-reported contractor')return 'Source-labeled: '+label;
   if(p.source_name==='City of Twin Falls monthly issued building permit report'&&p.jurisdiction==='Twin Falls'&&label==='City-reported contractor')return 'Source-labeled: '+label;
+  if(p.source_name==='City of Caldwell manually reviewed issued building reports'&&p.jurisdiction==='Caldwell')return 'City report Contractor field; GC unverified';
   if(p.source_name==='Canyon County DSD Building Permit Tracker')return 'Application-reported contractor; not verified GC';
   if(p.source_name==="Coeur d'Alene Issued Permits")return 'City report Contractor field; GC unverified';
   if(p.source_name==='City of Boise Accela Citizen Access')return 'Listed licensed professional; role unverified';
