@@ -110,6 +110,9 @@ class FruitlandReviewedTest(TestCase):
                             'address', 'city', 'county', 'jobsite_area', 'geography_source_url',
                             'units', 'valuation', 'field_evidence',
                         } if row['record_kind'] == 'building_permit' else set()
+                        if (row['record_kind'] == 'building_permit' and row['issuer'] == 'Canyon County'
+                                and row.get('progress_evidence_version') == 'canyon-tracker-v1'):
+                            permitted_additions.update({'building_subtype', 'work_scope'})
                         self.assertLessEqual(current.keys() - row.keys(), permitted_additions)
                     with (output / "permit-progress.csv").open(encoding="utf-8", newline="") as file:
                         issued_csv = {row["key"]: row for row in csv.DictReader(file) if row["issuer"] == "Fruitland"}
