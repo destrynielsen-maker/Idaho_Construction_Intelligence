@@ -56,8 +56,10 @@ def _progress(attributes, start, end):
     timestamp = datetime.fromtimestamp(attributes['issue_date'] / 1000, LOCAL_ZONE).date()
     if issued != timestamp or not start <= issued <= end:
         return None
-    address = (attributes['job_address'] or '').strip()
-    return {
+    address = ' '.join((attributes['job_address'] or '').split())
+    count = attributes['unit_count']
+    evidence = {'permit_type': work, 'unit_count': count}
+    row = {
         'state': 'ID', 'issuer': ISSUER, 'permit_id': number, 'record_kind': 'building_permit',
         'stage': 'issued', 'issued_flag': True, 'issue_date': issued.isoformat(),
         'source_status': ISSUED, 'inspection_status': 'unknown',
@@ -66,9 +68,15 @@ def _progress(attributes, start, end):
             'outFields': ','.join(FIELDS), 'returnGeometry': 'false',
         }),
         'project_name': f'{work} at {address}'[:240] if address else work,
-        'source_evidence': {'permit_type': work},
+        'source_evidence': evidence,
         'progress_evidence_version': 'meridian-gis-issued-v1',
     }
+    if address:
+        row['address'] = evidence['site_address'] = address
+    # Zero is published on new residential rows with no verified unit total.
+    if type(count) is int and count > 0:
+        row['units'] = count
+    return row
 
 
 class MeridianGISCollector:

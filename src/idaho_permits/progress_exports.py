@@ -18,6 +18,9 @@ RECORD_FIELDS = (
     'inspection_status', 'source_status', 'source_disposition', 'source_name', 'source_url',
     'source_status_url', 'first_observed_at', 'last_observed_at', 'named_parties', 'source_evidence', 'evidence_conflicts',
 )
+BUILDING_FACT_FIELDS = ('address', 'units', 'valuation', 'county', 'city', 'jobsite_area',
+                        'geography_source_url', 'field_evidence')
+BUILDING_RECORD_FIELDS = RECORD_FIELDS + BUILDING_FACT_FIELDS
 EVENT_FIELDS = (
     'event_id', 'permit_key', 'state', 'issuer', 'permit_id', 'field', 'previous_value', 'new_value',
     'observed_at', 'event_date', 'source_name', 'source_url', 'source_status', 'source_evidence', 'verified',
@@ -63,6 +66,8 @@ def _record(row):
                                for party in row.get('named_parties') or []]
     record['source_evidence'] = _evidence(row.get('source_evidence') or {})
     record['evidence_conflicts'] = row.get('evidence_conflicts') or []
+    if row['record_kind'] == 'building_permit':
+        record.update((field, row.get(field)) for field in BUILDING_FACT_FIELDS)
     return record
 
 
@@ -168,7 +173,7 @@ def _source_health(progress_sources, statuses, reporting, generated_at):
 SCOUT_ISSUE_FIELDS = (
     'key', 'state', 'issuer', 'permit_id', 'record_kind', 'stage', 'issued_flag',
     'issue_date', 'project_name', 'source_url', 'named_parties',
-)
+) + BUILDING_FACT_FIELDS
 
 
 def _scout_csv_page(title, filename, content, generated_at):
@@ -266,7 +271,7 @@ def write_progress_exports(public_dir, progress, statuses, reporting, generated_
     sources['source_health'] = health
     metadata = dict(schema_version=1, generated_at=generated_at)
     exports = {
-        'permit-progress.csv': _csv_bytes(RECORD_FIELDS, map(_record, building_rows)),
+        'permit-progress.csv': _csv_bytes(BUILDING_RECORD_FIELDS, map(_record, building_rows)),
         'planning.json': _json_bytes({**metadata, 'planning': planning}),
         'planning.csv': _csv_bytes(RECORD_FIELDS, planning),
         'permit-events.json': _json_bytes({**metadata, 'events': events}),

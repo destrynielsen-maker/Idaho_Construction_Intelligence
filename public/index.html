@@ -347,7 +347,7 @@
 <script src="assets/idaho-permit-details.js"></script>
 <script src="assets/idaho-dashboard-records.js"></script>
 <script>
-const money = n => n == null ? '—' : new Intl.NumberFormat('en-US',{style:'currency',currency:'USD',maximumFractionDigits:0}).format(n);
+const money = n => n == null ? '—' : new Intl.NumberFormat('en-US',{style:'currency',currency:'USD'}).format(n);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let permits=[];
 let generatedAt='';
@@ -400,7 +400,7 @@ function contractorEvidence(p){
 }
 function csvCell(v){let x=String(v??'');if(/^\s*[=+\-@]/.test(x)||/^[\t\r]/.test(x))x="'"+x;return '"'+x.replaceAll('"','""')+'"'}
 function csvText(rows){
-  const fields=['key','issuer','permit_number','source_date','date_evidence','verified_issue_date','application_received_date','observed_stage','reported_contractor','contractor_evidence','classification','score','source_url','record_kind','permit_type','project_name','site_address','jobsite_county','jobsite_city','valuation','valuation_currency','valuation_origin'];
+  const fields=['key','issuer','permit_number','source_date','date_evidence','verified_issue_date','application_received_date','observed_stage','reported_contractor','contractor_evidence','classification','score','source_url','record_kind','permit_type','project_name','site_address','jobsite_county','jobsite_city','valuation','valuation_currency','valuation_origin','units','units_origin','jobsite_area','geography_source_url'];
   const values=rows.map(p=>{
     const geo=getJobsiteGeography(p);
     const projected=Object.hasOwn(p,'source_date');
@@ -409,7 +409,7 @@ function csvText(rows){
       projected?p.issue_date:evidenceDate(p,'issued'),projected?p.received_date:evidenceDate(p,'application received'),
       p.stage,p.contractor,projected?p.contractor_evidence:contractorEvidence(p),p.classification,p.score,
       p.source_url,p.record_kind,p.permit_type,p.project_name,p.address,geo.county,geo.city,p.valuation,
-      p.valuation==null?'':'USD',p.valuation_origin];
+      p.valuation==null?'':'USD',p.valuation_origin,p.units,p.units==null?'':p.units_origin,p.jobsite_area,p.geography_source_url];
   });
   return [fields,...values].map(row=>row.map(csvCell).join(',')).join('\r\n')+'\r\n';
 }
@@ -793,7 +793,7 @@ const opportunityStages={issued:'Verified issued','application received':'Applic
 const buildingStages=Object.fromEntries(Object.entries(progressStages).filter(([key])=>key!=='planning'));
 buildingStages.issued='Verified issued';
 const number=value=>sourceCount(value);
-const valueText=value=>new Intl.NumberFormat('en-US',{style:'currency',currency:'USD',maximumFractionDigits:2}).format(value);
+const valueText=money;
 const pickedStage=()=>byId('evidence').value;
 
 function recordDate(row){
@@ -822,7 +822,8 @@ function renderRow(p){
   const official=window.IdahoPermitDetails?window.IdahoPermitDetails.actions(raw):progressLink(p.source_url,p.permit_number);
   const date=recordDate(p);
   const locality=getJobsiteGeography(p);
-  const site=locality.city||locality.county||'';
+  const site=p.jobsite_area==='unincorporated'&&locality.county
+    ? 'Unincorporated '+locality.county : [locality.city,locality.county].filter(Boolean).join(', ');
   const stage=stageLabel(p);
   const disposition=p.source_disposition;
   const statusNote=disposition&&disposition!==p.stage&&disposition!=='active'?disposition:'';
@@ -833,7 +834,7 @@ function renderRow(p){
     ${cell('Record date',esc(date.value||'—')+small(dateLabels[date.label]||date.label)+small(stage)+small(statusNote)+progressConflicts(raw),'date')}
     ${cell('Type',esc(typeLabels[p.classification]||'Unknown')+small(p.permit_type)+small(p.new_construction_confidence))}
     ${cell('Issuing authority',esc(p.jurisdiction))}
-    ${cell('Project / address',(p.project_name?`<strong>${esc(p.project_name)}</strong>`:'')+small(p.address||site)||'—')}
+    ${cell('Project / address',(p.project_name?`<strong>${esc(p.project_name)}</strong>`:'')+small(p.address)+small(site)||'—')}
     ${cell('Reported builder',contractor)}
     ${cell('Units',esc(p.units??'—'),'units')}
     ${cell('Reported value',p.valuation==null?'—':esc(valueText(p.valuation)),'money')}

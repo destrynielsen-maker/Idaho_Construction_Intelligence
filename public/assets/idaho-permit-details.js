@@ -93,6 +93,7 @@
     if (!entry) return null;
     const opportunity = entry.opportunity, progress = entry.progress;
     const record = opportunity || progress, raw = opportunity?.raw || {};
+    const facts = progress ? window.IdahoDashboardRecords?.projectLedgerRecord(progress, opportunity, labels) : opportunity;
     const link = bestLink(record);
     const verified = progress?.issued_flag === true ? progress.issue_date : labels.evidenceDate?.(opportunity || {}, 'issued');
     const parties = [...(progress?.named_parties || [])].map(party => ({name: party.name || party.company || party.party_name, role: party.role || party.party_role}));
@@ -103,14 +104,21 @@
       title: record.project_name || opportunity?.address || idOf(record), id: idOf(record),
       issuer: record.jurisdiction || record.issuer,
       milestone: progress ? labels.stages?.[progress.stage] || progress.stage : labels.evidence?.(record),
-      officialDate: verified || null, address: opportunity?.address || progress?.source_evidence?.site_address,
-      classification: opportunity?.permit_type || progress?.source_evidence?.permit_type,
-      units: opportunity?.units, valuation: opportunity?.valuation, score: opportunity?.score,
+      officialDate: verified || null,
+      address: facts ? facts.address : progress?.address || progress?.source_evidence?.site_address || opportunity?.address,
+      classification: facts?.permit_type || opportunity?.permit_type || progress?.source_evidence?.permit_type,
+      units: facts ? facts.units : progress?.units ?? opportunity?.units,
+      valuation: facts ? facts.valuation : progress?.valuation ?? opportunity?.valuation, score: opportunity?.score,
       description: raw.description || raw.project_description || opportunity?.building_use || progress?.source_evidence?.description,
       evidenceUrl: link.url, evidenceLabel: link.label, sourceUrl: safe(record.source_url), sourceLabel: 'Open original source',
       linkNote: link.rank < 4 ? 'The agency link is a report, dataset or portal. Use the displayed permit number to locate its entry; a permanent individual permit page was not supplied.' : 'The official agency may change access or availability. Collected details remain available here.',
       parties,
-      facts: [['Verified issue date', verified], ['Application received', progress?.received_date || raw.received_date],
+      facts: [['Jobsite city', facts?.city], ['Jobsite county', facts?.county],
+        ['Jobsite area', facts?.jobsite_area === 'unincorporated' ? 'Unincorporated'
+          : facts?.jobsite_area === 'municipal' ? 'Municipal' : null],
+        ['Unit-count source', facts?.units == null ? null : facts?.units_origin],
+        ['Reported valuation source', facts?.valuation_origin],
+        ['Verified issue date', verified], ['Application received', progress?.received_date || raw.received_date],
         ['Review result', progress?.review_result], ['Review date', progress?.review_date], ['Closed date', progress?.closed_date],
         ['Source status', progress?.source_status || opportunity?.status], ['Listing source date', opportunity?.issued_date],
         ['Listing date evidence', opportunity ? labels.evidence?.(opportunity) : null], ['Source', record.source_name],

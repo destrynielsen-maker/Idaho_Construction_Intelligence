@@ -15,6 +15,12 @@ The Idaho dashboard publishes the following files under its `data/` path. They d
 
 Open the [Scout issuer index](https://destrynielsen-maker.github.io/Idaho_Construction_Intelligence/data/scout-index.html) when a reader cannot retrieve the full exports. Each issuer has a smaller JSON and CSV with verified building issue dates from the most recent 90 days. Use the smaller JSON and CSV to perform the same date and identity checks as in the statewide files. The CSV reader link serves the same CSV text in static HTML, including for source health. The index and JSON show the generated snapshot and date limits. Use the Issue IDs links for exact set comparisons in readers that truncate the full issuer files. The compact JSON identifies the issuer and lists its CSV field order. Each row contains the official permit ID, record kind, and issue date.
 
+The version 1 building CSV and bounded full Scout issuer files append the supported
+jobsite address, units, valuation, county, city, jobsite area and their provenance.
+Existing headers retain their order. The compact issue-ID files continue to expose
+only stable permit ID, record kind and official issue date. The field evidence map
+distinguishes source-reported evidence from an exact opportunity-key match.
+
 ## Records and event evidence
 
 Join events to building permits using `permit_key` on an event and `key` on the permit. The existing key combines the state, issuing jurisdiction and official permit ID. Preserve it as published. `permit_id` is the original official identifier. Permit IDs on their own can recur across jurisdictions.
