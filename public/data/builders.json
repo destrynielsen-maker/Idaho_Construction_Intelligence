@@ -1,9 +1,9 @@
 [
   {
     "contractor": "COREY BARTON HOMES INC",
-    "count": 98,
-    "score_total": 2122,
-    "valuation_total": 16226963.76
+    "count": 100,
+    "score_total": 2162,
+    "valuation_total": 16399343.76
   },
   {
     "contractor": "BLACKROCK HOMES LLC",
@@ -390,6 +390,12 @@
     "valuation_total": 625114.24
   },
   {
+    "contractor": "KB Home Idaho LLC",
+    "count": 4,
+    "score_total": 80,
+    "valuation_total": 256502.47
+  },
+  {
     "contractor": "BENWAY QUALITY HOMES INC",
     "count": 3,
     "score_total": 75,
@@ -526,12 +532,6 @@
     "count": 3,
     "score_total": 60,
     "valuation_total": 785587.95
-  },
-  {
-    "contractor": "KB Home Idaho LLC",
-    "count": 3,
-    "score_total": 60,
-    "valuation_total": 0
   },
   {
     "contractor": "Copper Basin COnstruction",
@@ -952,6 +952,12 @@
     "count": 2,
     "score_total": 40,
     "valuation_total": 454799.47
+  },
+  {
+    "contractor": "Hayden homes, LLC",
+    "count": 2,
+    "score_total": 40,
+    "valuation_total": 373215.14
   },
   {
     "contractor": "PEARMAN CONTRACTING LLC",
@@ -2512,5 +2518,11 @@
     "count": 1,
     "score_total": 20,
     "valuation_total": 182974.95
+  },
+  {
+    "contractor": "(TH Construction LLC) DBA Tresidio Homes",
+    "count": 1,
+    "score_total": 20,
+    "valuation_total": 368872.5
   }
 ]

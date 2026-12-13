@@ -1,0 +1,285 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-13T05:40:41+00:00",
+  "issuer": "Caldwell",
+  "issue_date_start": "2026-09-14",
+  "issue_date_end": "2026-12-12",
+  "permits": [
+    {
+      "key": "ID:CALDWELL:BR26-001353",
+      "state": "ID",
+      "issuer": "Caldwell",
+      "permit_id": "BR26-001353",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-11-02",
+      "project_name": "NEW SFD - LIBERTY SPRINGS",
+      "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/november-2026-building-report.pdf#page=16",
+      "named_parties": [
+        {
+          "name": "COREY BARTON HOMES INC",
+          "role": "contractor",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/november-2026-building-report.pdf#page=16",
+          "source_role": "Contractor"
+        }
+      ],
+      "address": "2817 Martin ST",
+      "units": 1,
+      "valuation": 154990.0,
+      "county": "Canyon",
+      "city": "Caldwell",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofcaldwell.org/Departments/Community-Development/Building-Safety-Division/Building-Bulletins-Reports",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/november-2026-building-report.pdf#page=16",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/november-2026-building-report.pdf#page=16",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/november-2026-building-report.pdf#page=16",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
+    },
+    {
+      "key": "ID:CALDWELL:BR26-001354",
+      "state": "ID",
+      "issuer": "Caldwell",
+      "permit_id": "BR26-001354",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-11-02",
+      "project_name": "NEW SFD - LIBERTY SPRINGS",
+      "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/november-2026-building-report.pdf#page=16",
+      "named_parties": [
+        {
+          "name": "COREY BARTON HOMES INC",
+          "role": "contractor",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/november-2026-building-report.pdf#page=16",
+          "source_role": "Contractor"
+        }
+      ],
+      "address": "808 Proclamation AVE",
+      "units": 1,
+      "valuation": 17390.0,
+      "county": "Canyon",
+      "city": "Caldwell",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofcaldwell.org/Departments/Community-Development/Building-Safety-Division/Building-Bulletins-Reports",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/november-2026-building-report.pdf#page=16",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/november-2026-building-report.pdf#page=16",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/november-2026-building-report.pdf#page=16",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
+    },
+    {
+      "key": "ID:CALDWELL:BR26-001369",
+      "state": "ID",
+      "issuer": "Caldwell",
+      "permit_id": "BR26-001369",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-11-02",
+      "project_name": "NEW SFD - HUNTINGTON RIDGE #2",
+      "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/november-2026-building-report.pdf#page=16",
+      "named_parties": [
+        {
+          "name": "Hayden homes, LLC",
+          "role": "contractor",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/november-2026-building-report.pdf#page=16",
+          "source_role": "Contractor"
+        }
+      ],
+      "address": "3313 Tekulve ST",
+      "units": 1,
+      "valuation": 210995.23,
+      "county": "Canyon",
+      "city": "Caldwell",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofcaldwell.org/Departments/Community-Development/Building-Safety-Division/Building-Bulletins-Reports",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/november-2026-building-report.pdf#page=16",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/november-2026-building-report.pdf#page=16",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/november-2026-building-report.pdf#page=16",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
+    },
+    {
+      "key": "ID:CALDWELL:BR26-001371",
+      "state": "ID",
+      "issuer": "Caldwell",
+      "permit_id": "BR26-001371",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-11-02",
+      "project_name": "NEW SFD HUNTINGTON RIDGE EAST #2",
+      "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/november-2026-building-report.pdf#page=16",
+      "named_parties": [
+        {
+          "name": "Hayden homes, LLC",
+          "role": "contractor",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/november-2026-building-report.pdf#page=16",
+          "source_role": "Contractor"
+        }
+      ],
+      "address": "3318 Tekulve ST",
+      "units": 1,
+      "valuation": 162219.91,
+      "county": "Canyon",
+      "city": "Caldwell",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofcaldwell.org/Departments/Community-Development/Building-Safety-Division/Building-Bulletins-Reports",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/november-2026-building-report.pdf#page=16",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/november-2026-building-report.pdf#page=16",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/november-2026-building-report.pdf#page=16",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
+    },
+    {
+      "key": "ID:CALDWELL:BR26-001382",
+      "state": "ID",
+      "issuer": "Caldwell",
+      "permit_id": "BR26-001382",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-11-02",
+      "project_name": "NEW SFD - SOLSTICE",
+      "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/november-2026-building-report.pdf#page=16",
+      "named_parties": [
+        {
+          "name": "(TH Construction LLC) DBA Tresidio Homes",
+          "role": "contractor",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/november-2026-building-report.pdf#page=16",
+          "source_role": "Contractor"
+        }
+      ],
+      "address": "4417 Tropic WAY",
+      "units": 1,
+      "valuation": 368872.5,
+      "county": "Canyon",
+      "city": "Caldwell",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofcaldwell.org/Departments/Community-Development/Building-Safety-Division/Building-Bulletins-Reports",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/november-2026-building-report.pdf#page=16",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/november-2026-building-report.pdf#page=16",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/november-2026-building-report.pdf#page=16",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
+    },
+    {
+      "key": "ID:CALDWELL:BR26-001413",
+      "state": "ID",
+      "issuer": "Caldwell",
+      "permit_id": "BR26-001413",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-11-04",
+      "project_name": "NEW SFD - MAPLE HILL #4",
+      "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/november-2026-building-report.pdf#page=16",
+      "named_parties": [
+        {
+          "name": "KB Home Idaho LLC",
+          "role": "contractor",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/november-2026-building-report.pdf#page=16",
+          "source_role": "Contractor"
+        }
+      ],
+      "address": "11334 CARIBOU RIDGE DR",
+      "units": 1,
+      "valuation": 256502.47,
+      "county": "Canyon",
+      "city": "Caldwell",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofcaldwell.org/Departments/Community-Development/Building-Safety-Division/Building-Bulletins-Reports",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/november-2026-building-report.pdf#page=16",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/november-2026-building-report.pdf#page=16",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/november-2026-building-report.pdf#page=16",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
+    }
+  ]
+}
