@@ -166,6 +166,57 @@ class ProgressExportsTests(unittest.TestCase):
             self.assertEqual(json.loads(row['field_evidence']), saved['field_evidence'])
         self.assertNotIn('units', self.read_json('planning.json')['planning'][0])
 
+    def test_red_ridge_reviewed_evidence_matches_only_one_case_and_survives_export(self):
+        source_name = 'Valley County Planning and Zoning Commission agendas'
+        url = 'https://www.valleycountyid.gov/meetingfiles/13774/agendas/57be5566224143cf920915e711d4a9cb.pdf#page=1'
+        agendas = [dict(meeting_date='2026-12-10', source_url=url, pdf_sha256='a' * 64)]
+        source_status = 'Listed on County agenda for 2026-12-10'
+        inputs = [dict(record('Valley County', number, record_kind='planning', project_name='Red Ridge Village',
+                              source_evidence={'planning_agendas': agendas}, source_status=source_status),
+                       source_url=url, matched_case_evidence={'private_note': 'untrusted input'})
+                  for number in ('PUD 26-001', 'PUD 26-002')]
+        first = '2026-12-10T23:30:00+00:00'
+        second = '2026-12-11T23:30:00+00:00'
+        failure = '2026-12-12T23:30:00+00:00'
+        canonical = self.public / 'history.json'
+        public = self.data / 'permit-progress.json'
+        ledger = PermitProgress()
+        ledger.observe(source_name, url, inputs, first)
+        ledger.save(canonical, public)
+
+        restored = PermitProgress.load(canonical)
+        key = inputs[0]['key']
+        reviewed = restored.permits[key]['matched_case_evidence']
+        self.assertEqual({(party['name'], party['role']) for party in reviewed['named_parties']}, {
+            ('DF Development, LLC', 'applicant'), ('DF Development, LLC', 'owner'),
+            ('GSBS Architects', 'planner'), ('GSBS Architects', 'landscape_architect'), ('Kimley Horn', 'engineer'),
+        })
+        self.assertEqual(len(reviewed['documents']), 5)
+        self.assertEqual(reviewed['documents'][0]['source_url'],
+                         'https://www.valleycountyid.gov/departments/PlanningZoning/RedRidgeVillage')
+        self.assertNotIn('matched_case_evidence', restored.permits[inputs[1]['key']])
+
+        restored.observe(source_name, url, inputs, second)
+        before_failure = dict(restored.permits[key])
+        restored.observe(source_name, url, [], failure, complete=False, default_issuer=('ID', 'Valley County'))
+        self.assertEqual(restored.permits[key], before_failure)
+        restored.save(canonical, public)
+        self.assertEqual(canonical.read_bytes(), public.read_bytes())
+        self.export(restored.permits.values())
+        saved, other = self.read_json('planning.json')['planning']
+        csv_row, csv_other = self.read_csv('planning.csv')
+        self.assertEqual(saved['matched_case_evidence'], reviewed)
+        self.assertEqual(json.loads(csv_row['matched_case_evidence']), reviewed)
+        self.assertEqual(csv_other['matched_case_evidence'], '')
+        self.assertNotIn('matched_case_evidence', other)
+        self.assertEqual(saved['source_evidence'], {'planning_agendas': agendas})
+        self.assertEqual(saved['source_status'], source_status)
+        self.assertEqual(saved['stage'], 'planning')
+        self.assertIsNone(saved['issue_date'])
+        self.assertEqual(restored.permits[key]['changes'], [])
+        self.assertEqual(self.read_csv('permit-progress.csv'), [])
+        self.assertEqual(self.read_json('permit-events.json')['events'], [])
+
     def test_only_verified_building_transitions_receive_standalone_events(self):
         permit = record('Canyon County', 'T-1')
         transition = event('event-1', dealer_branch='private specimen',

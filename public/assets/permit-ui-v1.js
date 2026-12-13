@@ -87,6 +87,13 @@
     if (evidence) links.append(externalLink(record.evidenceLabel || 'Open official record', evidence));
     if (source && source !== evidence) links.append(externalLink(record.sourceLabel || 'Open source information', source));
     if (links.childElementCount) body.append(links);
+    const documents = element('div', 'permit-detail-links');
+    for (const document of record.documents || []) {
+      const url = externalUrl(document?.source_url);
+      if (!url || !document.label) continue;
+      documents.append(externalLink(redactText(document.label), url));
+    }
+    if (documents.childElementCount) body.append(element('h3', '', 'Official documents'), documents);
     if (record.linkNote) body.append(element('p', '', record.linkNote));
     if (!links.childElementCount && !record.linkNote) {
       body.append(element('p', '', 'A stable official record link was not provided in the published data.'));

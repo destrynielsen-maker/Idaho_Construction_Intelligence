@@ -11,6 +11,8 @@ The Idaho dashboard publishes the following files under its `data/` path. They d
 
 `permit-progress.json` keeps its existing mixed ledger for the dashboard. Its `record_kind` identifies each record. The building CSV contains building permits, and the planning exports contain planning cases. The existing `permits.json`, dashboard filters, download controls and RSS feeds continue to use their established paths. `sources.json` retains its collector status, source directory and `reporting_v1` metadata. `planning.json` and `permit-events.json` include `schema_version` and an ISO timestamp in `generated_at`.
 
+For reviewed planning cases, `matched_case_evidence` contains documented firm roles, labeled official document links and the review date. The planning CSV stores this optional object as JSON. Use those sources with the agency's recorded planning status when reporting a proposed project.
+
 ## Direct reader access
 
 Open the [Scout issuer index](https://destrynielsen-maker.github.io/Idaho_Construction_Intelligence/data/scout-index.html) when a reader cannot retrieve the full exports. Each issuer has a smaller JSON and CSV with verified building issue dates from the most recent 90 days. Use the smaller JSON and CSV to perform the same date and identity checks as in the statewide files. The CSV reader link serves the same CSV text in static HTML, including for source health. The index and JSON show the generated snapshot and date limits. Use the Issue IDs links for exact set comparisons in readers that truncate the full issuer files. The compact JSON identifies the issuer and lists its CSV field order. Each row contains the official permit ID, record kind, and issue date.

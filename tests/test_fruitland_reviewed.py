@@ -114,6 +114,8 @@ class FruitlandReviewedTest(TestCase):
                                 row['issuer'], row.get('progress_evidence_version')) in {
                                     ('Canyon County', 'canyon-tracker-v1'), ('Caldwell', 'caldwell-reviewed-v1')}:
                             permitted_additions.update({'building_subtype', 'work_scope'})
+                        if key == 'ID:VALLEY COUNTY:PUD 26-001' and row['record_kind'] == 'planning':
+                            permitted_additions.add('matched_case_evidence')
                         self.assertLessEqual(current.keys() - row.keys(), permitted_additions)
                     with (output / "permit-progress.csv").open(encoding="utf-8", newline="") as file:
                         issued_csv = {row["key"]: row for row in csv.DictReader(file) if row["issuer"] == "Fruitland"}
