@@ -60,7 +60,11 @@ The [City building department](https://postfalls.gov/175/Building) posts the lat
 
 The November 2026 edition reconciles 62 October and November rows, including 58 primary residential, multifamily, and commercial buildings. The latest primary issue date is November 25. Use the official record ID, issue date, work type, building type, and address to match an exported record. The City records some multifamily work under the commercial permit record type. City-reported contractor names carry that label, and inspection, supplying-dealer, and procurement details remain unknown. The rolling City GIS and the monthly exports remain independently reported under the same permit-issuing authority. Existing keys and issue evidence stay intact when the sources overlap or the new source fails.
 
-### Valley County planning agendas
+### Bonner County reviewed planning case
+
+The fixed manual review covers Golden Tee Estates 11th Addition, Lot 2 (S0002-26). The August 27 hearing examiner approval is documented in the September 1 signed letter. The Board continued the appeal on November 17 and voted 3–0 on December 3 to uphold the preliminary plat approval with a water and sewer capacity calculation condition. The Board's motion identifies 22 residential lots, and the staff report and plat identify one additional open-space lot. The applicant, landowner, and project representative roles have source-specific evidence in the planning exports. Final plat recording and building issuance remain unverified. [County case dossier](https://www.bonnercountyid.gov/departments/Planning/s0002-26) · [County decision minutes](https://www.bonnercountyid.gov/meetingfiles/102115/minutes/6ac6951bbfe5432ea90d58a79d14a635.pdf#page=8)
+
+## Valley County planning agendas
 
 The [Planning and Zoning Commission calendar](https://www.valleycountyid.gov/departments/planningzoning/calendar/75/) lists County meeting IDs, dates, and published agenda PDFs. Permit Progress follows explicitly numbered land-use cases listed in the agendas for the preceding 90 days. A case can appear on several dates. The planning JSON and CSV retain each dated agenda citation, page, and document fingerprint, including revised documents. The published date shown for a case is its latest listed meeting date.
 

@@ -11,6 +11,7 @@ from urllib.parse import urlsplit
 from zoneinfo import ZoneInfo
 
 from .collectors.bonneville import AGENDA_URL as BONNEVILLE_AGENDA_URL
+from .collectors.bonner_planning_reviewed import AGENDA_URL as BONNER_AGENDA_URL
 from .collectors.canyon_work import classify_canyon_work
 from .collectors.rexburg import AGENDA_URL as REXBURG_AGENDA_URL
 from .planning_case_evidence import attach_reviewed_planning_case_evidence
@@ -31,6 +32,7 @@ AGENDA_EVIDENCE = {
     'McCall': r'https://www\.mccall\.id\.us/AgendaCenter/ViewFile/Item/\d+\?fileID=\d+#page=[1-9]\d*',
     'Rexburg': REXBURG_AGENDA_URL,
     'Bonneville County': BONNEVILLE_AGENDA_URL,
+    'Bonner County': BONNER_AGENDA_URL,
 }
 PARTY_ROLES = {'owner', 'developer', 'builder', 'general_contractor', 'contractor',
                'licensed_professional', 'framing_contractor', 'manufacturer'}

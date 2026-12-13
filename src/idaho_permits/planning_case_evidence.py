@@ -2,6 +2,12 @@
 
 from copy import deepcopy
 
+from .collectors.bonner_planning_reviewed import (
+    CASE_KEY as BONNER_CASE_KEY, CASE_NAME as BONNER_CASE_NAME, DECISION_DAY as BONNER_DECISION_DAY,
+    DECISION_MINUTES as BONNER_DECISION_MINUTES, DECISION_SHA256 as BONNER_DECISION_SHA256,
+    LANDING as BONNER_DOSSIER,
+)
+
 
 _CASE_URL = "https://www.valleycountyid.gov/departments/PlanningZoning/RedRidgeVillage"
 _APPLICATION = (
@@ -38,12 +44,52 @@ _RED_RIDGE_VILLAGE = {
 }
 
 
+_BONNER_PAPERS = "https://www.bonnercountyid.gov/media/Planning/Planning%20Projects/2026/s0002-26/"
+_BONNER_STAFF = _BONNER_PAPERS + "S0002-26%20Staff%20Report%20BOCC%20Appeal.pdf#page=1"
+_GOLDEN_TEE = {
+    "reviewed_on": "2026-12-12",
+    "named_parties": [
+        {"name": name, "role": role, "source_role": source_role, "source_url": _BONNER_STAFF}
+        for name, role, source_role in (
+            ("NICD Development, LLC", "applicant", "Applicant"),
+            ("NICD Development, LLC", "owner", "Landowner"),
+            ("Whiskey Rock Planning + Consulting", "project_representative", "Project Representative"),
+        )
+    ],
+    "documents": [
+        {"label": "County case dossier", "source_url": BONNER_DOSSIER},
+        {"label": "Hearing examiner's conditional preliminary plat approval",
+         "source_url": _BONNER_PAPERS + "Decision%20Bundle%20S2-26.pdf#page=1",
+         "document_date": "2026-09-01",
+         "pdf_sha256": "24de4eea606df3253b98c0130b99ba52a56a0ff6a80143316bd38006ce18cacc"},
+        {"label": "Preliminary plat - 22 residential lots and open-space Lot 10",
+         "source_url": _BONNER_PAPERS + "preliminary-plat.pdf#page=2",
+         "pdf_sha256": "255076c8a6de0619e600520070007d5543c3bb08ecdeac45b631a4015a2bac6f"},
+        {"label": "Staff report - applicant, landowner, representative and parcel",
+         "source_url": _BONNER_STAFF, "document_date": "2026-11-17",
+         "pdf_sha256": "692a115fb66faf0dd32e2878ed481a1e170ebbdbb05b55fd397d7a086ff08448"},
+        {"label": "November 17 appeal minutes - continuance to December 3",
+         "source_url": "https://www.bonnercountyid.gov/meetingfiles/101854/minutes/33e08dfb62bf4c13940272bf9cbd8b87.pdf#page=4",
+         "document_date": "2026-11-17",
+         "pdf_sha256": "3a337a5ad0997bdb7832eea07e71e9703011cca6509b0fc6c9f25127a148e6b8"},
+        {"label": "December 3 Board minutes - conditional preliminary approval upheld",
+         "source_url": BONNER_DECISION_MINUTES + "#page=8",
+         "document_date": BONNER_DECISION_DAY, "pdf_sha256": BONNER_DECISION_SHA256},
+    ],
+}
+
+
+_REVIEWED_CASES = {
+    "ID:VALLEY COUNTY:PUD 26-001": ("Red Ridge Village", _RED_RIDGE_VILLAGE),
+    BONNER_CASE_KEY: (BONNER_CASE_NAME, _GOLDEN_TEE),
+}
+
+
 def attach_reviewed_planning_case_evidence(record):
-    """Attach firm roles and official documents only for the reviewed case."""
-    if (record["key"] == "ID:VALLEY COUNTY:PUD 26-001"
-            and record["record_kind"] == "planning"
-            and record["project_name"] == "Red Ridge Village"
+    """Attach firm roles and official documents only for matching reviewed planning records."""
+    case = _REVIEWED_CASES.get(record["key"])
+    if (case and record["record_kind"] == "planning" and record["project_name"] == case[0]
             and record["source_evidence"].get("planning_agendas")):
-        record["matched_case_evidence"] = deepcopy(_RED_RIDGE_VILLAGE)
+        record["matched_case_evidence"] = deepcopy(case[1])
     else:
         record.pop("matched_case_evidence", None)

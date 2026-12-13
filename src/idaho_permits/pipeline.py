@@ -7,6 +7,7 @@ from .collectors.ada_county import AdaCountyApplicationCollector
 from .collectors.bannock import BannockCountyPermitCollector
 from .collectors.bingham_county import BinghamCountyPermitCollector
 from .collectors.blackfoot import BlackfootPermitCollector
+from .collectors.bonner_planning_reviewed import apply_reviewed_bonner_planning
 from .collectors.boise import BoiseDevelopmentCollector,BoiseIssuedPermitCollector
 from .collectors.caldwell import CaldwellCompassCollector
 from .collectors.caldwell_reviewed import apply_reviewed_caldwell
@@ -278,6 +279,8 @@ def run(root: Path):
         statuses.append(archive_status)
     if caldwell_status := apply_reviewed_caldwell(root, existing, progress, now):
         statuses.append(caldwell_status)
+    if bonner_status := apply_reviewed_bonner_planning(progress, now):
+        statuses.append(bonner_status)
     permits=list(existing.values())
     for p in permits: classify_permit(p)
     _verify_history(historic_first_seen,existing)
