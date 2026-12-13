@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "case_id": "S0002-26",
+  "reviewed_at": "2026-12-13T05:46:02+00:00",
+  "planning_agendas": [
+    {
+      "meeting_date": "2026-08-27",
+      "source_url": "https://www.bonnercountyid.gov/media/Planning/Planning%20Projects/2026/s0002-26/Notice%20of%20Public%20Hearing%20HE%2082726.pdf#page=1",
+      "pdf_sha256": "6e5470b26ae10079bd9e7e10ab4617515aeb1eaa9ff20d87da225ae8cfdb85b6"
+    },
+    {
+      "meeting_date": "2026-11-17",
+      "source_url": "https://www.bonnercountyid.gov/meetingfiles/101854/agendas/49e31fd069e44255bb4f683a5781c1ab.pdf#page=1",
+      "pdf_sha256": "2d505583ed2767fa449f287e4c685e6de2ae00a0e39e46b87129184f1aaf724d"
+    },
+    {
+      "meeting_date": "2026-12-03",
+      "source_url": "https://www.bonnercountyid.gov/meetingfiles/102115/agendas/7707c2229a464189a47ea146f52e5765.pdf#page=1",
+      "pdf_sha256": "c300f7752c61e2763eae5f5b35b67461b6a7872ec7fd317d34336cdc0a3f494c"
+    }
+  ]
+}

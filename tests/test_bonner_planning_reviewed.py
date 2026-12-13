@@ -5,19 +5,37 @@ from tempfile import TemporaryDirectory
 from unittest import TestCase
 
 from idaho_permits.collectors.bonner_planning_reviewed import (
-    CASE_KEY, DECISION_DAY, DECISION_MINUTES, ISSUER, REVIEWED_AT, apply_reviewed_bonner_planning,
+    ARCHIVE_FILE, CASE_KEY, DECISION_DAY, DECISION_MINUTES, ISSUER, apply_reviewed_bonner_planning,
 )
 from idaho_permits.progress import PermitProgress
 from idaho_permits.progress_exports import write_progress_exports
 from idaho_permits.reporting import reporting_report
 
 
+REPO = Path(__file__).resolve().parents[1]
+REVIEWED_AT = "2026-12-13T05:46:02+00:00"
+
+
 class BonnerReviewedPlanningTest(TestCase):
+    def test_missing_or_wrong_archive_does_not_publish_case(self):
+        ledger = PermitProgress()
+        with TemporaryDirectory() as directory:
+            root = Path(directory)
+            self.assertIsNone(apply_reviewed_bonner_planning(root, ledger, REVIEWED_AT))
+            archive = root / ARCHIVE_FILE
+            archive.parent.mkdir()
+            wrong = json.loads((REPO / ARCHIVE_FILE).read_text(encoding="utf-8"))
+            wrong["case_id"] = "S0003-26"
+            archive.write_text(json.dumps(wrong), encoding="utf-8")
+            with self.assertRaisesRegex(ValueError, "verified scope"):
+                apply_reviewed_bonner_planning(root, ledger, REVIEWED_AT)
+            self.assertEqual((ledger.permits, ledger.sources), ({}, {}))
+
     def test_single_case_replays_without_widening_scope_or_claiming_issuance(self):
         ledger = PermitProgress()
-        self.assertIsNone(apply_reviewed_bonner_planning(ledger, "2026-12-13T05:46:01+00:00"))
+        self.assertIsNone(apply_reviewed_bonner_planning(REPO, ledger, "2026-12-13T05:46:01+00:00"))
         self.assertFalse(ledger.permits)
-        status = apply_reviewed_bonner_planning(ledger, REVIEWED_AT)
+        status = apply_reviewed_bonner_planning(REPO, ledger, REVIEWED_AT)
         self.assertEqual(list(ledger.permits), [CASE_KEY])
         row = ledger.permits[CASE_KEY]
         self.assertEqual((row["stage"], row["record_kind"], row["review_date"]),
@@ -47,7 +65,7 @@ class BonnerReviewedPlanningTest(TestCase):
             ledger.save(canonical, progress_path)
             reloaded = PermitProgress.load(canonical)
             later = "2026-12-13T06:17:03+00:00"
-            self.assertEqual(apply_reviewed_bonner_planning(reloaded, later), status)
+            self.assertEqual(apply_reviewed_bonner_planning(REPO, reloaded, later), status)
             self.assertEqual(reloaded.permits, ledger.permits)
             self.assertEqual(reloaded.sources, ledger.sources)
             self.assertEqual(reloaded.permits[CASE_KEY]["changes"], [])

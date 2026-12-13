@@ -279,7 +279,7 @@ def run(root: Path):
         statuses.append(archive_status)
     if caldwell_status := apply_reviewed_caldwell(root, existing, progress, now):
         statuses.append(caldwell_status)
-    if bonner_status := apply_reviewed_bonner_planning(progress, now):
+    if bonner_status := apply_reviewed_bonner_planning(root, progress, now):
         statuses.append(bonner_status)
     permits=list(existing.values())
     for p in permits: classify_permit(p)
