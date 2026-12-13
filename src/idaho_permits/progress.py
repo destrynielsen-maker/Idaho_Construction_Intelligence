@@ -13,6 +13,7 @@ from zoneinfo import ZoneInfo
 from .collectors.bonneville import AGENDA_URL as BONNEVILLE_AGENDA_URL
 from .collectors.canyon_work import classify_canyon_work
 from .collectors.rexburg import AGENDA_URL as REXBURG_AGENDA_URL
+from .planning_case_evidence import attach_reviewed_planning_case_evidence
 
 DATE_FIELDS = ('received_date', 'review_date', 'issue_date', 'closed_date')
 TEXT_FIELDS = ('review_result', 'source_status', 'inspection_status')
@@ -237,6 +238,7 @@ def _permit(row, today):
     result['progress_evidence_version'] = _text(version) if version is not None else None
     result.update(_optional_fields(row))
     result.update(_canyon_work_fields(result))
+    attach_reviewed_planning_case_evidence(result)
     return result
 
 
@@ -347,6 +349,7 @@ def _refresh_row(old, row, now, *, complete):
     for field in ('building_subtype', 'work_scope'):
         stored.pop(field, None)
     stored.update(_canyon_work_fields(stored))
+    attach_reviewed_planning_case_evidence(stored)
     return stored
 
 

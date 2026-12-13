@@ -85,6 +85,32 @@ test('official navigation rejects unsafe, credentialed, and temporary links', ()
   assert.equal(ui.safeExternalUrl('https://agency.example/query?where=ID%3D7'), 'https://agency.example/query?where=ID%3D7');
 });
 
+test('Idaho planning details show matched roles and safe official documents', () => {
+  const key = 'ID:VALLEY COUNTY:PUD 26-001';
+  const b = browser('#permit/' + encodeURIComponent(key));
+  vm.runInNewContext(fs.readFileSync(path.join(__dirname, '../public/assets/idaho-permit-details.js'), 'utf8'),
+    {window: b.window, URL, URLSearchParams});
+  const dossier = 'https://www.valleycountyid.gov/departments/PlanningZoning/RedRidgeVillage';
+  const progress = {
+    key, state: 'ID', issuer: 'Valley County', permit_id: 'PUD 26-001', record_kind: 'planning', stage: 'planning',
+    project_name: 'Red Ridge Village', source_url: 'https://www.valleycountyid.gov/meetingfiles/123/agendas/ae.pdf#page=1',
+    matched_case_evidence: {
+      named_parties: [{name: 'DF Development, LLC', role: 'applicant', source_role: 'Applicant'}],
+      documents: [{label: 'County case dossier', source_url: dossier},
+        {label: 'Expired token', source_url: 'https://agency.example/plan?token=secret'}],
+    },
+  };
+  const original = JSON.stringify(progress);
+  b.window.IdahoPermitDetails.register('progress', [progress]);
+  const dialog = descendants(b.document.body, 'dialog')[0];
+  assert.match(dialog.textContent, /DF Development, LLC · Applicant/);
+  assert.match(dialog.textContent, /Official documents/);
+  const links = descendants(dialog, 'a');
+  assert.deepEqual(links.map(link => link.href), [progress.source_url, dossier]);
+  assert.equal(links[1].textContent, 'County case dossier');
+  assert.equal(JSON.stringify(progress), original);
+});
+
 test('Escape closes details, clears only the permit hash, and restores focus', () => {
   const b = browser('#permit/exact-id');
   b.ui.installDetails(() => ({id: 'exact-id', title: 'Permit', collectedRecord: {id: 'exact-id'}}));

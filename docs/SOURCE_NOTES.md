@@ -56,6 +56,8 @@ The [Planning and Zoning Commission calendar](https://www.valleycountyid.gov/dep
 
 The December 10 agenda lists `CUP 21-27` and `PUD 98-01`. Their linked County documents also use `CUP 21-027` and `PUD 98-1` respectively. The same legacy case keeps its two-digit agenda number across these variations. Current case controls such as `SUB 26-013` retain the three-digit agenda format.
 
+The exact `PUD 26-001` Red Ridge Village case includes reviewed public firm roles and concept documents in the permit drawer and planning exports. The November 19 minutes record the vote to table the case, and December 10 is a subsequent agenda listing. The reviewed fields describe the applicant's proposal and retain their own evidence alongside the agency's agenda observations. [County case dossier](https://www.valleycountyid.gov/departments/PlanningZoning/RedRidgeVillage)
+
 The published calendars, meeting agendas, and decisions cover different evidence. This collector reports scheduled agenda listings, including amendments, extensions, and preliminary plans. It does not infer applications received, commission or board decisions, construction starts, or issuance. County planning cases and City of McCall permitting remain distinct. Missing agenda documents surface as partial coverage, and historical evidence survives a failed or shorter calendar pull.
 
 ### Bannock County-issued detached homes in Arimo
