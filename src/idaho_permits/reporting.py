@@ -2,6 +2,7 @@
 import json
 from datetime import date
 from pathlib import Path
+from .collectors.caldwell_reviewed import COLLECTOR as CALDWELL_REVIEWED, SOURCE as CALDWELL_REVIEWED_SOURCE
 from .collectors.canyon_progress import LAYER_URL as CANYON_TRACKER, canyon_utc_civil
 from .collectors.driggs import ISSUER as DRIGGS
 from .collectors.fruitland_reviewed import ISSUER as FRUITLAND, SOURCE as FRUITLAND_SOURCE
@@ -23,6 +24,8 @@ SOURCES = {
     'Eagle': ('eagle', 'Eagle', 'issued', {'Eagle iWorQ Permit Portal','City of Eagle weekly building permit report'}),
     'Canyon County': ('canyon-county', 'Canyon County', 'application', {'Canyon County DSD Building Permit Tracker'}),
     'Caldwell': ('caldwell', 'Caldwell', 'planning', {'COMPASS Development Review'}),
+    CALDWELL_REVIEWED: ('caldwell-reviewed-issues', 'City of Caldwell reviewed building reports', 'issued',
+                        {CALDWELL_REVIEWED_SOURCE}),
     FRUITLAND: ('fruitland-reviewed-issues', 'City of Fruitland reviewed reports', 'issued', {FRUITLAND_SOURCE}),
     "Coeur d'Alene": ('coeur-dalene', "Coeur d’Alene", 'issued', {"Coeur d'Alene Issued Permits"}),
     'Kootenai County': ('kootenai-county', 'Kootenai County', 'issued', {'Kootenai County weekly building permit report'}),
@@ -173,7 +176,7 @@ def reporting_report(statuses, observations, permits, original_ids, previous, no
         if name not in SOURCES:
             continue
         ident,label,kind,source_names=SOURCES[name]
-        if name == FRUITLAND:
+        if name in {CALDWELL_REVIEWED, FRUITLAND}:
             last_issue = validated(status['latest_issued_date'], today)
             reviewed = status['manual_review_at']
             rows.append(dict(id=ident,label=label,mode='manual',coverage=status['note'],
