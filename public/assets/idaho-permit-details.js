@@ -97,6 +97,10 @@
     const link = bestLink(record);
     const verified = progress?.issued_flag === true ? progress.issue_date : labels.evidenceDate?.(opportunity || {}, 'issued');
     const parties = [...(progress?.named_parties || [])].map(party => ({name: party.name || party.company || party.party_name, role: party.role || party.party_role}));
+    const caseEvidence = progress?.record_kind === 'planning' ? progress.matched_case_evidence : null;
+    for (const party of caseEvidence?.named_parties || []) {
+      parties.push({name: party.name, role: party.source_role});
+    }
     for (const role of ['contractor', 'owner', 'developer', 'architect']) {
       if (opportunity?.[role] && !parties.some(p => p.name === opportunity[role])) parties.push({name: opportunity[role], role: role === 'contractor' ? labels.contractorEvidence?.(opportunity) || 'Reported contractor' : 'Source-reported ' + role});
     }
@@ -112,7 +116,7 @@
       description: raw.description || raw.project_description || opportunity?.building_use || progress?.source_evidence?.description,
       evidenceUrl: link.url, evidenceLabel: link.label, sourceUrl: safe(record.source_url), sourceLabel: 'Open original source',
       linkNote: link.rank < 4 ? 'The agency link is a report, dataset or portal. Use the displayed permit number to locate its entry; a permanent individual permit page was not supplied.' : 'The official agency may change access or availability. Collected details remain available here.',
-      parties,
+      parties, documents: caseEvidence?.documents,
       facts: [['Jobsite city', facts?.city], ['Jobsite county', facts?.county],
         ['Jobsite area', facts?.jobsite_area === 'unincorporated' ? 'Unincorporated'
           : facts?.jobsite_area === 'municipal' ? 'Municipal' : null],

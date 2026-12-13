@@ -21,6 +21,7 @@ RECORD_FIELDS = (
 BUILDING_FACT_FIELDS = ('address', 'units', 'valuation', 'county', 'city', 'jobsite_area',
                         'geography_source_url', 'field_evidence', 'building_subtype', 'work_scope')
 BUILDING_RECORD_FIELDS = RECORD_FIELDS + BUILDING_FACT_FIELDS
+PLANNING_RECORD_FIELDS = RECORD_FIELDS + ('matched_case_evidence',)
 EVENT_FIELDS = (
     'event_id', 'permit_key', 'state', 'issuer', 'permit_id', 'field', 'previous_value', 'new_value',
     'observed_at', 'event_date', 'source_name', 'source_url', 'source_status', 'source_evidence', 'verified',
@@ -68,6 +69,8 @@ def _record(row):
     record['evidence_conflicts'] = row.get('evidence_conflicts') or []
     if row['record_kind'] == 'building_permit':
         record.update((field, row.get(field)) for field in BUILDING_FACT_FIELDS)
+    elif 'matched_case_evidence' in row:
+        record['matched_case_evidence'] = row['matched_case_evidence']
     return record
 
 
@@ -273,7 +276,7 @@ def write_progress_exports(public_dir, progress, statuses, reporting, generated_
     exports = {
         'permit-progress.csv': _csv_bytes(BUILDING_RECORD_FIELDS, map(_record, building_rows)),
         'planning.json': _json_bytes({**metadata, 'planning': planning}),
-        'planning.csv': _csv_bytes(RECORD_FIELDS, planning),
+        'planning.csv': _csv_bytes(PLANNING_RECORD_FIELDS, planning),
         'permit-events.json': _json_bytes({**metadata, 'events': events}),
         'permit-events.csv': _csv_bytes(EVENT_FIELDS, events),
         'source-health.csv': _csv_bytes(HEALTH_FIELDS, health),
