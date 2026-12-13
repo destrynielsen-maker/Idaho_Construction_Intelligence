@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T00:48:06+00:00",
+  "generated_at": "2026-12-13T04:14:29+00:00",
   "issuer": "Eagle",
   "issue_date_start": "2026-09-14",
   "issue_date_end": "2026-12-12",
@@ -23,7 +23,28 @@
           "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=816425&dbid=0&repo=CityofEagle",
           "source_role": "City report Contractor field"
         }
-      ]
+      ],
+      "address": "166 N 2ND ST",
+      "units": null,
+      "valuation": 3200000,
+      "county": "Ada",
+      "city": "Eagle",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=816425&dbid=0&repo=CityofEagle",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Eagle weekly building permit report",
+          "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=816425&dbid=0&repo=CityofEagle",
+          "basis": "exact_opportunity_match"
+        },
+        "valuation": {
+          "source_name": "City of Eagle weekly building permit report",
+          "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=816425&dbid=0&repo=CityofEagle",
+          "basis": "exact_opportunity_match"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:EAGLE:265230",
@@ -43,7 +64,28 @@
           "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=816425&dbid=0&repo=CityofEagle",
           "source_role": "City report Contractor field"
         }
-      ]
+      ],
+      "address": "7080 W BUCKLAND DR",
+      "units": null,
+      "valuation": 902144,
+      "county": "Ada",
+      "city": "Eagle",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=816425&dbid=0&repo=CityofEagle",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Eagle weekly building permit report",
+          "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=816425&dbid=0&repo=CityofEagle",
+          "basis": "exact_opportunity_match"
+        },
+        "valuation": {
+          "source_name": "City of Eagle weekly building permit report",
+          "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=816425&dbid=0&repo=CityofEagle",
+          "basis": "exact_opportunity_match"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:EAGLE:266611",
@@ -63,7 +105,28 @@
           "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=816425&dbid=0&repo=CityofEagle",
           "source_role": "City report Contractor field"
         }
-      ]
+      ],
+      "address": "9361 N HORSESHOE",
+      "units": null,
+      "valuation": 1697391,
+      "county": "Ada",
+      "city": "Eagle",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=816425&dbid=0&repo=CityofEagle",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Eagle weekly building permit report",
+          "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=816425&dbid=0&repo=CityofEagle",
+          "basis": "exact_opportunity_match"
+        },
+        "valuation": {
+          "source_name": "City of Eagle weekly building permit report",
+          "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=816425&dbid=0&repo=CityofEagle",
+          "basis": "exact_opportunity_match"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:EAGLE:267765",
@@ -83,7 +146,23 @@
           "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=816425&dbid=0&repo=CityofEagle",
           "source_role": "City report Contractor field"
         }
-      ]
+      ],
+      "address": "7108 W AMAZON DR",
+      "units": null,
+      "valuation": null,
+      "county": "Ada",
+      "city": "Eagle",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://portal.iworq.net/EAGLE/permit/600/29732469",
+      "field_evidence": {
+        "address": {
+          "source_name": "Eagle iWorQ Permit Portal",
+          "source_url": "https://portal.iworq.net/EAGLE/permit/600/29732469",
+          "basis": "exact_opportunity_match"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:EAGLE:267766",
@@ -103,7 +182,17 @@
           "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=816425&dbid=0&repo=CityofEagle",
           "source_role": "City report Contractor field"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Ada",
+      "city": "Eagle",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofeagle.org/DocumentCenter/View/6164#page=1",
+      "field_evidence": null,
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:EAGLE:267767",
@@ -123,7 +212,17 @@
           "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=816425&dbid=0&repo=CityofEagle",
           "source_role": "City report Contractor field"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Ada",
+      "city": "Eagle",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofeagle.org/DocumentCenter/View/6164#page=1",
+      "field_evidence": null,
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:EAGLE:268012",
@@ -143,7 +242,23 @@
           "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=819195&dbid=0&repo=CityofEagle",
           "source_role": "City report Contractor field"
         }
-      ]
+      ],
+      "address": "6920 W YUMA ST",
+      "units": null,
+      "valuation": null,
+      "county": "Ada",
+      "city": "Eagle",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://portal.iworq.net/EAGLE/permit/600/29769679",
+      "field_evidence": {
+        "address": {
+          "source_name": "Eagle iWorQ Permit Portal",
+          "source_url": "https://portal.iworq.net/EAGLE/permit/600/29769679",
+          "basis": "exact_opportunity_match"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:EAGLE:268199",
@@ -163,7 +278,23 @@
           "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=819195&dbid=0&repo=CityofEagle",
           "source_role": "City report Contractor field"
         }
-      ]
+      ],
+      "address": "6751 N TORYGLEN WAY",
+      "units": null,
+      "valuation": null,
+      "county": "Ada",
+      "city": "Eagle",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://portal.iworq.net/EAGLE/permit/600/29784238",
+      "field_evidence": {
+        "address": {
+          "source_name": "Eagle iWorQ Permit Portal",
+          "source_url": "https://portal.iworq.net/EAGLE/permit/600/29784238",
+          "basis": "exact_opportunity_match"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:EAGLE:268200",
@@ -183,7 +314,23 @@
           "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=816425&dbid=0&repo=CityofEagle",
           "source_role": "City report Contractor field"
         }
-      ]
+      ],
+      "address": "6235 W Largo Ct",
+      "units": null,
+      "valuation": null,
+      "county": "Ada",
+      "city": "Eagle",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://portal.iworq.net/EAGLE/permit/600/29784299",
+      "field_evidence": {
+        "address": {
+          "source_name": "Eagle iWorQ Permit Portal",
+          "source_url": "https://portal.iworq.net/EAGLE/permit/600/29784299",
+          "basis": "exact_opportunity_match"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:EAGLE:268215",
@@ -203,7 +350,23 @@
           "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=816425&dbid=0&repo=CityofEagle",
           "source_role": "City report Contractor field"
         }
-      ]
+      ],
+      "address": "6583 W DANES CT",
+      "units": null,
+      "valuation": null,
+      "county": "Ada",
+      "city": "Eagle",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://portal.iworq.net/EAGLE/permit/600/29785562",
+      "field_evidence": {
+        "address": {
+          "source_name": "Eagle iWorQ Permit Portal",
+          "source_url": "https://portal.iworq.net/EAGLE/permit/600/29785562",
+          "basis": "exact_opportunity_match"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:EAGLE:268221",
@@ -223,7 +386,23 @@
           "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=816425&dbid=0&repo=CityofEagle",
           "source_role": "City report Contractor field"
         }
-      ]
+      ],
+      "address": "6638 N TORYGLEN WAY",
+      "units": null,
+      "valuation": null,
+      "county": "Ada",
+      "city": "Eagle",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://portal.iworq.net/EAGLE/permit/600/29785988",
+      "field_evidence": {
+        "address": {
+          "source_name": "Eagle iWorQ Permit Portal",
+          "source_url": "https://portal.iworq.net/EAGLE/permit/600/29785988",
+          "basis": "exact_opportunity_match"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:EAGLE:268314",
@@ -243,7 +422,23 @@
           "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=816425&dbid=0&repo=CityofEagle",
           "source_role": "City report Contractor field"
         }
-      ]
+      ],
+      "address": "7310 N Hillswick Way",
+      "units": null,
+      "valuation": null,
+      "county": "Ada",
+      "city": "Eagle",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://portal.iworq.net/EAGLE/permit/600/29798099",
+      "field_evidence": {
+        "address": {
+          "source_name": "Eagle iWorQ Permit Portal",
+          "source_url": "https://portal.iworq.net/EAGLE/permit/600/29798099",
+          "basis": "exact_opportunity_match"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:EAGLE:268341",
@@ -263,7 +458,23 @@
           "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=817286&dbid=0&repo=CityofEagle",
           "source_role": "City report Contractor field"
         }
-      ]
+      ],
+      "address": "5552 W SATINWOOD LN",
+      "units": null,
+      "valuation": null,
+      "county": "Ada",
+      "city": "Eagle",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://portal.iworq.net/EAGLE/permit/600/29799654",
+      "field_evidence": {
+        "address": {
+          "source_name": "Eagle iWorQ Permit Portal",
+          "source_url": "https://portal.iworq.net/EAGLE/permit/600/29799654",
+          "basis": "exact_opportunity_match"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:EAGLE:268352",
@@ -283,7 +494,23 @@
           "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=817286&dbid=0&repo=CityofEagle",
           "source_role": "City report Contractor field"
         }
-      ]
+      ],
+      "address": "7571 W STARWOOD CT",
+      "units": null,
+      "valuation": null,
+      "county": "Ada",
+      "city": "Eagle",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://portal.iworq.net/EAGLE/permit/600/29800530",
+      "field_evidence": {
+        "address": {
+          "source_name": "Eagle iWorQ Permit Portal",
+          "source_url": "https://portal.iworq.net/EAGLE/permit/600/29800530",
+          "basis": "exact_opportunity_match"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:EAGLE:268355",
@@ -303,7 +530,23 @@
           "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=816425&dbid=0&repo=CityofEagle",
           "source_role": "City report Contractor field"
         }
-      ]
+      ],
+      "address": "1908 N CAWOOD WAY",
+      "units": null,
+      "valuation": null,
+      "county": "Ada",
+      "city": "Eagle",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://portal.iworq.net/EAGLE/permit/600/29800857",
+      "field_evidence": {
+        "address": {
+          "source_name": "Eagle iWorQ Permit Portal",
+          "source_url": "https://portal.iworq.net/EAGLE/permit/600/29800857",
+          "basis": "exact_opportunity_match"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:EAGLE:268440",
@@ -323,7 +566,23 @@
           "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=816425&dbid=0&repo=CityofEagle",
           "source_role": "City report Contractor field"
         }
-      ]
+      ],
+      "address": "6358 W DANES CT",
+      "units": null,
+      "valuation": null,
+      "county": "Ada",
+      "city": "Eagle",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://portal.iworq.net/EAGLE/permit/600/29809054",
+      "field_evidence": {
+        "address": {
+          "source_name": "Eagle iWorQ Permit Portal",
+          "source_url": "https://portal.iworq.net/EAGLE/permit/600/29809054",
+          "basis": "exact_opportunity_match"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:EAGLE:268443",
@@ -343,7 +602,23 @@
           "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=816425&dbid=0&repo=CityofEagle",
           "source_role": "City report Contractor field"
         }
-      ]
+      ],
+      "address": "6228 W DANES CT",
+      "units": null,
+      "valuation": null,
+      "county": "Ada",
+      "city": "Eagle",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://portal.iworq.net/EAGLE/permit/600/29809115",
+      "field_evidence": {
+        "address": {
+          "source_name": "Eagle iWorQ Permit Portal",
+          "source_url": "https://portal.iworq.net/EAGLE/permit/600/29809115",
+          "basis": "exact_opportunity_match"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:EAGLE:268459",
@@ -363,7 +638,23 @@
           "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=819195&dbid=0&repo=CityofEagle",
           "source_role": "City report Contractor field"
         }
-      ]
+      ],
+      "address": "7389 N HILLSWICK WAY",
+      "units": null,
+      "valuation": null,
+      "county": "Ada",
+      "city": "Eagle",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://portal.iworq.net/EAGLE/permit/600/29820758",
+      "field_evidence": {
+        "address": {
+          "source_name": "Eagle iWorQ Permit Portal",
+          "source_url": "https://portal.iworq.net/EAGLE/permit/600/29820758",
+          "basis": "exact_opportunity_match"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:EAGLE:268476",
@@ -383,7 +674,23 @@
           "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=816425&dbid=0&repo=CityofEagle",
           "source_role": "City report Contractor field"
         }
-      ]
+      ],
+      "address": "6739 W Danes Ct",
+      "units": null,
+      "valuation": null,
+      "county": "Ada",
+      "city": "Eagle",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://portal.iworq.net/EAGLE/permit/600/29821766",
+      "field_evidence": {
+        "address": {
+          "source_name": "Eagle iWorQ Permit Portal",
+          "source_url": "https://portal.iworq.net/EAGLE/permit/600/29821766",
+          "basis": "exact_opportunity_match"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:EAGLE:268477",
@@ -403,7 +710,23 @@
           "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=816425&dbid=0&repo=CityofEagle",
           "source_role": "City report Contractor field"
         }
-      ]
+      ],
+      "address": "6204 W DANES CT",
+      "units": null,
+      "valuation": null,
+      "county": "Ada",
+      "city": "Eagle",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://portal.iworq.net/EAGLE/permit/600/29821785",
+      "field_evidence": {
+        "address": {
+          "source_name": "Eagle iWorQ Permit Portal",
+          "source_url": "https://portal.iworq.net/EAGLE/permit/600/29821785",
+          "basis": "exact_opportunity_match"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:EAGLE:268478",
@@ -423,7 +746,23 @@
           "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=819195&dbid=0&repo=CityofEagle",
           "source_role": "City report Contractor field"
         }
-      ]
+      ],
+      "address": "6236 W Largo Ct",
+      "units": null,
+      "valuation": null,
+      "county": "Ada",
+      "city": "Eagle",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://portal.iworq.net/EAGLE/permit/600/29821799",
+      "field_evidence": {
+        "address": {
+          "source_name": "Eagle iWorQ Permit Portal",
+          "source_url": "https://portal.iworq.net/EAGLE/permit/600/29821799",
+          "basis": "exact_opportunity_match"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:EAGLE:268499",
@@ -443,7 +782,23 @@
           "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=816425&dbid=0&repo=CityofEagle",
           "source_role": "City report Contractor field"
         }
-      ]
+      ],
+      "address": "6652 W VELINO CT",
+      "units": null,
+      "valuation": null,
+      "county": "Ada",
+      "city": "Eagle",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://portal.iworq.net/EAGLE/permit/600/29822769",
+      "field_evidence": {
+        "address": {
+          "source_name": "Eagle iWorQ Permit Portal",
+          "source_url": "https://portal.iworq.net/EAGLE/permit/600/29822769",
+          "basis": "exact_opportunity_match"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:EAGLE:268583",
@@ -463,7 +818,23 @@
           "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=816425&dbid=0&repo=CityofEagle",
           "source_role": "City report Contractor field"
         }
-      ]
+      ],
+      "address": "6938 W CAVENDALE ST",
+      "units": null,
+      "valuation": null,
+      "county": "Ada",
+      "city": "Eagle",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://portal.iworq.net/EAGLE/permit/600/29827711",
+      "field_evidence": {
+        "address": {
+          "source_name": "Eagle iWorQ Permit Portal",
+          "source_url": "https://portal.iworq.net/EAGLE/permit/600/29827711",
+          "basis": "exact_opportunity_match"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:EAGLE:268588",
@@ -483,7 +854,23 @@
           "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=816425&dbid=0&repo=CityofEagle",
           "source_role": "City report Contractor field"
         }
-      ]
+      ],
+      "address": "7679 W STARWOOD CT",
+      "units": null,
+      "valuation": null,
+      "county": "Ada",
+      "city": "Eagle",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://portal.iworq.net/EAGLE/permit/600/29828091",
+      "field_evidence": {
+        "address": {
+          "source_name": "Eagle iWorQ Permit Portal",
+          "source_url": "https://portal.iworq.net/EAGLE/permit/600/29828091",
+          "basis": "exact_opportunity_match"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:EAGLE:268629",
@@ -503,7 +890,23 @@
           "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=817286&dbid=0&repo=CityofEagle",
           "source_role": "City report Contractor field"
         }
-      ]
+      ],
+      "address": "7097 W TOLLAND ST",
+      "units": null,
+      "valuation": null,
+      "county": "Ada",
+      "city": "Eagle",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://portal.iworq.net/EAGLE/permit/600/29834477",
+      "field_evidence": {
+        "address": {
+          "source_name": "Eagle iWorQ Permit Portal",
+          "source_url": "https://portal.iworq.net/EAGLE/permit/600/29834477",
+          "basis": "exact_opportunity_match"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:EAGLE:268697",
@@ -523,7 +926,23 @@
           "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=817286&dbid=0&repo=CityofEagle",
           "source_role": "City report Contractor field"
         }
-      ]
+      ],
+      "address": "2137 N HONALEE AVE",
+      "units": null,
+      "valuation": null,
+      "county": "Ada",
+      "city": "Eagle",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://portal.iworq.net/EAGLE/permit/600/29843121",
+      "field_evidence": {
+        "address": {
+          "source_name": "Eagle iWorQ Permit Portal",
+          "source_url": "https://portal.iworq.net/EAGLE/permit/600/29843121",
+          "basis": "exact_opportunity_match"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:EAGLE:268757",
@@ -543,7 +962,23 @@
           "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=816425&dbid=0&repo=CityofEagle",
           "source_role": "City report Contractor field"
         }
-      ]
+      ],
+      "address": "8353 Maclachlan Dr",
+      "units": null,
+      "valuation": null,
+      "county": "Ada",
+      "city": "Eagle",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://portal.iworq.net/EAGLE/permit/600/29867285",
+      "field_evidence": {
+        "address": {
+          "source_name": "Eagle iWorQ Permit Portal",
+          "source_url": "https://portal.iworq.net/EAGLE/permit/600/29867285",
+          "basis": "exact_opportunity_match"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:EAGLE:268801",
@@ -563,7 +998,23 @@
           "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=816425&dbid=0&repo=CityofEagle",
           "source_role": "City report Contractor field"
         }
-      ]
+      ],
+      "address": "6490 W LARGO DR",
+      "units": null,
+      "valuation": null,
+      "county": "Ada",
+      "city": "Eagle",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://portal.iworq.net/EAGLE/permit/600/29870696",
+      "field_evidence": {
+        "address": {
+          "source_name": "Eagle iWorQ Permit Portal",
+          "source_url": "https://portal.iworq.net/EAGLE/permit/600/29870696",
+          "basis": "exact_opportunity_match"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:EAGLE:268866",
@@ -583,7 +1034,23 @@
           "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=816425&dbid=0&repo=CityofEagle",
           "source_role": "City report Contractor field"
         }
-      ]
+      ],
+      "address": "6328 W LARGO DR",
+      "units": null,
+      "valuation": null,
+      "county": "Ada",
+      "city": "Eagle",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://portal.iworq.net/EAGLE/permit/600/29886664",
+      "field_evidence": {
+        "address": {
+          "source_name": "Eagle iWorQ Permit Portal",
+          "source_url": "https://portal.iworq.net/EAGLE/permit/600/29886664",
+          "basis": "exact_opportunity_match"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:EAGLE:268874",
@@ -603,7 +1070,23 @@
           "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=816425&dbid=0&repo=CityofEagle",
           "source_role": "City report Contractor field"
         }
-      ]
+      ],
+      "address": "6480 W DANES DR",
+      "units": null,
+      "valuation": null,
+      "county": "Ada",
+      "city": "Eagle",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://portal.iworq.net/EAGLE/permit/600/29887548",
+      "field_evidence": {
+        "address": {
+          "source_name": "Eagle iWorQ Permit Portal",
+          "source_url": "https://portal.iworq.net/EAGLE/permit/600/29887548",
+          "basis": "exact_opportunity_match"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:EAGLE:268949",
@@ -623,7 +1106,23 @@
           "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=817286&dbid=0&repo=CityofEagle",
           "source_role": "City report Contractor field"
         }
-      ]
+      ],
+      "address": "3830 N TEMPLETON PL",
+      "units": null,
+      "valuation": null,
+      "county": "Ada",
+      "city": "Eagle",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://portal.iworq.net/EAGLE/permit/600/29892463",
+      "field_evidence": {
+        "address": {
+          "source_name": "Eagle iWorQ Permit Portal",
+          "source_url": "https://portal.iworq.net/EAGLE/permit/600/29892463",
+          "basis": "exact_opportunity_match"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:EAGLE:268993",
@@ -643,7 +1142,23 @@
           "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=819195&dbid=0&repo=CityofEagle",
           "source_role": "City report Contractor field"
         }
-      ]
+      ],
+      "address": "8329 ROGERS WAY",
+      "units": null,
+      "valuation": null,
+      "county": "Ada",
+      "city": "Eagle",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://portal.iworq.net/EAGLE/permit/600/29898656",
+      "field_evidence": {
+        "address": {
+          "source_name": "Eagle iWorQ Permit Portal",
+          "source_url": "https://portal.iworq.net/EAGLE/permit/600/29898656",
+          "basis": "exact_opportunity_match"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:EAGLE:269029",
@@ -663,7 +1178,23 @@
           "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=816425&dbid=0&repo=CityofEagle",
           "source_role": "City report Contractor field"
         }
-      ]
+      ],
+      "address": "8351 Maclachlan Dr",
+      "units": null,
+      "valuation": null,
+      "county": "Ada",
+      "city": "Eagle",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://portal.iworq.net/EAGLE/permit/600/29901270",
+      "field_evidence": {
+        "address": {
+          "source_name": "Eagle iWorQ Permit Portal",
+          "source_url": "https://portal.iworq.net/EAGLE/permit/600/29901270",
+          "basis": "exact_opportunity_match"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:EAGLE:269072",
@@ -683,7 +1214,23 @@
           "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=819195&dbid=0&repo=CityofEagle",
           "source_role": "City report Contractor field"
         }
-      ]
+      ],
+      "address": "1711 W Deadwood Ct",
+      "units": null,
+      "valuation": null,
+      "county": "Ada",
+      "city": "Eagle",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://portal.iworq.net/EAGLE/permit/600/29905085",
+      "field_evidence": {
+        "address": {
+          "source_name": "Eagle iWorQ Permit Portal",
+          "source_url": "https://portal.iworq.net/EAGLE/permit/600/29905085",
+          "basis": "exact_opportunity_match"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:EAGLE:269074",
@@ -703,7 +1250,23 @@
           "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=819195&dbid=0&repo=CityofEagle",
           "source_role": "City report Contractor field"
         }
-      ]
+      ],
+      "address": "6158 W Largo Ct",
+      "units": null,
+      "valuation": null,
+      "county": "Ada",
+      "city": "Eagle",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://portal.iworq.net/EAGLE/permit/600/29905253",
+      "field_evidence": {
+        "address": {
+          "source_name": "Eagle iWorQ Permit Portal",
+          "source_url": "https://portal.iworq.net/EAGLE/permit/600/29905253",
+          "basis": "exact_opportunity_match"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:EAGLE:269089",
@@ -723,7 +1286,23 @@
           "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=819195&dbid=0&repo=CityofEagle",
           "source_role": "City report Contractor field"
         }
-      ]
+      ],
+      "address": "6423 W One Tree Place",
+      "units": null,
+      "valuation": null,
+      "county": "Ada",
+      "city": "Eagle",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://portal.iworq.net/EAGLE/permit/600/29906433",
+      "field_evidence": {
+        "address": {
+          "source_name": "Eagle iWorQ Permit Portal",
+          "source_url": "https://portal.iworq.net/EAGLE/permit/600/29906433",
+          "basis": "exact_opportunity_match"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:EAGLE:269101",
@@ -743,7 +1322,23 @@
           "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=819195&dbid=0&repo=CityofEagle",
           "source_role": "City report Contractor field"
         }
-      ]
+      ],
+      "address": "8337 Maclachlan Dr",
+      "units": null,
+      "valuation": null,
+      "county": "Ada",
+      "city": "Eagle",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://portal.iworq.net/EAGLE/permit/600/29907451",
+      "field_evidence": {
+        "address": {
+          "source_name": "Eagle iWorQ Permit Portal",
+          "source_url": "https://portal.iworq.net/EAGLE/permit/600/29907451",
+          "basis": "exact_opportunity_match"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:EAGLE:269111",
@@ -763,7 +1358,23 @@
           "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=819195&dbid=0&repo=CityofEagle",
           "source_role": "City report Contractor field"
         }
-      ]
+      ],
+      "address": "1861 N CAWOOD WAY",
+      "units": null,
+      "valuation": null,
+      "county": "Ada",
+      "city": "Eagle",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://portal.iworq.net/EAGLE/permit/600/29909319",
+      "field_evidence": {
+        "address": {
+          "source_name": "Eagle iWorQ Permit Portal",
+          "source_url": "https://portal.iworq.net/EAGLE/permit/600/29909319",
+          "basis": "exact_opportunity_match"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:EAGLE:269126",
@@ -783,7 +1394,23 @@
           "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=819195&dbid=0&repo=CityofEagle",
           "source_role": "City report Contractor field"
         }
-      ]
+      ],
+      "address": "1964 N SAND SPRINGS WAY",
+      "units": null,
+      "valuation": null,
+      "county": "Ada",
+      "city": "Eagle",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://portal.iworq.net/EAGLE/permit/600/29910463",
+      "field_evidence": {
+        "address": {
+          "source_name": "Eagle iWorQ Permit Portal",
+          "source_url": "https://portal.iworq.net/EAGLE/permit/600/29910463",
+          "basis": "exact_opportunity_match"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:EAGLE:269287",
@@ -803,7 +1430,23 @@
           "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=819195&dbid=0&repo=CityofEagle",
           "source_role": "City report Contractor field"
         }
-      ]
+      ],
+      "address": "7169 N Hillswick Way",
+      "units": null,
+      "valuation": null,
+      "county": "Ada",
+      "city": "Eagle",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://portal.iworq.net/EAGLE/permit/600/29946182",
+      "field_evidence": {
+        "address": {
+          "source_name": "Eagle iWorQ Permit Portal",
+          "source_url": "https://portal.iworq.net/EAGLE/permit/600/29946182",
+          "basis": "exact_opportunity_match"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:EAGLE:269468",
@@ -823,7 +1466,23 @@
           "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=819195&dbid=0&repo=CityofEagle",
           "source_role": "City report Contractor field"
         }
-      ]
+      ],
+      "address": "884 E Equine Ln",
+      "units": null,
+      "valuation": null,
+      "county": "Ada",
+      "city": "Eagle",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://portal.iworq.net/EAGLE/permit/600/29959514",
+      "field_evidence": {
+        "address": {
+          "source_name": "Eagle iWorQ Permit Portal",
+          "source_url": "https://portal.iworq.net/EAGLE/permit/600/29959514",
+          "basis": "exact_opportunity_match"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     }
   ]
 }

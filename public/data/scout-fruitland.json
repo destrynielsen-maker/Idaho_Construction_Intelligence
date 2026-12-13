@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T00:48:06+00:00",
+  "generated_at": "2026-12-13T04:14:29+00:00",
   "issuer": "Fruitland",
   "issue_date_start": "2026-09-14",
   "issue_date_end": "2026-12-12",
@@ -16,7 +16,23 @@
       "issue_date": "2026-10-08",
       "project_name": "New single-family dwelling",
       "source_url": "https://www.fruitland.org/vertical/sites/%7B0D05ADA3-D512-48E7-8B13-DA20B51EAD7F%7D/uploads/October_2026_Building_Report.pdf#page=1",
-      "named_parties": []
+      "named_parties": [],
+      "address": "2002 Allen Avenue",
+      "units": null,
+      "valuation": null,
+      "county": "Payette",
+      "city": "Fruitland",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.fruitland.org/building-reports",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Fruitland manually reviewed issued building reports",
+          "source_url": "https://www.fruitland.org/vertical/sites/%7B0D05ADA3-D512-48E7-8B13-DA20B51EAD7F%7D/uploads/October_2026_Building_Report.pdf#page=1",
+          "basis": "exact_opportunity_match"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:FRUITLAND:COM2026-00008",
@@ -29,7 +45,23 @@
       "issue_date": "2026-10-26",
       "project_name": "New commercial building",
       "source_url": "https://www.fruitland.org/vertical/sites/%7B0D05ADA3-D512-48E7-8B13-DA20B51EAD7F%7D/uploads/October_2026_Building_Report.pdf#page=1",
-      "named_parties": []
+      "named_parties": [],
+      "address": "2219 N Whitley Drive",
+      "units": null,
+      "valuation": null,
+      "county": "Payette",
+      "city": "Fruitland",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.fruitland.org/building-reports",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Fruitland manually reviewed issued building reports",
+          "source_url": "https://www.fruitland.org/vertical/sites/%7B0D05ADA3-D512-48E7-8B13-DA20B51EAD7F%7D/uploads/October_2026_Building_Report.pdf#page=1",
+          "basis": "exact_opportunity_match"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     }
   ]
 }

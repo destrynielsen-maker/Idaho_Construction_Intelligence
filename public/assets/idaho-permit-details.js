@@ -116,6 +116,10 @@
       facts: [['Jobsite city', facts?.city], ['Jobsite county', facts?.county],
         ['Jobsite area', facts?.jobsite_area === 'unincorporated' ? 'Unincorporated'
           : facts?.jobsite_area === 'municipal' ? 'Municipal' : null],
+        ...(facts?.building_subtype ? [
+          ['Building use', window.IdahoDashboardRecords.buildingUseLabels[facts.building_subtype]],
+          ['Work scope', window.IdahoDashboardRecords.workScopeLabels[facts.work_scope]],
+        ] : []),
         ['Unit-count source', facts?.units == null ? null : facts?.units_origin],
         ['Reported valuation source', facts?.valuation_origin],
         ['Verified issue date', verified], ['Application received', progress?.received_date || raw.received_date],

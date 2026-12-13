@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T00:48:06+00:00",
+  "generated_at": "2026-12-13T04:14:29+00:00",
   "issuer": "Hayden",
   "issue_date_start": "2026-09-14",
   "issue_date_end": "2026-12-12",
@@ -16,7 +16,28 @@
       "issue_date": "2026-09-22",
       "project_name": null,
       "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued09-2026.pdf?t=202610061042560#page=2",
-      "named_parties": []
+      "named_parties": [],
+      "address": "871 W BASSETT LN",
+      "units": null,
+      "valuation": 420210.24,
+      "county": "Kootenai",
+      "city": "Hayden",
+      "jobsite_area": null,
+      "geography_source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued09-2026.pdf?t=202610061042560#page=2",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Hayden issued building permit report",
+          "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued09-2026.pdf?t=202610061042560#page=2",
+          "basis": "exact_opportunity_match"
+        },
+        "valuation": {
+          "source_name": "City of Hayden issued building permit report",
+          "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued09-2026.pdf?t=202610061042560#page=2",
+          "basis": "exact_opportunity_match"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:HAYDEN:PB26-0240",
@@ -29,7 +50,28 @@
       "issue_date": "2026-09-28",
       "project_name": null,
       "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued09-2026.pdf?t=202610061042560#page=1",
-      "named_parties": []
+      "named_parties": [],
+      "address": "10126 N TARYNE ST",
+      "units": null,
+      "valuation": 745463.19,
+      "county": "Kootenai",
+      "city": "Hayden",
+      "jobsite_area": null,
+      "geography_source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued09-2026.pdf?t=202610061042560#page=1",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Hayden issued building permit report",
+          "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued09-2026.pdf?t=202610061042560#page=1",
+          "basis": "exact_opportunity_match"
+        },
+        "valuation": {
+          "source_name": "City of Hayden issued building permit report",
+          "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued09-2026.pdf?t=202610061042560#page=1",
+          "basis": "exact_opportunity_match"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:HAYDEN:PB26-0294",
@@ -42,7 +84,28 @@
       "issue_date": "2026-09-22",
       "project_name": null,
       "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued09-2026.pdf?t=202610061042560#page=2",
-      "named_parties": []
+      "named_parties": [],
+      "address": "13003 N CLIFFSIDE PKWY",
+      "units": null,
+      "valuation": 203927.28,
+      "county": "Kootenai",
+      "city": "Hayden",
+      "jobsite_area": null,
+      "geography_source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued09-2026.pdf?t=202610061042560#page=2",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Hayden issued building permit report",
+          "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued09-2026.pdf?t=202610061042560#page=2",
+          "basis": "exact_opportunity_match"
+        },
+        "valuation": {
+          "source_name": "City of Hayden issued building permit report",
+          "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued09-2026.pdf?t=202610061042560#page=2",
+          "basis": "exact_opportunity_match"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:HAYDEN:PB26-0363",
@@ -55,7 +118,28 @@
       "issue_date": "2026-09-14",
       "project_name": null,
       "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued09-2026.pdf?t=202610061042560#page=2",
-      "named_parties": []
+      "named_parties": [],
+      "address": "9762 N LAYLIN CIR",
+      "units": null,
+      "valuation": 187884.99,
+      "county": "Kootenai",
+      "city": "Hayden",
+      "jobsite_area": null,
+      "geography_source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued09-2026.pdf?t=202610061042560#page=2",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Hayden issued building permit report",
+          "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued09-2026.pdf?t=202610061042560#page=2",
+          "basis": "exact_opportunity_match"
+        },
+        "valuation": {
+          "source_name": "City of Hayden issued building permit report",
+          "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued09-2026.pdf?t=202610061042560#page=2",
+          "basis": "exact_opportunity_match"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:HAYDEN:PB26-0364",
@@ -68,7 +152,28 @@
       "issue_date": "2026-09-14",
       "project_name": null,
       "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued09-2026.pdf?t=202610061042560#page=2",
-      "named_parties": []
+      "named_parties": [],
+      "address": "9756 N LAYLIN CIR",
+      "units": null,
+      "valuation": 181639.83,
+      "county": "Kootenai",
+      "city": "Hayden",
+      "jobsite_area": null,
+      "geography_source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued09-2026.pdf?t=202610061042560#page=2",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Hayden issued building permit report",
+          "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued09-2026.pdf?t=202610061042560#page=2",
+          "basis": "exact_opportunity_match"
+        },
+        "valuation": {
+          "source_name": "City of Hayden issued building permit report",
+          "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued09-2026.pdf?t=202610061042560#page=2",
+          "basis": "exact_opportunity_match"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:HAYDEN:PB26-0365",
@@ -81,7 +186,28 @@
       "issue_date": "2026-09-14",
       "project_name": null,
       "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued09-2026.pdf?t=202610061042560#page=2",
-      "named_parties": []
+      "named_parties": [],
+      "address": "9750 N LAYLIN CIR",
+      "units": null,
+      "valuation": 181639.83,
+      "county": "Kootenai",
+      "city": "Hayden",
+      "jobsite_area": null,
+      "geography_source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued09-2026.pdf?t=202610061042560#page=2",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Hayden issued building permit report",
+          "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued09-2026.pdf?t=202610061042560#page=2",
+          "basis": "exact_opportunity_match"
+        },
+        "valuation": {
+          "source_name": "City of Hayden issued building permit report",
+          "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued09-2026.pdf?t=202610061042560#page=2",
+          "basis": "exact_opportunity_match"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:HAYDEN:PB26-0366",
@@ -94,7 +220,28 @@
       "issue_date": "2026-09-14",
       "project_name": null,
       "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued09-2026.pdf?t=202610061042560#page=2",
-      "named_parties": []
+      "named_parties": [],
+      "address": "9744 N LAYLIN CIR",
+      "units": null,
+      "valuation": 181639.83,
+      "county": "Kootenai",
+      "city": "Hayden",
+      "jobsite_area": null,
+      "geography_source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued09-2026.pdf?t=202610061042560#page=2",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Hayden issued building permit report",
+          "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued09-2026.pdf?t=202610061042560#page=2",
+          "basis": "exact_opportunity_match"
+        },
+        "valuation": {
+          "source_name": "City of Hayden issued building permit report",
+          "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued09-2026.pdf?t=202610061042560#page=2",
+          "basis": "exact_opportunity_match"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:HAYDEN:PB26-0367",
@@ -107,7 +254,28 @@
       "issue_date": "2026-09-14",
       "project_name": null,
       "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued09-2026.pdf?t=202610061042560#page=2",
-      "named_parties": []
+      "named_parties": [],
+      "address": "9738 N LAYLIN CIR",
+      "units": null,
+      "valuation": 181639.83,
+      "county": "Kootenai",
+      "city": "Hayden",
+      "jobsite_area": null,
+      "geography_source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued09-2026.pdf?t=202610061042560#page=2",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Hayden issued building permit report",
+          "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued09-2026.pdf?t=202610061042560#page=2",
+          "basis": "exact_opportunity_match"
+        },
+        "valuation": {
+          "source_name": "City of Hayden issued building permit report",
+          "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued09-2026.pdf?t=202610061042560#page=2",
+          "basis": "exact_opportunity_match"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:HAYDEN:PB26-0368",
@@ -120,7 +288,28 @@
       "issue_date": "2026-09-14",
       "project_name": null,
       "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued09-2026.pdf?t=202610061042560#page=2",
-      "named_parties": []
+      "named_parties": [],
+      "address": "9732 N LAYLIN CIR",
+      "units": null,
+      "valuation": 187884.99,
+      "county": "Kootenai",
+      "city": "Hayden",
+      "jobsite_area": null,
+      "geography_source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued09-2026.pdf?t=202610061042560#page=2",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Hayden issued building permit report",
+          "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued09-2026.pdf?t=202610061042560#page=2",
+          "basis": "exact_opportunity_match"
+        },
+        "valuation": {
+          "source_name": "City of Hayden issued building permit report",
+          "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued09-2026.pdf?t=202610061042560#page=2",
+          "basis": "exact_opportunity_match"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:HAYDEN:PB26-0394",
@@ -133,7 +322,28 @@
       "issue_date": "2026-10-22",
       "project_name": null,
       "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=2",
-      "named_parties": []
+      "named_parties": [],
+      "address": "969 E STEEPLE CHASE RD",
+      "units": null,
+      "valuation": 424895.76,
+      "county": "Kootenai",
+      "city": "Hayden",
+      "jobsite_area": null,
+      "geography_source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=2",
+      "field_evidence": {
+        "address": {
+          "source_name": "Hayden monthly issued new-building reports",
+          "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=2",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Hayden monthly issued new-building reports",
+          "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=2",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:HAYDEN:PB26-0401",
@@ -146,7 +356,28 @@
       "issue_date": "2026-10-02",
       "project_name": null,
       "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=2",
-      "named_parties": []
+      "named_parties": [],
+      "address": "317 E PENSTEMON RD",
+      "units": null,
+      "valuation": 237703.05,
+      "county": "Kootenai",
+      "city": "Hayden",
+      "jobsite_area": null,
+      "geography_source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=2",
+      "field_evidence": {
+        "address": {
+          "source_name": "Hayden monthly issued new-building reports",
+          "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=2",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Hayden monthly issued new-building reports",
+          "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=2",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:HAYDEN:PB26-0415",
@@ -159,7 +390,28 @@
       "issue_date": "2026-10-02",
       "project_name": null,
       "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=2",
-      "named_parties": []
+      "named_parties": [],
+      "address": "12469 N ROCKING R RD",
+      "units": null,
+      "valuation": 755945.46,
+      "county": "Kootenai",
+      "city": "Hayden",
+      "jobsite_area": null,
+      "geography_source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=2",
+      "field_evidence": {
+        "address": {
+          "source_name": "Hayden monthly issued new-building reports",
+          "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=2",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Hayden monthly issued new-building reports",
+          "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=2",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:HAYDEN:PB26-0434",
@@ -172,7 +424,28 @@
       "issue_date": "2026-10-22",
       "project_name": null,
       "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=2",
-      "named_parties": []
+      "named_parties": [],
+      "address": "1030 E STEEPLE CHASE RD",
+      "units": null,
+      "valuation": 470164.68,
+      "county": "Kootenai",
+      "city": "Hayden",
+      "jobsite_area": null,
+      "geography_source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=2",
+      "field_evidence": {
+        "address": {
+          "source_name": "Hayden monthly issued new-building reports",
+          "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=2",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Hayden monthly issued new-building reports",
+          "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=2",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:HAYDEN:PB26-0441",
@@ -185,7 +458,28 @@
       "issue_date": "2026-10-22",
       "project_name": null,
       "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=1",
-      "named_parties": []
+      "named_parties": [],
+      "address": "10200 N CARRINGTON ST",
+      "units": null,
+      "valuation": 147200.0,
+      "county": "Kootenai",
+      "city": "Hayden",
+      "jobsite_area": null,
+      "geography_source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=1",
+      "field_evidence": {
+        "address": {
+          "source_name": "Hayden monthly issued new-building reports",
+          "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=1",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Hayden monthly issued new-building reports",
+          "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=1",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:HAYDEN:PB26-0442",
@@ -198,7 +492,28 @@
       "issue_date": "2026-10-22",
       "project_name": null,
       "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=1",
-      "named_parties": []
+      "named_parties": [],
+      "address": "10200 N CARRINGTON ST",
+      "units": null,
+      "valuation": 220800.0,
+      "county": "Kootenai",
+      "city": "Hayden",
+      "jobsite_area": null,
+      "geography_source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=1",
+      "field_evidence": {
+        "address": {
+          "source_name": "Hayden monthly issued new-building reports",
+          "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=1",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Hayden monthly issued new-building reports",
+          "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=1",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:HAYDEN:PB26-0443",
@@ -211,7 +526,28 @@
       "issue_date": "2026-10-22",
       "project_name": null,
       "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=1",
-      "named_parties": []
+      "named_parties": [],
+      "address": "10200 N CARRINGTON ST",
+      "units": null,
+      "valuation": 110400.0,
+      "county": "Kootenai",
+      "city": "Hayden",
+      "jobsite_area": null,
+      "geography_source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=1",
+      "field_evidence": {
+        "address": {
+          "source_name": "Hayden monthly issued new-building reports",
+          "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=1",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Hayden monthly issued new-building reports",
+          "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=1",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:HAYDEN:PB26-0444",
@@ -224,7 +560,28 @@
       "issue_date": "2026-10-22",
       "project_name": null,
       "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=1",
-      "named_parties": []
+      "named_parties": [],
+      "address": "10200 N CARRINGTON ST",
+      "units": null,
+      "valuation": 198700.0,
+      "county": "Kootenai",
+      "city": "Hayden",
+      "jobsite_area": null,
+      "geography_source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=1",
+      "field_evidence": {
+        "address": {
+          "source_name": "Hayden monthly issued new-building reports",
+          "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=1",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Hayden monthly issued new-building reports",
+          "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=1",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:HAYDEN:PB26-0445",
@@ -237,7 +594,28 @@
       "issue_date": "2026-10-22",
       "project_name": null,
       "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=1",
-      "named_parties": []
+      "named_parties": [],
+      "address": "10200 N CARRINGTON ST",
+      "units": null,
+      "valuation": 110400.0,
+      "county": "Kootenai",
+      "city": "Hayden",
+      "jobsite_area": null,
+      "geography_source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=1",
+      "field_evidence": {
+        "address": {
+          "source_name": "Hayden monthly issued new-building reports",
+          "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=1",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Hayden monthly issued new-building reports",
+          "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=1",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:HAYDEN:PB26-0446",
@@ -250,7 +628,28 @@
       "issue_date": "2026-10-22",
       "project_name": null,
       "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=1",
-      "named_parties": []
+      "named_parties": [],
+      "address": "10200 N CARRINGTON ST",
+      "units": null,
+      "valuation": 147200.0,
+      "county": "Kootenai",
+      "city": "Hayden",
+      "jobsite_area": null,
+      "geography_source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=1",
+      "field_evidence": {
+        "address": {
+          "source_name": "Hayden monthly issued new-building reports",
+          "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=1",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Hayden monthly issued new-building reports",
+          "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=1",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:HAYDEN:PB26-0447",
@@ -263,7 +662,28 @@
       "issue_date": "2026-10-22",
       "project_name": null,
       "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=1",
-      "named_parties": []
+      "named_parties": [],
+      "address": "10200 N CARRINGTON ST",
+      "units": null,
+      "valuation": 73600.0,
+      "county": "Kootenai",
+      "city": "Hayden",
+      "jobsite_area": null,
+      "geography_source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=1",
+      "field_evidence": {
+        "address": {
+          "source_name": "Hayden monthly issued new-building reports",
+          "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=1",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Hayden monthly issued new-building reports",
+          "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=1",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:HAYDEN:PB26-0448",
@@ -276,7 +696,28 @@
       "issue_date": "2026-10-22",
       "project_name": null,
       "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=1",
-      "named_parties": []
+      "named_parties": [],
+      "address": "10200 N CARRINGTON ST",
+      "units": null,
+      "valuation": 255300.0,
+      "county": "Kootenai",
+      "city": "Hayden",
+      "jobsite_area": null,
+      "geography_source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=1",
+      "field_evidence": {
+        "address": {
+          "source_name": "Hayden monthly issued new-building reports",
+          "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=1",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Hayden monthly issued new-building reports",
+          "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=1",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:HAYDEN:PB26-0449",
@@ -289,7 +730,28 @@
       "issue_date": "2026-10-22",
       "project_name": null,
       "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=1",
-      "named_parties": []
+      "named_parties": [],
+      "address": "10200 N CARRINGTON ST",
+      "units": null,
+      "valuation": 218800.0,
+      "county": "Kootenai",
+      "city": "Hayden",
+      "jobsite_area": null,
+      "geography_source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=1",
+      "field_evidence": {
+        "address": {
+          "source_name": "Hayden monthly issued new-building reports",
+          "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=1",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Hayden monthly issued new-building reports",
+          "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=1",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:HAYDEN:PB26-0450",
@@ -302,7 +764,28 @@
       "issue_date": "2026-10-22",
       "project_name": null,
       "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=1",
-      "named_parties": []
+      "named_parties": [],
+      "address": "10200 N CARRINGTON ST",
+      "units": null,
+      "valuation": 255300.0,
+      "county": "Kootenai",
+      "city": "Hayden",
+      "jobsite_area": null,
+      "geography_source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=1",
+      "field_evidence": {
+        "address": {
+          "source_name": "Hayden monthly issued new-building reports",
+          "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=1",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Hayden monthly issued new-building reports",
+          "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=1",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:HAYDEN:PB26-0451",
@@ -315,7 +798,28 @@
       "issue_date": "2026-10-22",
       "project_name": null,
       "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=1",
-      "named_parties": []
+      "named_parties": [],
+      "address": "10200 N CARRINGTON ST",
+      "units": null,
+      "valuation": 145900.0,
+      "county": "Kootenai",
+      "city": "Hayden",
+      "jobsite_area": null,
+      "geography_source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=1",
+      "field_evidence": {
+        "address": {
+          "source_name": "Hayden monthly issued new-building reports",
+          "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=1",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Hayden monthly issued new-building reports",
+          "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=1",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:HAYDEN:PB26-0452",
@@ -328,7 +832,28 @@
       "issue_date": "2026-10-22",
       "project_name": null,
       "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=1",
-      "named_parties": []
+      "named_parties": [],
+      "address": "10200 N CARRINGTON ST",
+      "units": null,
+      "valuation": 73600.0,
+      "county": "Kootenai",
+      "city": "Hayden",
+      "jobsite_area": null,
+      "geography_source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=1",
+      "field_evidence": {
+        "address": {
+          "source_name": "Hayden monthly issued new-building reports",
+          "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=1",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Hayden monthly issued new-building reports",
+          "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=1",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:HAYDEN:PB26-0453",
@@ -341,7 +866,28 @@
       "issue_date": "2026-10-22",
       "project_name": null,
       "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=1",
-      "named_parties": []
+      "named_parties": [],
+      "address": "10200 N CARRINGTON ST",
+      "units": null,
+      "valuation": 109400.0,
+      "county": "Kootenai",
+      "city": "Hayden",
+      "jobsite_area": null,
+      "geography_source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=1",
+      "field_evidence": {
+        "address": {
+          "source_name": "Hayden monthly issued new-building reports",
+          "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=1",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Hayden monthly issued new-building reports",
+          "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=1",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:HAYDEN:PB26-0454",
@@ -354,7 +900,28 @@
       "issue_date": "2026-10-22",
       "project_name": null,
       "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=1",
-      "named_parties": []
+      "named_parties": [],
+      "address": "10200 N CARRINGTON ST",
+      "units": null,
+      "valuation": 109400.0,
+      "county": "Kootenai",
+      "city": "Hayden",
+      "jobsite_area": null,
+      "geography_source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=1",
+      "field_evidence": {
+        "address": {
+          "source_name": "Hayden monthly issued new-building reports",
+          "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=1",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Hayden monthly issued new-building reports",
+          "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=1",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:HAYDEN:PB26-0455",
@@ -367,7 +934,28 @@
       "issue_date": "2026-10-22",
       "project_name": null,
       "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=1",
-      "named_parties": []
+      "named_parties": [],
+      "address": "10200 N CARRINGTON ST",
+      "units": null,
+      "valuation": 72900.0,
+      "county": "Kootenai",
+      "city": "Hayden",
+      "jobsite_area": null,
+      "geography_source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=1",
+      "field_evidence": {
+        "address": {
+          "source_name": "Hayden monthly issued new-building reports",
+          "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=1",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Hayden monthly issued new-building reports",
+          "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=1",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:HAYDEN:PB26-0470",
@@ -380,7 +968,28 @@
       "issue_date": "2026-10-16",
       "project_name": null,
       "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=2",
-      "named_parties": []
+      "named_parties": [],
+      "address": "206 E LOBO LOOP",
+      "units": null,
+      "valuation": 205679.14,
+      "county": "Kootenai",
+      "city": "Hayden",
+      "jobsite_area": null,
+      "geography_source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=2",
+      "field_evidence": {
+        "address": {
+          "source_name": "Hayden monthly issued new-building reports",
+          "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=2",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Hayden monthly issued new-building reports",
+          "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=2",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:HAYDEN:PB26-0471",
@@ -393,7 +1002,28 @@
       "issue_date": "2026-10-16",
       "project_name": null,
       "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=2",
-      "named_parties": []
+      "named_parties": [],
+      "address": "198 E LOBO LOOP",
+      "units": null,
+      "valuation": 205679.14,
+      "county": "Kootenai",
+      "city": "Hayden",
+      "jobsite_area": null,
+      "geography_source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=2",
+      "field_evidence": {
+        "address": {
+          "source_name": "Hayden monthly issued new-building reports",
+          "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=2",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Hayden monthly issued new-building reports",
+          "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=2",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:HAYDEN:PB26-0478",
@@ -406,7 +1036,28 @@
       "issue_date": "2026-11-03",
       "project_name": null,
       "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued11-2026.pdf?t=202612030754240#page=2",
-      "named_parties": []
+      "named_parties": [],
+      "address": "288 E GROSBEAK AVE",
+      "units": null,
+      "valuation": 343957.62,
+      "county": "Kootenai",
+      "city": "Hayden",
+      "jobsite_area": null,
+      "geography_source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued11-2026.pdf?t=202612030754240#page=2",
+      "field_evidence": {
+        "address": {
+          "source_name": "Hayden monthly issued new-building reports",
+          "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued11-2026.pdf?t=202612030754240#page=2",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Hayden monthly issued new-building reports",
+          "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued11-2026.pdf?t=202612030754240#page=2",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:HAYDEN:PB26-0484",
@@ -419,7 +1070,28 @@
       "issue_date": "2026-10-22",
       "project_name": null,
       "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=2",
-      "named_parties": []
+      "named_parties": [],
+      "address": "11936 N STINSON DR",
+      "units": null,
+      "valuation": 281764.44,
+      "county": "Kootenai",
+      "city": "Hayden",
+      "jobsite_area": null,
+      "geography_source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=2",
+      "field_evidence": {
+        "address": {
+          "source_name": "Hayden monthly issued new-building reports",
+          "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=2",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Hayden monthly issued new-building reports",
+          "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=2",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:HAYDEN:PB26-0494",
@@ -432,7 +1104,28 @@
       "issue_date": "2026-11-04",
       "project_name": null,
       "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued11-2026.pdf?t=202612030754240#page=2",
-      "named_parties": []
+      "named_parties": [],
+      "address": "471 E SANDMYRTLE AVE",
+      "units": null,
+      "valuation": 399042.31,
+      "county": "Kootenai",
+      "city": "Hayden",
+      "jobsite_area": null,
+      "geography_source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued11-2026.pdf?t=202612030754240#page=2",
+      "field_evidence": {
+        "address": {
+          "source_name": "Hayden monthly issued new-building reports",
+          "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued11-2026.pdf?t=202612030754240#page=2",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Hayden monthly issued new-building reports",
+          "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued11-2026.pdf?t=202612030754240#page=2",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:HAYDEN:PB26-0509",
@@ -445,7 +1138,28 @@
       "issue_date": "2026-11-13",
       "project_name": null,
       "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued11-2026.pdf?t=202612030754240#page=2",
-      "named_parties": []
+      "named_parties": [],
+      "address": "489 E SANDMYRTLE AVE",
+      "units": null,
+      "valuation": 440130.39,
+      "county": "Kootenai",
+      "city": "Hayden",
+      "jobsite_area": null,
+      "geography_source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued11-2026.pdf?t=202612030754240#page=2",
+      "field_evidence": {
+        "address": {
+          "source_name": "Hayden monthly issued new-building reports",
+          "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued11-2026.pdf?t=202612030754240#page=2",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Hayden monthly issued new-building reports",
+          "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued11-2026.pdf?t=202612030754240#page=2",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     }
   ]
 }

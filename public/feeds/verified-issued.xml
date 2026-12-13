@@ -7,7 +7,7 @@
     <atom:link href="https://destrynielsen-maker.github.io/Idaho_Construction_Intelligence/feeds/verified-issued.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 13 Dec 2026 01:08:31 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 04:35:02 +0000</lastBuildDate>
     <item>
       <title>[27] Boise: Clarizio Build — 4691 N ACCIPITER PL, Boise ID 83703</title>
       <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00EG3&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
@@ -80,7 +80,7 @@
     </item>
     <item>
       <title>[20] Canyon County: NEW SFR W/ ATTACHED GARAGE — 7024 E CHICKEN HAWK LOOP, Nampa   836860000</title>
-      <link>https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0635%27&amp;outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&amp;returnGeometry=false&amp;f=pjson</link>
+      <link>https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0635%27&amp;outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor%2CBP_SubType%2CBP_Classficiation&amp;returnGeometry=false&amp;f=pjson</link>
       <description>Issued | SINGLE_FAMILY | RIVERWOOD HOMES | 258,612 | Official issue date: 2026-12-09</description>
       <guid isPermaLink="false">ID:CANYON COUNTY:BP2026-0635</guid>
       <pubDate>Thu, 10 Dec 2026 21:19:40 +0000</pubDate>
@@ -94,7 +94,7 @@
     </item>
     <item>
       <title>[25] Canyon County: NEW SFR W/ ATTACHED GARAGE (Parade Home) — 14188 SALADO CREEK AVE, Nampa   836510000</title>
-      <link>https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0871%27&amp;outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&amp;returnGeometry=false&amp;f=pjson</link>
+      <link>https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0871%27&amp;outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor%2CBP_SubType%2CBP_Classficiation&amp;returnGeometry=false&amp;f=pjson</link>
       <description>Issued | SINGLE_FAMILY | PROMINENT HOMES LLC | 537,361 | Official issue date: 2026-12-08</description>
       <guid isPermaLink="false">ID:CANYON COUNTY:BP2026-0871</guid>
       <pubDate>Wed, 09 Dec 2026 18:23:52 +0000</pubDate>
@@ -199,7 +199,7 @@
     </item>
     <item>
       <title>[20] Canyon County: NEW SFR W/ ATTACHED GARAGE AND RV BAY — 6817 FOX DEN LN, Nampa   836860000</title>
-      <link>https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0776%27&amp;outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&amp;returnGeometry=false&amp;f=pjson</link>
+      <link>https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0776%27&amp;outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor%2CBP_SubType%2CBP_Classficiation&amp;returnGeometry=false&amp;f=pjson</link>
       <description>Issued | SINGLE_FAMILY | PATHWAY BUILDERS | 298,605 | Official issue date: 2026-12-07</description>
       <guid isPermaLink="false">ID:CANYON COUNTY:BP2026-0776</guid>
       <pubDate>Tue, 08 Dec 2026 18:23:05 +0000</pubDate>
@@ -367,7 +367,7 @@
     </item>
     <item>
       <title>[20] Canyon County: NEW SFR W/ ATTACHED GARAGE — 18427 BOW LN, Wilder   836760000</title>
-      <link>https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0857%27&amp;outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&amp;returnGeometry=false&amp;f=pjson</link>
+      <link>https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0857%27&amp;outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor%2CBP_SubType%2CBP_Classficiation&amp;returnGeometry=false&amp;f=pjson</link>
       <description>Issued | SINGLE_FAMILY | EELLS LAREN | 263,674 | Official issue date: 2026-12-04</description>
       <guid isPermaLink="false">ID:CANYON COUNTY:BP2026-0857</guid>
       <pubDate>Mon, 07 Dec 2026 18:23:12 +0000</pubDate>
@@ -437,7 +437,7 @@
     </item>
     <item>
       <title>[20] Canyon County: NEW SFR W/ ATTACHED GARAGE — 6934 E CHICKEN HAWK LOOP, Nampa   836860000</title>
-      <link>https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0683%27&amp;outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&amp;returnGeometry=false&amp;f=pjson</link>
+      <link>https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0683%27&amp;outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor%2CBP_SubType%2CBP_Classficiation&amp;returnGeometry=false&amp;f=pjson</link>
       <description>Issued | SINGLE_FAMILY | RIVERWOOD HOMES | 246,783 | Official issue date: 2026-12-03</description>
       <guid isPermaLink="false">ID:CANYON COUNTY:BP2026-0683</guid>
       <pubDate>Mon, 07 Dec 2026 18:23:12 +0000</pubDate>
@@ -542,14 +542,14 @@
     </item>
     <item>
       <title>[20] Canyon County: NEW SFR W/ ATTACHED GARAGE — 27246 IRON HORSE DR, Caldwell   836070000</title>
-      <link>https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0814%27&amp;outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&amp;returnGeometry=false&amp;f=pjson</link>
+      <link>https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0814%27&amp;outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor%2CBP_SubType%2CBP_Classficiation&amp;returnGeometry=false&amp;f=pjson</link>
       <description>Issued | SINGLE_FAMILY | BRADSHAW CUSTOM HOMES | 296,644 | Official issue date: 2026-12-01</description>
       <guid isPermaLink="false">ID:CANYON COUNTY:BP2026-0814</guid>
       <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
     </item>
     <item>
       <title>[20] Canyon County: NEW SFR W/ ATTACHED GARAGE AND RV BAY — 14301 RED RIVER AVE, Nampa   836510000</title>
-      <link>https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0848%27&amp;outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&amp;returnGeometry=false&amp;f=pjson</link>
+      <link>https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0848%27&amp;outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor%2CBP_SubType%2CBP_Classficiation&amp;returnGeometry=false&amp;f=pjson</link>
       <description>Issued | SINGLE_FAMILY | ZZ CONSTRUCTION | 366,714 | Official issue date: 2026-12-01</description>
       <guid isPermaLink="false">ID:CANYON COUNTY:BP2026-0848</guid>
       <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>

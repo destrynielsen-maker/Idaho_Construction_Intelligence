@@ -72,7 +72,7 @@ def progress_from_tracker_attributes(attributes, today):
     query = urlencode({'where': "BP_PermitNumber = '" + number.replace("'", "''") + "'",
                        'outFields': 'BP_PermitNumber,BP_Status,BP_Approval_Status,BP_ReceivedDate,'
                                     'BP_Building_Review_Result,BP_Building_Review_ResultDate,PemitIssued,'
-                                    'PermitIssuedDate,BP_DateClosed,BP_ProjectInfo,BP_Contractor',
+                                    'PermitIssuedDate,BP_DateClosed,BP_ProjectInfo,BP_Contractor,BP_SubType,BP_Classficiation',
                        'returnGeometry': 'false', 'f': 'pjson'})
     url = f'{LAYER_URL}/query?{query}'
     project = source_text(attributes.get('BP_ProjectInfo'))
@@ -92,6 +92,8 @@ def progress_from_tracker_attributes(attributes, today):
         'project_name': ' '.join(project.split())[:240] if project else None, 'named_parties': roles,
         'source_evidence': {**{field: value.isoformat() if value is not None else None
                                for field, value in evidence.items()},
-                            'BP_Building_Review_Result': review, 'PemitIssued': issue_flag},
+                            'BP_Building_Review_Result': review, 'PemitIssued': issue_flag,
+                            'BP_SubType': source_text(attributes.get('BP_SubType')),
+                            'BP_Classficiation': source_text(attributes.get('BP_Classficiation'))},
         'evidence_conflicts': conflicts, 'progress_evidence_version': 'canyon-tracker-v1',
     }

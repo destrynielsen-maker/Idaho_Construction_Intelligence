@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T00:48:06+00:00",
+  "generated_at": "2026-12-13T04:14:29+00:00",
   "issuer": "Garden City",
   "issue_date_start": "2026-09-14",
   "issue_date_end": "2026-12-12",
@@ -16,7 +16,28 @@
       "issue_date": "2026-10-07",
       "project_name": null,
       "source_url": "https://storage.googleapis.com/juniper-media-library/464/2026/11/October 2026.csv",
-      "named_parties": []
+      "named_parties": [],
+      "address": "202 E 34TH ST",
+      "units": null,
+      "valuation": 1100000.0,
+      "county": "Ada",
+      "city": "Garden City",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://storage.googleapis.com/juniper-media-library/464/2026/11/October 2026.csv",
+      "field_evidence": {
+        "address": {
+          "source_name": "Garden City issued building permit CSV",
+          "source_url": "https://storage.googleapis.com/juniper-media-library/464/2026/11/October 2026.csv",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Garden City issued building permit CSV",
+          "source_url": "https://storage.googleapis.com/juniper-media-library/464/2026/11/October 2026.csv",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:GARDEN CITY:BLDFY2026-0072",
@@ -29,7 +50,28 @@
       "issue_date": "2026-10-15",
       "project_name": null,
       "source_url": "https://storage.googleapis.com/juniper-media-library/464/2026/11/October 2026.csv",
-      "named_parties": []
+      "named_parties": [],
+      "address": "6515 W STATE ST.",
+      "units": null,
+      "valuation": 205000.0,
+      "county": "Ada",
+      "city": "Garden City",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://storage.googleapis.com/juniper-media-library/464/2026/11/October 2026.csv",
+      "field_evidence": {
+        "address": {
+          "source_name": "Garden City issued building permit CSV",
+          "source_url": "https://storage.googleapis.com/juniper-media-library/464/2026/11/October 2026.csv",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Garden City issued building permit CSV",
+          "source_url": "https://storage.googleapis.com/juniper-media-library/464/2026/11/October 2026.csv",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:GARDEN CITY:BLDFY2026-0148",
@@ -42,7 +84,28 @@
       "issue_date": "2026-11-24",
       "project_name": null,
       "source_url": "https://storage.googleapis.com/juniper-media-library/464/2026/12/November 2026-1.csv",
-      "named_parties": []
+      "named_parties": [],
+      "address": "411 E LOTUS LN",
+      "units": null,
+      "valuation": 750000.0,
+      "county": "Ada",
+      "city": "Garden City",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://storage.googleapis.com/juniper-media-library/464/2026/12/November 2026-1.csv",
+      "field_evidence": {
+        "address": {
+          "source_name": "Garden City issued building permit CSV",
+          "source_url": "https://storage.googleapis.com/juniper-media-library/464/2026/12/November 2026-1.csv",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Garden City issued building permit CSV",
+          "source_url": "https://storage.googleapis.com/juniper-media-library/464/2026/12/November 2026-1.csv",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:GARDEN CITY:BLDFY2026-0202",
@@ -55,7 +118,28 @@
       "issue_date": "2026-09-23",
       "project_name": null,
       "source_url": "https://storage.googleapis.com/juniper-media-library/464/2026/10/September 2026.csv",
-      "named_parties": []
+      "named_parties": [],
+      "address": "3959 N RAPIDS LN",
+      "units": null,
+      "valuation": 336134.14,
+      "county": "Ada",
+      "city": "Garden City",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://storage.googleapis.com/juniper-media-library/464/2026/10/September 2026.csv",
+      "field_evidence": {
+        "address": {
+          "source_name": "Garden City issued building permit CSV",
+          "source_url": "https://storage.googleapis.com/juniper-media-library/464/2026/10/September 2026.csv",
+          "basis": "exact_opportunity_match"
+        },
+        "valuation": {
+          "source_name": "Garden City issued building permit CSV",
+          "source_url": "https://storage.googleapis.com/juniper-media-library/464/2026/10/September 2026.csv",
+          "basis": "exact_opportunity_match"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:GARDEN CITY:BLDFY2026-0203",
@@ -68,7 +152,28 @@
       "issue_date": "2026-09-23",
       "project_name": null,
       "source_url": "https://storage.googleapis.com/juniper-media-library/464/2026/10/September 2026.csv",
-      "named_parties": []
+      "named_parties": [],
+      "address": "3955 N RAPIDS LN",
+      "units": null,
+      "valuation": 334834.09,
+      "county": "Ada",
+      "city": "Garden City",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://storage.googleapis.com/juniper-media-library/464/2026/10/September 2026.csv",
+      "field_evidence": {
+        "address": {
+          "source_name": "Garden City issued building permit CSV",
+          "source_url": "https://storage.googleapis.com/juniper-media-library/464/2026/10/September 2026.csv",
+          "basis": "exact_opportunity_match"
+        },
+        "valuation": {
+          "source_name": "Garden City issued building permit CSV",
+          "source_url": "https://storage.googleapis.com/juniper-media-library/464/2026/10/September 2026.csv",
+          "basis": "exact_opportunity_match"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:GARDEN CITY:BLDFY2026-0204",
@@ -81,7 +186,28 @@
       "issue_date": "2026-09-23",
       "project_name": null,
       "source_url": "https://storage.googleapis.com/juniper-media-library/464/2026/10/September 2026.csv",
-      "named_parties": []
+      "named_parties": [],
+      "address": "3953 N RAPIDS LN",
+      "units": null,
+      "valuation": 336111.27,
+      "county": "Ada",
+      "city": "Garden City",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://storage.googleapis.com/juniper-media-library/464/2026/10/September 2026.csv",
+      "field_evidence": {
+        "address": {
+          "source_name": "Garden City issued building permit CSV",
+          "source_url": "https://storage.googleapis.com/juniper-media-library/464/2026/10/September 2026.csv",
+          "basis": "exact_opportunity_match"
+        },
+        "valuation": {
+          "source_name": "Garden City issued building permit CSV",
+          "source_url": "https://storage.googleapis.com/juniper-media-library/464/2026/10/September 2026.csv",
+          "basis": "exact_opportunity_match"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:GARDEN CITY:BLDFY2027-0009",
@@ -94,7 +220,28 @@
       "issue_date": "2026-11-24",
       "project_name": null,
       "source_url": "https://storage.googleapis.com/juniper-media-library/464/2026/12/November 2026-1.csv",
-      "named_parties": []
+      "named_parties": [],
+      "address": "417 E LOTUS LN",
+      "units": null,
+      "valuation": 750000.0,
+      "county": "Ada",
+      "city": "Garden City",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://storage.googleapis.com/juniper-media-library/464/2026/12/November 2026-1.csv",
+      "field_evidence": {
+        "address": {
+          "source_name": "Garden City issued building permit CSV",
+          "source_url": "https://storage.googleapis.com/juniper-media-library/464/2026/12/November 2026-1.csv",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Garden City issued building permit CSV",
+          "source_url": "https://storage.googleapis.com/juniper-media-library/464/2026/12/November 2026-1.csv",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:GARDEN CITY:BLDFY2027-0010",
@@ -107,7 +254,28 @@
       "issue_date": "2026-11-24",
       "project_name": null,
       "source_url": "https://storage.googleapis.com/juniper-media-library/464/2026/12/November 2026-1.csv",
-      "named_parties": []
+      "named_parties": [],
+      "address": "421 E LOTUS LN",
+      "units": null,
+      "valuation": 750000.0,
+      "county": "Ada",
+      "city": "Garden City",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://storage.googleapis.com/juniper-media-library/464/2026/12/November 2026-1.csv",
+      "field_evidence": {
+        "address": {
+          "source_name": "Garden City issued building permit CSV",
+          "source_url": "https://storage.googleapis.com/juniper-media-library/464/2026/12/November 2026-1.csv",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Garden City issued building permit CSV",
+          "source_url": "https://storage.googleapis.com/juniper-media-library/464/2026/12/November 2026-1.csv",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:GARDEN CITY:BLDFY2027-0011",
@@ -120,7 +288,28 @@
       "issue_date": "2026-11-24",
       "project_name": null,
       "source_url": "https://storage.googleapis.com/juniper-media-library/464/2026/12/November 2026-1.csv",
-      "named_parties": []
+      "named_parties": [],
+      "address": "425 E LOTUS LN",
+      "units": null,
+      "valuation": 750000.0,
+      "county": "Ada",
+      "city": "Garden City",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://storage.googleapis.com/juniper-media-library/464/2026/12/November 2026-1.csv",
+      "field_evidence": {
+        "address": {
+          "source_name": "Garden City issued building permit CSV",
+          "source_url": "https://storage.googleapis.com/juniper-media-library/464/2026/12/November 2026-1.csv",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Garden City issued building permit CSV",
+          "source_url": "https://storage.googleapis.com/juniper-media-library/464/2026/12/November 2026-1.csv",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:GARDEN CITY:BLDFY2027-0012",
@@ -133,7 +322,28 @@
       "issue_date": "2026-11-24",
       "project_name": null,
       "source_url": "https://storage.googleapis.com/juniper-media-library/464/2026/12/November 2026-1.csv",
-      "named_parties": []
+      "named_parties": [],
+      "address": "429 E LOTUS LN",
+      "units": null,
+      "valuation": 750000.0,
+      "county": "Ada",
+      "city": "Garden City",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://storage.googleapis.com/juniper-media-library/464/2026/12/November 2026-1.csv",
+      "field_evidence": {
+        "address": {
+          "source_name": "Garden City issued building permit CSV",
+          "source_url": "https://storage.googleapis.com/juniper-media-library/464/2026/12/November 2026-1.csv",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Garden City issued building permit CSV",
+          "source_url": "https://storage.googleapis.com/juniper-media-library/464/2026/12/November 2026-1.csv",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:GARDEN CITY:BLDFY2027-0013",
@@ -146,7 +356,28 @@
       "issue_date": "2026-11-24",
       "project_name": null,
       "source_url": "https://storage.googleapis.com/juniper-media-library/464/2026/12/November 2026-1.csv",
-      "named_parties": []
+      "named_parties": [],
+      "address": "433 E LOTUS LN",
+      "units": null,
+      "valuation": 750000.0,
+      "county": "Ada",
+      "city": "Garden City",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://storage.googleapis.com/juniper-media-library/464/2026/12/November 2026-1.csv",
+      "field_evidence": {
+        "address": {
+          "source_name": "Garden City issued building permit CSV",
+          "source_url": "https://storage.googleapis.com/juniper-media-library/464/2026/12/November 2026-1.csv",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Garden City issued building permit CSV",
+          "source_url": "https://storage.googleapis.com/juniper-media-library/464/2026/12/November 2026-1.csv",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:GARDEN CITY:BLDFY2027-0014",
@@ -159,7 +390,28 @@
       "issue_date": "2026-11-24",
       "project_name": null,
       "source_url": "https://storage.googleapis.com/juniper-media-library/464/2026/12/November 2026-1.csv",
-      "named_parties": []
+      "named_parties": [],
+      "address": "441 E LOTUS LN",
+      "units": null,
+      "valuation": 750000.0,
+      "county": "Ada",
+      "city": "Garden City",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://storage.googleapis.com/juniper-media-library/464/2026/12/November 2026-1.csv",
+      "field_evidence": {
+        "address": {
+          "source_name": "Garden City issued building permit CSV",
+          "source_url": "https://storage.googleapis.com/juniper-media-library/464/2026/12/November 2026-1.csv",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Garden City issued building permit CSV",
+          "source_url": "https://storage.googleapis.com/juniper-media-library/464/2026/12/November 2026-1.csv",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:GARDEN CITY:BLDFY2027-0015",
@@ -172,7 +424,28 @@
       "issue_date": "2026-11-24",
       "project_name": null,
       "source_url": "https://storage.googleapis.com/juniper-media-library/464/2026/12/November 2026-1.csv",
-      "named_parties": []
+      "named_parties": [],
+      "address": "445 E LOTUS LN",
+      "units": null,
+      "valuation": 750000.0,
+      "county": "Ada",
+      "city": "Garden City",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://storage.googleapis.com/juniper-media-library/464/2026/12/November 2026-1.csv",
+      "field_evidence": {
+        "address": {
+          "source_name": "Garden City issued building permit CSV",
+          "source_url": "https://storage.googleapis.com/juniper-media-library/464/2026/12/November 2026-1.csv",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Garden City issued building permit CSV",
+          "source_url": "https://storage.googleapis.com/juniper-media-library/464/2026/12/November 2026-1.csv",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:GARDEN CITY:BLDFY2027-0016",
@@ -185,7 +458,28 @@
       "issue_date": "2026-11-24",
       "project_name": null,
       "source_url": "https://storage.googleapis.com/juniper-media-library/464/2026/12/November 2026-1.csv",
-      "named_parties": []
+      "named_parties": [],
+      "address": "451 E LOTUS LN",
+      "units": null,
+      "valuation": 750000.0,
+      "county": "Ada",
+      "city": "Garden City",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://storage.googleapis.com/juniper-media-library/464/2026/12/November 2026-1.csv",
+      "field_evidence": {
+        "address": {
+          "source_name": "Garden City issued building permit CSV",
+          "source_url": "https://storage.googleapis.com/juniper-media-library/464/2026/12/November 2026-1.csv",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Garden City issued building permit CSV",
+          "source_url": "https://storage.googleapis.com/juniper-media-library/464/2026/12/November 2026-1.csv",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     }
   ]
 }

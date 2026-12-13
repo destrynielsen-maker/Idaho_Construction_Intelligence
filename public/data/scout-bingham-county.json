@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T00:48:06+00:00",
+  "generated_at": "2026-12-13T04:14:29+00:00",
   "issuer": "Bingham County",
   "issue_date_start": "2026-09-14",
   "issue_date_end": "2026-12-12",
@@ -16,7 +16,17 @@
       "issue_date": "2026-09-25",
       "project_name": null,
       "source_url": "https://www.binghamid.gov/media/Departments/PlanningandDevelopment/Building%20Permit%20Activity%20Reports/2026%20Reports/September%20BP%20Y2026.pdf#page=1",
-      "named_parties": []
+      "named_parties": [],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Bingham",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.binghamid.gov/BuildingPermitActivityReports",
+      "field_evidence": null,
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:BINGHAM COUNTY:BPC-26-15",
@@ -29,7 +39,23 @@
       "issue_date": "2026-11-04",
       "project_name": null,
       "source_url": "https://www.binghamid.gov/media/Departments/PlanningandDevelopment/Building%20Permit%20Activity%20Reports/2026%20Reports/November%20BP%20Y2026.pdf#page=1",
-      "named_parties": []
+      "named_parties": [],
+      "address": "1187 E 900 N, SHELLEY, ID 83274-0000",
+      "units": null,
+      "valuation": null,
+      "county": "Bingham",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.binghamid.gov/BuildingPermitActivityReports",
+      "field_evidence": {
+        "address": {
+          "source_name": "Bingham County monthly issued building permit report",
+          "source_url": "https://www.binghamid.gov/media/Departments/PlanningandDevelopment/Building%20Permit%20Activity%20Reports/2026%20Reports/November%20BP%20Y2026.pdf#page=1",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:BINGHAM COUNTY:BPC-26-17",
@@ -42,7 +68,23 @@
       "issue_date": "2026-11-19",
       "project_name": null,
       "source_url": "https://www.binghamid.gov/media/Departments/PlanningandDevelopment/Building%20Permit%20Activity%20Reports/2026%20Reports/November%20BP%20Y2026.pdf#page=1",
-      "named_parties": []
+      "named_parties": [],
+      "address": "5 S 600 W BLACKFOOT ID 83221",
+      "units": null,
+      "valuation": null,
+      "county": "Bingham",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.binghamid.gov/BuildingPermitActivityReports",
+      "field_evidence": {
+        "address": {
+          "source_name": "Bingham County monthly issued building permit report",
+          "source_url": "https://www.binghamid.gov/media/Departments/PlanningandDevelopment/Building%20Permit%20Activity%20Reports/2026%20Reports/November%20BP%20Y2026.pdf#page=1",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:BINGHAM COUNTY:BPR-26-50",
@@ -55,7 +97,23 @@
       "issue_date": "2026-11-17",
       "project_name": null,
       "source_url": "https://www.binghamid.gov/media/Departments/PlanningandDevelopment/Building%20Permit%20Activity%20Reports/2026%20Reports/November%20BP%20Y2026.pdf#page=1",
-      "named_parties": []
+      "named_parties": [],
+      "address": "347 E. Rich Lane, Blackfoot ID 83221",
+      "units": null,
+      "valuation": null,
+      "county": "Bingham",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.binghamid.gov/BuildingPermitActivityReports",
+      "field_evidence": {
+        "address": {
+          "source_name": "Bingham County monthly issued building permit report",
+          "source_url": "https://www.binghamid.gov/media/Departments/PlanningandDevelopment/Building%20Permit%20Activity%20Reports/2026%20Reports/November%20BP%20Y2026.pdf#page=1",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:BINGHAM COUNTY:BPR-26-54",
@@ -68,7 +126,23 @@
       "issue_date": "2026-10-19",
       "project_name": null,
       "source_url": "https://www.binghamid.gov/media/Departments/PlanningandDevelopment/Building%20Permit%20Activity%20Reports/2026%20Reports/October%20BP%20Y2026.pdf#page=1",
-      "named_parties": []
+      "named_parties": [],
+      "address": "797 W 190 W Blackfoot ID 83221",
+      "units": null,
+      "valuation": null,
+      "county": "Bingham",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.binghamid.gov/BuildingPermitActivityReports",
+      "field_evidence": {
+        "address": {
+          "source_name": "Bingham County monthly issued building permit report",
+          "source_url": "https://www.binghamid.gov/media/Departments/PlanningandDevelopment/Building%20Permit%20Activity%20Reports/2026%20Reports/October%20BP%20Y2026.pdf#page=1",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:BINGHAM COUNTY:BPR-26-61",
@@ -81,7 +155,17 @@
       "issue_date": "2026-09-24",
       "project_name": null,
       "source_url": "https://www.binghamid.gov/media/Departments/PlanningandDevelopment/Building%20Permit%20Activity%20Reports/2026%20Reports/September%20BP%20Y2026.pdf#page=1",
-      "named_parties": []
+      "named_parties": [],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Bingham",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.binghamid.gov/BuildingPermitActivityReports",
+      "field_evidence": null,
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:BINGHAM COUNTY:BPR-26-62",
@@ -94,7 +178,17 @@
       "issue_date": "2026-09-14",
       "project_name": null,
       "source_url": "https://www.binghamid.gov/media/Departments/PlanningandDevelopment/Building%20Permit%20Activity%20Reports/2026%20Reports/September%20BP%20Y2026.pdf#page=1",
-      "named_parties": []
+      "named_parties": [],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Bingham",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.binghamid.gov/BuildingPermitActivityReports",
+      "field_evidence": null,
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:BINGHAM COUNTY:BPR-26-65",
@@ -107,7 +201,17 @@
       "issue_date": "2026-09-15",
       "project_name": null,
       "source_url": "https://www.binghamid.gov/media/Departments/PlanningandDevelopment/Building%20Permit%20Activity%20Reports/2026%20Reports/September%20BP%20Y2026.pdf#page=1",
-      "named_parties": []
+      "named_parties": [],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Bingham",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.binghamid.gov/BuildingPermitActivityReports",
+      "field_evidence": null,
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:BINGHAM COUNTY:BPR-26-66",
@@ -120,7 +224,17 @@
       "issue_date": "2026-09-16",
       "project_name": null,
       "source_url": "https://www.binghamid.gov/media/Departments/PlanningandDevelopment/Building%20Permit%20Activity%20Reports/2026%20Reports/September%20BP%20Y2026.pdf#page=1",
-      "named_parties": []
+      "named_parties": [],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Bingham",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.binghamid.gov/BuildingPermitActivityReports",
+      "field_evidence": null,
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:BINGHAM COUNTY:BPR-26-67",
@@ -133,7 +247,17 @@
       "issue_date": "2026-09-29",
       "project_name": null,
       "source_url": "https://www.binghamid.gov/media/Departments/PlanningandDevelopment/Building%20Permit%20Activity%20Reports/2026%20Reports/September%20BP%20Y2026.pdf#page=1",
-      "named_parties": []
+      "named_parties": [],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Bingham",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.binghamid.gov/BuildingPermitActivityReports",
+      "field_evidence": null,
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:BINGHAM COUNTY:BPR-26-68",
@@ -146,7 +270,23 @@
       "issue_date": "2026-11-16",
       "project_name": null,
       "source_url": "https://www.binghamid.gov/media/Departments/PlanningandDevelopment/Building%20Permit%20Activity%20Reports/2026%20Reports/November%20BP%20Y2026.pdf#page=1",
-      "named_parties": []
+      "named_parties": [],
+      "address": "596 N 1600 W Blackfoot ID 83221",
+      "units": null,
+      "valuation": null,
+      "county": "Bingham",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.binghamid.gov/BuildingPermitActivityReports",
+      "field_evidence": {
+        "address": {
+          "source_name": "Bingham County monthly issued building permit report",
+          "source_url": "https://www.binghamid.gov/media/Departments/PlanningandDevelopment/Building%20Permit%20Activity%20Reports/2026%20Reports/November%20BP%20Y2026.pdf#page=1",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:BINGHAM COUNTY:BPR-26-70",
@@ -159,7 +299,23 @@
       "issue_date": "2026-10-05",
       "project_name": null,
       "source_url": "https://www.binghamid.gov/media/Departments/PlanningandDevelopment/Building%20Permit%20Activity%20Reports/2026%20Reports/October%20BP%20Y2026.pdf#page=1",
-      "named_parties": []
+      "named_parties": [],
+      "address": "1596 N 805 E Shelley ID 83274",
+      "units": null,
+      "valuation": null,
+      "county": "Bingham",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.binghamid.gov/BuildingPermitActivityReports",
+      "field_evidence": {
+        "address": {
+          "source_name": "Bingham County monthly issued building permit report",
+          "source_url": "https://www.binghamid.gov/media/Departments/PlanningandDevelopment/Building%20Permit%20Activity%20Reports/2026%20Reports/October%20BP%20Y2026.pdf#page=1",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:BINGHAM COUNTY:BPR-26-71",
@@ -172,7 +328,17 @@
       "issue_date": "2026-09-21",
       "project_name": null,
       "source_url": "https://www.binghamid.gov/media/Departments/PlanningandDevelopment/Building%20Permit%20Activity%20Reports/2026%20Reports/September%20BP%20Y2026.pdf#page=1",
-      "named_parties": []
+      "named_parties": [],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Bingham",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.binghamid.gov/BuildingPermitActivityReports",
+      "field_evidence": null,
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:BINGHAM COUNTY:BPR-26-72",
@@ -185,7 +351,17 @@
       "issue_date": "2026-09-21",
       "project_name": null,
       "source_url": "https://www.binghamid.gov/media/Departments/PlanningandDevelopment/Building%20Permit%20Activity%20Reports/2026%20Reports/September%20BP%20Y2026.pdf#page=1",
-      "named_parties": []
+      "named_parties": [],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Bingham",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.binghamid.gov/BuildingPermitActivityReports",
+      "field_evidence": null,
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:BINGHAM COUNTY:BPR-26-74",
@@ -198,7 +374,17 @@
       "issue_date": "2026-09-14",
       "project_name": null,
       "source_url": "https://www.binghamid.gov/media/Departments/PlanningandDevelopment/Building%20Permit%20Activity%20Reports/2026%20Reports/September%20BP%20Y2026.pdf#page=1",
-      "named_parties": []
+      "named_parties": [],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Bingham",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.binghamid.gov/BuildingPermitActivityReports",
+      "field_evidence": null,
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:BINGHAM COUNTY:BPR-26-77",
@@ -211,7 +397,17 @@
       "issue_date": "2026-09-14",
       "project_name": null,
       "source_url": "https://www.binghamid.gov/media/Departments/PlanningandDevelopment/Building%20Permit%20Activity%20Reports/2026%20Reports/September%20BP%20Y2026.pdf#page=1",
-      "named_parties": []
+      "named_parties": [],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Bingham",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.binghamid.gov/BuildingPermitActivityReports",
+      "field_evidence": null,
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:BINGHAM COUNTY:BPR-26-78",
@@ -224,7 +420,17 @@
       "issue_date": "2026-09-25",
       "project_name": null,
       "source_url": "https://www.binghamid.gov/media/Departments/PlanningandDevelopment/Building%20Permit%20Activity%20Reports/2026%20Reports/September%20BP%20Y2026.pdf#page=1",
-      "named_parties": []
+      "named_parties": [],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Bingham",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.binghamid.gov/BuildingPermitActivityReports",
+      "field_evidence": null,
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:BINGHAM COUNTY:BPR-26-79",
@@ -237,7 +443,23 @@
       "issue_date": "2026-10-16",
       "project_name": null,
       "source_url": "https://www.binghamid.gov/media/Departments/PlanningandDevelopment/Building%20Permit%20Activity%20Reports/2026%20Reports/October%20BP%20Y2026.pdf#page=1",
-      "named_parties": []
+      "named_parties": [],
+      "address": "1469 N 625 E Shelley ID 83274",
+      "units": null,
+      "valuation": null,
+      "county": "Bingham",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.binghamid.gov/BuildingPermitActivityReports",
+      "field_evidence": {
+        "address": {
+          "source_name": "Bingham County monthly issued building permit report",
+          "source_url": "https://www.binghamid.gov/media/Departments/PlanningandDevelopment/Building%20Permit%20Activity%20Reports/2026%20Reports/October%20BP%20Y2026.pdf#page=1",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:BINGHAM COUNTY:BPR-26-80",
@@ -250,7 +472,23 @@
       "issue_date": "2026-10-01",
       "project_name": null,
       "source_url": "https://www.binghamid.gov/media/Departments/PlanningandDevelopment/Building%20Permit%20Activity%20Reports/2026%20Reports/October%20BP%20Y2026.pdf#page=1",
-      "named_parties": []
+      "named_parties": [],
+      "address": "202 E 350 N BLACKFOOT ID 83221",
+      "units": null,
+      "valuation": null,
+      "county": "Bingham",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.binghamid.gov/BuildingPermitActivityReports",
+      "field_evidence": {
+        "address": {
+          "source_name": "Bingham County monthly issued building permit report",
+          "source_url": "https://www.binghamid.gov/media/Departments/PlanningandDevelopment/Building%20Permit%20Activity%20Reports/2026%20Reports/October%20BP%20Y2026.pdf#page=1",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:BINGHAM COUNTY:BPR-26-81",
@@ -263,7 +501,17 @@
       "issue_date": "2026-09-21",
       "project_name": null,
       "source_url": "https://www.binghamid.gov/media/Departments/PlanningandDevelopment/Building%20Permit%20Activity%20Reports/2026%20Reports/September%20BP%20Y2026.pdf#page=1",
-      "named_parties": []
+      "named_parties": [],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Bingham",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.binghamid.gov/BuildingPermitActivityReports",
+      "field_evidence": null,
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:BINGHAM COUNTY:BPR-26-82",
@@ -276,7 +524,23 @@
       "issue_date": "2026-10-01",
       "project_name": null,
       "source_url": "https://www.binghamid.gov/media/Departments/PlanningandDevelopment/Building%20Permit%20Activity%20Reports/2026%20Reports/October%20BP%20Y2026.pdf#page=1",
-      "named_parties": []
+      "named_parties": [],
+      "address": "923 E 1300 N, SHELLEY, ID 83274-0000",
+      "units": null,
+      "valuation": null,
+      "county": "Bingham",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.binghamid.gov/BuildingPermitActivityReports",
+      "field_evidence": {
+        "address": {
+          "source_name": "Bingham County monthly issued building permit report",
+          "source_url": "https://www.binghamid.gov/media/Departments/PlanningandDevelopment/Building%20Permit%20Activity%20Reports/2026%20Reports/October%20BP%20Y2026.pdf#page=1",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:BINGHAM COUNTY:BPR-26-83",
@@ -289,7 +553,23 @@
       "issue_date": "2026-10-13",
       "project_name": null,
       "source_url": "https://www.binghamid.gov/media/Departments/PlanningandDevelopment/Building%20Permit%20Activity%20Reports/2026%20Reports/October%20BP%20Y2026.pdf#page=1",
-      "named_parties": []
+      "named_parties": [],
+      "address": "1181 N 1325 E, SHELLEY, ID 83274-0000",
+      "units": null,
+      "valuation": null,
+      "county": "Bingham",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.binghamid.gov/BuildingPermitActivityReports",
+      "field_evidence": {
+        "address": {
+          "source_name": "Bingham County monthly issued building permit report",
+          "source_url": "https://www.binghamid.gov/media/Departments/PlanningandDevelopment/Building%20Permit%20Activity%20Reports/2026%20Reports/October%20BP%20Y2026.pdf#page=1",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:BINGHAM COUNTY:BPR-26-84",
@@ -302,7 +582,23 @@
       "issue_date": "2026-10-13",
       "project_name": null,
       "source_url": "https://www.binghamid.gov/media/Departments/PlanningandDevelopment/Building%20Permit%20Activity%20Reports/2026%20Reports/October%20BP%20Y2026.pdf#page=1",
-      "named_parties": []
+      "named_parties": [],
+      "address": "1593 N 855 E Shelley ID 83274",
+      "units": null,
+      "valuation": null,
+      "county": "Bingham",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.binghamid.gov/BuildingPermitActivityReports",
+      "field_evidence": {
+        "address": {
+          "source_name": "Bingham County monthly issued building permit report",
+          "source_url": "https://www.binghamid.gov/media/Departments/PlanningandDevelopment/Building%20Permit%20Activity%20Reports/2026%20Reports/October%20BP%20Y2026.pdf#page=1",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:BINGHAM COUNTY:BPR-26-85",
@@ -315,7 +611,23 @@
       "issue_date": "2026-10-08",
       "project_name": null,
       "source_url": "https://www.binghamid.gov/media/Departments/PlanningandDevelopment/Building%20Permit%20Activity%20Reports/2026%20Reports/October%20BP%20Y2026.pdf#page=1",
-      "named_parties": []
+      "named_parties": [],
+      "address": "197 E 330 N Blackfoot ID 83221",
+      "units": null,
+      "valuation": null,
+      "county": "Bingham",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.binghamid.gov/BuildingPermitActivityReports",
+      "field_evidence": {
+        "address": {
+          "source_name": "Bingham County monthly issued building permit report",
+          "source_url": "https://www.binghamid.gov/media/Departments/PlanningandDevelopment/Building%20Permit%20Activity%20Reports/2026%20Reports/October%20BP%20Y2026.pdf#page=1",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:BINGHAM COUNTY:BPR-26-86",
@@ -328,7 +640,23 @@
       "issue_date": "2026-10-23",
       "project_name": null,
       "source_url": "https://www.binghamid.gov/media/Departments/PlanningandDevelopment/Building%20Permit%20Activity%20Reports/2026%20Reports/October%20BP%20Y2026.pdf#page=1",
-      "named_parties": []
+      "named_parties": [],
+      "address": "444 E River Road Firth ID 83236",
+      "units": null,
+      "valuation": null,
+      "county": "Bingham",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.binghamid.gov/BuildingPermitActivityReports",
+      "field_evidence": {
+        "address": {
+          "source_name": "Bingham County monthly issued building permit report",
+          "source_url": "https://www.binghamid.gov/media/Departments/PlanningandDevelopment/Building%20Permit%20Activity%20Reports/2026%20Reports/October%20BP%20Y2026.pdf#page=1",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:BINGHAM COUNTY:BPR-26-88",
@@ -341,7 +669,23 @@
       "issue_date": "2026-10-28",
       "project_name": null,
       "source_url": "https://www.binghamid.gov/media/Departments/PlanningandDevelopment/Building%20Permit%20Activity%20Reports/2026%20Reports/October%20BP%20Y2026.pdf#page=1",
-      "named_parties": []
+      "named_parties": [],
+      "address": "889 E 700 N Shelley ID 83274",
+      "units": null,
+      "valuation": null,
+      "county": "Bingham",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.binghamid.gov/BuildingPermitActivityReports",
+      "field_evidence": {
+        "address": {
+          "source_name": "Bingham County monthly issued building permit report",
+          "source_url": "https://www.binghamid.gov/media/Departments/PlanningandDevelopment/Building%20Permit%20Activity%20Reports/2026%20Reports/October%20BP%20Y2026.pdf#page=1",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:BINGHAM COUNTY:BPR-26-89",
@@ -354,7 +698,23 @@
       "issue_date": "2026-10-21",
       "project_name": null,
       "source_url": "https://www.binghamid.gov/media/Departments/PlanningandDevelopment/Building%20Permit%20Activity%20Reports/2026%20Reports/October%20BP%20Y2026.pdf#page=1",
-      "named_parties": []
+      "named_parties": [],
+      "address": "55 S 675 W Blackfoot ID 83221",
+      "units": null,
+      "valuation": null,
+      "county": "Bingham",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.binghamid.gov/BuildingPermitActivityReports",
+      "field_evidence": {
+        "address": {
+          "source_name": "Bingham County monthly issued building permit report",
+          "source_url": "https://www.binghamid.gov/media/Departments/PlanningandDevelopment/Building%20Permit%20Activity%20Reports/2026%20Reports/October%20BP%20Y2026.pdf#page=1",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:BINGHAM COUNTY:BPR-26-90",
@@ -367,7 +727,23 @@
       "issue_date": "2026-10-27",
       "project_name": null,
       "source_url": "https://www.binghamid.gov/media/Departments/PlanningandDevelopment/Building%20Permit%20Activity%20Reports/2026%20Reports/October%20BP%20Y2026.pdf#page=1",
-      "named_parties": []
+      "named_parties": [],
+      "address": "186 E 330 N BLACKFOOT ID 83221",
+      "units": null,
+      "valuation": null,
+      "county": "Bingham",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.binghamid.gov/BuildingPermitActivityReports",
+      "field_evidence": {
+        "address": {
+          "source_name": "Bingham County monthly issued building permit report",
+          "source_url": "https://www.binghamid.gov/media/Departments/PlanningandDevelopment/Building%20Permit%20Activity%20Reports/2026%20Reports/October%20BP%20Y2026.pdf#page=1",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:BINGHAM COUNTY:BPR-26-91",
@@ -380,7 +756,23 @@
       "issue_date": "2026-11-16",
       "project_name": null,
       "source_url": "https://www.binghamid.gov/media/Departments/PlanningandDevelopment/Building%20Permit%20Activity%20Reports/2026%20Reports/November%20BP%20Y2026.pdf#page=1",
-      "named_parties": []
+      "named_parties": [],
+      "address": "715 N 1500 W, BLACKFOOT, ID 83221-0000",
+      "units": null,
+      "valuation": null,
+      "county": "Bingham",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.binghamid.gov/BuildingPermitActivityReports",
+      "field_evidence": {
+        "address": {
+          "source_name": "Bingham County monthly issued building permit report",
+          "source_url": "https://www.binghamid.gov/media/Departments/PlanningandDevelopment/Building%20Permit%20Activity%20Reports/2026%20Reports/November%20BP%20Y2026.pdf#page=1",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:BINGHAM COUNTY:BPR-26-92",
@@ -393,7 +785,23 @@
       "issue_date": "2026-11-04",
       "project_name": null,
       "source_url": "https://www.binghamid.gov/media/Departments/PlanningandDevelopment/Building%20Permit%20Activity%20Reports/2026%20Reports/November%20BP%20Y2026.pdf#page=1",
-      "named_parties": []
+      "named_parties": [],
+      "address": "422 W 260 N Blackfoot ID 83221",
+      "units": null,
+      "valuation": null,
+      "county": "Bingham",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.binghamid.gov/BuildingPermitActivityReports",
+      "field_evidence": {
+        "address": {
+          "source_name": "Bingham County monthly issued building permit report",
+          "source_url": "https://www.binghamid.gov/media/Departments/PlanningandDevelopment/Building%20Permit%20Activity%20Reports/2026%20Reports/November%20BP%20Y2026.pdf#page=1",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:BINGHAM COUNTY:BPR-26-93",
@@ -406,7 +814,23 @@
       "issue_date": "2026-11-04",
       "project_name": null,
       "source_url": "https://www.binghamid.gov/media/Departments/PlanningandDevelopment/Building%20Permit%20Activity%20Reports/2026%20Reports/November%20BP%20Y2026.pdf#page=1",
-      "named_parties": []
+      "named_parties": [],
+      "address": "426 W 260 N Blackfoot ID 83221",
+      "units": null,
+      "valuation": null,
+      "county": "Bingham",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.binghamid.gov/BuildingPermitActivityReports",
+      "field_evidence": {
+        "address": {
+          "source_name": "Bingham County monthly issued building permit report",
+          "source_url": "https://www.binghamid.gov/media/Departments/PlanningandDevelopment/Building%20Permit%20Activity%20Reports/2026%20Reports/November%20BP%20Y2026.pdf#page=1",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:BINGHAM COUNTY:BPR-26-94",
@@ -419,7 +843,23 @@
       "issue_date": "2026-11-04",
       "project_name": null,
       "source_url": "https://www.binghamid.gov/media/Departments/PlanningandDevelopment/Building%20Permit%20Activity%20Reports/2026%20Reports/November%20BP%20Y2026.pdf#page=1",
-      "named_parties": []
+      "named_parties": [],
+      "address": "427 W 270 N BLACKFOOT ID 83221",
+      "units": null,
+      "valuation": null,
+      "county": "Bingham",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.binghamid.gov/BuildingPermitActivityReports",
+      "field_evidence": {
+        "address": {
+          "source_name": "Bingham County monthly issued building permit report",
+          "source_url": "https://www.binghamid.gov/media/Departments/PlanningandDevelopment/Building%20Permit%20Activity%20Reports/2026%20Reports/November%20BP%20Y2026.pdf#page=1",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:BINGHAM COUNTY:BPR-26-96",
@@ -432,7 +872,23 @@
       "issue_date": "2026-11-17",
       "project_name": null,
       "source_url": "https://www.binghamid.gov/media/Departments/PlanningandDevelopment/Building%20Permit%20Activity%20Reports/2026%20Reports/November%20BP%20Y2026.pdf#page=1",
-      "named_parties": []
+      "named_parties": [],
+      "address": "1379 N 695 E, SHELLEY, ID 83274-0000",
+      "units": null,
+      "valuation": null,
+      "county": "Bingham",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.binghamid.gov/BuildingPermitActivityReports",
+      "field_evidence": {
+        "address": {
+          "source_name": "Bingham County monthly issued building permit report",
+          "source_url": "https://www.binghamid.gov/media/Departments/PlanningandDevelopment/Building%20Permit%20Activity%20Reports/2026%20Reports/November%20BP%20Y2026.pdf#page=1",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:BINGHAM COUNTY:BPR-26-97",
@@ -445,7 +901,23 @@
       "issue_date": "2026-11-23",
       "project_name": null,
       "source_url": "https://www.binghamid.gov/media/Departments/PlanningandDevelopment/Building%20Permit%20Activity%20Reports/2026%20Reports/November%20BP%20Y2026.pdf#page=1",
-      "named_parties": []
+      "named_parties": [],
+      "address": "245 N 800 W Blackfoot ID 83221",
+      "units": null,
+      "valuation": null,
+      "county": "Bingham",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.binghamid.gov/BuildingPermitActivityReports",
+      "field_evidence": {
+        "address": {
+          "source_name": "Bingham County monthly issued building permit report",
+          "source_url": "https://www.binghamid.gov/media/Departments/PlanningandDevelopment/Building%20Permit%20Activity%20Reports/2026%20Reports/November%20BP%20Y2026.pdf#page=1",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     }
   ]
 }

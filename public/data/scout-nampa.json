@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T00:48:06+00:00",
+  "generated_at": "2026-12-13T04:14:29+00:00",
   "issuer": "Nampa",
   "issue_date_start": "2026-09-14",
   "issue_date_end": "2026-12-12",
@@ -16,7 +16,17 @@
       "issue_date": "2026-12-07",
       "project_name": "Vintage Rose Event Center",
       "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/87b8c3b1-f308-4d49-8ae0-59d7074516bb",
-      "named_parties": []
+      "named_parties": [],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": "Nampa",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofnampa.us/427/Permit-Reports",
+      "field_evidence": null,
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:NAMPA:COM-05648-2026",
@@ -29,7 +39,17 @@
       "issue_date": "2026-12-07",
       "project_name": "Intermountain Gas Building",
       "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/38254853-86dc-4374-8181-05a8a6ca2fd0",
-      "named_parties": []
+      "named_parties": [],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": "Nampa",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofnampa.us/427/Permit-Reports",
+      "field_evidence": null,
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:NAMPA:COM-05665-2026",
@@ -42,7 +62,17 @@
       "issue_date": "2026-12-03",
       "project_name": "Rocky Mountain Cutting Shop",
       "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/02f11ce2-78c7-4626-a5a4-79a62059e4a6",
-      "named_parties": []
+      "named_parties": [],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": "Nampa",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofnampa.us/427/Permit-Reports",
+      "field_evidence": null,
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:NAMPA:RES-15758-2024",
@@ -62,7 +92,23 @@
           "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/4e5a6e74-69ac-4e70-8b9d-51f20b078233",
           "source_role": "Registered Building Contractor"
         }
-      ]
+      ],
+      "address": "1604 4th St S Nampa ID 83651",
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": "Nampa",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/4e5a6e74-69ac-4e70-8b9d-51f20b078233",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Nampa Civic Access",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/4e5a6e74-69ac-4e70-8b9d-51f20b078233",
+          "basis": "exact_opportunity_match"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:NAMPA:RES-18754-2026",
@@ -82,7 +128,23 @@
           "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/9f23ac87-031f-47ad-b6e8-3be4eecbbf18",
           "source_role": "Registered Building Contractor"
         }
-      ]
+      ],
+      "address": "4620 E Patricia Ct Nampa ID 83687",
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": "Nampa",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/9f23ac87-031f-47ad-b6e8-3be4eecbbf18",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Nampa Civic Access",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/9f23ac87-031f-47ad-b6e8-3be4eecbbf18",
+          "basis": "exact_opportunity_match"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:NAMPA:RES-18985-2026",
@@ -102,7 +164,23 @@
           "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/70b13c7c-1197-4113-950a-130607ab3e48",
           "source_role": "Registered Building Contractor"
         }
-      ]
+      ],
+      "address": "3940 S Harvest Creek Way Nampa ID 83686",
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": "Nampa",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/70b13c7c-1197-4113-950a-130607ab3e48",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Nampa Civic Access",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/70b13c7c-1197-4113-950a-130607ab3e48",
+          "basis": "exact_opportunity_match"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:NAMPA:RES-18986-2026",
@@ -122,7 +200,23 @@
           "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/7a973f22-2a10-4117-8604-1d101f9ff860",
           "source_role": "Registered Building Contractor"
         }
-      ]
+      ],
+      "address": "3941 S Harvest Creek Way Nampa ID 83686",
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": "Nampa",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/7a973f22-2a10-4117-8604-1d101f9ff860",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Nampa Civic Access",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/7a973f22-2a10-4117-8604-1d101f9ff860",
+          "basis": "exact_opportunity_match"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:NAMPA:RES-19072-2026",
@@ -142,7 +236,23 @@
           "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/42465b01-0157-4b55-9d03-820b78bfd86c",
           "source_role": "Registered Building Contractor"
         }
-      ]
+      ],
+      "address": "7170 E Alpine Springs Dr Nampa ID 83687",
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": "Nampa",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/42465b01-0157-4b55-9d03-820b78bfd86c",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Nampa Civic Access",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/42465b01-0157-4b55-9d03-820b78bfd86c",
+          "basis": "exact_opportunity_match"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:NAMPA:RES-19078-2026",
@@ -162,7 +272,23 @@
           "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/7c1c7217-36c9-410c-8bea-fd0d1b28da79",
           "source_role": "Registered Building Contractor"
         }
-      ]
+      ],
+      "address": "7249 E Alpine Springs Dr Nampa ID 83687",
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": "Nampa",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/7c1c7217-36c9-410c-8bea-fd0d1b28da79",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Nampa Civic Access",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/7c1c7217-36c9-410c-8bea-fd0d1b28da79",
+          "basis": "exact_opportunity_match"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:NAMPA:RES-19083-2026",
@@ -182,7 +308,23 @@
           "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/006b2e7d-f218-42b8-8d3e-f7495c62c76e",
           "source_role": "Registered Building Contractor"
         }
-      ]
+      ],
+      "address": "901 W Roan Ridge St Nampa ID 83686",
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": "Nampa",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/006b2e7d-f218-42b8-8d3e-f7495c62c76e",
+      "field_evidence": {
+        "address": {
+          "source_name": "Nampa Civic Access (issued new dwellings only)",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/006b2e7d-f218-42b8-8d3e-f7495c62c76e",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:NAMPA:RES-19089-2026",
@@ -202,7 +344,23 @@
           "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/97e0b2b2-5812-403c-be6d-1f6ef037dabb",
           "source_role": "Registered Building Contractor"
         }
-      ]
+      ],
+      "address": "7387 E Fritz St Nampa ID 83687",
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": "Nampa",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/97e0b2b2-5812-403c-be6d-1f6ef037dabb",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Nampa Civic Access",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/97e0b2b2-5812-403c-be6d-1f6ef037dabb",
+          "basis": "exact_opportunity_match"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:NAMPA:RES-19090-2026",
@@ -215,7 +373,23 @@
       "issue_date": "2026-11-23",
       "project_name": "NEW SFD LT06 BLK01 Stoddard Crossing",
       "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/5aa0cea8-7b01-41b0-81a4-a52075ea4307",
-      "named_parties": []
+      "named_parties": [],
+      "address": "3723 S Anise Ave Nampa ID 83686",
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": "Nampa",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/5aa0cea8-7b01-41b0-81a4-a52075ea4307",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Nampa Civic Access",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/5aa0cea8-7b01-41b0-81a4-a52075ea4307",
+          "basis": "exact_opportunity_match"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:NAMPA:RES-19105-2026",
@@ -235,7 +409,23 @@
           "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/3f08615c-eead-4e40-b0ff-e9b9bf538cc8",
           "source_role": "Registered Building Contractor"
         }
-      ]
+      ],
+      "address": "3555 S Anise Ave Nampa ID 83686",
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": "Nampa",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/3f08615c-eead-4e40-b0ff-e9b9bf538cc8",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Nampa Civic Access",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/3f08615c-eead-4e40-b0ff-e9b9bf538cc8",
+          "basis": "exact_opportunity_match"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:NAMPA:RES-19111-2026",
@@ -255,7 +445,23 @@
           "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/aebe387d-f242-4aaf-8453-b45edb1964f0",
           "source_role": "Registered Building Contractor"
         }
-      ]
+      ],
+      "address": "17151 N Sancho Way Nampa ID 83687",
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": "Nampa",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/aebe387d-f242-4aaf-8453-b45edb1964f0",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Nampa Civic Access",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/aebe387d-f242-4aaf-8453-b45edb1964f0",
+          "basis": "exact_opportunity_match"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:NAMPA:RES-19113-2026",
@@ -275,7 +481,23 @@
           "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/7a63e8ea-fecc-45ad-b46e-910972b0a6eb",
           "source_role": "Registered Building Contractor"
         }
-      ]
+      ],
+      "address": "950 W Galloper St Nampa ID 83686",
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": "Nampa",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/7a63e8ea-fecc-45ad-b46e-910972b0a6eb",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Nampa Civic Access",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/7a63e8ea-fecc-45ad-b46e-910972b0a6eb",
+          "basis": "exact_opportunity_match"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:NAMPA:RES-19123-2026",
@@ -295,7 +517,23 @@
           "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/6354f09c-8956-48c8-969e-90b48afaeacd",
           "source_role": "Registered Building Contractor"
         }
-      ]
+      ],
+      "address": "3499 S Anise Ave Nampa ID 83686",
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": "Nampa",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/6354f09c-8956-48c8-969e-90b48afaeacd",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Nampa Civic Access",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/6354f09c-8956-48c8-969e-90b48afaeacd",
+          "basis": "exact_opportunity_match"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:NAMPA:RES-19128-2026",
@@ -315,7 +553,23 @@
           "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/de630664-5eaa-4965-b17e-35f8a93d4c6d",
           "source_role": "Registered Building Contractor"
         }
-      ]
+      ],
+      "address": "17091 N Yorktown Way Nampa ID 83687",
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": "Nampa",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/de630664-5eaa-4965-b17e-35f8a93d4c6d",
+      "field_evidence": {
+        "address": {
+          "source_name": "Nampa Civic Access (issued new dwellings only)",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/de630664-5eaa-4965-b17e-35f8a93d4c6d",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:NAMPA:RES-19136-2026",
@@ -335,7 +589,23 @@
           "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/eebe7c08-68e6-4e96-b781-fd0239b39179",
           "source_role": "Registered Building Contractor"
         }
-      ]
+      ],
+      "address": "7642 E Westing House St Nampa ID 83687",
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": "Nampa",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/eebe7c08-68e6-4e96-b781-fd0239b39179",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Nampa Civic Access",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/eebe7c08-68e6-4e96-b781-fd0239b39179",
+          "basis": "exact_opportunity_match"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:NAMPA:RES-19139-2026",
@@ -355,7 +625,23 @@
           "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/33ade781-e3dc-4dd6-ab82-5e3ad2b30b10",
           "source_role": "Registered Building Contractor"
         }
-      ]
+      ],
+      "address": "4558 E Troubadour Dr Nampa ID 83687",
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": "Nampa",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/33ade781-e3dc-4dd6-ab82-5e3ad2b30b10",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Nampa Civic Access",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/33ade781-e3dc-4dd6-ab82-5e3ad2b30b10",
+          "basis": "exact_opportunity_match"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:NAMPA:RES-19145-2026",
@@ -375,7 +661,23 @@
           "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/9587e3d8-d27b-4ee3-8f1d-997a0fc00266",
           "source_role": "Registered Building Contractor"
         }
-      ]
+      ],
+      "address": "4610 E La Grande St Nampa ID 83687",
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": "Nampa",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/9587e3d8-d27b-4ee3-8f1d-997a0fc00266",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Nampa Civic Access",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/9587e3d8-d27b-4ee3-8f1d-997a0fc00266",
+          "basis": "exact_opportunity_match"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:NAMPA:RES-19146-2026",
@@ -395,7 +697,23 @@
           "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/e22a5643-0410-4d16-9b9c-cf8954c2569d",
           "source_role": "Registered Building Contractor"
         }
-      ]
+      ],
+      "address": "4516 E Briscoe Dr Nampa ID 83687",
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": "Nampa",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/e22a5643-0410-4d16-9b9c-cf8954c2569d",
+      "field_evidence": {
+        "address": {
+          "source_name": "Nampa Civic Access (issued new dwellings only)",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/e22a5643-0410-4d16-9b9c-cf8954c2569d",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:NAMPA:RES-19147-2026",
@@ -415,7 +733,23 @@
           "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/67c45e8c-0403-4a93-b806-7c66d943b526",
           "source_role": "Registered Building Contractor"
         }
-      ]
+      ],
+      "address": "3527 S Anise Ave Nampa ID 83686",
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": "Nampa",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/67c45e8c-0403-4a93-b806-7c66d943b526",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Nampa Civic Access",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/67c45e8c-0403-4a93-b806-7c66d943b526",
+          "basis": "exact_opportunity_match"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:NAMPA:RES-19149-2026",
@@ -435,7 +769,23 @@
           "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/fb29ef1e-3c96-4f3c-960d-fd77d2503377",
           "source_role": "Registered Building Contractor"
         }
-      ]
+      ],
+      "address": "7188 E Spring Shores Dr Nampa ID 83687",
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": "Nampa",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/fb29ef1e-3c96-4f3c-960d-fd77d2503377",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Nampa Civic Access",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/fb29ef1e-3c96-4f3c-960d-fd77d2503377",
+          "basis": "exact_opportunity_match"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:NAMPA:RES-19150-2026",
@@ -455,7 +805,23 @@
           "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/ada4c860-5490-4555-b47e-d02bc9d4709b",
           "source_role": "Registered Building Contractor"
         }
-      ]
+      ],
+      "address": "7172 E Spring Shores Dr Nampa ID 83687",
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": "Nampa",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/ada4c860-5490-4555-b47e-d02bc9d4709b",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Nampa Civic Access",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/ada4c860-5490-4555-b47e-d02bc9d4709b",
+          "basis": "exact_opportunity_match"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:NAMPA:RES-19151-2026",
@@ -475,7 +841,23 @@
           "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/69b13f98-6a15-44c5-a762-b01a15447cef",
           "source_role": "Registered Building Contractor"
         }
-      ]
+      ],
+      "address": "7156 E Spring Shores Dr Nampa ID 83687",
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": "Nampa",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/69b13f98-6a15-44c5-a762-b01a15447cef",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Nampa Civic Access",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/69b13f98-6a15-44c5-a762-b01a15447cef",
+          "basis": "exact_opportunity_match"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:NAMPA:RES-19152-2026",
@@ -495,7 +877,23 @@
           "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/8f07b727-a9df-4ffa-bc02-47d64529d0de",
           "source_role": "Registered Building Contractor"
         }
-      ]
+      ],
+      "address": "7281 E Alpine Springs Dr Nampa ID 83687",
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": "Nampa",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/8f07b727-a9df-4ffa-bc02-47d64529d0de",
+      "field_evidence": {
+        "address": {
+          "source_name": "Nampa Civic Access (issued new dwellings only)",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/8f07b727-a9df-4ffa-bc02-47d64529d0de",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:NAMPA:RES-19153-2026",
@@ -515,7 +913,23 @@
           "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/409b3ff3-e898-422f-b976-1d8cddfedac5",
           "source_role": "Registered Building Contractor"
         }
-      ]
+      ],
+      "address": "7265 E Alpine Springs Dr Nampa ID 83687",
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": "Nampa",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/409b3ff3-e898-422f-b976-1d8cddfedac5",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Nampa Civic Access",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/409b3ff3-e898-422f-b976-1d8cddfedac5",
+          "basis": "exact_opportunity_match"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:NAMPA:RES-19154-2026",
@@ -535,7 +949,23 @@
           "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/d66c0360-9aff-472c-a338-423a48a10ff8",
           "source_role": "Registered Building Contractor"
         }
-      ]
+      ],
+      "address": "7179 E Spring Shores Dr Nampa ID 83687",
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": "Nampa",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/d66c0360-9aff-472c-a338-423a48a10ff8",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Nampa Civic Access",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/d66c0360-9aff-472c-a338-423a48a10ff8",
+          "basis": "exact_opportunity_match"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:NAMPA:RES-19155-2026",
@@ -555,7 +985,23 @@
           "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/088efd8f-0055-40e6-95bb-4989ca637e2a",
           "source_role": "Registered Building Contractor"
         }
-      ]
+      ],
+      "address": "7171 E Spring Shores Dr Nampa ID 83687",
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": "Nampa",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/088efd8f-0055-40e6-95bb-4989ca637e2a",
+      "field_evidence": {
+        "address": {
+          "source_name": "Nampa Civic Access (issued new dwellings only)",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/088efd8f-0055-40e6-95bb-4989ca637e2a",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:NAMPA:RES-19156-2026",
@@ -575,7 +1021,23 @@
           "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/ba0abfb5-0888-4dda-a205-5879449d7033",
           "source_role": "Registered Building Contractor"
         }
-      ]
+      ],
+      "address": "7155 E Spring Shores Dr Nampa ID 83687",
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": "Nampa",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/ba0abfb5-0888-4dda-a205-5879449d7033",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Nampa Civic Access",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/ba0abfb5-0888-4dda-a205-5879449d7033",
+          "basis": "exact_opportunity_match"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:NAMPA:RES-19157-2026",
@@ -595,7 +1057,23 @@
           "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/90927985-2c57-43ac-9880-62064a3a5b58",
           "source_role": "Registered Building Contractor"
         }
-      ]
+      ],
+      "address": "7220 E Spring Shores Dr Nampa ID 83687",
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": "Nampa",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/90927985-2c57-43ac-9880-62064a3a5b58",
+      "field_evidence": {
+        "address": {
+          "source_name": "Nampa Civic Access (issued new dwellings only)",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/90927985-2c57-43ac-9880-62064a3a5b58",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:NAMPA:RES-19159-2026",
@@ -615,7 +1093,23 @@
           "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/1103ae98-9a3b-4a71-afdb-aa272fa2aa3c",
           "source_role": "Registered Building Contractor"
         }
-      ]
+      ],
+      "address": "7688 E Myrtle Beach Dr Nampa ID 83687",
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": "Nampa",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/1103ae98-9a3b-4a71-afdb-aa272fa2aa3c",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Nampa Civic Access",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/1103ae98-9a3b-4a71-afdb-aa272fa2aa3c",
+          "basis": "exact_opportunity_match"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:NAMPA:RES-19163-2026",
@@ -635,7 +1129,23 @@
           "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/482a4d82-9b5c-4afe-b0b0-6551980ba78e",
           "source_role": "Registered Building Contractor"
         }
-      ]
+      ],
+      "address": "7147 E Spring Shores Dr Nampa ID 83687",
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": "Nampa",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/482a4d82-9b5c-4afe-b0b0-6551980ba78e",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Nampa Civic Access",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/482a4d82-9b5c-4afe-b0b0-6551980ba78e",
+          "basis": "exact_opportunity_match"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:NAMPA:RES-19164-2026",
@@ -655,7 +1165,23 @@
           "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/69a1458b-6556-4fc2-90f9-e726283b4d75",
           "source_role": "Registered Building Contractor"
         }
-      ]
+      ],
+      "address": "7139 E Spring Shores Dr Nampa ID 83687",
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": "Nampa",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/69a1458b-6556-4fc2-90f9-e726283b4d75",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Nampa Civic Access",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/69a1458b-6556-4fc2-90f9-e726283b4d75",
+          "basis": "exact_opportunity_match"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:NAMPA:RES-19172-2026",
@@ -675,7 +1201,23 @@
           "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/6bc24cab-5534-46f1-a1d4-b85c87a97021",
           "source_role": "Registered Building Contractor"
         }
-      ]
+      ],
+      "address": "1748 S Backbone Ave Nampa ID 83687",
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": "Nampa",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/6bc24cab-5534-46f1-a1d4-b85c87a97021",
+      "field_evidence": {
+        "address": {
+          "source_name": "Nampa Civic Access (issued new dwellings only)",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/6bc24cab-5534-46f1-a1d4-b85c87a97021",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:NAMPA:RES-19175-2026",
@@ -695,7 +1237,23 @@
           "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/a7ad453d-be3f-4e69-bc25-7349b1f1a425",
           "source_role": "Registered Building Contractor"
         }
-      ]
+      ],
+      "address": "17688 N Veiled Peak Ave Nampa ID 83687",
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": "Nampa",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/a7ad453d-be3f-4e69-bc25-7349b1f1a425",
+      "field_evidence": {
+        "address": {
+          "source_name": "Nampa Civic Access (issued new dwellings only)",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/a7ad453d-be3f-4e69-bc25-7349b1f1a425",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:NAMPA:RES-19177-2026",
@@ -715,7 +1273,23 @@
           "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/b8c1ddcf-fb9c-4f5a-98c6-b5e846e1782d",
           "source_role": "Registered Building Contractor"
         }
-      ]
+      ],
+      "address": "17674 N Veiled Peak Ave Nampa ID 83687",
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": "Nampa",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/b8c1ddcf-fb9c-4f5a-98c6-b5e846e1782d",
+      "field_evidence": {
+        "address": {
+          "source_name": "Nampa Civic Access (issued new dwellings only)",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/b8c1ddcf-fb9c-4f5a-98c6-b5e846e1782d",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:NAMPA:RES-19179-2026",
@@ -728,7 +1302,23 @@
       "issue_date": "2026-12-07",
       "project_name": "NEW SFD LT 12 BLK 9 SPRING Hollow Ranch #5",
       "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/17821f0a-c212-4cad-bd0d-77b208590d46",
-      "named_parties": []
+      "named_parties": [],
+      "address": "17660 N Veiled Peak Ave Nampa ID 83687",
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": "Nampa",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/17821f0a-c212-4cad-bd0d-77b208590d46",
+      "field_evidence": {
+        "address": {
+          "source_name": "Nampa Civic Access (issued new dwellings only)",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/17821f0a-c212-4cad-bd0d-77b208590d46",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:NAMPA:RES-19182-2026",
@@ -748,7 +1338,23 @@
           "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/1dc78d3d-d872-4c0b-a397-aa2439fd3971",
           "source_role": "Registered Building Contractor"
         }
-      ]
+      ],
+      "address": "17646 N Veiled Peak Ave Nampa ID 83687",
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": "Nampa",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/1dc78d3d-d872-4c0b-a397-aa2439fd3971",
+      "field_evidence": {
+        "address": {
+          "source_name": "Nampa Civic Access (issued new dwellings only)",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/1dc78d3d-d872-4c0b-a397-aa2439fd3971",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:NAMPA:RES-19186-2026",
@@ -768,7 +1374,23 @@
           "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/a26c55b1-8e21-4b38-bad1-6870e3dd916b",
           "source_role": "Registered Building Contractor"
         }
-      ]
+      ],
+      "address": "17662 N Rendezvous Ave Nampa ID 83687",
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": "Nampa",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/a26c55b1-8e21-4b38-bad1-6870e3dd916b",
+      "field_evidence": {
+        "address": {
+          "source_name": "Nampa Civic Access (issued new dwellings only)",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/a26c55b1-8e21-4b38-bad1-6870e3dd916b",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:NAMPA:RES-19187-2026",
@@ -788,7 +1410,23 @@
           "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/74b85d0e-e4bf-41f2-975f-aca08b924ff1",
           "source_role": "Registered Building Contractor"
         }
-      ]
+      ],
+      "address": "17648 N Rendezvous Ave Nampa ID 83687",
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": "Nampa",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/74b85d0e-e4bf-41f2-975f-aca08b924ff1",
+      "field_evidence": {
+        "address": {
+          "source_name": "Nampa Civic Access (issued new dwellings only)",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/74b85d0e-e4bf-41f2-975f-aca08b924ff1",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:NAMPA:RES-19188-2026",
@@ -808,7 +1446,23 @@
           "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/6fd81844-5eb8-45c8-9114-c38308ef7dd9",
           "source_role": "Registered Building Contractor"
         }
-      ]
+      ],
+      "address": "17634 N Rendezvous Ave Nampa ID 83687",
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": "Nampa",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/6fd81844-5eb8-45c8-9114-c38308ef7dd9",
+      "field_evidence": {
+        "address": {
+          "source_name": "Nampa Civic Access (issued new dwellings only)",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/6fd81844-5eb8-45c8-9114-c38308ef7dd9",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:NAMPA:RES-19189-2026",
@@ -828,7 +1482,23 @@
           "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/5433d47c-16d2-4888-af28-352d06991264",
           "source_role": "Registered Building Contractor"
         }
-      ]
+      ],
+      "address": "7236 E Spring Shores Dr Nampa ID 83687",
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": "Nampa",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/5433d47c-16d2-4888-af28-352d06991264",
+      "field_evidence": {
+        "address": {
+          "source_name": "Nampa Civic Access (issued new dwellings only)",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/5433d47c-16d2-4888-af28-352d06991264",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     }
   ]
 }

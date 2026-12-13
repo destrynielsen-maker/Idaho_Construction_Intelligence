@@ -233,6 +233,7 @@
       <div id="jobsite-city"></div>
       <label for="jurisdiction">Issuing authority<select id="jurisdiction"><option value="">All issuers</option></select></label>
       <label for="classification" id="type-filter">Type<select id="classification"><option value="">All types</option><option value="SINGLE_FAMILY">Single-family</option><option value="MULTIFAMILY">Multifamily</option><option value="COMMERCIAL">Commercial</option><option value="OTHER_UNKNOWN">Other or unknown</option></select></label>
+      <label for="work-scope" id="work-scope-filter" hidden>Work scope<select id="work-scope"><option value="">All work scopes</option></select></label>
       <label for="evidence" id="stage-filter">Stage<select id="evidence"><option value="">All stages</option></select></label>
       <label for="days">Date range<select id="days"><option value="0" selected>All dates</option><option value="7">Last 7 days</option><option value="30">Last 30 days</option><option value="90">Last 90 days</option><option value="365">Last year</option><option value="custom">Custom dates</option></select></label>
       <label for="minScore" id="score-filter" hidden>Sales score<select id="minScore"><option value="0" selected>Any score</option><option value="20">Score 20+</option><option value="30">Score 30+</option><option value="40">Score 40+</option><option value="50">Score 50+</option></select></label>
@@ -400,7 +401,7 @@ function contractorEvidence(p){
 }
 function csvCell(v){let x=String(v??'');if(/^\s*[=+\-@]/.test(x)||/^[\t\r]/.test(x))x="'"+x;return '"'+x.replaceAll('"','""')+'"'}
 function csvText(rows){
-  const fields=['key','issuer','permit_number','source_date','date_evidence','verified_issue_date','application_received_date','observed_stage','reported_contractor','contractor_evidence','classification','score','source_url','record_kind','permit_type','project_name','site_address','jobsite_county','jobsite_city','valuation','valuation_currency','valuation_origin','units','units_origin','jobsite_area','geography_source_url'];
+  const fields=['key','issuer','permit_number','source_date','date_evidence','verified_issue_date','application_received_date','observed_stage','reported_contractor','contractor_evidence','classification','score','source_url','record_kind','permit_type','project_name','site_address','jobsite_county','jobsite_city','valuation','valuation_currency','valuation_origin','units','units_origin','jobsite_area','geography_source_url','building_subtype','work_scope'];
   const values=rows.map(p=>{
     const geo=getJobsiteGeography(p);
     const projected=Object.hasOwn(p,'source_date');
@@ -409,7 +410,7 @@ function csvText(rows){
       projected?p.issue_date:evidenceDate(p,'issued'),projected?p.received_date:evidenceDate(p,'application received'),
       p.stage,p.contractor,projected?p.contractor_evidence:contractorEvidence(p),p.classification,p.score,
       p.source_url,p.record_kind,p.permit_type,p.project_name,p.address,geo.county,geo.city,p.valuation,
-      p.valuation==null?'':'USD',p.valuation_origin,p.units,p.units==null?'':p.units_origin,p.jobsite_area,p.geography_source_url];
+      p.valuation==null?'':'USD',p.valuation_origin,p.units,p.units==null?'':p.units_origin,p.jobsite_area,p.geography_source_url,p.building_subtype,p.work_scope];
   });
   return [fields,...values].map(row=>row.map(csvCell).join(',')).join('\r\n')+'\r\n';
 }
@@ -521,7 +522,7 @@ function matchProgressSource(permit,sources){
 }
 function permitProgressCsv(rows,sources){
   const headers=['key','state','issuer','permit_id','record_kind','stage','received_date','review_result','review_date','issued_flag',
-    'issue_date','closed_date','source_status','inspection_status','source_name','source_url','source_status_url','last_observed_at','last_successful_refresh','latest_date_covered','changes','permit_type','application_complete_date','site_address'];
+    'issue_date','closed_date','source_status','inspection_status','source_name','source_url','source_status_url','last_observed_at','last_successful_refresh','latest_date_covered','changes','permit_type','application_complete_date','site_address','building_subtype','work_scope'];
   const values=rows.map(permit=>{
     const source=matchProgressSource(permit,sources);
     const record={...permit,stage:progressStage(permit),source_url:progressUrl(permit.source_url),
@@ -828,11 +829,14 @@ function renderRow(p){
   const disposition=p.source_disposition;
   const statusNote=disposition&&disposition!==p.stage&&disposition!=='active'?disposition:'';
   const contractor=p.contractor?esc(p.contractor)+small(p.contractor_evidence):'—';
+  const {buildingUseLabels,workScopeLabels}=window.IdahoDashboardRecords;
+  const buildingUse=buildingUseLabels[p.building_subtype]||typeLabels[p.classification]||'Unknown';
+  const workScope=workScopeLabels[p.work_scope];
   return `<tr data-record-key="${esc(p.key)}">
     ${cell(mode==='planning'?'Case':'Permit',official,'record-actions')}
     ${mode==='opportunities'?cell('Score',esc(p.score),'score'):''}
     ${cell('Record date',esc(date.value||'—')+small(dateLabels[date.label]||date.label)+small(stage)+small(statusNote)+progressConflicts(raw),'date')}
-    ${cell('Type',esc(typeLabels[p.classification]||'Unknown')+small(p.permit_type)+small(p.new_construction_confidence))}
+    ${cell('Type',esc(buildingUse)+small(workScope?'Work scope: '+workScope:'')+small(p.permit_type)+small(p.new_construction_confidence))}
     ${cell('Issuing authority',esc(p.jurisdiction))}
     ${cell('Project / address',(p.project_name?`<strong>${esc(p.project_name)}</strong>`:'')+small(p.address)+small(site)||'—')}
     ${cell('Reported builder',contractor)}
@@ -854,6 +858,7 @@ function render(){
   }
   const q=byId('search').value.trim().toLowerCase();
   const cls=byId('classification').value, issuer=byId('jurisdiction').value, stage=pickedStage();
+  const scope=mode==='building'?byId('work-scope').value:'';
   const windowDays=byId('days').value, score=mode==='opportunities'?Number(byId('minScore').value):0;
   const today=mountainToday();
   const custom=windowDays==='custom';
@@ -867,7 +872,7 @@ function render(){
     return (!q||searchText.includes(q))&&(!issuer||p.jurisdiction===issuer)&&matchesStage(p,stage)
       &&(!cls||p.classification===cls||(cls==='OTHER_UNKNOWN'&&['OTHER','UNKNOWN'].includes(p.classification)))
       &&(!permitGeography||permitGeography.matches(p))&&(!low||(day&&day>=low))&&(!high||(day&&day<=high))
-      &&(!score||Number(p.score??0)>=score);
+      &&(!scope||p.work_scope===scope)&&(!score||Number(p.score??0)>=score);
   }).sort(compareRows);
   const m=matchingRows.length;
   const summary=window.IdahoDashboardRecords.summarize(matchingRows,mode);
@@ -909,7 +914,7 @@ function renderPublication(){
 function updateView(clear=false){
   const opportunities=mode==='opportunities', planning=mode==='planning';
   if(clear){
-    for(const id of ['search','classification','jurisdiction','evidence','date-from','date-to'])byId(id).value='';
+    for(const id of ['search','classification','jurisdiction','evidence','work-scope','date-from','date-to'])byId(id).value='';
     byId('days').value='0';
     byId('minScore').value='0';
     for(const field of document.querySelectorAll('.custom-date'))field.hidden=true;
@@ -931,6 +936,12 @@ function updateView(clear=false){
   stageMenu.value=Object.hasOwn(stages,currentStage)?currentStage:'';
   const selected=byId('jurisdiction').value;
   permits=activeData?.[mode]||[];
+  const scopes=new Set(permits.map(row=>row.work_scope));
+  const scopeMenu=byId('work-scope'), currentScope=scopeMenu.value;
+  const scopeOptions=Object.entries(window.IdahoDashboardRecords.workScopeLabels).filter(([key])=>scopes.has(key));
+  byId('work-scope-filter').hidden=mode!=='building'||!scopeOptions.length;
+  scopeMenu.innerHTML='<option value="">All work scopes</option>'+scopeOptions.map(([key,label])=>'<option value="'+esc(key)+'">'+esc(label)+'</option>').join('');
+  scopeMenu.value=scopes.has(currentScope)?currentScope:'';
   const issuers=[...new Set(permits.map(row=>row.jurisdiction))].filter(Boolean).sort((a,b)=>a.localeCompare(b));
   byId('jurisdiction').innerHTML='<option value="">All issuers</option>'+issuers.map(issuer=>`<option>${esc(issuer)}</option>`).join('');
   byId('jurisdiction').value=issuers.includes(selected)?selected:'';
@@ -957,7 +968,7 @@ async function boot(){
     onChange:()=>{resultPage=0;render()},
   });
   const update=()=>{resultPage=0;render();};
-  for(const id of ['search','classification','jurisdiction','days','date-from','date-to','minScore','evidence']){
+  for(const id of ['search','classification','jurisdiction','days','date-from','date-to','minScore','evidence','work-scope']){
     byId(id).addEventListener(id==='search'?'input':'change',update);
   }
   byId('record-view').addEventListener('change',()=>{mode=byId('record-view').value;updateView(true);});

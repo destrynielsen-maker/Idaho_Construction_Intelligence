@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T00:48:06+00:00",
+  "generated_at": "2026-12-13T04:14:29+00:00",
   "issuer": "Moscow",
   "issue_date_start": "2026-09-14",
   "issue_date_end": "2026-12-12",
@@ -16,7 +16,33 @@
       "issue_date": "2026-10-07",
       "project_name": null,
       "source_url": "https://www.ci.moscow.id.us/ArchiveCenter/ViewFile/Item/558",
-      "named_parties": []
+      "named_parties": [],
+      "address": "1106 EDINGTON AVE",
+      "units": 2,
+      "valuation": 473886.59,
+      "county": "Latah",
+      "city": "Moscow",
+      "jobsite_area": null,
+      "geography_source_url": "https://www.ci.moscow.id.us/ArchiveCenter/ViewFile/Item/558",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Moscow Monthly Building Permits Issued",
+          "source_url": "https://www.ci.moscow.id.us/ArchiveCenter/ViewFile/Item/558",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "City of Moscow Monthly Building Permits Issued",
+          "source_url": "https://www.ci.moscow.id.us/ArchiveCenter/ViewFile/Item/558",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Moscow Monthly Building Permits Issued",
+          "source_url": "https://www.ci.moscow.id.us/ArchiveCenter/ViewFile/Item/558",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MOSCOW:BLD2026-0259",
@@ -29,7 +55,33 @@
       "issue_date": "2026-10-16",
       "project_name": null,
       "source_url": "https://www.ci.moscow.id.us/ArchiveCenter/ViewFile/Item/558",
-      "named_parties": []
+      "named_parties": [],
+      "address": "1118 EDINGTON AVE",
+      "units": 2,
+      "valuation": 452470.39,
+      "county": "Latah",
+      "city": "Moscow",
+      "jobsite_area": null,
+      "geography_source_url": "https://www.ci.moscow.id.us/ArchiveCenter/ViewFile/Item/558",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Moscow Monthly Building Permits Issued",
+          "source_url": "https://www.ci.moscow.id.us/ArchiveCenter/ViewFile/Item/558",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "City of Moscow Monthly Building Permits Issued",
+          "source_url": "https://www.ci.moscow.id.us/ArchiveCenter/ViewFile/Item/558",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Moscow Monthly Building Permits Issued",
+          "source_url": "https://www.ci.moscow.id.us/ArchiveCenter/ViewFile/Item/558",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MOSCOW:BLD2026-0449",
@@ -42,7 +94,33 @@
       "issue_date": "2026-10-16",
       "project_name": null,
       "source_url": "https://www.ci.moscow.id.us/ArchiveCenter/ViewFile/Item/558",
-      "named_parties": []
+      "named_parties": [],
+      "address": "1076 EDINGTON AVE",
+      "units": 2,
+      "valuation": 452470.39,
+      "county": "Latah",
+      "city": "Moscow",
+      "jobsite_area": null,
+      "geography_source_url": "https://www.ci.moscow.id.us/ArchiveCenter/ViewFile/Item/558",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Moscow Monthly Building Permits Issued",
+          "source_url": "https://www.ci.moscow.id.us/ArchiveCenter/ViewFile/Item/558",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "City of Moscow Monthly Building Permits Issued",
+          "source_url": "https://www.ci.moscow.id.us/ArchiveCenter/ViewFile/Item/558",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Moscow Monthly Building Permits Issued",
+          "source_url": "https://www.ci.moscow.id.us/ArchiveCenter/ViewFile/Item/558",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MOSCOW:BLD2026-0506",
@@ -55,7 +133,33 @@
       "issue_date": "2026-09-22",
       "project_name": null,
       "source_url": "https://www.ci.moscow.id.us/ArchiveCenter/ViewFile/Item/556",
-      "named_parties": []
+      "named_parties": [],
+      "address": "2451 E THIRD ST",
+      "units": 1,
+      "valuation": 322908.8,
+      "county": "Latah",
+      "city": "Moscow",
+      "jobsite_area": null,
+      "geography_source_url": "https://www.ci.moscow.id.us/ArchiveCenter/ViewFile/Item/556",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Moscow Monthly Building Permits Issued",
+          "source_url": "https://www.ci.moscow.id.us/ArchiveCenter/ViewFile/Item/556",
+          "basis": "exact_opportunity_match"
+        },
+        "units": {
+          "source_name": "City of Moscow Monthly Building Permits Issued",
+          "source_url": "https://www.ci.moscow.id.us/ArchiveCenter/ViewFile/Item/556",
+          "basis": "exact_opportunity_match"
+        },
+        "valuation": {
+          "source_name": "City of Moscow Monthly Building Permits Issued",
+          "source_url": "https://www.ci.moscow.id.us/ArchiveCenter/ViewFile/Item/556",
+          "basis": "exact_opportunity_match"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MOSCOW:BLD2026-0691",
@@ -68,7 +172,33 @@
       "issue_date": "2026-10-14",
       "project_name": null,
       "source_url": "https://www.ci.moscow.id.us/ArchiveCenter/ViewFile/Item/558",
-      "named_parties": []
+      "named_parties": [],
+      "address": "1345 EDINGTON AVE",
+      "units": 1,
+      "valuation": 306382.63,
+      "county": "Latah",
+      "city": "Moscow",
+      "jobsite_area": null,
+      "geography_source_url": "https://www.ci.moscow.id.us/ArchiveCenter/ViewFile/Item/558",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Moscow Monthly Building Permits Issued",
+          "source_url": "https://www.ci.moscow.id.us/ArchiveCenter/ViewFile/Item/558",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "City of Moscow Monthly Building Permits Issued",
+          "source_url": "https://www.ci.moscow.id.us/ArchiveCenter/ViewFile/Item/558",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Moscow Monthly Building Permits Issued",
+          "source_url": "https://www.ci.moscow.id.us/ArchiveCenter/ViewFile/Item/558",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MOSCOW:BLD2026-0692",
@@ -81,7 +211,33 @@
       "issue_date": "2026-10-14",
       "project_name": null,
       "source_url": "https://www.ci.moscow.id.us/ArchiveCenter/ViewFile/Item/558",
-      "named_parties": []
+      "named_parties": [],
+      "address": "1353 EDINGTON AVE",
+      "units": 1,
+      "valuation": 306382.63,
+      "county": "Latah",
+      "city": "Moscow",
+      "jobsite_area": null,
+      "geography_source_url": "https://www.ci.moscow.id.us/ArchiveCenter/ViewFile/Item/558",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Moscow Monthly Building Permits Issued",
+          "source_url": "https://www.ci.moscow.id.us/ArchiveCenter/ViewFile/Item/558",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "City of Moscow Monthly Building Permits Issued",
+          "source_url": "https://www.ci.moscow.id.us/ArchiveCenter/ViewFile/Item/558",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Moscow Monthly Building Permits Issued",
+          "source_url": "https://www.ci.moscow.id.us/ArchiveCenter/ViewFile/Item/558",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MOSCOW:BLD2026-0693",
@@ -94,7 +250,33 @@
       "issue_date": "2026-10-14",
       "project_name": null,
       "source_url": "https://www.ci.moscow.id.us/ArchiveCenter/ViewFile/Item/558",
-      "named_parties": []
+      "named_parties": [],
+      "address": "1361 EDINGTON AVE",
+      "units": 1,
+      "valuation": 306382.63,
+      "county": "Latah",
+      "city": "Moscow",
+      "jobsite_area": null,
+      "geography_source_url": "https://www.ci.moscow.id.us/ArchiveCenter/ViewFile/Item/558",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Moscow Monthly Building Permits Issued",
+          "source_url": "https://www.ci.moscow.id.us/ArchiveCenter/ViewFile/Item/558",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "City of Moscow Monthly Building Permits Issued",
+          "source_url": "https://www.ci.moscow.id.us/ArchiveCenter/ViewFile/Item/558",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Moscow Monthly Building Permits Issued",
+          "source_url": "https://www.ci.moscow.id.us/ArchiveCenter/ViewFile/Item/558",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MOSCOW:BLD2026-0729",
@@ -107,7 +289,33 @@
       "issue_date": "2026-09-30",
       "project_name": null,
       "source_url": "https://www.ci.moscow.id.us/ArchiveCenter/ViewFile/Item/556",
-      "named_parties": []
+      "named_parties": [],
+      "address": "2060 WESTVIEW DR",
+      "units": 1,
+      "valuation": 395695.7,
+      "county": "Latah",
+      "city": "Moscow",
+      "jobsite_area": null,
+      "geography_source_url": "https://www.ci.moscow.id.us/ArchiveCenter/ViewFile/Item/556",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Moscow Monthly Building Permits Issued",
+          "source_url": "https://www.ci.moscow.id.us/ArchiveCenter/ViewFile/Item/556",
+          "basis": "exact_opportunity_match"
+        },
+        "units": {
+          "source_name": "City of Moscow Monthly Building Permits Issued",
+          "source_url": "https://www.ci.moscow.id.us/ArchiveCenter/ViewFile/Item/556",
+          "basis": "exact_opportunity_match"
+        },
+        "valuation": {
+          "source_name": "City of Moscow Monthly Building Permits Issued",
+          "source_url": "https://www.ci.moscow.id.us/ArchiveCenter/ViewFile/Item/556",
+          "basis": "exact_opportunity_match"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MOSCOW:BLD2026-0803",
@@ -120,7 +328,33 @@
       "issue_date": "2026-11-10",
       "project_name": null,
       "source_url": "https://www.ci.moscow.id.us/ArchiveCenter/ViewFile/Item/559",
-      "named_parties": []
+      "named_parties": [],
+      "address": "1790 APPALOOSA RD",
+      "units": 1,
+      "valuation": 702677.21,
+      "county": "Latah",
+      "city": "Moscow",
+      "jobsite_area": null,
+      "geography_source_url": "https://www.ci.moscow.id.us/ArchiveCenter/ViewFile/Item/559",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Moscow Monthly Building Permits Issued",
+          "source_url": "https://www.ci.moscow.id.us/ArchiveCenter/ViewFile/Item/559",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "City of Moscow Monthly Building Permits Issued",
+          "source_url": "https://www.ci.moscow.id.us/ArchiveCenter/ViewFile/Item/559",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Moscow Monthly Building Permits Issued",
+          "source_url": "https://www.ci.moscow.id.us/ArchiveCenter/ViewFile/Item/559",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MOSCOW:BLD2026-0837",
@@ -133,7 +367,33 @@
       "issue_date": "2026-11-23",
       "project_name": null,
       "source_url": "https://www.ci.moscow.id.us/ArchiveCenter/ViewFile/Item/559",
-      "named_parties": []
+      "named_parties": [],
+      "address": "2018 BEN GIFFORD CT",
+      "units": 1,
+      "valuation": 331416.33,
+      "county": "Latah",
+      "city": "Moscow",
+      "jobsite_area": null,
+      "geography_source_url": "https://www.ci.moscow.id.us/ArchiveCenter/ViewFile/Item/559",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Moscow Monthly Building Permits Issued",
+          "source_url": "https://www.ci.moscow.id.us/ArchiveCenter/ViewFile/Item/559",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "City of Moscow Monthly Building Permits Issued",
+          "source_url": "https://www.ci.moscow.id.us/ArchiveCenter/ViewFile/Item/559",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Moscow Monthly Building Permits Issued",
+          "source_url": "https://www.ci.moscow.id.us/ArchiveCenter/ViewFile/Item/559",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MOSCOW:BLD2026-0856",
@@ -146,7 +406,33 @@
       "issue_date": "2026-09-30",
       "project_name": null,
       "source_url": "https://www.ci.moscow.id.us/ArchiveCenter/ViewFile/Item/556",
-      "named_parties": []
+      "named_parties": [],
+      "address": "2818 CYPRUS CT",
+      "units": 1,
+      "valuation": 396565.35,
+      "county": "Latah",
+      "city": "Moscow",
+      "jobsite_area": null,
+      "geography_source_url": "https://www.ci.moscow.id.us/ArchiveCenter/ViewFile/Item/556",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Moscow Monthly Building Permits Issued",
+          "source_url": "https://www.ci.moscow.id.us/ArchiveCenter/ViewFile/Item/556",
+          "basis": "exact_opportunity_match"
+        },
+        "units": {
+          "source_name": "City of Moscow Monthly Building Permits Issued",
+          "source_url": "https://www.ci.moscow.id.us/ArchiveCenter/ViewFile/Item/556",
+          "basis": "exact_opportunity_match"
+        },
+        "valuation": {
+          "source_name": "City of Moscow Monthly Building Permits Issued",
+          "source_url": "https://www.ci.moscow.id.us/ArchiveCenter/ViewFile/Item/556",
+          "basis": "exact_opportunity_match"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MOSCOW:BLD2026-0929",
@@ -159,7 +445,33 @@
       "issue_date": "2026-10-14",
       "project_name": null,
       "source_url": "https://www.ci.moscow.id.us/ArchiveCenter/ViewFile/Item/558",
-      "named_parties": []
+      "named_parties": [],
+      "address": "1001 N POLK ST",
+      "units": 2,
+      "valuation": 402408.85,
+      "county": "Latah",
+      "city": "Moscow",
+      "jobsite_area": null,
+      "geography_source_url": "https://www.ci.moscow.id.us/ArchiveCenter/ViewFile/Item/558",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Moscow Monthly Building Permits Issued",
+          "source_url": "https://www.ci.moscow.id.us/ArchiveCenter/ViewFile/Item/558",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "City of Moscow Monthly Building Permits Issued",
+          "source_url": "https://www.ci.moscow.id.us/ArchiveCenter/ViewFile/Item/558",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Moscow Monthly Building Permits Issued",
+          "source_url": "https://www.ci.moscow.id.us/ArchiveCenter/ViewFile/Item/558",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MOSCOW:BLD2026-0930",
@@ -172,7 +484,33 @@
       "issue_date": "2026-09-23",
       "project_name": null,
       "source_url": "https://www.ci.moscow.id.us/ArchiveCenter/ViewFile/Item/556",
-      "named_parties": []
+      "named_parties": [],
+      "address": "2143 BLOOM AVE",
+      "units": 12,
+      "valuation": 2459016.81,
+      "county": "Latah",
+      "city": "Moscow",
+      "jobsite_area": null,
+      "geography_source_url": "https://www.ci.moscow.id.us/ArchiveCenter/ViewFile/Item/556",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Moscow Monthly Building Permits Issued",
+          "source_url": "https://www.ci.moscow.id.us/ArchiveCenter/ViewFile/Item/556",
+          "basis": "exact_opportunity_match"
+        },
+        "units": {
+          "source_name": "City of Moscow Monthly Building Permits Issued",
+          "source_url": "https://www.ci.moscow.id.us/ArchiveCenter/ViewFile/Item/556",
+          "basis": "exact_opportunity_match"
+        },
+        "valuation": {
+          "source_name": "City of Moscow Monthly Building Permits Issued",
+          "source_url": "https://www.ci.moscow.id.us/ArchiveCenter/ViewFile/Item/556",
+          "basis": "exact_opportunity_match"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MOSCOW:BLD2026-1011",
@@ -185,7 +523,33 @@
       "issue_date": "2026-10-27",
       "project_name": null,
       "source_url": "https://www.ci.moscow.id.us/ArchiveCenter/ViewFile/Item/558",
-      "named_parties": []
+      "named_parties": [],
+      "address": "1130 CHELSEA CT",
+      "units": 2,
+      "valuation": 1340066.1,
+      "county": "Latah",
+      "city": "Moscow",
+      "jobsite_area": null,
+      "geography_source_url": "https://www.ci.moscow.id.us/ArchiveCenter/ViewFile/Item/558",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Moscow Monthly Building Permits Issued",
+          "source_url": "https://www.ci.moscow.id.us/ArchiveCenter/ViewFile/Item/558",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "City of Moscow Monthly Building Permits Issued",
+          "source_url": "https://www.ci.moscow.id.us/ArchiveCenter/ViewFile/Item/558",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Moscow Monthly Building Permits Issued",
+          "source_url": "https://www.ci.moscow.id.us/ArchiveCenter/ViewFile/Item/558",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MOSCOW:BLD2026-1026",
@@ -198,7 +562,33 @@
       "issue_date": "2026-10-21",
       "project_name": null,
       "source_url": "https://www.ci.moscow.id.us/ArchiveCenter/ViewFile/Item/558",
-      "named_parties": []
+      "named_parties": [],
+      "address": "2137 BLOOM AVE",
+      "units": 12,
+      "valuation": 2159825.62,
+      "county": "Latah",
+      "city": "Moscow",
+      "jobsite_area": null,
+      "geography_source_url": "https://www.ci.moscow.id.us/ArchiveCenter/ViewFile/Item/558",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Moscow Monthly Building Permits Issued",
+          "source_url": "https://www.ci.moscow.id.us/ArchiveCenter/ViewFile/Item/558",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "City of Moscow Monthly Building Permits Issued",
+          "source_url": "https://www.ci.moscow.id.us/ArchiveCenter/ViewFile/Item/558",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Moscow Monthly Building Permits Issued",
+          "source_url": "https://www.ci.moscow.id.us/ArchiveCenter/ViewFile/Item/558",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MOSCOW:BLD2026-1032",
@@ -211,7 +601,33 @@
       "issue_date": "2026-10-28",
       "project_name": null,
       "source_url": "https://www.ci.moscow.id.us/ArchiveCenter/ViewFile/Item/558",
-      "named_parties": []
+      "named_parties": [],
+      "address": "1124 EDINGTON AVE",
+      "units": 1,
+      "valuation": 477832.33,
+      "county": "Latah",
+      "city": "Moscow",
+      "jobsite_area": null,
+      "geography_source_url": "https://www.ci.moscow.id.us/ArchiveCenter/ViewFile/Item/558",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Moscow Monthly Building Permits Issued",
+          "source_url": "https://www.ci.moscow.id.us/ArchiveCenter/ViewFile/Item/558",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "City of Moscow Monthly Building Permits Issued",
+          "source_url": "https://www.ci.moscow.id.us/ArchiveCenter/ViewFile/Item/558",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Moscow Monthly Building Permits Issued",
+          "source_url": "https://www.ci.moscow.id.us/ArchiveCenter/ViewFile/Item/558",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MOSCOW:BLD2026-1051",
@@ -224,7 +640,33 @@
       "issue_date": "2026-11-24",
       "project_name": null,
       "source_url": "https://www.ci.moscow.id.us/ArchiveCenter/ViewFile/Item/559",
-      "named_parties": []
+      "named_parties": [],
+      "address": "2520 CHESTERTON DR",
+      "units": 1,
+      "valuation": 323589.78,
+      "county": "Latah",
+      "city": "Moscow",
+      "jobsite_area": null,
+      "geography_source_url": "https://www.ci.moscow.id.us/ArchiveCenter/ViewFile/Item/559",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Moscow Monthly Building Permits Issued",
+          "source_url": "https://www.ci.moscow.id.us/ArchiveCenter/ViewFile/Item/559",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "City of Moscow Monthly Building Permits Issued",
+          "source_url": "https://www.ci.moscow.id.us/ArchiveCenter/ViewFile/Item/559",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Moscow Monthly Building Permits Issued",
+          "source_url": "https://www.ci.moscow.id.us/ArchiveCenter/ViewFile/Item/559",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:MOSCOW:BLD2026-1120",
@@ -237,7 +679,33 @@
       "issue_date": "2026-11-17",
       "project_name": null,
       "source_url": "https://www.ci.moscow.id.us/ArchiveCenter/ViewFile/Item/559",
-      "named_parties": []
+      "named_parties": [],
+      "address": "2131 BLOOM AVE",
+      "units": 24,
+      "valuation": 2604707.24,
+      "county": "Latah",
+      "city": "Moscow",
+      "jobsite_area": null,
+      "geography_source_url": "https://www.ci.moscow.id.us/ArchiveCenter/ViewFile/Item/559",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Moscow Monthly Building Permits Issued",
+          "source_url": "https://www.ci.moscow.id.us/ArchiveCenter/ViewFile/Item/559",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "City of Moscow Monthly Building Permits Issued",
+          "source_url": "https://www.ci.moscow.id.us/ArchiveCenter/ViewFile/Item/559",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Moscow Monthly Building Permits Issued",
+          "source_url": "https://www.ci.moscow.id.us/ArchiveCenter/ViewFile/Item/559",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     }
   ]
 }

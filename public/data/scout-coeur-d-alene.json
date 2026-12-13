@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T00:48:06+00:00",
+  "generated_at": "2026-12-13T04:14:29+00:00",
   "issuer": "Coeur d'Alene",
   "issue_date_start": "2026-09-14",
   "issue_date_end": "2026-12-12",
@@ -16,7 +16,17 @@
       "issue_date": "2026-10-19",
       "project_name": null,
       "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
-      "named_parties": []
+      "named_parties": [],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Kootenai",
+      "city": "Coeur d'Alene",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+      "field_evidence": null,
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:COEUR D'ALENE:151515-B",
@@ -29,7 +39,28 @@
       "issue_date": "2026-10-23",
       "project_name": null,
       "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
-      "named_parties": []
+      "named_parties": [],
+      "address": "1511 N LINCOLN WY",
+      "units": null,
+      "valuation": 225000.0,
+      "county": "Kootenai",
+      "city": "Coeur d'Alene",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+      "field_evidence": {
+        "address": {
+          "source_name": "Coeur d'Alene Issued Permits",
+          "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+          "basis": "exact_opportunity_match"
+        },
+        "valuation": {
+          "source_name": "Coeur d'Alene Issued Permits",
+          "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+          "basis": "exact_opportunity_match"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:COEUR D'ALENE:151593-B",
@@ -42,7 +73,17 @@
       "issue_date": "2026-10-27",
       "project_name": null,
       "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
-      "named_parties": []
+      "named_parties": [],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Kootenai",
+      "city": "Coeur d'Alene",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+      "field_evidence": null,
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:COEUR D'ALENE:151647-B",
@@ -55,7 +96,28 @@
       "issue_date": "2026-11-18",
       "project_name": null,
       "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
-      "named_parties": []
+      "named_parties": [],
+      "address": "1003 W LACROSSE AVE",
+      "units": null,
+      "valuation": 420935.0,
+      "county": "Kootenai",
+      "city": "Coeur d'Alene",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+      "field_evidence": {
+        "address": {
+          "source_name": "Coeur d'Alene Issued Permits",
+          "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Coeur d'Alene Issued Permits",
+          "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:COEUR D'ALENE:151705-B",
@@ -68,7 +130,17 @@
       "issue_date": "2026-10-23",
       "project_name": null,
       "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
-      "named_parties": []
+      "named_parties": [],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Kootenai",
+      "city": "Coeur d'Alene",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+      "field_evidence": null,
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:COEUR D'ALENE:151716-B",
@@ -81,7 +153,28 @@
       "issue_date": "2026-11-12",
       "project_name": null,
       "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
-      "named_parties": []
+      "named_parties": [],
+      "address": "508 W WALNUT AVE",
+      "units": null,
+      "valuation": 125000.0,
+      "county": "Kootenai",
+      "city": "Coeur d'Alene",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+      "field_evidence": {
+        "address": {
+          "source_name": "Coeur d'Alene Issued Permits",
+          "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Coeur d'Alene Issued Permits",
+          "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:COEUR D'ALENE:151719-B",
@@ -94,7 +187,28 @@
       "issue_date": "2026-11-12",
       "project_name": null,
       "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
-      "named_parties": []
+      "named_parties": [],
+      "address": "504 W WALNUT AVE",
+      "units": null,
+      "valuation": 125000.0,
+      "county": "Kootenai",
+      "city": "Coeur d'Alene",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+      "field_evidence": {
+        "address": {
+          "source_name": "Coeur d'Alene Issued Permits",
+          "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Coeur d'Alene Issued Permits",
+          "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:COEUR D'ALENE:151720-B",
@@ -107,7 +221,17 @@
       "issue_date": "2026-10-23",
       "project_name": null,
       "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
-      "named_parties": []
+      "named_parties": [],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Kootenai",
+      "city": "Coeur d'Alene",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+      "field_evidence": null,
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:COEUR D'ALENE:151850-B",
@@ -120,7 +244,17 @@
       "issue_date": "2026-10-20",
       "project_name": null,
       "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
-      "named_parties": []
+      "named_parties": [],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Kootenai",
+      "city": "Coeur d'Alene",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+      "field_evidence": null,
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:COEUR D'ALENE:152480-B",
@@ -133,7 +267,28 @@
       "issue_date": "2026-11-02",
       "project_name": null,
       "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
-      "named_parties": []
+      "named_parties": [],
+      "address": "559 W AQUA AVE",
+      "units": null,
+      "valuation": 2200000.0,
+      "county": "Kootenai",
+      "city": "Coeur d'Alene",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+      "field_evidence": {
+        "address": {
+          "source_name": "Coeur d'Alene Issued Permits",
+          "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Coeur d'Alene Issued Permits",
+          "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:COEUR D'ALENE:152657-B",
@@ -146,7 +301,28 @@
       "issue_date": "2026-11-05",
       "project_name": null,
       "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
-      "named_parties": []
+      "named_parties": [],
+      "address": "414 S 11TH ST",
+      "units": null,
+      "valuation": 35000.0,
+      "county": "Kootenai",
+      "city": "Coeur d'Alene",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+      "field_evidence": {
+        "address": {
+          "source_name": "Coeur d'Alene Issued Permits",
+          "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Coeur d'Alene Issued Permits",
+          "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:COEUR D'ALENE:152713-B",
@@ -159,7 +335,28 @@
       "issue_date": "2026-11-16",
       "project_name": null,
       "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
-      "named_parties": []
+      "named_parties": [],
+      "address": "1019 E LAKESIDE AVE",
+      "units": null,
+      "valuation": 350000.0,
+      "county": "Kootenai",
+      "city": "Coeur d'Alene",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+      "field_evidence": {
+        "address": {
+          "source_name": "Coeur d'Alene Issued Permits",
+          "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Coeur d'Alene Issued Permits",
+          "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:COEUR D'ALENE:152986-B",
@@ -172,7 +369,28 @@
       "issue_date": "2026-12-04",
       "project_name": null,
       "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
-      "named_parties": []
+      "named_parties": [],
+      "address": "3653 E SKY HARBOR DR",
+      "units": null,
+      "valuation": 400000.0,
+      "county": "Kootenai",
+      "city": "Coeur d'Alene",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+      "field_evidence": {
+        "address": {
+          "source_name": "Coeur d'Alene Issued Permits",
+          "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Coeur d'Alene Issued Permits",
+          "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:COEUR D'ALENE:153049-B",
@@ -185,7 +403,28 @@
       "issue_date": "2026-11-12",
       "project_name": null,
       "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
-      "named_parties": []
+      "named_parties": [],
+      "address": "1401 E LAKESHORE DR",
+      "units": null,
+      "valuation": 4500000.0,
+      "county": "Kootenai",
+      "city": "Coeur d'Alene",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+      "field_evidence": {
+        "address": {
+          "source_name": "Coeur d'Alene Issued Permits",
+          "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Coeur d'Alene Issued Permits",
+          "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:COEUR D'ALENE:153070-B",
@@ -198,7 +437,28 @@
       "issue_date": "2026-10-23",
       "project_name": null,
       "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
-      "named_parties": []
+      "named_parties": [],
+      "address": "954 W GROVE WY",
+      "units": null,
+      "valuation": 941059.22,
+      "county": "Kootenai",
+      "city": "Coeur d'Alene",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+      "field_evidence": {
+        "address": {
+          "source_name": "Coeur d'Alene Issued Permits",
+          "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+          "basis": "exact_opportunity_match"
+        },
+        "valuation": {
+          "source_name": "Coeur d'Alene Issued Permits",
+          "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+          "basis": "exact_opportunity_match"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:COEUR D'ALENE:153130-B",
@@ -211,7 +471,28 @@
       "issue_date": "2026-11-24",
       "project_name": null,
       "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
-      "named_parties": []
+      "named_parties": [],
+      "address": "4971 N ATLAS",
+      "units": null,
+      "valuation": 100000.0,
+      "county": "Kootenai",
+      "city": "Coeur d'Alene",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+      "field_evidence": {
+        "address": {
+          "source_name": "Coeur d'Alene Issued Permits",
+          "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Coeur d'Alene Issued Permits",
+          "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:COEUR D'ALENE:153169-B",
@@ -224,7 +505,28 @@
       "issue_date": "2026-11-12",
       "project_name": null,
       "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
-      "named_parties": []
+      "named_parties": [],
+      "address": "1404 E SHERMAN AVE",
+      "units": null,
+      "valuation": 25000.0,
+      "county": "Kootenai",
+      "city": "Coeur d'Alene",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+      "field_evidence": {
+        "address": {
+          "source_name": "Coeur d'Alene Issued Permits",
+          "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Coeur d'Alene Issued Permits",
+          "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:COEUR D'ALENE:153192-B",
@@ -237,7 +539,17 @@
       "issue_date": "2026-10-26",
       "project_name": null,
       "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
-      "named_parties": []
+      "named_parties": [],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Kootenai",
+      "city": "Coeur d'Alene",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+      "field_evidence": null,
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:COEUR D'ALENE:153214-B",
@@ -250,7 +562,17 @@
       "issue_date": "2026-10-16",
       "project_name": null,
       "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
-      "named_parties": []
+      "named_parties": [],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Kootenai",
+      "city": "Coeur d'Alene",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+      "field_evidence": null,
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:COEUR D'ALENE:153296-B",
@@ -263,7 +585,17 @@
       "issue_date": "2026-10-26",
       "project_name": null,
       "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
-      "named_parties": []
+      "named_parties": [],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Kootenai",
+      "city": "Coeur d'Alene",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+      "field_evidence": null,
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:COEUR D'ALENE:153299-B",
@@ -276,7 +608,28 @@
       "issue_date": "2026-11-13",
       "project_name": null,
       "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
-      "named_parties": []
+      "named_parties": [],
+      "address": "2429 W VICTOR LP",
+      "units": null,
+      "valuation": 15000.0,
+      "county": "Kootenai",
+      "city": "Coeur d'Alene",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+      "field_evidence": {
+        "address": {
+          "source_name": "Coeur d'Alene Issued Permits",
+          "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Coeur d'Alene Issued Permits",
+          "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:COEUR D'ALENE:153314-B",
@@ -289,7 +642,28 @@
       "issue_date": "2026-11-13",
       "project_name": null,
       "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
-      "named_parties": []
+      "named_parties": [],
+      "address": "4592 N BARDWELL DR",
+      "units": null,
+      "valuation": 15000.0,
+      "county": "Kootenai",
+      "city": "Coeur d'Alene",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+      "field_evidence": {
+        "address": {
+          "source_name": "Coeur d'Alene Issued Permits",
+          "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Coeur d'Alene Issued Permits",
+          "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:COEUR D'ALENE:153325-B",
@@ -302,7 +676,17 @@
       "issue_date": "2026-10-28",
       "project_name": null,
       "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
-      "named_parties": []
+      "named_parties": [],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Kootenai",
+      "city": "Coeur d'Alene",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+      "field_evidence": null,
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:COEUR D'ALENE:153357-B",
@@ -315,7 +699,28 @@
       "issue_date": "2026-11-24",
       "project_name": null,
       "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
-      "named_parties": []
+      "named_parties": [],
+      "address": "1001 W EMMA AVE",
+      "units": null,
+      "valuation": 500000.0,
+      "county": "Kootenai",
+      "city": "Coeur d'Alene",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+      "field_evidence": {
+        "address": {
+          "source_name": "Coeur d'Alene Issued Permits",
+          "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Coeur d'Alene Issued Permits",
+          "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:COEUR D'ALENE:153368-B",
@@ -328,7 +733,17 @@
       "issue_date": "2026-10-28",
       "project_name": null,
       "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
-      "named_parties": []
+      "named_parties": [],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Kootenai",
+      "city": "Coeur d'Alene",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+      "field_evidence": null,
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:COEUR D'ALENE:153383-B",
@@ -341,7 +756,17 @@
       "issue_date": "2026-10-26",
       "project_name": null,
       "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
-      "named_parties": []
+      "named_parties": [],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Kootenai",
+      "city": "Coeur d'Alene",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+      "field_evidence": null,
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:COEUR D'ALENE:153405-B",
@@ -354,7 +779,17 @@
       "issue_date": "2026-10-23",
       "project_name": null,
       "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
-      "named_parties": []
+      "named_parties": [],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Kootenai",
+      "city": "Coeur d'Alene",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+      "field_evidence": null,
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:COEUR D'ALENE:153418-B",
@@ -367,7 +802,17 @@
       "issue_date": "2026-10-27",
       "project_name": null,
       "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
-      "named_parties": []
+      "named_parties": [],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Kootenai",
+      "city": "Coeur d'Alene",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+      "field_evidence": null,
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:COEUR D'ALENE:153425-B",
@@ -380,7 +825,28 @@
       "issue_date": "2026-12-10",
       "project_name": null,
       "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
-      "named_parties": []
+      "named_parties": [],
+      "address": "1456 E LANEY ST",
+      "units": null,
+      "valuation": 1434939.0,
+      "county": "Kootenai",
+      "city": "Coeur d'Alene",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+      "field_evidence": {
+        "address": {
+          "source_name": "Coeur d'Alene Issued Permits",
+          "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Coeur d'Alene Issued Permits",
+          "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:COEUR D'ALENE:153426-B",
@@ -393,7 +859,28 @@
       "issue_date": "2026-12-10",
       "project_name": null,
       "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
-      "named_parties": []
+      "named_parties": [],
+      "address": "1420 E LANEY CT",
+      "units": null,
+      "valuation": 1434399.0,
+      "county": "Kootenai",
+      "city": "Coeur d'Alene",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+      "field_evidence": {
+        "address": {
+          "source_name": "Coeur d'Alene Issued Permits",
+          "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Coeur d'Alene Issued Permits",
+          "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:COEUR D'ALENE:153440-B",
@@ -406,7 +893,17 @@
       "issue_date": "2026-10-16",
       "project_name": null,
       "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
-      "named_parties": []
+      "named_parties": [],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Kootenai",
+      "city": "Coeur d'Alene",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+      "field_evidence": null,
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:COEUR D'ALENE:153447-B",
@@ -419,7 +916,17 @@
       "issue_date": "2026-10-21",
       "project_name": null,
       "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
-      "named_parties": []
+      "named_parties": [],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Kootenai",
+      "city": "Coeur d'Alene",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+      "field_evidence": null,
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:COEUR D'ALENE:153495-B",
@@ -432,7 +939,17 @@
       "issue_date": "2026-10-21",
       "project_name": null,
       "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
-      "named_parties": []
+      "named_parties": [],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Kootenai",
+      "city": "Coeur d'Alene",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+      "field_evidence": null,
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:COEUR D'ALENE:153506-B",
@@ -445,7 +962,17 @@
       "issue_date": "2026-10-16",
       "project_name": null,
       "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
-      "named_parties": []
+      "named_parties": [],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Kootenai",
+      "city": "Coeur d'Alene",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+      "field_evidence": null,
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:COEUR D'ALENE:153516-B",
@@ -458,7 +985,17 @@
       "issue_date": "2026-10-26",
       "project_name": null,
       "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
-      "named_parties": []
+      "named_parties": [],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Kootenai",
+      "city": "Coeur d'Alene",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+      "field_evidence": null,
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:COEUR D'ALENE:153517-B",
@@ -471,7 +1008,17 @@
       "issue_date": "2026-10-26",
       "project_name": null,
       "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
-      "named_parties": []
+      "named_parties": [],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Kootenai",
+      "city": "Coeur d'Alene",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+      "field_evidence": null,
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:COEUR D'ALENE:153526-B",
@@ -484,7 +1031,17 @@
       "issue_date": "2026-10-19",
       "project_name": null,
       "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
-      "named_parties": []
+      "named_parties": [],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Kootenai",
+      "city": "Coeur d'Alene",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+      "field_evidence": null,
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:COEUR D'ALENE:153528-B",
@@ -497,7 +1054,17 @@
       "issue_date": "2026-10-21",
       "project_name": null,
       "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
-      "named_parties": []
+      "named_parties": [],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Kootenai",
+      "city": "Coeur d'Alene",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+      "field_evidence": null,
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:COEUR D'ALENE:153534-B",
@@ -510,7 +1077,28 @@
       "issue_date": "2026-11-19",
       "project_name": null,
       "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
-      "named_parties": []
+      "named_parties": [],
+      "address": "4403 W SPIERS AVE",
+      "units": null,
+      "valuation": 85290.0,
+      "county": "Kootenai",
+      "city": "Coeur d'Alene",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+      "field_evidence": {
+        "address": {
+          "source_name": "Coeur d'Alene Issued Permits",
+          "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Coeur d'Alene Issued Permits",
+          "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:COEUR D'ALENE:153566-B",
@@ -523,7 +1111,17 @@
       "issue_date": "2026-10-29",
       "project_name": null,
       "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
-      "named_parties": []
+      "named_parties": [],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Kootenai",
+      "city": "Coeur d'Alene",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+      "field_evidence": null,
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:COEUR D'ALENE:153602-B",
@@ -536,7 +1134,28 @@
       "issue_date": "2026-10-30",
       "project_name": null,
       "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
-      "named_parties": []
+      "named_parties": [],
+      "address": "7400 N GIRARD CIR",
+      "units": null,
+      "valuation": 460285.0,
+      "county": "Kootenai",
+      "city": "Coeur d'Alene",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+      "field_evidence": {
+        "address": {
+          "source_name": "Coeur d'Alene Issued Permits",
+          "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Coeur d'Alene Issued Permits",
+          "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:COEUR D'ALENE:153612-B",
@@ -549,7 +1168,17 @@
       "issue_date": "2026-10-27",
       "project_name": null,
       "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
-      "named_parties": []
+      "named_parties": [],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Kootenai",
+      "city": "Coeur d'Alene",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+      "field_evidence": null,
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:COEUR D'ALENE:153615-B",
@@ -562,7 +1191,28 @@
       "issue_date": "2026-12-07",
       "project_name": null,
       "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
-      "named_parties": []
+      "named_parties": [],
+      "address": "1134 N 7TH ST",
+      "units": null,
+      "valuation": 1000000.0,
+      "county": "Kootenai",
+      "city": "Coeur d'Alene",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+      "field_evidence": {
+        "address": {
+          "source_name": "Coeur d'Alene Issued Permits",
+          "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Coeur d'Alene Issued Permits",
+          "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:COEUR D'ALENE:153622-B",
@@ -575,7 +1225,28 @@
       "issue_date": "2026-11-04",
       "project_name": null,
       "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
-      "named_parties": []
+      "named_parties": [],
+      "address": "612 S 14TH ST",
+      "units": null,
+      "valuation": 6850.0,
+      "county": "Kootenai",
+      "city": "Coeur d'Alene",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+      "field_evidence": {
+        "address": {
+          "source_name": "Coeur d'Alene Issued Permits",
+          "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Coeur d'Alene Issued Permits",
+          "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:COEUR D'ALENE:153639-B",
@@ -588,7 +1259,17 @@
       "issue_date": "2026-10-27",
       "project_name": null,
       "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
-      "named_parties": []
+      "named_parties": [],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Kootenai",
+      "city": "Coeur d'Alene",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+      "field_evidence": null,
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:COEUR D'ALENE:153640-B",
@@ -601,7 +1282,17 @@
       "issue_date": "2026-10-22",
       "project_name": null,
       "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
-      "named_parties": []
+      "named_parties": [],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Kootenai",
+      "city": "Coeur d'Alene",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+      "field_evidence": null,
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:COEUR D'ALENE:153642-B",
@@ -614,7 +1305,17 @@
       "issue_date": "2026-10-22",
       "project_name": null,
       "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
-      "named_parties": []
+      "named_parties": [],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Kootenai",
+      "city": "Coeur d'Alene",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+      "field_evidence": null,
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:COEUR D'ALENE:153643-B",
@@ -627,7 +1328,17 @@
       "issue_date": "2026-10-22",
       "project_name": null,
       "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
-      "named_parties": []
+      "named_parties": [],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Kootenai",
+      "city": "Coeur d'Alene",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+      "field_evidence": null,
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:COEUR D'ALENE:153648-B",
@@ -640,7 +1351,28 @@
       "issue_date": "2026-12-04",
       "project_name": null,
       "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
-      "named_parties": []
+      "named_parties": [],
+      "address": "3856 N SCHREIBER WY",
+      "units": null,
+      "valuation": 249000.0,
+      "county": "Kootenai",
+      "city": "Coeur d'Alene",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+      "field_evidence": {
+        "address": {
+          "source_name": "Coeur d'Alene Issued Permits",
+          "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Coeur d'Alene Issued Permits",
+          "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:COEUR D'ALENE:153649-B",
@@ -653,7 +1385,17 @@
       "issue_date": "2026-10-23",
       "project_name": null,
       "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
-      "named_parties": []
+      "named_parties": [],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Kootenai",
+      "city": "Coeur d'Alene",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+      "field_evidence": null,
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:COEUR D'ALENE:153654-B",
@@ -666,7 +1408,28 @@
       "issue_date": "2026-11-23",
       "project_name": null,
       "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
-      "named_parties": []
+      "named_parties": [],
+      "address": "1523 E HARRISON AVE",
+      "units": null,
+      "valuation": 8619.0,
+      "county": "Kootenai",
+      "city": "Coeur d'Alene",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+      "field_evidence": {
+        "address": {
+          "source_name": "Coeur d'Alene Issued Permits",
+          "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Coeur d'Alene Issued Permits",
+          "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:COEUR D'ALENE:153660-B",
@@ -679,7 +1442,28 @@
       "issue_date": "2026-11-25",
       "project_name": null,
       "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
-      "named_parties": []
+      "named_parties": [],
+      "address": "7372 N GIRARD CIR",
+      "units": null,
+      "valuation": 438200.0,
+      "county": "Kootenai",
+      "city": "Coeur d'Alene",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+      "field_evidence": {
+        "address": {
+          "source_name": "Coeur d'Alene Issued Permits",
+          "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Coeur d'Alene Issued Permits",
+          "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:COEUR D'ALENE:153665-B",
@@ -692,7 +1476,17 @@
       "issue_date": "2026-10-26",
       "project_name": null,
       "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
-      "named_parties": []
+      "named_parties": [],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Kootenai",
+      "city": "Coeur d'Alene",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+      "field_evidence": null,
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:COEUR D'ALENE:153669-B",
@@ -705,7 +1499,17 @@
       "issue_date": "2026-10-29",
       "project_name": null,
       "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
-      "named_parties": []
+      "named_parties": [],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Kootenai",
+      "city": "Coeur d'Alene",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+      "field_evidence": null,
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:COEUR D'ALENE:153675-B",
@@ -718,7 +1522,17 @@
       "issue_date": "2026-10-28",
       "project_name": null,
       "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
-      "named_parties": []
+      "named_parties": [],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Kootenai",
+      "city": "Coeur d'Alene",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+      "field_evidence": null,
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:COEUR D'ALENE:153680-B",
@@ -731,7 +1545,28 @@
       "issue_date": "2026-11-17",
       "project_name": null,
       "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
-      "named_parties": []
+      "named_parties": [],
+      "address": "2200 N IRONWOOD PL",
+      "units": null,
+      "valuation": 75000.0,
+      "county": "Kootenai",
+      "city": "Coeur d'Alene",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+      "field_evidence": {
+        "address": {
+          "source_name": "Coeur d'Alene Issued Permits",
+          "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Coeur d'Alene Issued Permits",
+          "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:COEUR D'ALENE:153689-B",
@@ -744,7 +1579,17 @@
       "issue_date": "2026-10-29",
       "project_name": null,
       "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
-      "named_parties": []
+      "named_parties": [],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Kootenai",
+      "city": "Coeur d'Alene",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+      "field_evidence": null,
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:COEUR D'ALENE:153696-B",
@@ -757,7 +1602,28 @@
       "issue_date": "2026-12-02",
       "project_name": null,
       "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
-      "named_parties": []
+      "named_parties": [],
+      "address": "1135 E FOREST PARK LN",
+      "units": null,
+      "valuation": 200000.0,
+      "county": "Kootenai",
+      "city": "Coeur d'Alene",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+      "field_evidence": {
+        "address": {
+          "source_name": "Coeur d'Alene Issued Permits",
+          "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Coeur d'Alene Issued Permits",
+          "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:COEUR D'ALENE:153716-B",
@@ -770,7 +1636,28 @@
       "issue_date": "2026-11-23",
       "project_name": null,
       "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
-      "named_parties": []
+      "named_parties": [],
+      "address": "1221 E COEUR D ALENE AVE",
+      "units": null,
+      "valuation": 90000.0,
+      "county": "Kootenai",
+      "city": "Coeur d'Alene",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+      "field_evidence": {
+        "address": {
+          "source_name": "Coeur d'Alene Issued Permits",
+          "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Coeur d'Alene Issued Permits",
+          "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:COEUR D'ALENE:153735-B",
@@ -783,7 +1670,28 @@
       "issue_date": "2026-11-03",
       "project_name": null,
       "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
-      "named_parties": []
+      "named_parties": [],
+      "address": "906 N ARMSTRONG DR",
+      "units": null,
+      "valuation": 11787.0,
+      "county": "Kootenai",
+      "city": "Coeur d'Alene",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+      "field_evidence": {
+        "address": {
+          "source_name": "Coeur d'Alene Issued Permits",
+          "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Coeur d'Alene Issued Permits",
+          "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:COEUR D'ALENE:153739-B",
@@ -796,7 +1704,28 @@
       "issue_date": "2026-12-01",
       "project_name": null,
       "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
-      "named_parties": []
+      "named_parties": [],
+      "address": "3601 E FALCON RIDGE CT",
+      "units": null,
+      "valuation": 10000.0,
+      "county": "Kootenai",
+      "city": "Coeur d'Alene",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+      "field_evidence": {
+        "address": {
+          "source_name": "Coeur d'Alene Issued Permits",
+          "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Coeur d'Alene Issued Permits",
+          "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:COEUR D'ALENE:153750-B",
@@ -809,7 +1738,28 @@
       "issue_date": "2026-12-04",
       "project_name": null,
       "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
-      "named_parties": []
+      "named_parties": [],
+      "address": "1005 E LAKESIDE AVE",
+      "units": null,
+      "valuation": 100000.0,
+      "county": "Kootenai",
+      "city": "Coeur d'Alene",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+      "field_evidence": {
+        "address": {
+          "source_name": "Coeur d'Alene Issued Permits",
+          "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Coeur d'Alene Issued Permits",
+          "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:COEUR D'ALENE:153756-B",
@@ -822,7 +1772,28 @@
       "issue_date": "2026-11-25",
       "project_name": null,
       "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
-      "named_parties": []
+      "named_parties": [],
+      "address": "1416 N 9TH ST",
+      "units": null,
+      "valuation": 10000.0,
+      "county": "Kootenai",
+      "city": "Coeur d'Alene",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+      "field_evidence": {
+        "address": {
+          "source_name": "Coeur d'Alene Issued Permits",
+          "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Coeur d'Alene Issued Permits",
+          "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:COEUR D'ALENE:153767-B",
@@ -835,7 +1806,28 @@
       "issue_date": "2026-11-09",
       "project_name": null,
       "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
-      "named_parties": []
+      "named_parties": [],
+      "address": "5705 N LACHAISE LN",
+      "units": null,
+      "valuation": 10000.0,
+      "county": "Kootenai",
+      "city": "Coeur d'Alene",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+      "field_evidence": {
+        "address": {
+          "source_name": "Coeur d'Alene Issued Permits",
+          "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Coeur d'Alene Issued Permits",
+          "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:COEUR D'ALENE:153777-B",
@@ -848,7 +1840,28 @@
       "issue_date": "2026-11-13",
       "project_name": null,
       "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
-      "named_parties": []
+      "named_parties": [],
+      "address": "1102 E TITUS CT",
+      "units": null,
+      "valuation": 9597.88,
+      "county": "Kootenai",
+      "city": "Coeur d'Alene",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+      "field_evidence": {
+        "address": {
+          "source_name": "Coeur d'Alene Issued Permits",
+          "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Coeur d'Alene Issued Permits",
+          "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:COEUR D'ALENE:153778-B",
@@ -861,7 +1874,28 @@
       "issue_date": "2026-12-07",
       "project_name": null,
       "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
-      "named_parties": []
+      "named_parties": [],
+      "address": "3620 N 17TH ST",
+      "units": null,
+      "valuation": 260046.0,
+      "county": "Kootenai",
+      "city": "Coeur d'Alene",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+      "field_evidence": {
+        "address": {
+          "source_name": "Coeur d'Alene Issued Permits",
+          "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Coeur d'Alene Issued Permits",
+          "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:COEUR D'ALENE:153780-B",
@@ -874,7 +1908,28 @@
       "issue_date": "2026-11-19",
       "project_name": null,
       "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
-      "named_parties": []
+      "named_parties": [],
+      "address": "311 N FOREST DR",
+      "units": null,
+      "valuation": 20000.0,
+      "county": "Kootenai",
+      "city": "Coeur d'Alene",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+      "field_evidence": {
+        "address": {
+          "source_name": "Coeur d'Alene Issued Permits",
+          "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Coeur d'Alene Issued Permits",
+          "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:COEUR D'ALENE:153786-B",
@@ -887,7 +1942,28 @@
       "issue_date": "2026-11-13",
       "project_name": null,
       "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
-      "named_parties": []
+      "named_parties": [],
+      "address": "818 E BOYD AVE",
+      "units": null,
+      "valuation": 4341.68,
+      "county": "Kootenai",
+      "city": "Coeur d'Alene",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+      "field_evidence": {
+        "address": {
+          "source_name": "Coeur d'Alene Issued Permits",
+          "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Coeur d'Alene Issued Permits",
+          "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:COEUR D'ALENE:153809-B",
@@ -900,7 +1976,28 @@
       "issue_date": "2026-11-16",
       "project_name": null,
       "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
-      "named_parties": []
+      "named_parties": [],
+      "address": "4785 N TROY ST",
+      "units": null,
+      "valuation": 4944.67,
+      "county": "Kootenai",
+      "city": "Coeur d'Alene",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+      "field_evidence": {
+        "address": {
+          "source_name": "Coeur d'Alene Issued Permits",
+          "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Coeur d'Alene Issued Permits",
+          "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:COEUR D'ALENE:153811-B",
@@ -913,7 +2010,28 @@
       "issue_date": "2026-12-10",
       "project_name": null,
       "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
-      "named_parties": []
+      "named_parties": [],
+      "address": "1934 W GLANDOVEY DR",
+      "units": null,
+      "valuation": 616236.0,
+      "county": "Kootenai",
+      "city": "Coeur d'Alene",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+      "field_evidence": {
+        "address": {
+          "source_name": "Coeur d'Alene Issued Permits",
+          "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Coeur d'Alene Issued Permits",
+          "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:COEUR D'ALENE:153823-B",
@@ -926,7 +2044,28 @@
       "issue_date": "2026-11-19",
       "project_name": null,
       "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
-      "named_parties": []
+      "named_parties": [],
+      "address": "6296 N DESCARTES DR",
+      "units": null,
+      "valuation": 3373.44,
+      "county": "Kootenai",
+      "city": "Coeur d'Alene",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+      "field_evidence": {
+        "address": {
+          "source_name": "Coeur d'Alene Issued Permits",
+          "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Coeur d'Alene Issued Permits",
+          "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:COEUR D'ALENE:153825-B",
@@ -939,7 +2078,28 @@
       "issue_date": "2026-12-03",
       "project_name": null,
       "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
-      "named_parties": []
+      "named_parties": [],
+      "address": "3162 W VERSAILLES DR",
+      "units": null,
+      "valuation": 10096.0,
+      "county": "Kootenai",
+      "city": "Coeur d'Alene",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+      "field_evidence": {
+        "address": {
+          "source_name": "Coeur d'Alene Issued Permits",
+          "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Coeur d'Alene Issued Permits",
+          "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:COEUR D'ALENE:153860-B",
@@ -952,7 +2112,28 @@
       "issue_date": "2026-11-24",
       "project_name": null,
       "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
-      "named_parties": []
+      "named_parties": [],
+      "address": "2804 N 10TH PL",
+      "units": null,
+      "valuation": 40000.0,
+      "county": "Kootenai",
+      "city": "Coeur d'Alene",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+      "field_evidence": {
+        "address": {
+          "source_name": "Coeur d'Alene Issued Permits",
+          "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Coeur d'Alene Issued Permits",
+          "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:COEUR D'ALENE:153873-B",
@@ -965,7 +2146,28 @@
       "issue_date": "2026-11-25",
       "project_name": null,
       "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
-      "named_parties": []
+      "named_parties": [],
+      "address": "230 E KNOTTY PINE LN",
+      "units": null,
+      "valuation": 20779.0,
+      "county": "Kootenai",
+      "city": "Coeur d'Alene",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+      "field_evidence": {
+        "address": {
+          "source_name": "Coeur d'Alene Issued Permits",
+          "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Coeur d'Alene Issued Permits",
+          "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:COEUR D'ALENE:153877-B",
@@ -978,7 +2180,28 @@
       "issue_date": "2026-11-25",
       "project_name": null,
       "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
-      "named_parties": []
+      "named_parties": [],
+      "address": "747 N GOVERNMENT WY",
+      "units": null,
+      "valuation": 19787.49,
+      "county": "Kootenai",
+      "city": "Coeur d'Alene",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+      "field_evidence": {
+        "address": {
+          "source_name": "Coeur d'Alene Issued Permits",
+          "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Coeur d'Alene Issued Permits",
+          "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:COEUR D'ALENE:153886-B",
@@ -991,7 +2214,28 @@
       "issue_date": "2026-11-30",
       "project_name": null,
       "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
-      "named_parties": []
+      "named_parties": [],
+      "address": "2868 W MASTERS DR",
+      "units": null,
+      "valuation": 25281.0,
+      "county": "Kootenai",
+      "city": "Coeur d'Alene",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+      "field_evidence": {
+        "address": {
+          "source_name": "Coeur d'Alene Issued Permits",
+          "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Coeur d'Alene Issued Permits",
+          "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:COEUR D'ALENE:153888-B",
@@ -1004,7 +2248,28 @@
       "issue_date": "2026-12-10",
       "project_name": null,
       "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
-      "named_parties": []
+      "named_parties": [],
+      "address": "4580 W ENCLAVE WY",
+      "units": null,
+      "valuation": 422681.0,
+      "county": "Kootenai",
+      "city": "Coeur d'Alene",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+      "field_evidence": {
+        "address": {
+          "source_name": "Coeur d'Alene Issued Permits",
+          "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Coeur d'Alene Issued Permits",
+          "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:COEUR D'ALENE:153893-B",
@@ -1017,7 +2282,28 @@
       "issue_date": "2026-12-01",
       "project_name": null,
       "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
-      "named_parties": []
+      "named_parties": [],
+      "address": "5319 N PARKWOOD CIR",
+      "units": null,
+      "valuation": 11842.0,
+      "county": "Kootenai",
+      "city": "Coeur d'Alene",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+      "field_evidence": {
+        "address": {
+          "source_name": "Coeur d'Alene Issued Permits",
+          "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Coeur d'Alene Issued Permits",
+          "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:COEUR D'ALENE:153894-B",
@@ -1030,7 +2316,28 @@
       "issue_date": "2026-12-04",
       "project_name": null,
       "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
-      "named_parties": []
+      "named_parties": [],
+      "address": "7614 N WHEATFIELD DR",
+      "units": null,
+      "valuation": 75000.0,
+      "county": "Kootenai",
+      "city": "Coeur d'Alene",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+      "field_evidence": {
+        "address": {
+          "source_name": "Coeur d'Alene Issued Permits",
+          "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Coeur d'Alene Issued Permits",
+          "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:COEUR D'ALENE:153904-B",
@@ -1043,7 +2350,28 @@
       "issue_date": "2026-12-01",
       "project_name": null,
       "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
-      "named_parties": []
+      "named_parties": [],
+      "address": "610 N 11TH ST",
+      "units": null,
+      "valuation": 4669.37,
+      "county": "Kootenai",
+      "city": "Coeur d'Alene",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+      "field_evidence": {
+        "address": {
+          "source_name": "Coeur d'Alene Issued Permits",
+          "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Coeur d'Alene Issued Permits",
+          "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:COEUR D'ALENE:153911-B",
@@ -1056,7 +2384,28 @@
       "issue_date": "2026-12-08",
       "project_name": null,
       "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
-      "named_parties": []
+      "named_parties": [],
+      "address": "3904 N BROKEN ARROW RD",
+      "units": null,
+      "valuation": 6995.0,
+      "county": "Kootenai",
+      "city": "Coeur d'Alene",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+      "field_evidence": {
+        "address": {
+          "source_name": "Coeur d'Alene Issued Permits",
+          "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Coeur d'Alene Issued Permits",
+          "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     },
     {
       "key": "ID:COEUR D'ALENE:153951-B",
@@ -1069,7 +2418,28 @@
       "issue_date": "2026-12-09",
       "project_name": null,
       "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
-      "named_parties": []
+      "named_parties": [],
+      "address": "7740 N SWEET RIVER DR",
+      "units": null,
+      "valuation": 4879.87,
+      "county": "Kootenai",
+      "city": "Coeur d'Alene",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+      "field_evidence": {
+        "address": {
+          "source_name": "Coeur d'Alene Issued Permits",
+          "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Coeur d'Alene Issued Permits",
+          "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
     }
   ]
 }
