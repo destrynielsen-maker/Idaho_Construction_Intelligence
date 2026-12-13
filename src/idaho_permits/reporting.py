@@ -182,7 +182,11 @@ def reporting_report(statuses, observations, permits, original_ids, previous, no
             date_field = 'latest_planning_date' if kind == 'planning' else 'latest_issued_date'
             official_date = validated(status[date_field], today)
             reviewed = status['manual_review_at']
-            retained = status['records_seen'] if kind == 'planning' else sum(p.source_name in source_names for p in permits)
+            if kind == 'planning':
+                retained = status['records_seen']
+            else:
+                retained = status.get('progress_retained_records',
+                                      sum(p.source_name in source_names for p in permits))
             rows.append(dict(id=ident,label=label,mode='manual',coverage=status['note'],
                 last_attempt_at=reviewed,last_success_at=reviewed,latest_authoritative_date=official_date.isoformat(),
                 latest_date_kind=kind,date_provenance='manual_review',source_age_days=(today-official_date).days,

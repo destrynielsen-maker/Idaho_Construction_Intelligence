@@ -12,6 +12,8 @@ from zoneinfo import ZoneInfo
 
 from .collectors.bonneville import AGENDA_URL as BONNEVILLE_AGENDA_URL
 from .collectors.bonner_planning_reviewed import AGENDA_URL as BONNER_AGENDA_URL
+from .collectors.caldwell_reviewed import (REPORT_URL as CALDWELL_REPORT_URL, reviewed_new_residential_use,
+                                          reviewed_secondary_use_and_work)
 from .collectors.canyon_work import classify_canyon_work
 from .collectors.rexburg import AGENDA_URL as REXBURG_AGENDA_URL
 from .planning_case_evidence import attach_reviewed_planning_case_evidence
@@ -38,7 +40,9 @@ PARTY_ROLES = {'owner', 'developer', 'builder', 'general_contractor', 'contracto
                'licensed_professional', 'framing_contractor', 'manufacturer'}
 SOURCE_EVIDENCE_FIELDS = {'BP_ReceivedDate', 'BP_Building_Review_Result', 'BP_Building_Review_ResultDate',
                           'PemitIssued', 'PermitIssuedDate', 'BP_DateClosed', 'pdf_page', 'pdf_sha256', 'permit_type',
-                          'application_complete_date', 'site_address', 'BP_SubType', 'BP_Classficiation'}
+                          'application_complete_date', 'site_address', 'BP_SubType', 'BP_Classficiation',
+                          'caldwell_report_type', 'caldwell_report_subtype', 'caldwell_reported_units',
+                          'caldwell_reported_square_feet', 'caldwell_original_description'}
 DETAIL_FIELDS = ('address', 'units', 'valuation')
 JOBSITE_FIELDS = ('city', 'county', 'jobsite_area', 'geography_source_url')
 FIELD_BASES = {'exact_opportunity_match', 'source_reported'}
@@ -105,7 +109,7 @@ def _parties(values):
 def _evidence(values):
     if not isinstance(values, dict):
         raise ValueError('Expected a permit evidence object')
-    evidence = {key: _text(value, max_length=ADDRESS_LENGTH if key == 'site_address' else 240)
+    evidence = {key: _text(value, max_length=ADDRESS_LENGTH if key in {'site_address', 'caldwell_original_description'} else 240)
                 if value is not None else None for key, value in values.items() if key in SOURCE_EVIDENCE_FIELDS}
     if 'unit_count' in values:
         count = values['unit_count']
@@ -187,12 +191,25 @@ def _observed_detail_evidence(row):
     return evidence
 
 
-def _canyon_work_fields(row):
-    if (row['state'], row['issuer'], row['record_kind'], row['progress_evidence_version']) != (
-            'ID', 'Canyon County', 'building_permit', 'canyon-tracker-v1'):
+def _work_fields(row):
+    if row['state'] != 'ID' or row['record_kind'] != 'building_permit':
         return {}
-    evidence = row['source_evidence']
-    return classify_canyon_work(row['project_name'], evidence.get('BP_SubType'), evidence.get('BP_Classficiation'))
+    issuer, version = row['issuer'], row['progress_evidence_version']
+    if (issuer, version) == ('Canyon County', 'canyon-tracker-v1'):
+        evidence = row['source_evidence']
+        return classify_canyon_work(row['project_name'], evidence.get('BP_SubType'), evidence.get('BP_Classficiation'))
+    if ((issuer, version) == ('Caldwell', 'caldwell-reviewed-v1')
+            and row['source_url'] in {f'{CALDWELL_REPORT_URL}#page={page}' for page in (1, 16, 17, 18)}):
+        evidence = row['source_evidence']
+        if evidence.get('caldwell_report_type'):
+            scope = reviewed_secondary_use_and_work(
+                evidence['caldwell_report_type'], evidence['caldwell_report_subtype'],
+                evidence.get('permit_type'), evidence['caldwell_original_description'])
+            if scope:
+                return {'building_subtype': scope[0], 'work_scope': scope[1]}
+        elif use := reviewed_new_residential_use(row['project_name'], evidence.get('permit_type')):
+            return {'building_subtype': use, 'work_scope': 'new_construction'}
+    return {}
 
 
 def _permit(row, today):
@@ -239,7 +256,7 @@ def _permit(row, today):
     version = row.get('progress_evidence_version')
     result['progress_evidence_version'] = _text(version) if version is not None else None
     result.update(_optional_fields(row))
-    result.update(_canyon_work_fields(result))
+    result.update(_work_fields(result))
     attach_reviewed_planning_case_evidence(result)
     return result
 
@@ -350,7 +367,7 @@ def _refresh_row(old, row, now, *, complete):
     stored['changes'] = old['changes'] + changes
     for field in ('building_subtype', 'work_scope'):
         stored.pop(field, None)
-    stored.update(_canyon_work_fields(stored))
+    stored.update(_work_fields(stored))
     attach_reviewed_planning_case_evidence(stored)
     return stored
 
