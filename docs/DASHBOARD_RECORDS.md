@@ -7,11 +7,21 @@ counts must not be added together or described as every permit issued in Idaho.
 
 Each view reports its published count, matching count and visible row range. All
 matching records are accessible through pagination and the filtered CSV includes
-every match. The opportunity summary cards use those same filters. The startup
-30-day/score-30 view is preserved, with a visible action to remove all filters,
+every match. The startup Building permits view shows all dates. The separate Sales
+opportunities view offers an optional score filter. Reset clears selection,
 including County and City. Recent windows use inclusive Mountain calendar days.
-This reconciles the useful matching-summary work proposed in draft PR #44 with
-the current geography controls and permit-progress ledger.
+
+The normalized building ledger and the display retain reported address, units and
+valuation. A supported source fact takes precedence over an exact same-issuer
+permit-key match from the published opportunities. The provenance of an enriched
+field is available in the collected facts. Units belong to the individual permit.
+Blank units are unknown. Explicit supported zero remains zero. Raw values retain
+their source precision and displayed currency is rounded at the final sum.
+
+Issuer and jobsite geography are distinct. The county and city selectors use
+verified source scope or accepted jobsite values. County-only evidence can leave
+municipality unknown. An unincorporated designation requires supported jurisdiction
+scope and does not become a city option.
 
 Each row has separate agency navigation and **View details** actions. Details use
 the exact published key and expose the available public fields, source wording,

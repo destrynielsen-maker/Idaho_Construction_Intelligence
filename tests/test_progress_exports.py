@@ -6,6 +6,9 @@ from tempfile import TemporaryDirectory
 from types import SimpleNamespace
 import unittest
 
+from idaho_permits.models import Permit
+from idaho_permits.permit_facts import enrich_building_fields
+from idaho_permits.progress import PermitProgress
 from idaho_permits.progress_exports import write_progress_exports
 
 
@@ -122,6 +125,46 @@ class ProgressExportsTests(unittest.TestCase):
         identity_reader = (self.data / 'scout-boise-issue-ids.csv.html').read_text(encoding='utf-8')
         self.assertEqual(unescape(identity_reader.split('<pre>', 1)[1].split('</pre>', 1)[0]),
                          (self.data / 'scout-boise-issue-ids.csv').read_text(encoding='utf-8'))
+
+    def test_exact_building_facts_survive_history_and_both_scout_formats(self):
+        ledger = PermitProgress()
+        source_url = 'https://official.example.gov/report'
+        duration = dict(issue_date='2026-11-12', issued_flag=True)
+        ledger.observe('Official register', URL, [
+            record('Boise', 'SAME', **duration),
+            record('Eagle', 'SAME', **duration),
+            record('Boise', 'PLAN', record_kind='planning'),
+            record('Boise', 'DIRECT', units=0, **duration),
+        ], NOW)
+        def opportunity(number, units, **fields):
+            return Permit('ID', 'Boise', number, '2026-11-12', 'Building', '41 Example Way',
+                          'Official opportunity report', source_url, units=units, valuation=301056.72,
+                          qualifies=True, **fields)
+        enrich_building_fields(ledger, [opportunity('SAME', 24), opportunity('DIRECT', 12),
+                                        opportunity('PLAN', 90, stage='PLANNING')])
+        canonical = self.public / 'history.json'
+        public = self.data / 'permit-progress.json'
+        ledger.save(canonical, public)
+        restored = PermitProgress.load(canonical)
+        self.assertEqual(ledger.permits, restored.permits)
+        self.assertEqual(ledger.permits['ID:BOISE:DIRECT']['units'], 0)
+        self.assertNotIn('units', ledger.permits['ID:EAGLE:SAME'])
+        self.assertNotIn('units', ledger.permits['ID:BOISE:PLAN'])
+        self.assertEqual(canonical.read_bytes(), public.read_bytes())
+        self.export(restored.permits.values())
+
+        expected = {'address': '41 Example Way', 'units': 24, 'valuation': 301056.72}
+        saved = restored.permits['ID:BOISE:SAME']
+        scout = next(row for row in self.read_json('scout-boise.json')['permits'] if row['key'] == saved['key'])
+        for field, value in expected.items():
+            self.assertEqual((saved[field], scout[field]), (value, value))
+            self.assertEqual(scout['field_evidence'][field]['basis'], 'exact_opportunity_match')
+        for name in ('permit-progress.csv', 'scout-boise.csv'):
+            row = next(row for row in self.read_csv(name) if row['key'] == saved['key'])
+            self.assertEqual({field: row[field] for field in expected},
+                             {field: str(value) for field, value in expected.items()})
+            self.assertEqual(json.loads(row['field_evidence']), saved['field_evidence'])
+        self.assertNotIn('units', self.read_json('planning.json')['planning'][0])
 
     def test_only_verified_building_transitions_receive_standalone_events(self):
         permit = record('Canyon County', 'T-1')

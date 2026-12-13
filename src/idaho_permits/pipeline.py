@@ -50,6 +50,7 @@ from .collectors.valley_county import ISSUER as VALLEY_COUNTY, SOURCE as VALLEY_
 from .collectors.victor import VictorPlanningCollector
 from .dashboard import write_public_data
 from .feeds import write_all_feeds
+from .permit_facts import enrich_building_fields
 from .progress import DATE_FIELDS, PermitProgress
 from .progress_exports import write_progress_exports
 from .reporting import SOURCES, prior_status, reporting_report
@@ -281,6 +282,7 @@ def run(root: Path):
     reporting = reporting_report(statuses,observations,permits,original_ids,previous,now)
     save_permits(store,permits,now)
     write_public_data(root/'public',permits,statuses,now,reporting)
+    enrich_building_fields(progress, permits)
     progress.save(progress_store, root/'public'/'data'/'permit-progress.json')
     write_progress_exports(root/'public', progress, statuses, reporting, now)
     write_all_feeds(root/'public'/'feeds', permits, _site_base_url(), progress=progress.permits,

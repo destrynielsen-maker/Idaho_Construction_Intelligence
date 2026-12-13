@@ -2,6 +2,7 @@
 
 from hashlib import sha256
 import json
+from math import isfinite
 import re
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
@@ -34,10 +35,14 @@ PARTY_ROLES = {'owner', 'developer', 'builder', 'general_contractor', 'contracto
 SOURCE_EVIDENCE_FIELDS = {'BP_ReceivedDate', 'BP_Building_Review_Result', 'BP_Building_Review_ResultDate',
                           'PemitIssued', 'PermitIssuedDate', 'BP_DateClosed', 'pdf_page', 'pdf_sha256', 'permit_type',
                           'application_complete_date', 'site_address'}
+DETAIL_FIELDS = ('address', 'units', 'valuation')
+JOBSITE_FIELDS = ('city', 'county', 'jobsite_area', 'geography_source_url')
+FIELD_BASES = {'exact_opportunity_match', 'source_reported'}
+ADDRESS_LENGTH = 512
 
 
-def _text(value):
-    if (not isinstance(value, str) or not value.strip() or len(value) > 240
+def _text(value, *, max_length=240):
+    if (not isinstance(value, str) or not value.strip() or len(value) > max_length
             or any(ord(char) < 32 for char in value)):
         raise ValueError('Invalid text in permit progress evidence')
     return value.strip()
@@ -96,8 +101,13 @@ def _parties(values):
 def _evidence(values):
     if not isinstance(values, dict):
         raise ValueError('Expected a permit evidence object')
-    evidence = {key: _text(value) if value is not None else None for key, value in values.items()
-                if key in SOURCE_EVIDENCE_FIELDS}
+    evidence = {key: _text(value, max_length=ADDRESS_LENGTH if key == 'site_address' else 240)
+                if value is not None else None for key, value in values.items() if key in SOURCE_EVIDENCE_FIELDS}
+    if 'unit_count' in values:
+        count = values['unit_count']
+        if count is not None and type(count) is not int:
+            raise ValueError('Invalid source unit-count evidence')
+        evidence['unit_count'] = count
     if 'planning_agendas' in values:
         evidence['planning_agendas'] = _agenda_history(values['planning_agendas'])
     return evidence
@@ -122,6 +132,55 @@ def _agenda_history(values):
             raise ValueError('Invalid date, fingerprint or evidence URL for an official planning agenda observation')
         unique[(day, link, digest)] = {'meeting_date': day, 'source_url': link, field: digest}
     return [unique[key] for key in sorted(unique)]
+
+
+def _optional_fields(row):
+    details = {}
+    for field in ('address', 'city', 'county', 'jobsite_area'):
+        value = row.get(field)
+        if isinstance(value, str) and not value.strip():
+            continue
+        if value is not None:
+            limit = ADDRESS_LENGTH if field == 'address' else 240
+            details[field] = _text(value, max_length=limit)
+    if (url := row.get('geography_source_url')) is not None:
+        details['geography_source_url'] = _source_url(url)
+    if (units := row.get('units')) is not None:
+        if type(units) is not int or units < 0:
+            raise ValueError('Invalid normalized permit units')
+        details['units'] = units
+    if (valuation := row.get('valuation')) is not None:
+        if type(valuation) is not int and (type(valuation) is not float or not isfinite(valuation)):
+            raise ValueError('Invalid normalized permit valuation')
+        details['valuation'] = valuation
+
+    evidence = row.get('field_evidence', {})
+    if not isinstance(evidence, dict):
+        raise ValueError('Invalid permit field evidence')
+    validated = {}
+    for field, value in evidence.items():
+        if field not in DETAIL_FIELDS or field not in details or not isinstance(value, dict):
+            raise ValueError('Unexpected permit field evidence')
+        basis = value.get('basis')
+        if not isinstance(basis, str) or basis not in FIELD_BASES:
+            raise ValueError('Unrecognized permit field evidence basis')
+        validated[field] = {
+            'source_name': _text(value.get('source_name')),
+            'source_url': _source_url(value.get('source_url')),
+            'basis': basis,
+        }
+    if validated:
+        details['field_evidence'] = validated
+    return details
+
+
+def _observed_detail_evidence(row):
+    evidence = dict(row.get('field_evidence', {}))
+    for field in DETAIL_FIELDS:
+        if field in row and field not in evidence:
+            evidence[field] = {'source_name': row['source_name'], 'source_url': row['source_url'],
+                               'basis': 'source_reported'}
+    return evidence
 
 
 def _permit(row, today):
@@ -167,6 +226,7 @@ def _permit(row, today):
     result['evidence_conflicts'] = sorted({_text(value) for value in conflicts})
     version = row.get('progress_evidence_version')
     result['progress_evidence_version'] = _text(version) if version is not None else None
+    result.update(_optional_fields(row))
     return result
 
 
@@ -213,7 +273,10 @@ def _verified_event(old, row, stored, now):
 
 def _refresh_row(old, row, now, *, complete):
     if old is None:
-        return {**row, 'first_observed_at': now, 'last_observed_at': now, 'changes': []}
+        stored = {**row, 'first_observed_at': now, 'last_observed_at': now, 'changes': []}
+        if evidence := _observed_detail_evidence(row):
+            stored['field_evidence'] = evidence
+        return stored
     if old['record_kind'] != row['record_kind']:
         raise ValueError('Permit progress identity changed between a planning record and a building permit')
     if _timestamp(now) < _timestamp(old['last_observed_at']):
@@ -243,6 +306,10 @@ def _refresh_row(old, row, now, *, complete):
     if row['progress_evidence_version'] and old['issue_date'] and row['issue_date'] not in (None, old['issue_date']):
         stored['issue_date'] = old['issue_date']
         stored['evidence_conflicts'] = sorted({*stored['evidence_conflicts'], 'Official issue date differs between observations'})
+    if not old['issue_date'] or row['issue_date'] in (None, old['issue_date']):
+        stored.update({field: row[field] for field in (*DETAIL_FIELDS, *JOBSITE_FIELDS) if field in row})
+        if evidence := _observed_detail_evidence(row):
+            stored['field_evidence'] = {**old.get('field_evidence', {}), **evidence}
     if stored['review_result'] != old['review_result']:
         stored['review_date'] = row['review_date']
     disposition = row['source_disposition']

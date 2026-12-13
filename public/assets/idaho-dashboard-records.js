@@ -81,9 +81,14 @@
     return null;
   }
 
-  function projectLedgerRecord(record, candidate, options) {
+  function reportedUnits(value) {
+    return Number.isSafeInteger(value) && value >= 0 ? value : null;
+  }
+
+  function projectLedgerRecord(record, candidate, options = {}) {
     const isBuilding = record.record_kind === 'building_permit';
-    const matchingKind = candidate && (candidate.stage === 'PLANNING') === !isBuilding;
+    const matchingKind = candidate && candidate.key === record.key
+      && (candidate.stage === 'PLANNING') === !isBuilding;
     const match = matchingKind ? candidate : null;
     const sourceEvidence = record.source_evidence || {};
     const ledgerType = record.permit_type || sourceEvidence.permit_type || '';
@@ -92,7 +97,7 @@
     const ledgerValue = isBuilding ? reportedValue(record.valuation) : null;
     const opportunityValue = isBuilding ? reportedValue(match?.valuation) : null;
     const valuation = ledgerValue ?? opportunityValue;
-    const valuationOrigin = ledgerValue !== null ? record.source_name
+    const valuationOrigin = ledgerValue !== null ? record.field_evidence?.valuation?.source_name || record.source_name
       : opportunityValue !== null ? match.source_name : '';
     return {
       ...record,
@@ -113,6 +118,10 @@
         ? namedParty.source_role || namedParty.role.replaceAll('_', ' ')
         : match?.contractor ? options.contractorEvidence?.(match) || '' : '',
       contractor_source_url: officialLink(namedParty?.source_url || match?.source_url),
+      units: isBuilding ? reportedUnits(record.units) ?? reportedUnits(match?.units) : null,
+      units_origin: isBuilding ? record.field_evidence?.units?.source_name
+        || (reportedUnits(record.units) !== null ? record.source_name
+          : reportedUnits(match?.units) !== null ? match.source_name : '') || '' : '',
       valuation,
       valuation_origin: valuation === null ? '' : valuationOrigin || 'Published source',
       source_url: officialLink(record.source_url),
@@ -137,6 +146,7 @@
       closed_date: '',
       verified_issued: dateKind === 'issued',
       classification: knownClassification(record.classification) || 'UNKNOWN',
+      units: reportedUnits(record.units), units_origin: reportedUnits(record.units) !== null ? record.source_name : '',
       valuation,
       valuation_origin: valuation === null ? '' : record.source_name || 'Published source',
       contractor_evidence: record.contractor ? options.contractorEvidence?.(record) || '' : '',
@@ -155,38 +165,49 @@
         : row.record_kind === 'planning' ? planning : null;
       if (records) records.push(projectLedgerRecord(row, byKey.get(row.key), options));
     }
-    return {building, planning, opportunities: opportunities.map(record => projectOpportunity(record, options))};
+    const buildingsByKey = new Map(building.map(row => [row.key, row]));
+    return {building, planning, opportunities: opportunities.map(record => {
+      const projected = projectOpportunity(record, options);
+      const facts = projected.record_kind === 'building_permit' ? buildingsByKey.get(record.key) : null;
+      if (!facts) return projected;
+      const {address, county, city, jobsite_area, geography_source_url, units, units_origin, valuation, valuation_origin} = facts;
+      return {...projected, address, county, city, jobsite_area, geography_source_url, units, units_origin, valuation, valuation_origin};
+    })};
+  }
+
+  function accumulate(target, value) {
+    const adjusted = value - target.error;
+    const next = target.sum + adjusted;
+    target.error = next - target.sum - adjusted;
+    target.sum = next;
+    target.count += 1;
   }
 
   function summarize(rows) {
     const counts = Object.fromEntries(classifications.map(type => [type, 0]));
-    let issuedCents = 0, otherCents = 0, issuedValueReported = 0, otherValueReported = 0;
+    const issued = {sum: 0, error: 0, count: 0};
+    const other = {sum: 0, error: 0, count: 0};
+    const all = {sum: 0, error: 0, count: 0};
     for (const row of rows) {
       counts[knownClassification(row.classification) || 'UNKNOWN'] += 1;
       const value = reportedValue(row.valuation);
       if (value === null) continue;
-      const cents = Math.round(value * 100);
-      if (row.verified_issued === true) {
-        issuedCents += cents;
-        issuedValueReported += 1;
-      } else {
-        otherCents += cents;
-        otherValueReported += 1;
-      }
+      accumulate(all, value);
+      accumulate(row.verified_issued === true ? issued : other, value);
     }
     return {
       matching: rows.length,
       counts,
-      valueReported: issuedValueReported + otherValueReported,
-      valuation: (issuedCents + otherCents) / 100,
-      issuedValueReported,
-      issuedValuation: issuedCents / 100,
-      otherValueReported,
-      otherValuation: otherCents / 100,
+      valueReported: all.count,
+      valuation: all.sum,
+      issuedValueReported: issued.count,
+      issuedValuation: issued.sum,
+      otherValueReported: other.count,
+      otherValuation: other.sum,
     };
   }
 
-  const model = {datasets, summarize};
+  const model = {datasets, projectLedgerRecord, summarize};
   if (typeof module === 'object' && module.exports) module.exports = model;
   else root.IdahoDashboardRecords = model;
 })(typeof window === 'object' ? window : globalThis);

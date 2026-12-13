@@ -18,6 +18,11 @@ def issued_progress(permit: Permit, *, received_date: str | None = None,
         'source_url': permit.source_url,
         'inspection_status': 'unknown',
     }
+    if address := ' '.join((permit.address or '').split()):
+        row['address'] = address
+    for field in ('units', 'valuation'):
+        if (value := getattr(permit, field)) is not None:
+            row[field] = value
     if evidence_version is not None:
         project = ' '.join((permit.project_name or '').split())[:240]
         party = ' '.join((permit.contractor or '').split())

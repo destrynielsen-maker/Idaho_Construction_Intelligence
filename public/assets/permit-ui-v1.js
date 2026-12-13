@@ -3,7 +3,7 @@
   const sensitiveParameter = /^(?:(?:access|id|auth)[_-]?token|token|auth|authorization|api[_-]?key|session(?:[_-]?id)?|sid|signature|sig|x-amz-.+|x-goog-.+)$/i;
   const sensitiveHash = /([?&](?:(?:access|id|auth)[_-]?token|token|auth|authorization|api[_-]?key|session(?:[_-]?id)?|sid|signature|sig)=)[^&]*/ig;
   const currency = new Intl.NumberFormat('en-US', {
-    style: 'currency', currency: 'USD', maximumFractionDigits: 0
+    style: 'currency', currency: 'USD'
   });
 
   function detailHref(key) {

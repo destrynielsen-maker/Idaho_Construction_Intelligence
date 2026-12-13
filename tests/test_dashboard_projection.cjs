@@ -43,6 +43,7 @@ test('the published ledger controls the inventory and only exact same-kind keys 
   assert.equal(a.valuation, 100.25);
   assert.equal(a.valuation_origin, opportunities[0].source_name);
   assert.equal(data.opportunities[0].original, opportunities[0]);
+  assert.equal(data.opportunities[0].address, a.address);
   assert.equal(b.valuation, null);
   assert.equal(c.valuation, null);
   assert.equal(c.source_url, '');
@@ -105,4 +106,18 @@ test('summary partitions the complete matching selection and treats explicit zer
     valueReported: 3, valuation: 102.41,
     issuedValueReported: 2, issuedValuation: 100.1, otherValueReported: 1, otherValuation: 2.31,
   });
+});
+
+test('canonical building facts and precision agree in both results views', () => {
+  const record = ledger('A', {address: 'Official address', units: 0, valuation: 1.004,
+    field_evidence: {units: {source_name: 'Official unit column'}}});
+  const match = opportunity('A', {address: 'Old address', units: 7, valuation: 22});
+  const data = datasets({permits: [record]}, {permits: [match]});
+  for (const row of [data.building[0], data.opportunities[0]]) {
+    assert.equal(row.address, 'Official address');
+    assert.equal(row.units, 0);
+    assert.equal(row.units_origin, 'Official unit column');
+    assert.equal(row.valuation, 1.004);
+  }
+  assert.equal(summarize([data.building[0], data.opportunities[0]]).valuation, 2.008);
 });

@@ -146,7 +146,8 @@ jobs:
     name: Meridian official GIS and retained history
     if: >-
       github.event.pull_request.head.repo.full_name == github.repository &&
-      github.head_ref == 'fix/meridian-city-gis-issued'
+      (github.head_ref == 'fix/meridian-city-gis-issued' ||
+      github.head_ref == 'fix/idaho-permit-field-parity')
     runs-on: ubuntu-latest
     timeout-minutes: 8
     steps:

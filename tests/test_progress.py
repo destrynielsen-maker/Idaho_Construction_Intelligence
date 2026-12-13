@@ -54,6 +54,33 @@ class PermitProgressTest(TestCase):
         self.assertEqual(self.canonical.read_bytes(), self.public.read_bytes())
         self.assertNotIn('private_raw', self.public.read_text(encoding='utf-8'))
 
+    def test_optional_permit_details_keep_values_and_provenance_across_reload(self):
+        address = '4244 W QUINTALE ST'
+        valuation = 301056.721
+        official = dict(stage='issued', issue_date='2026-11-22', issued_flag=True)
+        exact = {'source_name': 'Official report', 'source_url': URL, 'basis': 'exact_opportunity_match'}
+        self.observe([record(**official, address=address, units=0, valuation=valuation,
+                             county='Canyon', jobsite_area='unincorporated', geography_source_url=URL,
+                             source_evidence={'unit_count': 0}, field_evidence={'valuation': exact})], FIRST)
+        self.ledger.save(self.canonical, self.public)
+        self.ledger = PermitProgress.load(self.canonical)
+        self.observe([record(**official, units=None)], SECOND)
+        row = self.ledger.permits[PERMIT_KEY]
+        self.assertEqual((row['address'], row['units'], row['valuation']), (address, 0, valuation))
+        self.assertEqual((row['county'], row.get('city'), row['jobsite_area']), ('Canyon', None, 'unincorporated'))
+        self.assertEqual(row['source_evidence']['unit_count'], 0)
+        self.assertEqual(row['field_evidence']['valuation'], exact)
+        self.assertEqual(row['field_evidence']['units'], {
+            'source_name': 'Canyon County', 'source_url': URL, 'basis': 'source_reported',
+        })
+        self.assertEqual(row['first_observed_at'], FIRST)
+        self.assertEqual(row['changes'], [])
+
+        self.observe([record(stage='issued', issued_flag=True, issue_date='2026-11-23', units=42,
+                             progress_evidence_version='official-v1')], THIRD)
+        self.assertEqual(self.ledger.permits[PERMIT_KEY]['units'], 0)
+        self.assertEqual(self.ledger.permits[PERMIT_KEY]['issue_date'], '2026-11-22')
+
     def test_rolling_absence_partial_batches_and_failed_refresh_preserve_history(self):
         self.observe([record()], FIRST)
         self.observe([record(permit_id='Permit-002', review_date='2026-11-25')], SECOND, complete=False,

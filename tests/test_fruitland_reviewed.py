@@ -104,7 +104,13 @@ class FruitlandReviewedTest(TestCase):
                         self.assertEqual(canonical[key]["issued_date"], row["issued_date"])
                         self.assertEqual(canonical[key]["first_seen_at"], row["first_seen_at"])
                     for key, row in before_progress.items():
-                        self.assertEqual(after_progress[key], row)
+                        current = after_progress[key]
+                        self.assertEqual({field: current[field] for field in row}, row)
+                        permitted_additions = {
+                            'address', 'city', 'county', 'jobsite_area', 'geography_source_url',
+                            'units', 'valuation', 'field_evidence',
+                        } if row['record_kind'] == 'building_permit' else set()
+                        self.assertLessEqual(current.keys() - row.keys(), permitted_additions)
                     with (output / "permit-progress.csv").open(encoding="utf-8", newline="") as file:
                         issued_csv = {row["key"]: row for row in csv.DictReader(file) if row["issuer"] == "Fruitland"}
                     scout = permit_rows(output / "scout-fruitland.json")
