@@ -191,7 +191,15 @@ class CaldwellReviewedTest(TestCase):
             copytree(REPO / "public" / "feeds", feed_dir)
             before_feeds = feed_items(feed_dir)
             before_issued = keyed_rows(root / "data" / "permits.json")
-            before_progress = keyed_rows(root / "data" / "permit-progress.json")
+            before_progress_path = root / "data" / "permit-progress.json"
+            before_progress = keyed_rows(before_progress_path)
+            # The fixture clock exercises the initial six-row review even when
+            # the checked-in ledger already carries the accepted later review.
+            retained_dates = [source["latest_official_record_date"]
+                              for source in read_json(before_progress_path)["sources"]
+                              if source["issuer"] == "Caldwell" and source["source_name"] == SOURCE
+                              and source["latest_official_record_date"]]
+            expected_latest = max(["2026-11-04", *retained_dates])
             output = root / "public" / "data"
             self.assertTrue(any(row["jurisdiction"] == "Caldwell" and row["stage"] == "PLANNING"
                                 for row in before_issued.values()))
@@ -238,7 +246,7 @@ class CaldwellReviewedTest(TestCase):
                                      ("building_permit", "manual", REVIEWED))
                     self.assertEqual((health["last_successful_refresh"], health["coverage_start"],
                                       health["coverage_end"], health["latest_official_record_date"]),
-                                     ("", "", "", "2026-11-04"))
+                                     ("", "", "", expected_latest))
                     self.assertIn("Partial reviewed November 2026 edition", health["limitation"])
                     after_feeds = feed_items(feed_dir)
                     self.assertEqual(after_feeds.keys(), before_feeds.keys())
