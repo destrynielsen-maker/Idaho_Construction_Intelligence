@@ -104,6 +104,7 @@ class CaldwellReviewedTest(TestCase):
         self.assertEqual((status["status"], status["progress_complete"]), ("manual", False))
         self.assertEqual(len(permits), 60)
         self.assertEqual(len(ledger.permits), 90)
+        self.assertEqual(status["progress_retained_records"], 90)
         townhome = ledger.permits["ID:CALDWELL:BR26-001338"]
         self.assertEqual((townhome["building_subtype"], townhome["work_scope"], townhome["issued_flag"],
                           townhome["source_evidence"]["permit_type"]), ("townhome", "new_construction", True, "Townhome"))

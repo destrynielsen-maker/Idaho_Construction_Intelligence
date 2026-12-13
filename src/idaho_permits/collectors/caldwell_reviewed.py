@@ -316,6 +316,7 @@ def apply_reviewed_caldwell(root, existing, progress, generated_at):
         "manual_review_at": supplemental_at or reviewed_at, "last_attempt_at": supplemental_at or reviewed_at,
         "latest_issued_date": latest, "report_period_end": edition["period_end"],
         "records_seen": 99 if supplemental else 6, "qualifying_records": 60 if supplemental else 6,
+        "progress_retained_records": sum(key in progress.permits for _, permits in batches for key in permits),
         "progress_issuer": ISSUER, "progress_source_name": SOURCE, "progress_complete": False,
         "note": note + " Scheduled runs republish these reviewed rows without connecting to the City source.",
     }

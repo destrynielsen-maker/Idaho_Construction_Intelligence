@@ -182,7 +182,8 @@ def reporting_report(statuses, observations, permits, original_ids, previous, no
             rows.append(dict(id=ident,label=label,mode='manual',coverage=status['note'],
                 last_attempt_at=reviewed,last_success_at=reviewed,latest_authoritative_date=last_issue.isoformat(),
                 latest_date_kind='issued',date_provenance='manual_review',source_age_days=(today-last_issue).days,
-                new_since_previous_success=None,retained_records=sum(p.source_name in source_names for p in permits),
+                new_since_previous_success=None,retained_records=status.get('progress_retained_records',
+                    sum(p.source_name in source_names for p in permits)),
                 observed_records=status['records_seen'],availability='not_attempted',collection_outcome='manual_only'))
             continue
         old=previous.get(ident,{})
