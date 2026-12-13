@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T00:48:06+00:00",
+  "generated_at": "2026-12-13T03:51:37+00:00",
   "issuer": "Jerome",
   "issue_date_start": "2026-09-14",
   "issue_date_end": "2026-12-12",
@@ -16,7 +16,26 @@
       "issue_date": "2026-10-14",
       "project_name": null,
       "source_url": "https://ci.jerome.id.us/DocumentCenter/View/1810/October-2026-Permit-Report#page=1",
-      "named_parties": []
+      "named_parties": [],
+      "address": "300 S. JOSHUA STREET",
+      "units": null,
+      "valuation": 666500.0,
+      "county": "Jerome",
+      "city": "Jerome",
+      "jobsite_area": null,
+      "geography_source_url": "https://ci.jerome.id.us/DocumentCenter/View/1810/October-2026-Permit-Report#page=1",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Jerome monthly issued building permit report",
+          "source_url": "https://ci.jerome.id.us/DocumentCenter/View/1810/October-2026-Permit-Report#page=1",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Jerome monthly issued building permit report",
+          "source_url": "https://ci.jerome.id.us/DocumentCenter/View/1810/October-2026-Permit-Report#page=1",
+          "basis": "source_reported"
+        }
+      }
     },
     {
       "key": "ID:JEROME:BLD-26-00163",
@@ -29,7 +48,26 @@
       "issue_date": "2026-09-15",
       "project_name": null,
       "source_url": "https://ci.jerome.id.us/DocumentCenter/View/1799/September-2026-Issued-Permits#page=1",
-      "named_parties": []
+      "named_parties": [],
+      "address": "2108 REGAN ST",
+      "units": null,
+      "valuation": 270743.28,
+      "county": "Jerome",
+      "city": "Jerome",
+      "jobsite_area": null,
+      "geography_source_url": "https://ci.jerome.id.us/DocumentCenter/View/1799/September-2026-Issued-Permits#page=1",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Jerome monthly issued building permit report",
+          "source_url": "https://ci.jerome.id.us/DocumentCenter/View/1799/September-2026-Issued-Permits#page=1",
+          "basis": "exact_opportunity_match"
+        },
+        "valuation": {
+          "source_name": "City of Jerome monthly issued building permit report",
+          "source_url": "https://ci.jerome.id.us/DocumentCenter/View/1799/September-2026-Issued-Permits#page=1",
+          "basis": "exact_opportunity_match"
+        }
+      }
     },
     {
       "key": "ID:JEROME:BLD-26-00171",
@@ -42,7 +80,26 @@
       "issue_date": "2026-09-29",
       "project_name": null,
       "source_url": "https://ci.jerome.id.us/DocumentCenter/View/1799/September-2026-Issued-Permits#page=1",
-      "named_parties": []
+      "named_parties": [],
+      "address": "1820 CLOVER CREEK DR",
+      "units": null,
+      "valuation": 323458.8,
+      "county": "Jerome",
+      "city": "Jerome",
+      "jobsite_area": null,
+      "geography_source_url": "https://ci.jerome.id.us/DocumentCenter/View/1799/September-2026-Issued-Permits#page=1",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Jerome monthly issued building permit report",
+          "source_url": "https://ci.jerome.id.us/DocumentCenter/View/1799/September-2026-Issued-Permits#page=1",
+          "basis": "exact_opportunity_match"
+        },
+        "valuation": {
+          "source_name": "City of Jerome monthly issued building permit report",
+          "source_url": "https://ci.jerome.id.us/DocumentCenter/View/1799/September-2026-Issued-Permits#page=1",
+          "basis": "exact_opportunity_match"
+        }
+      }
     },
     {
       "key": "ID:JEROME:BLD-26-00172",
@@ -55,7 +112,26 @@
       "issue_date": "2026-09-29",
       "project_name": null,
       "source_url": "https://ci.jerome.id.us/DocumentCenter/View/1799/September-2026-Issued-Permits#page=1",
-      "named_parties": []
+      "named_parties": [],
+      "address": "1816 CLOVER CREEK DR",
+      "units": null,
+      "valuation": 280052.5,
+      "county": "Jerome",
+      "city": "Jerome",
+      "jobsite_area": null,
+      "geography_source_url": "https://ci.jerome.id.us/DocumentCenter/View/1799/September-2026-Issued-Permits#page=1",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Jerome monthly issued building permit report",
+          "source_url": "https://ci.jerome.id.us/DocumentCenter/View/1799/September-2026-Issued-Permits#page=1",
+          "basis": "exact_opportunity_match"
+        },
+        "valuation": {
+          "source_name": "City of Jerome monthly issued building permit report",
+          "source_url": "https://ci.jerome.id.us/DocumentCenter/View/1799/September-2026-Issued-Permits#page=1",
+          "basis": "exact_opportunity_match"
+        }
+      }
     },
     {
       "key": "ID:JEROME:BLD-26-00173",
@@ -68,7 +144,26 @@
       "issue_date": "2026-09-29",
       "project_name": null,
       "source_url": "https://ci.jerome.id.us/DocumentCenter/View/1799/September-2026-Issued-Permits#page=1",
-      "named_parties": []
+      "named_parties": [],
+      "address": "1812 CLOVER CREEK DR",
+      "units": null,
+      "valuation": 393921.6,
+      "county": "Jerome",
+      "city": "Jerome",
+      "jobsite_area": null,
+      "geography_source_url": "https://ci.jerome.id.us/DocumentCenter/View/1799/September-2026-Issued-Permits#page=1",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Jerome monthly issued building permit report",
+          "source_url": "https://ci.jerome.id.us/DocumentCenter/View/1799/September-2026-Issued-Permits#page=1",
+          "basis": "exact_opportunity_match"
+        },
+        "valuation": {
+          "source_name": "City of Jerome monthly issued building permit report",
+          "source_url": "https://ci.jerome.id.us/DocumentCenter/View/1799/September-2026-Issued-Permits#page=1",
+          "basis": "exact_opportunity_match"
+        }
+      }
     },
     {
       "key": "ID:JEROME:BLD-26-00174",
@@ -81,7 +176,26 @@
       "issue_date": "2026-09-29",
       "project_name": null,
       "source_url": "https://ci.jerome.id.us/DocumentCenter/View/1799/September-2026-Issued-Permits#page=1",
-      "named_parties": []
+      "named_parties": [],
+      "address": "1714 CLOVER CREEK DR",
+      "units": null,
+      "valuation": 223957.16,
+      "county": "Jerome",
+      "city": "Jerome",
+      "jobsite_area": null,
+      "geography_source_url": "https://ci.jerome.id.us/DocumentCenter/View/1799/September-2026-Issued-Permits#page=1",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Jerome monthly issued building permit report",
+          "source_url": "https://ci.jerome.id.us/DocumentCenter/View/1799/September-2026-Issued-Permits#page=1",
+          "basis": "exact_opportunity_match"
+        },
+        "valuation": {
+          "source_name": "City of Jerome monthly issued building permit report",
+          "source_url": "https://ci.jerome.id.us/DocumentCenter/View/1799/September-2026-Issued-Permits#page=1",
+          "basis": "exact_opportunity_match"
+        }
+      }
     },
     {
       "key": "ID:JEROME:BLD-26-00175",
@@ -94,7 +208,26 @@
       "issue_date": "2026-09-29",
       "project_name": null,
       "source_url": "https://ci.jerome.id.us/DocumentCenter/View/1799/September-2026-Issued-Permits#page=1",
-      "named_parties": []
+      "named_parties": [],
+      "address": "1710 CLOVER CREEK DR",
+      "units": null,
+      "valuation": 239025.68,
+      "county": "Jerome",
+      "city": "Jerome",
+      "jobsite_area": null,
+      "geography_source_url": "https://ci.jerome.id.us/DocumentCenter/View/1799/September-2026-Issued-Permits#page=1",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Jerome monthly issued building permit report",
+          "source_url": "https://ci.jerome.id.us/DocumentCenter/View/1799/September-2026-Issued-Permits#page=1",
+          "basis": "exact_opportunity_match"
+        },
+        "valuation": {
+          "source_name": "City of Jerome monthly issued building permit report",
+          "source_url": "https://ci.jerome.id.us/DocumentCenter/View/1799/September-2026-Issued-Permits#page=1",
+          "basis": "exact_opportunity_match"
+        }
+      }
     },
     {
       "key": "ID:JEROME:BLD-26-00176",
@@ -107,7 +240,26 @@
       "issue_date": "2026-09-29",
       "project_name": null,
       "source_url": "https://ci.jerome.id.us/DocumentCenter/View/1799/September-2026-Issued-Permits#page=1",
-      "named_parties": []
+      "named_parties": [],
+      "address": "1706 CLOVER CREEK DR",
+      "units": null,
+      "valuation": 354592.76,
+      "county": "Jerome",
+      "city": "Jerome",
+      "jobsite_area": null,
+      "geography_source_url": "https://ci.jerome.id.us/DocumentCenter/View/1799/September-2026-Issued-Permits#page=1",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Jerome monthly issued building permit report",
+          "source_url": "https://ci.jerome.id.us/DocumentCenter/View/1799/September-2026-Issued-Permits#page=1",
+          "basis": "exact_opportunity_match"
+        },
+        "valuation": {
+          "source_name": "City of Jerome monthly issued building permit report",
+          "source_url": "https://ci.jerome.id.us/DocumentCenter/View/1799/September-2026-Issued-Permits#page=1",
+          "basis": "exact_opportunity_match"
+        }
+      }
     },
     {
       "key": "ID:JEROME:BLD-26-00178",
@@ -120,7 +272,26 @@
       "issue_date": "2026-09-29",
       "project_name": null,
       "source_url": "https://ci.jerome.id.us/DocumentCenter/View/1799/September-2026-Issued-Permits#page=1",
-      "named_parties": []
+      "named_parties": [],
+      "address": "1701 CLOVER CREEK DR",
+      "units": null,
+      "valuation": 293733.0,
+      "county": "Jerome",
+      "city": "Jerome",
+      "jobsite_area": null,
+      "geography_source_url": "https://ci.jerome.id.us/DocumentCenter/View/1799/September-2026-Issued-Permits#page=1",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Jerome monthly issued building permit report",
+          "source_url": "https://ci.jerome.id.us/DocumentCenter/View/1799/September-2026-Issued-Permits#page=1",
+          "basis": "exact_opportunity_match"
+        },
+        "valuation": {
+          "source_name": "City of Jerome monthly issued building permit report",
+          "source_url": "https://ci.jerome.id.us/DocumentCenter/View/1799/September-2026-Issued-Permits#page=1",
+          "basis": "exact_opportunity_match"
+        }
+      }
     },
     {
       "key": "ID:JEROME:BLD-26-00179",
@@ -133,7 +304,26 @@
       "issue_date": "2026-09-29",
       "project_name": null,
       "source_url": "https://ci.jerome.id.us/DocumentCenter/View/1799/September-2026-Issued-Permits#page=1",
-      "named_parties": []
+      "named_parties": [],
+      "address": "1709 CLOVER CREEK DR",
+      "units": null,
+      "valuation": 264413.66,
+      "county": "Jerome",
+      "city": "Jerome",
+      "jobsite_area": null,
+      "geography_source_url": "https://ci.jerome.id.us/DocumentCenter/View/1799/September-2026-Issued-Permits#page=1",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Jerome monthly issued building permit report",
+          "source_url": "https://ci.jerome.id.us/DocumentCenter/View/1799/September-2026-Issued-Permits#page=1",
+          "basis": "exact_opportunity_match"
+        },
+        "valuation": {
+          "source_name": "City of Jerome monthly issued building permit report",
+          "source_url": "https://ci.jerome.id.us/DocumentCenter/View/1799/September-2026-Issued-Permits#page=1",
+          "basis": "exact_opportunity_match"
+        }
+      }
     },
     {
       "key": "ID:JEROME:BLD-26-00180",
@@ -146,7 +336,26 @@
       "issue_date": "2026-09-29",
       "project_name": null,
       "source_url": "https://ci.jerome.id.us/DocumentCenter/View/1799/September-2026-Issued-Permits#page=1",
-      "named_parties": []
+      "named_parties": [],
+      "address": "1713 CLOVER CREEK DR",
+      "units": null,
+      "valuation": 365669.96,
+      "county": "Jerome",
+      "city": "Jerome",
+      "jobsite_area": null,
+      "geography_source_url": "https://ci.jerome.id.us/DocumentCenter/View/1799/September-2026-Issued-Permits#page=1",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Jerome monthly issued building permit report",
+          "source_url": "https://ci.jerome.id.us/DocumentCenter/View/1799/September-2026-Issued-Permits#page=1",
+          "basis": "exact_opportunity_match"
+        },
+        "valuation": {
+          "source_name": "City of Jerome monthly issued building permit report",
+          "source_url": "https://ci.jerome.id.us/DocumentCenter/View/1799/September-2026-Issued-Permits#page=1",
+          "basis": "exact_opportunity_match"
+        }
+      }
     },
     {
       "key": "ID:JEROME:BLD-26-00182",
@@ -159,7 +368,26 @@
       "issue_date": "2026-09-29",
       "project_name": null,
       "source_url": "https://ci.jerome.id.us/DocumentCenter/View/1799/September-2026-Issued-Permits#page=1",
-      "named_parties": []
+      "named_parties": [],
+      "address": "1718 CLOVER CREEK DR",
+      "units": null,
+      "valuation": 411102.76,
+      "county": "Jerome",
+      "city": "Jerome",
+      "jobsite_area": null,
+      "geography_source_url": "https://ci.jerome.id.us/DocumentCenter/View/1799/September-2026-Issued-Permits#page=1",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Jerome monthly issued building permit report",
+          "source_url": "https://ci.jerome.id.us/DocumentCenter/View/1799/September-2026-Issued-Permits#page=1",
+          "basis": "exact_opportunity_match"
+        },
+        "valuation": {
+          "source_name": "City of Jerome monthly issued building permit report",
+          "source_url": "https://ci.jerome.id.us/DocumentCenter/View/1799/September-2026-Issued-Permits#page=1",
+          "basis": "exact_opportunity_match"
+        }
+      }
     },
     {
       "key": "ID:JEROME:BLD-26-00183",
@@ -172,7 +400,26 @@
       "issue_date": "2026-09-29",
       "project_name": null,
       "source_url": "https://ci.jerome.id.us/DocumentCenter/View/1799/September-2026-Issued-Permits#page=1",
-      "named_parties": []
+      "named_parties": [],
+      "address": "1705 CLOVER CREEK DR",
+      "units": null,
+      "valuation": 322676.26,
+      "county": "Jerome",
+      "city": "Jerome",
+      "jobsite_area": null,
+      "geography_source_url": "https://ci.jerome.id.us/DocumentCenter/View/1799/September-2026-Issued-Permits#page=1",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Jerome monthly issued building permit report",
+          "source_url": "https://ci.jerome.id.us/DocumentCenter/View/1799/September-2026-Issued-Permits#page=1",
+          "basis": "exact_opportunity_match"
+        },
+        "valuation": {
+          "source_name": "City of Jerome monthly issued building permit report",
+          "source_url": "https://ci.jerome.id.us/DocumentCenter/View/1799/September-2026-Issued-Permits#page=1",
+          "basis": "exact_opportunity_match"
+        }
+      }
     },
     {
       "key": "ID:JEROME:BLD-26-00192",
@@ -185,7 +432,26 @@
       "issue_date": "2026-09-23",
       "project_name": null,
       "source_url": "https://ci.jerome.id.us/DocumentCenter/View/1799/September-2026-Issued-Permits#page=1",
-      "named_parties": []
+      "named_parties": [],
+      "address": "221 C AVE E",
+      "units": null,
+      "valuation": 400000.0,
+      "county": "Jerome",
+      "city": "Jerome",
+      "jobsite_area": null,
+      "geography_source_url": "https://ci.jerome.id.us/DocumentCenter/View/1799/September-2026-Issued-Permits#page=1",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Jerome monthly issued building permit report",
+          "source_url": "https://ci.jerome.id.us/DocumentCenter/View/1799/September-2026-Issued-Permits#page=1",
+          "basis": "exact_opportunity_match"
+        },
+        "valuation": {
+          "source_name": "City of Jerome monthly issued building permit report",
+          "source_url": "https://ci.jerome.id.us/DocumentCenter/View/1799/September-2026-Issued-Permits#page=1",
+          "basis": "exact_opportunity_match"
+        }
+      }
     },
     {
       "key": "ID:JEROME:BLD-26-00197",
@@ -198,7 +464,26 @@
       "issue_date": "2026-09-16",
       "project_name": null,
       "source_url": "https://ci.jerome.id.us/DocumentCenter/View/1799/September-2026-Issued-Permits#page=1",
-      "named_parties": []
+      "named_parties": [],
+      "address": "1312 20TH AVE E",
+      "units": null,
+      "valuation": 323754.32,
+      "county": "Jerome",
+      "city": "Jerome",
+      "jobsite_area": null,
+      "geography_source_url": "https://ci.jerome.id.us/DocumentCenter/View/1799/September-2026-Issued-Permits#page=1",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Jerome monthly issued building permit report",
+          "source_url": "https://ci.jerome.id.us/DocumentCenter/View/1799/September-2026-Issued-Permits#page=1",
+          "basis": "exact_opportunity_match"
+        },
+        "valuation": {
+          "source_name": "City of Jerome monthly issued building permit report",
+          "source_url": "https://ci.jerome.id.us/DocumentCenter/View/1799/September-2026-Issued-Permits#page=1",
+          "basis": "exact_opportunity_match"
+        }
+      }
     },
     {
       "key": "ID:JEROME:BLD-26-00203",
@@ -211,7 +496,26 @@
       "issue_date": "2026-09-28",
       "project_name": null,
       "source_url": "https://ci.jerome.id.us/DocumentCenter/View/1799/September-2026-Issued-Permits#page=1",
-      "named_parties": []
+      "named_parties": [],
+      "address": "434 THOMPSON CT",
+      "units": null,
+      "valuation": 273051.52,
+      "county": "Jerome",
+      "city": "Jerome",
+      "jobsite_area": null,
+      "geography_source_url": "https://ci.jerome.id.us/DocumentCenter/View/1799/September-2026-Issued-Permits#page=1",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Jerome monthly issued building permit report",
+          "source_url": "https://ci.jerome.id.us/DocumentCenter/View/1799/September-2026-Issued-Permits#page=1",
+          "basis": "exact_opportunity_match"
+        },
+        "valuation": {
+          "source_name": "City of Jerome monthly issued building permit report",
+          "source_url": "https://ci.jerome.id.us/DocumentCenter/View/1799/September-2026-Issued-Permits#page=1",
+          "basis": "exact_opportunity_match"
+        }
+      }
     },
     {
       "key": "ID:JEROME:BLD-26-00204",
@@ -224,7 +528,26 @@
       "issue_date": "2026-09-29",
       "project_name": null,
       "source_url": "https://ci.jerome.id.us/DocumentCenter/View/1799/September-2026-Issued-Permits#page=1",
-      "named_parties": []
+      "named_parties": [],
+      "address": "1409 N KENNEDY",
+      "units": null,
+      "valuation": 359804.84,
+      "county": "Jerome",
+      "city": "Jerome",
+      "jobsite_area": null,
+      "geography_source_url": "https://ci.jerome.id.us/DocumentCenter/View/1799/September-2026-Issued-Permits#page=1",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Jerome monthly issued building permit report",
+          "source_url": "https://ci.jerome.id.us/DocumentCenter/View/1799/September-2026-Issued-Permits#page=1",
+          "basis": "exact_opportunity_match"
+        },
+        "valuation": {
+          "source_name": "City of Jerome monthly issued building permit report",
+          "source_url": "https://ci.jerome.id.us/DocumentCenter/View/1799/September-2026-Issued-Permits#page=1",
+          "basis": "exact_opportunity_match"
+        }
+      }
     },
     {
       "key": "ID:JEROME:BLD-27-00007",
@@ -237,7 +560,26 @@
       "issue_date": "2026-11-04",
       "project_name": null,
       "source_url": "https://ci.jerome.id.us/DocumentCenter/View/1817/November-2026-Issued-permits#page=1",
-      "named_parties": []
+      "named_parties": [],
+      "address": "923 E AVE E,",
+      "units": null,
+      "valuation": 391459.06,
+      "county": "Jerome",
+      "city": "Jerome",
+      "jobsite_area": null,
+      "geography_source_url": "https://ci.jerome.id.us/DocumentCenter/View/1817/November-2026-Issued-permits#page=1",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Jerome monthly issued building permit report",
+          "source_url": "https://ci.jerome.id.us/DocumentCenter/View/1817/November-2026-Issued-permits#page=1",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Jerome monthly issued building permit report",
+          "source_url": "https://ci.jerome.id.us/DocumentCenter/View/1817/November-2026-Issued-permits#page=1",
+          "basis": "source_reported"
+        }
+      }
     },
     {
       "key": "ID:JEROME:BLD-27-00012",
@@ -250,7 +592,26 @@
       "issue_date": "2026-11-16",
       "project_name": null,
       "source_url": "https://ci.jerome.id.us/DocumentCenter/View/1817/November-2026-Issued-permits#page=1",
-      "named_parties": []
+      "named_parties": [],
+      "address": "810 23RD AVE E",
+      "units": null,
+      "valuation": 324457.1,
+      "county": "Jerome",
+      "city": "Jerome",
+      "jobsite_area": null,
+      "geography_source_url": "https://ci.jerome.id.us/DocumentCenter/View/1817/November-2026-Issued-permits#page=1",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Jerome monthly issued building permit report",
+          "source_url": "https://ci.jerome.id.us/DocumentCenter/View/1817/November-2026-Issued-permits#page=1",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Jerome monthly issued building permit report",
+          "source_url": "https://ci.jerome.id.us/DocumentCenter/View/1817/November-2026-Issued-permits#page=1",
+          "basis": "source_reported"
+        }
+      }
     },
     {
       "key": "ID:JEROME:BLD-27-00017",
@@ -263,7 +624,26 @@
       "issue_date": "2026-11-23",
       "project_name": null,
       "source_url": "https://ci.jerome.id.us/DocumentCenter/View/1817/November-2026-Issued-permits#page=1",
-      "named_parties": []
+      "named_parties": [],
+      "address": "926 23RD AVE E",
+      "units": null,
+      "valuation": 300000.0,
+      "county": "Jerome",
+      "city": "Jerome",
+      "jobsite_area": null,
+      "geography_source_url": "https://ci.jerome.id.us/DocumentCenter/View/1817/November-2026-Issued-permits#page=1",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Jerome monthly issued building permit report",
+          "source_url": "https://ci.jerome.id.us/DocumentCenter/View/1817/November-2026-Issued-permits#page=1",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Jerome monthly issued building permit report",
+          "source_url": "https://ci.jerome.id.us/DocumentCenter/View/1817/November-2026-Issued-permits#page=1",
+          "basis": "source_reported"
+        }
+      }
     }
   ]
 }

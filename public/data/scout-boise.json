@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T00:48:06+00:00",
+  "generated_at": "2026-12-13T03:51:37+00:00",
   "issuer": "Boise",
   "issue_date_start": "2026-09-14",
   "issue_date_end": "2026-12-12",
@@ -23,7 +23,26 @@
           "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=003BB&agencyCode=BOISE&IsToShowInspection=",
           "source_role": "Licensed Professional"
         }
-      ]
+      ],
+      "address": "7180 W BETHEL ST, Boise ID 83704",
+      "units": null,
+      "valuation": 4090069.0,
+      "county": "Ada",
+      "city": "Boise",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=003BB&agencyCode=BOISE&IsToShowInspection=",
+      "field_evidence": {
+        "address": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=003BB&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=003BB&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        }
+      }
     },
     {
       "key": "ID:BOISE:BLD26-00838",
@@ -43,7 +62,26 @@
           "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=008WG&agencyCode=BOISE&IsToShowInspection=",
           "source_role": "Licensed Professional"
         }
-      ]
+      ],
+      "address": "790 N LANDER ST, Boise ID 83703",
+      "units": null,
+      "valuation": 1.0,
+      "county": "Ada",
+      "city": "Boise",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=008WG&agencyCode=BOISE&IsToShowInspection=",
+      "field_evidence": {
+        "address": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=008WG&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=008WG&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        }
+      }
     },
     {
       "key": "ID:BOISE:BLD26-00839",
@@ -63,7 +101,26 @@
           "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=008WI&agencyCode=BOISE&IsToShowInspection=",
           "source_role": "Licensed Professional"
         }
-      ]
+      ],
+      "address": "790 N LANDER ST, Boise ID 83703",
+      "units": null,
+      "valuation": 1.0,
+      "county": "Ada",
+      "city": "Boise",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=008WI&agencyCode=BOISE&IsToShowInspection=",
+      "field_evidence": {
+        "address": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=008WI&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=008WI&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        }
+      }
     },
     {
       "key": "ID:BOISE:BLD26-01281",
@@ -83,7 +140,21 @@
           "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00DDB&agencyCode=BOISE&IsToShowInspection=",
           "source_role": "Licensed Professional"
         }
-      ]
+      ],
+      "address": "1255 N MILWAUKEE ST, Boise ID 83704",
+      "units": null,
+      "valuation": null,
+      "county": "Ada",
+      "city": "Boise",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00DDB&agencyCode=BOISE&IsToShowInspection=",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Boise Accela Citizen Access",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00DDB&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "exact_opportunity_match"
+        }
+      }
     },
     {
       "key": "ID:BOISE:BLD26-01369",
@@ -103,7 +174,31 @@
           "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00EG3&agencyCode=BOISE&IsToShowInspection=",
           "source_role": "Licensed Professional"
         }
-      ]
+      ],
+      "address": "4691 N ACCIPITER PL, Boise ID 83703",
+      "units": 1,
+      "valuation": 1200000.0,
+      "county": "Ada",
+      "city": "Boise",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00EG3&agencyCode=BOISE&IsToShowInspection=",
+      "field_evidence": {
+        "address": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00EG3&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00EG3&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00EG3&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        }
+      }
     },
     {
       "key": "ID:BOISE:BLD26-01448",
@@ -123,7 +218,31 @@
           "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00F7L&agencyCode=BOISE&IsToShowInspection=",
           "source_role": "Licensed Professional"
         }
-      ]
+      ],
+      "address": "5416 W TARGEE ST, Boise ID 83705",
+      "units": 1,
+      "valuation": 325000.0,
+      "county": "Ada",
+      "city": "Boise",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00F7L&agencyCode=BOISE&IsToShowInspection=",
+      "field_evidence": {
+        "address": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00F7L&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00F7L&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00F7L&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        }
+      }
     },
     {
       "key": "ID:BOISE:BLD26-01465",
@@ -143,7 +262,31 @@
           "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00FDE&agencyCode=BOISE&IsToShowInspection=",
           "source_role": "Licensed Professional"
         }
-      ]
+      ],
+      "address": "2267 W VICTORY RD, Boise ID 83705",
+      "units": 24,
+      "valuation": 4000000.0,
+      "county": "Ada",
+      "city": "Boise",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00FDE&agencyCode=BOISE&IsToShowInspection=",
+      "field_evidence": {
+        "address": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00FDE&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00FDE&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00FDE&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        }
+      }
     },
     {
       "key": "ID:BOISE:BLD26-01466",
@@ -163,7 +306,31 @@
           "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00FDG&agencyCode=BOISE&IsToShowInspection=",
           "source_role": "Licensed Professional"
         }
-      ]
+      ],
+      "address": "2393 W VICTORY RD, Boise ID 83705",
+      "units": 24,
+      "valuation": 4000000.0,
+      "county": "Ada",
+      "city": "Boise",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00FDG&agencyCode=BOISE&IsToShowInspection=",
+      "field_evidence": {
+        "address": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00FDG&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00FDG&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00FDG&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        }
+      }
     },
     {
       "key": "ID:BOISE:BLD26-01467",
@@ -183,7 +350,31 @@
           "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00FDI&agencyCode=BOISE&IsToShowInspection=",
           "source_role": "Licensed Professional"
         }
-      ]
+      ],
+      "address": "2373 W VICTORY RD, Boise ID 83705",
+      "units": 24,
+      "valuation": 4000000.0,
+      "county": "Ada",
+      "city": "Boise",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00FDI&agencyCode=BOISE&IsToShowInspection=",
+      "field_evidence": {
+        "address": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00FDI&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00FDI&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00FDI&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        }
+      }
     },
     {
       "key": "ID:BOISE:BLD26-01468",
@@ -203,7 +394,31 @@
           "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00FDJ&agencyCode=BOISE&IsToShowInspection=",
           "source_role": "Licensed Professional"
         }
-      ]
+      ],
+      "address": "2223 W VICTORY RD, Boise ID 83705",
+      "units": 24,
+      "valuation": 4000000.0,
+      "county": "Ada",
+      "city": "Boise",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00FDJ&agencyCode=BOISE&IsToShowInspection=",
+      "field_evidence": {
+        "address": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00FDJ&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00FDJ&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00FDJ&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        }
+      }
     },
     {
       "key": "ID:BOISE:BLD26-01469",
@@ -223,7 +438,31 @@
           "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00FDK&agencyCode=BOISE&IsToShowInspection=",
           "source_role": "Licensed Professional"
         }
-      ]
+      ],
+      "address": "2229 W VICTORY RD, Boise ID 83705",
+      "units": 24,
+      "valuation": 4000000.0,
+      "county": "Ada",
+      "city": "Boise",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00FDK&agencyCode=BOISE&IsToShowInspection=",
+      "field_evidence": {
+        "address": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00FDK&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00FDK&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00FDK&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        }
+      }
     },
     {
       "key": "ID:BOISE:BLD26-01470",
@@ -243,7 +482,31 @@
           "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00FDL&agencyCode=BOISE&IsToShowInspection=",
           "source_role": "Licensed Professional"
         }
-      ]
+      ],
+      "address": "2237 W VICTORY RD, Boise ID 83705",
+      "units": 24,
+      "valuation": 4000000.0,
+      "county": "Ada",
+      "city": "Boise",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00FDL&agencyCode=BOISE&IsToShowInspection=",
+      "field_evidence": {
+        "address": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00FDL&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00FDL&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00FDL&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        }
+      }
     },
     {
       "key": "ID:BOISE:BLD26-01543",
@@ -263,7 +526,31 @@
           "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00G3E&agencyCode=BOISE&IsToShowInspection=",
           "source_role": "Licensed Professional"
         }
-      ]
+      ],
+      "address": "2423 W VICTORY RD, Boise ID 83705",
+      "units": 12,
+      "valuation": 2050000.0,
+      "county": "Ada",
+      "city": "Boise",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00G3E&agencyCode=BOISE&IsToShowInspection=",
+      "field_evidence": {
+        "address": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00G3E&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00G3E&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00G3E&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        }
+      }
     },
     {
       "key": "ID:BOISE:BLD26-01544",
@@ -283,7 +570,31 @@
           "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00G3H&agencyCode=BOISE&IsToShowInspection=",
           "source_role": "Licensed Professional"
         }
-      ]
+      ],
+      "address": "2201 W VICTORY RD, Boise ID 83705",
+      "units": 12,
+      "valuation": 2050000.0,
+      "county": "Ada",
+      "city": "Boise",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00G3H&agencyCode=BOISE&IsToShowInspection=",
+      "field_evidence": {
+        "address": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00G3H&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00G3H&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00G3H&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        }
+      }
     },
     {
       "key": "ID:BOISE:BLD26-01545",
@@ -303,7 +614,31 @@
           "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00G3K&agencyCode=BOISE&IsToShowInspection=",
           "source_role": "Licensed Professional"
         }
-      ]
+      ],
+      "address": "2249 W VICTORY RD, Boise ID 83705",
+      "units": 12,
+      "valuation": 2050000.0,
+      "county": "Ada",
+      "city": "Boise",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00G3K&agencyCode=BOISE&IsToShowInspection=",
+      "field_evidence": {
+        "address": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00G3K&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00G3K&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00G3K&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        }
+      }
     },
     {
       "key": "ID:BOISE:BLD26-01548",
@@ -323,7 +658,31 @@
           "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00G3U&agencyCode=BOISE&IsToShowInspection=",
           "source_role": "Licensed Professional"
         }
-      ]
+      ],
+      "address": "2359 W VICTORY RD, Boise ID 83705",
+      "units": 12,
+      "valuation": 2050000.0,
+      "county": "Ada",
+      "city": "Boise",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00G3U&agencyCode=BOISE&IsToShowInspection=",
+      "field_evidence": {
+        "address": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00G3U&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00G3U&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00G3U&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        }
+      }
     },
     {
       "key": "ID:BOISE:BLD26-01549",
@@ -343,7 +702,31 @@
           "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00G3W&agencyCode=BOISE&IsToShowInspection=",
           "source_role": "Licensed Professional"
         }
-      ]
+      ],
+      "address": "2385 W VICTORY RD, Boise ID 83705",
+      "units": 12,
+      "valuation": 2050000.0,
+      "county": "Ada",
+      "city": "Boise",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00G3W&agencyCode=BOISE&IsToShowInspection=",
+      "field_evidence": {
+        "address": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00G3W&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00G3W&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00G3W&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        }
+      }
     },
     {
       "key": "ID:BOISE:BLD26-01552",
@@ -363,7 +746,31 @@
           "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00G5B&agencyCode=BOISE&IsToShowInspection=",
           "source_role": "Licensed Professional"
         }
-      ]
+      ],
+      "address": "2455 W VICTORY RD, Boise ID 83705",
+      "units": 24,
+      "valuation": 4000000.0,
+      "county": "Ada",
+      "city": "Boise",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00G5B&agencyCode=BOISE&IsToShowInspection=",
+      "field_evidence": {
+        "address": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00G5B&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00G5B&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00G5B&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        }
+      }
     },
     {
       "key": "ID:BOISE:BLD26-01553",
@@ -383,7 +790,31 @@
           "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00G5D&agencyCode=BOISE&IsToShowInspection=",
           "source_role": "Licensed Professional"
         }
-      ]
+      ],
+      "address": "2521 W VICTORY RD, Boise ID 83705",
+      "units": 24,
+      "valuation": 4000000.0,
+      "county": "Ada",
+      "city": "Boise",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00G5D&agencyCode=BOISE&IsToShowInspection=",
+      "field_evidence": {
+        "address": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00G5D&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00G5D&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00G5D&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        }
+      }
     },
     {
       "key": "ID:BOISE:BLD26-01554",
@@ -403,7 +834,31 @@
           "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00G5E&agencyCode=BOISE&IsToShowInspection=",
           "source_role": "Licensed Professional"
         }
-      ]
+      ],
+      "address": "2361 W VICTORY RD, Boise ID 83705",
+      "units": 24,
+      "valuation": 4000000.0,
+      "county": "Ada",
+      "city": "Boise",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00G5E&agencyCode=BOISE&IsToShowInspection=",
+      "field_evidence": {
+        "address": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00G5E&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00G5E&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00G5E&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        }
+      }
     },
     {
       "key": "ID:BOISE:BLD26-01555",
@@ -423,7 +878,31 @@
           "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00G5F&agencyCode=BOISE&IsToShowInspection=",
           "source_role": "Licensed Professional"
         }
-      ]
+      ],
+      "address": "2215 W VICTORY RD, Boise ID 83705",
+      "units": 24,
+      "valuation": 4000000.0,
+      "county": "Ada",
+      "city": "Boise",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00G5F&agencyCode=BOISE&IsToShowInspection=",
+      "field_evidence": {
+        "address": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00G5F&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00G5F&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00G5F&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        }
+      }
     },
     {
       "key": "ID:BOISE:BLD26-01752",
@@ -443,7 +922,31 @@
           "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00IC8&agencyCode=BOISE&IsToShowInspection=",
           "source_role": "Licensed Professional"
         }
-      ]
+      ],
+      "address": "10461 W ARNOLD RD, Boise ID 83714",
+      "units": 1,
+      "valuation": 350000.0,
+      "county": "Ada",
+      "city": "Boise",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00IC8&agencyCode=BOISE&IsToShowInspection=",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Boise Accela Citizen Access",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00IC8&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "exact_opportunity_match"
+        },
+        "units": {
+          "source_name": "City of Boise Accela Citizen Access",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00IC8&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "exact_opportunity_match"
+        },
+        "valuation": {
+          "source_name": "City of Boise Accela Citizen Access",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00IC8&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "exact_opportunity_match"
+        }
+      }
     },
     {
       "key": "ID:BOISE:BLD26-01753",
@@ -463,7 +966,31 @@
           "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00ID9&agencyCode=BOISE&IsToShowInspection=",
           "source_role": "Licensed Professional"
         }
-      ]
+      ],
+      "address": "6214 W YORK ST, 83704",
+      "units": 1,
+      "valuation": 240000.0,
+      "county": "Ada",
+      "city": "Boise",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00ID9&agencyCode=BOISE&IsToShowInspection=",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Boise Accela Citizen Access",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00ID9&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "exact_opportunity_match"
+        },
+        "units": {
+          "source_name": "City of Boise Accela Citizen Access",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00ID9&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "exact_opportunity_match"
+        },
+        "valuation": {
+          "source_name": "City of Boise Accela Citizen Access",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00ID9&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "exact_opportunity_match"
+        }
+      }
     },
     {
       "key": "ID:BOISE:BLD26-01754",
@@ -483,7 +1010,31 @@
           "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00IDI&agencyCode=BOISE&IsToShowInspection=",
           "source_role": "Licensed Professional"
         }
-      ]
+      ],
+      "address": "6216 W YORK ST, Boise ID 83704",
+      "units": 1,
+      "valuation": 240000.0,
+      "county": "Ada",
+      "city": "Boise",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00IDI&agencyCode=BOISE&IsToShowInspection=",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Boise Accela Citizen Access",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00IDI&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "exact_opportunity_match"
+        },
+        "units": {
+          "source_name": "City of Boise Accela Citizen Access",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00IDI&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "exact_opportunity_match"
+        },
+        "valuation": {
+          "source_name": "City of Boise Accela Citizen Access",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00IDI&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "exact_opportunity_match"
+        }
+      }
     },
     {
       "key": "ID:BOISE:BLD26-01814",
@@ -503,7 +1054,31 @@
           "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00IYE&agencyCode=BOISE&IsToShowInspection=",
           "source_role": "Licensed Professional"
         }
-      ]
+      ],
+      "address": "10459 W ARNOLD RD, Boise ID 83714",
+      "units": 1,
+      "valuation": 350000.0,
+      "county": "Ada",
+      "city": "Boise",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00IYE&agencyCode=BOISE&IsToShowInspection=",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Boise Accela Citizen Access",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00IYE&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "exact_opportunity_match"
+        },
+        "units": {
+          "source_name": "City of Boise Accela Citizen Access",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00IYE&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "exact_opportunity_match"
+        },
+        "valuation": {
+          "source_name": "City of Boise Accela Citizen Access",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00IYE&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "exact_opportunity_match"
+        }
+      }
     },
     {
       "key": "ID:BOISE:BLD26-01927",
@@ -523,7 +1098,26 @@
           "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00KCA&agencyCode=BOISE&IsToShowInspection=",
           "source_role": "Licensed Professional"
         }
-      ]
+      ],
+      "address": "10453 W ARNOLD RD, Boise ID 83714",
+      "units": 1,
+      "valuation": null,
+      "county": "Ada",
+      "city": "Boise",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00KCA&agencyCode=BOISE&IsToShowInspection=",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Boise Accela Citizen Access",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00KCA&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "exact_opportunity_match"
+        },
+        "units": {
+          "source_name": "City of Boise Accela Citizen Access",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00KCA&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "exact_opportunity_match"
+        }
+      }
     },
     {
       "key": "ID:BOISE:BLD26-01933",
@@ -543,7 +1137,31 @@
           "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00KFL&agencyCode=BOISE&IsToShowInspection=",
           "source_role": "Licensed Professional"
         }
-      ]
+      ],
+      "address": "3801 W CATALPA DR, Boise ID 83703",
+      "units": 1,
+      "valuation": 360000.0,
+      "county": "Ada",
+      "city": "Boise",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00KFL&agencyCode=BOISE&IsToShowInspection=",
+      "field_evidence": {
+        "address": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00KFL&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00KFL&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00KFL&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        }
+      }
     },
     {
       "key": "ID:BOISE:BLD26-02054",
@@ -563,7 +1181,31 @@
           "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00LZ1&agencyCode=BOISE&IsToShowInspection=",
           "source_role": "Licensed Professional"
         }
-      ]
+      ],
+      "address": "3002 N WATER RUN LN, Boise ID 83703",
+      "units": 1,
+      "valuation": 365000.0,
+      "county": "Ada",
+      "city": "Boise",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00LZ1&agencyCode=BOISE&IsToShowInspection=",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Boise Accela Citizen Access",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00LZ1&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "exact_opportunity_match"
+        },
+        "units": {
+          "source_name": "City of Boise Accela Citizen Access",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00LZ1&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "exact_opportunity_match"
+        },
+        "valuation": {
+          "source_name": "City of Boise Accela Citizen Access",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00LZ1&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "exact_opportunity_match"
+        }
+      }
     },
     {
       "key": "ID:BOISE:BLD26-02077",
@@ -583,7 +1225,21 @@
           "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00M7D&agencyCode=BOISE&IsToShowInspection=",
           "source_role": "Licensed Professional"
         }
-      ]
+      ],
+      "address": "3274 W MAIN ST, Boise ID 83702",
+      "units": null,
+      "valuation": null,
+      "county": "Ada",
+      "city": "Boise",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00M7D&agencyCode=BOISE&IsToShowInspection=",
+      "field_evidence": {
+        "address": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00M7D&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        }
+      }
     },
     {
       "key": "ID:BOISE:BLD26-02298",
@@ -603,7 +1259,31 @@
           "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00OK6&agencyCode=BOISE&IsToShowInspection=",
           "source_role": "Licensed Professional"
         }
-      ]
+      ],
+      "address": "6103 E PROMINENCE CT, Boise ID 83716",
+      "units": 1,
+      "valuation": 1024600.0,
+      "county": "Ada",
+      "city": "Boise",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00OK6&agencyCode=BOISE&IsToShowInspection=",
+      "field_evidence": {
+        "address": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00OK6&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00OK6&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00OK6&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        }
+      }
     },
     {
       "key": "ID:BOISE:BLD26-02299",
@@ -623,7 +1303,21 @@
           "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00OK9&agencyCode=BOISE&IsToShowInspection=",
           "source_role": "Licensed Professional"
         }
-      ]
+      ],
+      "address": "3851 E COLUMBIA RD, Boise ID 83716",
+      "units": null,
+      "valuation": null,
+      "county": "Ada",
+      "city": "Boise",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00OK9&agencyCode=BOISE&IsToShowInspection=",
+      "field_evidence": {
+        "address": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00OK9&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        }
+      }
     },
     {
       "key": "ID:BOISE:BLD26-02344",
@@ -643,7 +1337,31 @@
           "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00OY8&agencyCode=BOISE&IsToShowInspection=",
           "source_role": "Licensed Professional"
         }
-      ]
+      ],
+      "address": "5849 E PROMINENCE CT, Boise ID 83716",
+      "units": 1,
+      "valuation": 1024600.0,
+      "county": "Ada",
+      "city": "Boise",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00OY8&agencyCode=BOISE&IsToShowInspection=",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Boise Accela Citizen Access",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00OY8&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "exact_opportunity_match"
+        },
+        "units": {
+          "source_name": "City of Boise Accela Citizen Access",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00OY8&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "exact_opportunity_match"
+        },
+        "valuation": {
+          "source_name": "City of Boise Accela Citizen Access",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00OY8&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "exact_opportunity_match"
+        }
+      }
     },
     {
       "key": "ID:BOISE:BLD26-02424",
@@ -663,7 +1381,31 @@
           "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00PJU&agencyCode=BOISE&IsToShowInspection=",
           "source_role": "Licensed Professional"
         }
-      ]
+      ],
+      "address": "6412 S KANARA AVE, Boise ID 83709",
+      "units": 1,
+      "valuation": 89990.0,
+      "county": "Ada",
+      "city": "Boise",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00PJU&agencyCode=BOISE&IsToShowInspection=",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Boise Accela Citizen Access",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00PJU&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "exact_opportunity_match"
+        },
+        "units": {
+          "source_name": "City of Boise Accela Citizen Access",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00PJU&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "exact_opportunity_match"
+        },
+        "valuation": {
+          "source_name": "City of Boise Accela Citizen Access",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00PJU&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "exact_opportunity_match"
+        }
+      }
     },
     {
       "key": "ID:BOISE:BLD26-02427",
@@ -683,7 +1425,31 @@
           "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00PKM&agencyCode=BOISE&IsToShowInspection=",
           "source_role": "Licensed Professional"
         }
-      ]
+      ],
+      "address": "6444 S KANARA AVE, Boise ID 83709",
+      "units": 1,
+      "valuation": 77990.0,
+      "county": "Ada",
+      "city": "Boise",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00PKM&agencyCode=BOISE&IsToShowInspection=",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Boise Accela Citizen Access",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00PKM&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "exact_opportunity_match"
+        },
+        "units": {
+          "source_name": "City of Boise Accela Citizen Access",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00PKM&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "exact_opportunity_match"
+        },
+        "valuation": {
+          "source_name": "City of Boise Accela Citizen Access",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00PKM&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "exact_opportunity_match"
+        }
+      }
     },
     {
       "key": "ID:BOISE:BLD26-02446",
@@ -703,7 +1469,31 @@
           "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00PPC&agencyCode=BOISE&IsToShowInspection=",
           "source_role": "Licensed Professional"
         }
-      ]
+      ],
+      "address": "6450 S KANARA AVE, Boise ID 83709",
+      "units": 1,
+      "valuation": 86990.0,
+      "county": "Ada",
+      "city": "Boise",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00PPC&agencyCode=BOISE&IsToShowInspection=",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Boise Accela Citizen Access",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00PPC&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "exact_opportunity_match"
+        },
+        "units": {
+          "source_name": "City of Boise Accela Citizen Access",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00PPC&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "exact_opportunity_match"
+        },
+        "valuation": {
+          "source_name": "City of Boise Accela Citizen Access",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00PPC&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "exact_opportunity_match"
+        }
+      }
     },
     {
       "key": "ID:BOISE:BLD26-02447",
@@ -723,7 +1513,31 @@
           "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00PPF&agencyCode=BOISE&IsToShowInspection=",
           "source_role": "Licensed Professional"
         }
-      ]
+      ],
+      "address": "6458 S KANARA AVE, Boise ID 83709",
+      "units": 1,
+      "valuation": 67990.0,
+      "county": "Ada",
+      "city": "Boise",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00PPF&agencyCode=BOISE&IsToShowInspection=",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Boise Accela Citizen Access",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00PPF&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "exact_opportunity_match"
+        },
+        "units": {
+          "source_name": "City of Boise Accela Citizen Access",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00PPF&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "exact_opportunity_match"
+        },
+        "valuation": {
+          "source_name": "City of Boise Accela Citizen Access",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00PPF&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "exact_opportunity_match"
+        }
+      }
     },
     {
       "key": "ID:BOISE:BLD26-02556",
@@ -743,7 +1557,31 @@
           "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00QPN&agencyCode=BOISE&IsToShowInspection=",
           "source_role": "Licensed Professional"
         }
-      ]
+      ],
+      "address": "1428 S DENVER AVE, Boise ID 83706",
+      "units": 1,
+      "valuation": 440000.0,
+      "county": "Ada",
+      "city": "Boise",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00QPN&agencyCode=BOISE&IsToShowInspection=",
+      "field_evidence": {
+        "address": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00QPN&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00QPN&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00QPN&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        }
+      }
     },
     {
       "key": "ID:BOISE:BLD26-02557",
@@ -763,7 +1601,31 @@
           "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00QPP&agencyCode=BOISE&IsToShowInspection=",
           "source_role": "Licensed Professional"
         }
-      ]
+      ],
+      "address": "1426 S DENVER AVE, Boise ID 83706",
+      "units": 1,
+      "valuation": 440000.0,
+      "county": "Ada",
+      "city": "Boise",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00QPP&agencyCode=BOISE&IsToShowInspection=",
+      "field_evidence": {
+        "address": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00QPP&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00QPP&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00QPP&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        }
+      }
     },
     {
       "key": "ID:BOISE:BLD26-02659",
@@ -783,7 +1645,31 @@
           "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00RI2&agencyCode=BOISE&IsToShowInspection=",
           "source_role": "Licensed Professional"
         }
-      ]
+      ],
+      "address": "3529 E ETERNAL LN, Boise ID 83716",
+      "units": 1,
+      "valuation": 154500.0,
+      "county": "Ada",
+      "city": "Boise",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00RI2&agencyCode=BOISE&IsToShowInspection=",
+      "field_evidence": {
+        "address": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00RI2&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00RI2&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00RI2&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        }
+      }
     },
     {
       "key": "ID:BOISE:BLD26-02662",
@@ -803,7 +1689,31 @@
           "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00RIE&agencyCode=BOISE&IsToShowInspection=",
           "source_role": "Licensed Professional"
         }
-      ]
+      ],
+      "address": "3523 E ETERNAL LN, Boise ID 83716",
+      "units": 1,
+      "valuation": 150900.0,
+      "county": "Ada",
+      "city": "Boise",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00RIE&agencyCode=BOISE&IsToShowInspection=",
+      "field_evidence": {
+        "address": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00RIE&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00RIE&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00RIE&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        }
+      }
     },
     {
       "key": "ID:BOISE:BLD26-02772",
@@ -823,7 +1733,31 @@
           "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00SFD&agencyCode=BOISE&IsToShowInspection=",
           "source_role": "Licensed Professional"
         }
-      ]
+      ],
+      "address": "1424 S DENVER AVE, Boise ID 83706",
+      "units": 1,
+      "valuation": 250000.0,
+      "county": "Ada",
+      "city": "Boise",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00SFD&agencyCode=BOISE&IsToShowInspection=",
+      "field_evidence": {
+        "address": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00SFD&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00SFD&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00SFD&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        }
+      }
     },
     {
       "key": "ID:BOISE:BLD26-02776",
@@ -843,7 +1777,31 @@
           "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00SGY&agencyCode=BOISE&IsToShowInspection=",
           "source_role": "Licensed Professional"
         }
-      ]
+      ],
+      "address": "10063 W MALAD ST, Boise ID 83709",
+      "units": 1,
+      "valuation": 455000.0,
+      "county": "Ada",
+      "city": "Boise",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00SGY&agencyCode=BOISE&IsToShowInspection=",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Boise Accela Citizen Access",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00SGY&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "exact_opportunity_match"
+        },
+        "units": {
+          "source_name": "City of Boise Accela Citizen Access",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00SGY&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "exact_opportunity_match"
+        },
+        "valuation": {
+          "source_name": "City of Boise Accela Citizen Access",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00SGY&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "exact_opportunity_match"
+        }
+      }
     },
     {
       "key": "ID:BOISE:BLD26-02777",
@@ -863,7 +1821,31 @@
           "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00SGZ&agencyCode=BOISE&IsToShowInspection=",
           "source_role": "Licensed Professional"
         }
-      ]
+      ],
+      "address": "10060 W MALAD ST, Boise ID 83709",
+      "units": 1,
+      "valuation": 357083.0,
+      "county": "Ada",
+      "city": "Boise",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00SGZ&agencyCode=BOISE&IsToShowInspection=",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Boise Accela Citizen Access",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00SGZ&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "exact_opportunity_match"
+        },
+        "units": {
+          "source_name": "City of Boise Accela Citizen Access",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00SGZ&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "exact_opportunity_match"
+        },
+        "valuation": {
+          "source_name": "City of Boise Accela Citizen Access",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00SGZ&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "exact_opportunity_match"
+        }
+      }
     },
     {
       "key": "ID:BOISE:BLD26-02778",
@@ -883,7 +1865,31 @@
           "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00SH2&agencyCode=BOISE&IsToShowInspection=",
           "source_role": "Licensed Professional"
         }
-      ]
+      ],
+      "address": "10071 W MALAD ST, Boise ID 83709",
+      "units": 1,
+      "valuation": 455000.0,
+      "county": "Ada",
+      "city": "Boise",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00SH2&agencyCode=BOISE&IsToShowInspection=",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Boise Accela Citizen Access",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00SH2&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "exact_opportunity_match"
+        },
+        "units": {
+          "source_name": "City of Boise Accela Citizen Access",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00SH2&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "exact_opportunity_match"
+        },
+        "valuation": {
+          "source_name": "City of Boise Accela Citizen Access",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00SH2&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "exact_opportunity_match"
+        }
+      }
     },
     {
       "key": "ID:BOISE:BLD26-02810",
@@ -903,7 +1909,31 @@
           "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00SSF&agencyCode=BOISE&IsToShowInspection=",
           "source_role": "Licensed Professional"
         }
-      ]
+      ],
+      "address": "506 W HIGHLAND ST, Boise ID 83706",
+      "units": 1,
+      "valuation": 300000.0,
+      "county": "Ada",
+      "city": "Boise",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00SSF&agencyCode=BOISE&IsToShowInspection=",
+      "field_evidence": {
+        "address": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00SSF&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00SSF&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00SSF&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        }
+      }
     },
     {
       "key": "ID:BOISE:BLD26-02832",
@@ -923,7 +1953,31 @@
           "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00SYH&agencyCode=BOISE&IsToShowInspection=",
           "source_role": "Licensed Professional"
         }
-      ]
+      ],
+      "address": "7164 S CHINOOK AVE, Boise ID 83709",
+      "units": 1,
+      "valuation": 133990.0,
+      "county": "Ada",
+      "city": "Boise",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00SYH&agencyCode=BOISE&IsToShowInspection=",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Boise Accela Citizen Access",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00SYH&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "exact_opportunity_match"
+        },
+        "units": {
+          "source_name": "City of Boise Accela Citizen Access",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00SYH&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "exact_opportunity_match"
+        },
+        "valuation": {
+          "source_name": "City of Boise Accela Citizen Access",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00SYH&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "exact_opportunity_match"
+        }
+      }
     },
     {
       "key": "ID:BOISE:BLD26-02833",
@@ -943,7 +1997,31 @@
           "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00SYJ&agencyCode=BOISE&IsToShowInspection=",
           "source_role": "Licensed Professional"
         }
-      ]
+      ],
+      "address": "7188 S CHINOOK AVE, Boise ID 83709",
+      "units": 1,
+      "valuation": 168990.0,
+      "county": "Ada",
+      "city": "Boise",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00SYJ&agencyCode=BOISE&IsToShowInspection=",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Boise Accela Citizen Access",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00SYJ&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "exact_opportunity_match"
+        },
+        "units": {
+          "source_name": "City of Boise Accela Citizen Access",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00SYJ&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "exact_opportunity_match"
+        },
+        "valuation": {
+          "source_name": "City of Boise Accela Citizen Access",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00SYJ&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "exact_opportunity_match"
+        }
+      }
     },
     {
       "key": "ID:BOISE:BLD26-02834",
@@ -963,7 +2041,31 @@
           "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00SYL&agencyCode=BOISE&IsToShowInspection=",
           "source_role": "Licensed Professional"
         }
-      ]
+      ],
+      "address": "7200 S CHINOOK AVE, Boise ID 83709",
+      "units": 1,
+      "valuation": 158990.0,
+      "county": "Ada",
+      "city": "Boise",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00SYL&agencyCode=BOISE&IsToShowInspection=",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Boise Accela Citizen Access",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00SYL&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "exact_opportunity_match"
+        },
+        "units": {
+          "source_name": "City of Boise Accela Citizen Access",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00SYL&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "exact_opportunity_match"
+        },
+        "valuation": {
+          "source_name": "City of Boise Accela Citizen Access",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00SYL&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "exact_opportunity_match"
+        }
+      }
     },
     {
       "key": "ID:BOISE:BLD26-02836",
@@ -983,7 +2085,31 @@
           "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00SYY&agencyCode=BOISE&IsToShowInspection=",
           "source_role": "Licensed Professional"
         }
-      ]
+      ],
+      "address": "7212 S CHINOOK AVE, Boise ID 83709",
+      "units": 1,
+      "valuation": 139990.0,
+      "county": "Ada",
+      "city": "Boise",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00SYY&agencyCode=BOISE&IsToShowInspection=",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Boise Accela Citizen Access",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00SYY&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "exact_opportunity_match"
+        },
+        "units": {
+          "source_name": "City of Boise Accela Citizen Access",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00SYY&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "exact_opportunity_match"
+        },
+        "valuation": {
+          "source_name": "City of Boise Accela Citizen Access",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00SYY&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "exact_opportunity_match"
+        }
+      }
     },
     {
       "key": "ID:BOISE:BLD26-02837",
@@ -1003,7 +2129,31 @@
           "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00SZ6&agencyCode=BOISE&IsToShowInspection=",
           "source_role": "Licensed Professional"
         }
-      ]
+      ],
+      "address": "7226 S CHINOOK AVE, Boise ID 83709",
+      "units": 1,
+      "valuation": 127990.0,
+      "county": "Ada",
+      "city": "Boise",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00SZ6&agencyCode=BOISE&IsToShowInspection=",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Boise Accela Citizen Access",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00SZ6&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "exact_opportunity_match"
+        },
+        "units": {
+          "source_name": "City of Boise Accela Citizen Access",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00SZ6&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "exact_opportunity_match"
+        },
+        "valuation": {
+          "source_name": "City of Boise Accela Citizen Access",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00SZ6&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "exact_opportunity_match"
+        }
+      }
     },
     {
       "key": "ID:BOISE:BLD26-02880",
@@ -1023,7 +2173,26 @@
           "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00TCO&agencyCode=BOISE&IsToShowInspection=",
           "source_role": "Licensed Professional"
         }
-      ]
+      ],
+      "address": "3940 E BARBER DR, Boise ID 83716",
+      "units": 1,
+      "valuation": null,
+      "county": "Ada",
+      "city": "Boise",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00TCO&agencyCode=BOISE&IsToShowInspection=",
+      "field_evidence": {
+        "address": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00TCO&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00TCO&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        }
+      }
     },
     {
       "key": "ID:BOISE:BLD26-02894",
@@ -1043,7 +2212,21 @@
           "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00TID&agencyCode=BOISE&IsToShowInspection=",
           "source_role": "Licensed Professional"
         }
-      ]
+      ],
+      "address": "8000 S FEDERAL WAY, Boise ID 83716",
+      "units": null,
+      "valuation": null,
+      "county": "Ada",
+      "city": "Boise",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00TID&agencyCode=BOISE&IsToShowInspection=",
+      "field_evidence": {
+        "address": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00TID&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        }
+      }
     },
     {
       "key": "ID:BOISE:BLD26-02910",
@@ -1063,7 +2246,31 @@
           "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00TMD&agencyCode=BOISE&IsToShowInspection=",
           "source_role": "Licensed Professional"
         }
-      ]
+      ],
+      "address": "1808 S EUCLID AVE, Boise ID 83706",
+      "units": 1,
+      "valuation": 250000.0,
+      "county": "Ada",
+      "city": "Boise",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00TMD&agencyCode=BOISE&IsToShowInspection=",
+      "field_evidence": {
+        "address": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00TMD&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00TMD&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00TMD&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        }
+      }
     },
     {
       "key": "ID:BOISE:BLD26-02913",
@@ -1083,7 +2290,31 @@
           "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00TMI&agencyCode=BOISE&IsToShowInspection=",
           "source_role": "Licensed Professional"
         }
-      ]
+      ],
+      "address": "1810 S EUCLID AVE, Boise ID 83706",
+      "units": 1,
+      "valuation": 250000.0,
+      "county": "Ada",
+      "city": "Boise",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00TMI&agencyCode=BOISE&IsToShowInspection=",
+      "field_evidence": {
+        "address": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00TMI&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00TMI&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00TMI&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        }
+      }
     },
     {
       "key": "ID:BOISE:BLD26-02969",
@@ -1103,7 +2334,31 @@
           "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00U5O&agencyCode=BOISE&IsToShowInspection=",
           "source_role": "Licensed Professional"
         }
-      ]
+      ],
+      "address": "7019 W STEADING ST, Boise ID 83709",
+      "units": 1,
+      "valuation": 168990.0,
+      "county": "Ada",
+      "city": "Boise",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00U5O&agencyCode=BOISE&IsToShowInspection=",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Boise Accela Citizen Access",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00U5O&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "exact_opportunity_match"
+        },
+        "units": {
+          "source_name": "City of Boise Accela Citizen Access",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00U5O&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "exact_opportunity_match"
+        },
+        "valuation": {
+          "source_name": "City of Boise Accela Citizen Access",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00U5O&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "exact_opportunity_match"
+        }
+      }
     },
     {
       "key": "ID:BOISE:BLD26-02970",
@@ -1123,7 +2378,31 @@
           "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00U5R&agencyCode=BOISE&IsToShowInspection=",
           "source_role": "Licensed Professional"
         }
-      ]
+      ],
+      "address": "7027 W STEADING ST, Boise ID 83709",
+      "units": 1,
+      "valuation": 155990.0,
+      "county": "Ada",
+      "city": "Boise",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00U5R&agencyCode=BOISE&IsToShowInspection=",
+      "field_evidence": {
+        "address": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00U5R&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00U5R&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00U5R&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        }
+      }
     },
     {
       "key": "ID:BOISE:BLD26-02971",
@@ -1143,7 +2422,31 @@
           "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00U60&agencyCode=BOISE&IsToShowInspection=",
           "source_role": "Licensed Professional"
         }
-      ]
+      ],
+      "address": "7035 W STEADING ST, Boise ID 83709",
+      "units": 1,
+      "valuation": 259990.0,
+      "county": "Ada",
+      "city": "Boise",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00U60&agencyCode=BOISE&IsToShowInspection=",
+      "field_evidence": {
+        "address": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00U60&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00U60&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00U60&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        }
+      }
     },
     {
       "key": "ID:BOISE:BLD26-02973",
@@ -1163,7 +2466,31 @@
           "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00U6A&agencyCode=BOISE&IsToShowInspection=",
           "source_role": "Licensed Professional"
         }
-      ]
+      ],
+      "address": "7233 S CHINOOK AVE, Boise ID 83709",
+      "units": 1,
+      "valuation": 279990.0,
+      "county": "Ada",
+      "city": "Boise",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00U6A&agencyCode=BOISE&IsToShowInspection=",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Boise Accela Citizen Access",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00U6A&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "exact_opportunity_match"
+        },
+        "units": {
+          "source_name": "City of Boise Accela Citizen Access",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00U6A&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "exact_opportunity_match"
+        },
+        "valuation": {
+          "source_name": "City of Boise Accela Citizen Access",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00U6A&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "exact_opportunity_match"
+        }
+      }
     },
     {
       "key": "ID:BOISE:BLD26-02998",
@@ -1183,7 +2510,26 @@
           "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00UJA&agencyCode=BOISE&IsToShowInspection=",
           "source_role": "Licensed Professional"
         }
-      ]
+      ],
+      "address": "10068 W MALAD ST, Boise ID 83709",
+      "units": 1,
+      "valuation": null,
+      "county": "Ada",
+      "city": "Boise",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00UJA&agencyCode=BOISE&IsToShowInspection=",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Boise Accela Citizen Access",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00UJA&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "exact_opportunity_match"
+        },
+        "units": {
+          "source_name": "City of Boise Accela Citizen Access",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00UJA&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "exact_opportunity_match"
+        }
+      }
     },
     {
       "key": "ID:BOISE:BLD26-02999",
@@ -1203,7 +2549,31 @@
           "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00UJF&agencyCode=BOISE&IsToShowInspection=",
           "source_role": "Licensed Professional"
         }
-      ]
+      ],
+      "address": "10079 W MALAD ST, Boise ID 83709",
+      "units": 1,
+      "valuation": 455000.0,
+      "county": "Ada",
+      "city": "Boise",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00UJF&agencyCode=BOISE&IsToShowInspection=",
+      "field_evidence": {
+        "address": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00UJF&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00UJF&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00UJF&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        }
+      }
     },
     {
       "key": "ID:BOISE:BLD26-03000",
@@ -1223,7 +2593,31 @@
           "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00UJG&agencyCode=BOISE&IsToShowInspection=",
           "source_role": "Licensed Professional"
         }
-      ]
+      ],
+      "address": "10074 W MALAD ST, Boise ID 83709",
+      "units": 1,
+      "valuation": 357083.0,
+      "county": "Ada",
+      "city": "Boise",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00UJG&agencyCode=BOISE&IsToShowInspection=",
+      "field_evidence": {
+        "address": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00UJG&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00UJG&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00UJG&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        }
+      }
     },
     {
       "key": "ID:BOISE:BLD26-03002",
@@ -1243,7 +2637,31 @@
           "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00UKP&agencyCode=BOISE&IsToShowInspection=",
           "source_role": "Licensed Professional"
         }
-      ]
+      ],
+      "address": "3518 N 36TH ST, Boise ID 83703",
+      "units": 1,
+      "valuation": 750000.0,
+      "county": "Ada",
+      "city": "Boise",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00UKP&agencyCode=BOISE&IsToShowInspection=",
+      "field_evidence": {
+        "address": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00UKP&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00UKP&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00UKP&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        }
+      }
     },
     {
       "key": "ID:BOISE:BLD26-03003",
@@ -1263,7 +2681,31 @@
           "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00UL1&agencyCode=BOISE&IsToShowInspection=",
           "source_role": "Licensed Professional"
         }
-      ]
+      ],
+      "address": "1119 S LEADVILLE AVE, Boise ID 83706",
+      "units": 1,
+      "valuation": 250000.0,
+      "county": "Ada",
+      "city": "Boise",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00UL1&agencyCode=BOISE&IsToShowInspection=",
+      "field_evidence": {
+        "address": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00UL1&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00UL1&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00UL1&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        }
+      }
     },
     {
       "key": "ID:BOISE:BLD26-03005",
@@ -1283,7 +2725,31 @@
           "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00UL8&agencyCode=BOISE&IsToShowInspection=",
           "source_role": "Licensed Professional"
         }
-      ]
+      ],
+      "address": "1121 S LEADVILLE AVE, Boise ID 83706",
+      "units": 1,
+      "valuation": 250000.0,
+      "county": "Ada",
+      "city": "Boise",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00UL8&agencyCode=BOISE&IsToShowInspection=",
+      "field_evidence": {
+        "address": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00UL8&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00UL8&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00UL8&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        }
+      }
     },
     {
       "key": "ID:BOISE:BLD26-03009",
@@ -1303,7 +2769,31 @@
           "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00UM6&agencyCode=BOISE&IsToShowInspection=",
           "source_role": "Licensed Professional"
         }
-      ]
+      ],
+      "address": "7229 S CHINOOK AVE, Boise ID 83709",
+      "units": 1,
+      "valuation": 169490.0,
+      "county": "Ada",
+      "city": "Boise",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00UM6&agencyCode=BOISE&IsToShowInspection=",
+      "field_evidence": {
+        "address": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00UM6&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00UM6&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00UM6&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        }
+      }
     },
     {
       "key": "ID:BOISE:BLD26-03010",
@@ -1323,7 +2813,31 @@
           "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00UMB&agencyCode=BOISE&IsToShowInspection=",
           "source_role": "Licensed Professional"
         }
-      ]
+      ],
+      "address": "7207 S CHINOOK AVE, Boise ID 83709",
+      "units": 1,
+      "valuation": 146990.0,
+      "county": "Ada",
+      "city": "Boise",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00UMB&agencyCode=BOISE&IsToShowInspection=",
+      "field_evidence": {
+        "address": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00UMB&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00UMB&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00UMB&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        }
+      }
     },
     {
       "key": "ID:BOISE:BLD26-03011",
@@ -1343,7 +2857,31 @@
           "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00UMI&agencyCode=BOISE&IsToShowInspection=",
           "source_role": "Licensed Professional"
         }
-      ]
+      ],
+      "address": "7201 S CHINOOK AVE, Boise ID 83709",
+      "units": 1,
+      "valuation": 157990.0,
+      "county": "Ada",
+      "city": "Boise",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00UMI&agencyCode=BOISE&IsToShowInspection=",
+      "field_evidence": {
+        "address": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00UMI&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00UMI&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00UMI&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        }
+      }
     },
     {
       "key": "ID:BOISE:BLD26-03073",
@@ -1363,7 +2901,31 @@
           "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00V74&agencyCode=BOISE&IsToShowInspection=",
           "source_role": "Licensed Professional"
         }
-      ]
+      ],
+      "address": "7134 W SANDGROUSE ST, Boise ID 83709",
+      "units": 1,
+      "valuation": 139990.0,
+      "county": "Ada",
+      "city": "Boise",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00V74&agencyCode=BOISE&IsToShowInspection=",
+      "field_evidence": {
+        "address": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00V74&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00V74&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00V74&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        }
+      }
     },
     {
       "key": "ID:BOISE:BLD26-03074",
@@ -1383,7 +2945,31 @@
           "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00V76&agencyCode=BOISE&IsToShowInspection=",
           "source_role": "Licensed Professional"
         }
-      ]
+      ],
+      "address": "7118 W SANDGROUSE ST, Boise ID 83709",
+      "units": 1,
+      "valuation": 136990.0,
+      "county": "Ada",
+      "city": "Boise",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00V76&agencyCode=BOISE&IsToShowInspection=",
+      "field_evidence": {
+        "address": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00V76&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00V76&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00V76&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        }
+      }
     },
     {
       "key": "ID:BOISE:BLD26-03075",
@@ -1403,7 +2989,31 @@
           "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00V79&agencyCode=BOISE&IsToShowInspection=",
           "source_role": "Licensed Professional"
         }
-      ]
+      ],
+      "address": "7102 W SANDGROUSE ST, Boise ID 83709",
+      "units": 1,
+      "valuation": 133990.0,
+      "county": "Ada",
+      "city": "Boise",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00V79&agencyCode=BOISE&IsToShowInspection=",
+      "field_evidence": {
+        "address": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00V79&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00V79&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00V79&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        }
+      }
     },
     {
       "key": "ID:BOISE:BLD26-03076",
@@ -1423,7 +3033,31 @@
           "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00V7B&agencyCode=BOISE&IsToShowInspection=",
           "source_role": "Licensed Professional"
         }
-      ]
+      ],
+      "address": "7080 W SANDGROUSE ST, Boise ID 83709",
+      "units": 1,
+      "valuation": 146990.0,
+      "county": "Ada",
+      "city": "Boise",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00V7B&agencyCode=BOISE&IsToShowInspection=",
+      "field_evidence": {
+        "address": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00V7B&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00V7B&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00V7B&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        }
+      }
     },
     {
       "key": "ID:BOISE:BLD26-03077",
@@ -1443,7 +3077,26 @@
           "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00V7G&agencyCode=BOISE&IsToShowInspection=",
           "source_role": "Licensed Professional"
         }
-      ]
+      ],
+      "address": "7052 W SANDGROUSE ST, Boise ID 83709",
+      "units": 1,
+      "valuation": null,
+      "county": "Ada",
+      "city": "Boise",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00V7G&agencyCode=BOISE&IsToShowInspection=",
+      "field_evidence": {
+        "address": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00V7G&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00V7G&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        }
+      }
     },
     {
       "key": "ID:BOISE:BLD26-03083",
@@ -1463,7 +3116,31 @@
           "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00V7Z&agencyCode=BOISE&IsToShowInspection=",
           "source_role": "Licensed Professional"
         }
-      ]
+      ],
+      "address": "7173 S CHINOOK AVE, Boise ID 83709",
+      "units": 1,
+      "valuation": 164990.0,
+      "county": "Ada",
+      "city": "Boise",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00V7Z&agencyCode=BOISE&IsToShowInspection=",
+      "field_evidence": {
+        "address": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00V7Z&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00V7Z&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00V7Z&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        }
+      }
     },
     {
       "key": "ID:BOISE:BLD26-03086",
@@ -1483,7 +3160,31 @@
           "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00V83&agencyCode=BOISE&IsToShowInspection=",
           "source_role": "Licensed Professional"
         }
-      ]
+      ],
+      "address": "7155 S CHINOOK AVE, Boise ID 83709",
+      "units": 1,
+      "valuation": 139990.0,
+      "county": "Ada",
+      "city": "Boise",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00V83&agencyCode=BOISE&IsToShowInspection=",
+      "field_evidence": {
+        "address": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00V83&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00V83&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00V83&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        }
+      }
     },
     {
       "key": "ID:BOISE:BLD26-03093",
@@ -1503,7 +3204,31 @@
           "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00VC2&agencyCode=BOISE&IsToShowInspection=",
           "source_role": "Licensed Professional"
         }
-      ]
+      ],
+      "address": "7064 W SANDGROUSE ST, Boise ID 83709",
+      "units": 1,
+      "valuation": 135990.0,
+      "county": "Ada",
+      "city": "Boise",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00VC2&agencyCode=BOISE&IsToShowInspection=",
+      "field_evidence": {
+        "address": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00VC2&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00VC2&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00VC2&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        }
+      }
     },
     {
       "key": "ID:BOISE:BLD26-03107",
@@ -1523,7 +3248,31 @@
           "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00VHQ&agencyCode=BOISE&IsToShowInspection=",
           "source_role": "Licensed Professional"
         }
-      ]
+      ],
+      "address": "2966 N MILWAUKEE ST, Boise ID 83704",
+      "units": 1,
+      "valuation": 400000.0,
+      "county": "Ada",
+      "city": "Boise",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00VHQ&agencyCode=BOISE&IsToShowInspection=",
+      "field_evidence": {
+        "address": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00VHQ&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00VHQ&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00VHQ&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        }
+      }
     },
     {
       "key": "ID:BOISE:BLD26-03132",
@@ -1543,7 +3292,31 @@
           "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00VLR&agencyCode=BOISE&IsToShowInspection=",
           "source_role": "Licensed Professional"
         }
-      ]
+      ],
+      "address": "7030 W SANDGROUSE ST, Boise ID 83709",
+      "units": 1,
+      "valuation": 129990.0,
+      "county": "Ada",
+      "city": "Boise",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00VLR&agencyCode=BOISE&IsToShowInspection=",
+      "field_evidence": {
+        "address": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00VLR&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00VLR&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00VLR&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        }
+      }
     },
     {
       "key": "ID:BOISE:BLD26-03134",
@@ -1563,7 +3336,31 @@
           "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00VLX&agencyCode=BOISE&IsToShowInspection=",
           "source_role": "Licensed Professional"
         }
-      ]
+      ],
+      "address": "7024 W SANDGROUSE ST, Boise ID 83709",
+      "units": 1,
+      "valuation": 133990.0,
+      "county": "Ada",
+      "city": "Boise",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00VLX&agencyCode=BOISE&IsToShowInspection=",
+      "field_evidence": {
+        "address": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00VLX&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00VLX&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00VLX&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        }
+      }
     },
     {
       "key": "ID:BOISE:BLD26-03135",
@@ -1583,7 +3380,31 @@
           "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00VLZ&agencyCode=BOISE&IsToShowInspection=",
           "source_role": "Licensed Professional"
         }
-      ]
+      ],
+      "address": "7131 W SANDGROUSE ST, Boise ID 83709",
+      "units": 1,
+      "valuation": 159490.0,
+      "county": "Ada",
+      "city": "Boise",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00VLZ&agencyCode=BOISE&IsToShowInspection=",
+      "field_evidence": {
+        "address": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00VLZ&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00VLZ&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00VLZ&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        }
+      }
     },
     {
       "key": "ID:BOISE:BLD26-03138",
@@ -1603,7 +3424,31 @@
           "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00VMA&agencyCode=BOISE&IsToShowInspection=",
           "source_role": "Licensed Professional"
         }
-      ]
+      ],
+      "address": "7150 S KANARA AVE, Boise ID 83709",
+      "units": 1,
+      "valuation": 168990.0,
+      "county": "Ada",
+      "city": "Boise",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00VMA&agencyCode=BOISE&IsToShowInspection=",
+      "field_evidence": {
+        "address": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00VMA&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00VMA&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00VMA&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        }
+      }
     },
     {
       "key": "ID:BOISE:BLD26-03198",
@@ -1623,7 +3468,31 @@
           "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00W3S&agencyCode=BOISE&IsToShowInspection=",
           "source_role": "Licensed Professional"
         }
-      ]
+      ],
+      "address": "7038 W SANDGROUSE ST, Boise ID 83709",
+      "units": 1,
+      "valuation": 129990.0,
+      "county": "Ada",
+      "city": "Boise",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00W3S&agencyCode=BOISE&IsToShowInspection=",
+      "field_evidence": {
+        "address": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00W3S&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00W3S&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00W3S&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        }
+      }
     },
     {
       "key": "ID:BOISE:BLD26-03199",
@@ -1643,7 +3512,31 @@
           "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00W3U&agencyCode=BOISE&IsToShowInspection=",
           "source_role": "Licensed Professional"
         }
-      ]
+      ],
+      "address": "7236 S KANARA AVE, Boise ID 83709",
+      "units": 1,
+      "valuation": 157990.0,
+      "county": "Ada",
+      "city": "Boise",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00W3U&agencyCode=BOISE&IsToShowInspection=",
+      "field_evidence": {
+        "address": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00W3U&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00W3U&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00W3U&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        }
+      }
     },
     {
       "key": "ID:BOISE:BLD26-03200",
@@ -1663,7 +3556,31 @@
           "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00W3V&agencyCode=BOISE&IsToShowInspection=",
           "source_role": "Licensed Professional"
         }
-      ]
+      ],
+      "address": "7248 S KANARA AVE, Boise ID 83709",
+      "units": 1,
+      "valuation": 155990.0,
+      "county": "Ada",
+      "city": "Boise",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00W3V&agencyCode=BOISE&IsToShowInspection=",
+      "field_evidence": {
+        "address": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00W3V&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00W3V&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00W3V&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        }
+      }
     },
     {
       "key": "ID:BOISE:BLD26-03212",
@@ -1683,7 +3600,31 @@
           "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00W7L&agencyCode=BOISE&IsToShowInspection=",
           "source_role": "Licensed Professional"
         }
-      ]
+      ],
+      "address": "7244 W STEADING ST, Boise ID 83709",
+      "units": 1,
+      "valuation": 169490.0,
+      "county": "Ada",
+      "city": "Boise",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00W7L&agencyCode=BOISE&IsToShowInspection=",
+      "field_evidence": {
+        "address": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00W7L&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00W7L&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00W7L&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        }
+      }
     },
     {
       "key": "ID:BOISE:BLD26-03216",
@@ -1703,7 +3644,31 @@
           "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00W8O&agencyCode=BOISE&IsToShowInspection=",
           "source_role": "Licensed Professional"
         }
-      ]
+      ],
+      "address": "7222 W STEADING ST, Boise ID 83709",
+      "units": 1,
+      "valuation": 169990.0,
+      "county": "Ada",
+      "city": "Boise",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00W8O&agencyCode=BOISE&IsToShowInspection=",
+      "field_evidence": {
+        "address": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00W8O&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00W8O&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00W8O&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        }
+      }
     },
     {
       "key": "ID:BOISE:BLD26-03218",
@@ -1723,7 +3688,31 @@
           "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00W8R&agencyCode=BOISE&IsToShowInspection=",
           "source_role": "Licensed Professional"
         }
-      ]
+      ],
+      "address": "7184 W STEADING ST, Boise ID 83709",
+      "units": 1,
+      "valuation": 135990.0,
+      "county": "Ada",
+      "city": "Boise",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00W8R&agencyCode=BOISE&IsToShowInspection=",
+      "field_evidence": {
+        "address": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00W8R&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00W8R&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00W8R&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        }
+      }
     },
     {
       "key": "ID:BOISE:BLD26-03219",
@@ -1743,7 +3732,31 @@
           "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00W8U&agencyCode=BOISE&IsToShowInspection=",
           "source_role": "Licensed Professional"
         }
-      ]
+      ],
+      "address": "7224 S KANARA AVE, Boise ID 83709",
+      "units": 1,
+      "valuation": 169490.0,
+      "county": "Ada",
+      "city": "Boise",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00W8U&agencyCode=BOISE&IsToShowInspection=",
+      "field_evidence": {
+        "address": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00W8U&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00W8U&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00W8U&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        }
+      }
     },
     {
       "key": "ID:BOISE:BLD26-03239",
@@ -1763,7 +3776,31 @@
           "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00WI9&agencyCode=BOISE&IsToShowInspection=",
           "source_role": "Licensed Professional"
         }
-      ]
+      ],
+      "address": "4439 E HAYSTACK ST, Boise ID 83716",
+      "units": 1,
+      "valuation": 286000.0,
+      "county": "Ada",
+      "city": "Boise",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00WI9&agencyCode=BOISE&IsToShowInspection=",
+      "field_evidence": {
+        "address": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00WI9&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00WI9&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00WI9&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        }
+      }
     },
     {
       "key": "ID:BOISE:BLD26-03240",
@@ -1783,7 +3820,31 @@
           "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00WIB&agencyCode=BOISE&IsToShowInspection=",
           "source_role": "Licensed Professional"
         }
-      ]
+      ],
+      "address": "4427 E HAYSTACK ST, Boise ID 83716",
+      "units": 1,
+      "valuation": 286000.0,
+      "county": "Ada",
+      "city": "Boise",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00WIB&agencyCode=BOISE&IsToShowInspection=",
+      "field_evidence": {
+        "address": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00WIB&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00WIB&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00WIB&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        }
+      }
     },
     {
       "key": "ID:BOISE:BLD26-03241",
@@ -1803,7 +3864,31 @@
           "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00WIC&agencyCode=BOISE&IsToShowInspection=",
           "source_role": "Licensed Professional"
         }
-      ]
+      ],
+      "address": "4413 E HAYSTACK ST, Boise ID 83716",
+      "units": 1,
+      "valuation": 286000.0,
+      "county": "Ada",
+      "city": "Boise",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00WIC&agencyCode=BOISE&IsToShowInspection=",
+      "field_evidence": {
+        "address": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00WIC&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00WIC&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00WIC&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        }
+      }
     },
     {
       "key": "ID:BOISE:BLD26-03242",
@@ -1823,7 +3908,31 @@
           "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00WID&agencyCode=BOISE&IsToShowInspection=",
           "source_role": "Licensed Professional"
         }
-      ]
+      ],
+      "address": "4405 E HAYSTACK ST, Boise ID 83716",
+      "units": 1,
+      "valuation": 286000.0,
+      "county": "Ada",
+      "city": "Boise",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00WID&agencyCode=BOISE&IsToShowInspection=",
+      "field_evidence": {
+        "address": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00WID&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00WID&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00WID&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        }
+      }
     },
     {
       "key": "ID:BOISE:BLD26-03403",
@@ -1843,7 +3952,31 @@
           "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00Y0U&agencyCode=BOISE&IsToShowInspection=",
           "source_role": "Licensed Professional"
         }
-      ]
+      ],
+      "address": "7160 W STEADING ST, Boise ID 83709",
+      "units": 1,
+      "valuation": 146990.0,
+      "county": "Ada",
+      "city": "Boise",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00Y0U&agencyCode=BOISE&IsToShowInspection=",
+      "field_evidence": {
+        "address": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00Y0U&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00Y0U&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00Y0U&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        }
+      }
     },
     {
       "key": "ID:BOISE:BLD26-03404",
@@ -1863,7 +3996,31 @@
           "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00Y0X&agencyCode=BOISE&IsToShowInspection=",
           "source_role": "Licensed Professional"
         }
-      ]
+      ],
+      "address": "7148 W STEADING ST, Boise ID 83709",
+      "units": 1,
+      "valuation": 139990.0,
+      "county": "Ada",
+      "city": "Boise",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00Y0X&agencyCode=BOISE&IsToShowInspection=",
+      "field_evidence": {
+        "address": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00Y0X&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00Y0X&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00Y0X&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        }
+      }
     },
     {
       "key": "ID:BOISE:BLD26-03406",
@@ -1883,7 +4040,31 @@
           "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00Y0Z&agencyCode=BOISE&IsToShowInspection=",
           "source_role": "Licensed Professional"
         }
-      ]
+      ],
+      "address": "7132 W STEADING ST, Boise ID 83709",
+      "units": 1,
+      "valuation": 127990.0,
+      "county": "Ada",
+      "city": "Boise",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00Y0Z&agencyCode=BOISE&IsToShowInspection=",
+      "field_evidence": {
+        "address": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00Y0Z&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00Y0Z&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00Y0Z&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        }
+      }
     },
     {
       "key": "ID:BOISE:BLD26-03407",
@@ -1903,7 +4084,31 @@
           "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00Y11&agencyCode=BOISE&IsToShowInspection=",
           "source_role": "Licensed Professional"
         }
-      ]
+      ],
+      "address": "7185 W STEADING ST, Boise ID 83709",
+      "units": 1,
+      "valuation": 175490.0,
+      "county": "Ada",
+      "city": "Boise",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00Y11&agencyCode=BOISE&IsToShowInspection=",
+      "field_evidence": {
+        "address": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00Y11&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00Y11&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00Y11&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        }
+      }
     },
     {
       "key": "ID:BOISE:BLD26-03414",
@@ -1923,7 +4128,31 @@
           "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00Y2B&agencyCode=BOISE&IsToShowInspection=",
           "source_role": "Licensed Professional"
         }
-      ]
+      ],
+      "address": "7253 W STEADING ST, Boise ID 83709",
+      "units": 1,
+      "valuation": 127990.0,
+      "county": "Ada",
+      "city": "Boise",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00Y2B&agencyCode=BOISE&IsToShowInspection=",
+      "field_evidence": {
+        "address": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00Y2B&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00Y2B&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00Y2B&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        }
+      }
     },
     {
       "key": "ID:BOISE:BLD26-03415",
@@ -1943,7 +4172,26 @@
           "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00Y2D&agencyCode=BOISE&IsToShowInspection=",
           "source_role": "Licensed Professional"
         }
-      ]
+      ],
+      "address": "7207 W STEADING ST, Boise ID 83709",
+      "units": 1,
+      "valuation": null,
+      "county": "Ada",
+      "city": "Boise",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00Y2D&agencyCode=BOISE&IsToShowInspection=",
+      "field_evidence": {
+        "address": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00Y2D&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00Y2D&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        }
+      }
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T00:48:06+00:00",
+  "generated_at": "2026-12-13T03:51:37+00:00",
   "issuer": "Canyon County",
   "issue_date_start": "2026-09-14",
   "issue_date_end": "2026-12-12",
@@ -23,7 +23,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2025-0580%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2025-0619",
@@ -43,7 +51,26 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2025-0619%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": "11606 OLD SAW MILL LN, Middleton   83644",
+      "units": null,
+      "valuation": 234918.84,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+      "field_evidence": {
+        "address": {
+          "source_name": "Canyon County DSD Building Permit Tracker",
+          "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+          "basis": "exact_opportunity_match"
+        },
+        "valuation": {
+          "source_name": "Canyon County DSD Building Permit Tracker",
+          "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+          "basis": "exact_opportunity_match"
+        }
+      }
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0453",
@@ -63,7 +90,26 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0453%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": "16281 DRAKES LN, Caldwell   836070000",
+      "units": null,
+      "valuation": 463831.08,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+      "field_evidence": {
+        "address": {
+          "source_name": "Canyon County DSD Building Permit Tracker",
+          "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+          "basis": "exact_opportunity_match"
+        },
+        "valuation": {
+          "source_name": "Canyon County DSD Building Permit Tracker",
+          "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+          "basis": "exact_opportunity_match"
+        }
+      }
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0482",
@@ -83,7 +129,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0482%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0499",
@@ -103,7 +157,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0499%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0504",
@@ -123,7 +185,26 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0504%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": "25187 COUNTRY CLUB DR, Caldwell",
+      "units": null,
+      "valuation": 258692.4,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+      "field_evidence": {
+        "address": {
+          "source_name": "Canyon County DSD Building Permit Tracker",
+          "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+          "basis": "exact_opportunity_match"
+        },
+        "valuation": {
+          "source_name": "Canyon County DSD Building Permit Tracker",
+          "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+          "basis": "exact_opportunity_match"
+        }
+      }
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0513",
@@ -143,7 +224,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0513%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0514",
@@ -163,7 +252,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0514%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0552",
@@ -183,7 +280,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0552%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0558",
@@ -203,7 +308,26 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0558%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": "15268 JUNIPERWOOD DR, Caldwell   836070000",
+      "units": null,
+      "valuation": 291575.4,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+      "field_evidence": {
+        "address": {
+          "source_name": "Canyon County DSD Building Permit Tracker",
+          "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+          "basis": "exact_opportunity_match"
+        },
+        "valuation": {
+          "source_name": "Canyon County DSD Building Permit Tracker",
+          "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+          "basis": "exact_opportunity_match"
+        }
+      }
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0562",
@@ -223,7 +347,26 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0562%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": "24771 LAVIER AVE, Caldwell   836070000",
+      "units": null,
+      "valuation": 340781.64,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+      "field_evidence": {
+        "address": {
+          "source_name": "Canyon County DSD Building Permit Tracker",
+          "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+          "basis": "exact_opportunity_match"
+        },
+        "valuation": {
+          "source_name": "Canyon County DSD Building Permit Tracker",
+          "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+          "basis": "exact_opportunity_match"
+        }
+      }
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0563",
@@ -243,7 +386,26 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0563%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": "15327 JUNIPERWOOD DR, Caldwell   836070000",
+      "units": null,
+      "valuation": 349613.76,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+      "field_evidence": {
+        "address": {
+          "source_name": "Canyon County DSD Building Permit Tracker",
+          "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+          "basis": "exact_opportunity_match"
+        },
+        "valuation": {
+          "source_name": "Canyon County DSD Building Permit Tracker",
+          "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+          "basis": "exact_opportunity_match"
+        }
+      }
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0584",
@@ -263,7 +425,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0584%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0591",
@@ -283,7 +453,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0591%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0597",
@@ -303,7 +481,26 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0597%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": "22782 CALLA LILY LN, Middleton   836440000",
+      "units": null,
+      "valuation": 650000.0,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+      "field_evidence": {
+        "address": {
+          "source_name": "Canyon County DSD Building Permit Tracker",
+          "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+          "basis": "exact_opportunity_match"
+        },
+        "valuation": {
+          "source_name": "Canyon County DSD Building Permit Tracker",
+          "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+          "basis": "exact_opportunity_match"
+        }
+      }
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0601",
@@ -323,7 +520,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0601%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0603",
@@ -343,7 +548,26 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0603%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": "25112 COUNTRY CLUB DR, Caldwell   836070000",
+      "units": null,
+      "valuation": 465725.52,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+      "field_evidence": {
+        "address": {
+          "source_name": "Canyon County DSD Building Permit Tracker",
+          "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+          "basis": "exact_opportunity_match"
+        },
+        "valuation": {
+          "source_name": "Canyon County DSD Building Permit Tracker",
+          "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+          "basis": "exact_opportunity_match"
+        }
+      }
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0604",
@@ -363,7 +587,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0604%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0605",
@@ -383,7 +615,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0605%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0606",
@@ -403,7 +643,26 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0606%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": "24944 KENRIDGE RD, Caldwell",
+      "units": null,
+      "valuation": 322372.8,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+      "field_evidence": {
+        "address": {
+          "source_name": "Canyon County DSD Building Permit Tracker",
+          "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+          "basis": "exact_opportunity_match"
+        },
+        "valuation": {
+          "source_name": "Canyon County DSD Building Permit Tracker",
+          "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+          "basis": "exact_opportunity_match"
+        }
+      }
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0612",
@@ -423,7 +682,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0612%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0614",
@@ -443,7 +710,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0614%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0616",
@@ -463,7 +738,26 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0616%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": "28751 STUBB LN, Parma   836600000",
+      "units": null,
+      "valuation": 125021.16,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+      "field_evidence": {
+        "address": {
+          "source_name": "Canyon County DSD Building Permit Tracker",
+          "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+          "basis": "exact_opportunity_match"
+        },
+        "valuation": {
+          "source_name": "Canyon County DSD Building Permit Tracker",
+          "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+          "basis": "exact_opportunity_match"
+        }
+      }
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0618",
@@ -483,7 +777,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0618%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0619",
@@ -503,7 +805,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0619%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0620",
@@ -523,7 +833,26 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0620%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": "4065 ALBERS ALLEY LN, Kuna   836340000",
+      "units": null,
+      "valuation": 289836.96,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+      "field_evidence": {
+        "address": {
+          "source_name": "Canyon County DSD Building Permit Tracker",
+          "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+          "basis": "exact_opportunity_match"
+        },
+        "valuation": {
+          "source_name": "Canyon County DSD Building Permit Tracker",
+          "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+          "basis": "exact_opportunity_match"
+        }
+      }
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0623",
@@ -543,7 +872,26 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0623%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": "27370 IRON HORSE DR, Caldwell   836070000",
+      "units": null,
+      "valuation": 314023.68,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+      "field_evidence": {
+        "address": {
+          "source_name": "Canyon County DSD Building Permit Tracker",
+          "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+          "basis": "exact_opportunity_match"
+        },
+        "valuation": {
+          "source_name": "Canyon County DSD Building Permit Tracker",
+          "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+          "basis": "exact_opportunity_match"
+        }
+      }
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0627",
@@ -563,7 +911,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0627%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0632",
@@ -583,7 +939,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0632%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0634",
@@ -603,7 +967,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0634%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0635",
@@ -623,7 +995,26 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0635%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": "7024 E CHICKEN HAWK LOOP, Nampa   836860000",
+      "units": null,
+      "valuation": 258612.12,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+      "field_evidence": {
+        "address": {
+          "source_name": "Canyon County DSD Building Permit Tracker",
+          "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+          "basis": "exact_opportunity_match"
+        },
+        "valuation": {
+          "source_name": "Canyon County DSD Building Permit Tracker",
+          "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+          "basis": "exact_opportunity_match"
+        }
+      }
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0641",
@@ -643,7 +1034,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0641%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0645",
@@ -663,7 +1062,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0645%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0646",
@@ -683,7 +1090,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0646%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0648",
@@ -703,7 +1118,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0648%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0651",
@@ -723,7 +1146,26 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0651%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": "13370 BREEZEVIEW LN, Caldwell   836070000",
+      "units": null,
+      "valuation": 407408.88,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+      "field_evidence": {
+        "address": {
+          "source_name": "Canyon County DSD Building Permit Tracker",
+          "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+          "basis": "exact_opportunity_match"
+        },
+        "valuation": {
+          "source_name": "Canyon County DSD Building Permit Tracker",
+          "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+          "basis": "exact_opportunity_match"
+        }
+      }
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0652",
@@ -743,7 +1185,26 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0652%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": "5861 E GREENHILL ST, Nampa   836870000",
+      "units": null,
+      "valuation": 382697.76,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+      "field_evidence": {
+        "address": {
+          "source_name": "Canyon County DSD Building Permit Tracker",
+          "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+          "basis": "exact_opportunity_match"
+        },
+        "valuation": {
+          "source_name": "Canyon County DSD Building Permit Tracker",
+          "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+          "basis": "exact_opportunity_match"
+        }
+      }
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0653",
@@ -763,7 +1224,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0653%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0656",
@@ -783,7 +1252,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0656%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0657",
@@ -803,7 +1280,26 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0657%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": "24821 BOWMORE CT, Caldwell   836070000",
+      "units": null,
+      "valuation": 338962.08,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+      "field_evidence": {
+        "address": {
+          "source_name": "Canyon County DSD Building Permit Tracker",
+          "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+          "basis": "exact_opportunity_match"
+        },
+        "valuation": {
+          "source_name": "Canyon County DSD Building Permit Tracker",
+          "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+          "basis": "exact_opportunity_match"
+        }
+      }
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0660",
@@ -823,7 +1319,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0660%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0661",
@@ -843,7 +1347,26 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0661%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": "20872 GRAPE LN, Caldwell   836070000",
+      "units": null,
+      "valuation": 621000.0,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+      "field_evidence": {
+        "address": {
+          "source_name": "Canyon County DSD Building Permit Tracker",
+          "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+          "basis": "exact_opportunity_match"
+        },
+        "valuation": {
+          "source_name": "Canyon County DSD Building Permit Tracker",
+          "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+          "basis": "exact_opportunity_match"
+        }
+      }
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0662",
@@ -863,7 +1386,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0662%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0663",
@@ -883,7 +1414,26 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0663%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": "18498 WAGNER RD, Caldwell   0",
+      "units": null,
+      "valuation": 165024.72,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+      "field_evidence": {
+        "address": {
+          "source_name": "Canyon County DSD Building Permit Tracker",
+          "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+          "basis": "exact_opportunity_match"
+        },
+        "valuation": {
+          "source_name": "Canyon County DSD Building Permit Tracker",
+          "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+          "basis": "exact_opportunity_match"
+        }
+      }
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0664",
@@ -903,7 +1453,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0664%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0667",
@@ -923,7 +1481,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0667%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0670",
@@ -943,7 +1509,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0670%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0671",
@@ -963,7 +1537,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0671%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0672",
@@ -983,7 +1565,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0672%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0673",
@@ -1003,7 +1593,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0673%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0674",
@@ -1023,7 +1621,26 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0674%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": "6940 YETI LN, Melba   836410000",
+      "units": null,
+      "valuation": 302802.0,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+      "field_evidence": {
+        "address": {
+          "source_name": "Canyon County DSD Building Permit Tracker",
+          "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+          "basis": "exact_opportunity_match"
+        },
+        "valuation": {
+          "source_name": "Canyon County DSD Building Permit Tracker",
+          "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+          "basis": "exact_opportunity_match"
+        }
+      }
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0675",
@@ -1043,7 +1660,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0675%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0676",
@@ -1063,7 +1688,26 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0676%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": "8971 FLETCHERS MEADOW LN, Middleton   836440000",
+      "units": null,
+      "valuation": 300797.76,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+      "field_evidence": {
+        "address": {
+          "source_name": "Canyon County DSD Building Permit Tracker",
+          "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+          "basis": "exact_opportunity_match"
+        },
+        "valuation": {
+          "source_name": "Canyon County DSD Building Permit Tracker",
+          "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+          "basis": "exact_opportunity_match"
+        }
+      }
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0677",
@@ -1083,7 +1727,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0677%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0679",
@@ -1103,7 +1755,26 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0679%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": "18094 MCINTYRE LN, Wilder   836760000",
+      "units": null,
+      "valuation": 216626.04,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+      "field_evidence": {
+        "address": {
+          "source_name": "Canyon County DSD Building Permit Tracker",
+          "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+          "basis": "exact_opportunity_match"
+        },
+        "valuation": {
+          "source_name": "Canyon County DSD Building Permit Tracker",
+          "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+          "basis": "exact_opportunity_match"
+        }
+      }
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0680",
@@ -1123,7 +1794,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0680%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0681",
@@ -1143,7 +1822,26 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0681%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": "7612 E NEWCASTLE DR, Nampa   836870000",
+      "units": null,
+      "valuation": 265087.2,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+      "field_evidence": {
+        "address": {
+          "source_name": "Canyon County DSD Building Permit Tracker",
+          "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+          "basis": "exact_opportunity_match"
+        },
+        "valuation": {
+          "source_name": "Canyon County DSD Building Permit Tracker",
+          "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+          "basis": "exact_opportunity_match"
+        }
+      }
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0682",
@@ -1163,7 +1861,26 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0682%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": "33589 SUNSET VIEW RD, Parma   836600000",
+      "units": null,
+      "valuation": 230908.2,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+      "field_evidence": {
+        "address": {
+          "source_name": "Canyon County DSD Building Permit Tracker",
+          "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+          "basis": "exact_opportunity_match"
+        },
+        "valuation": {
+          "source_name": "Canyon County DSD Building Permit Tracker",
+          "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+          "basis": "exact_opportunity_match"
+        }
+      }
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0683",
@@ -1183,7 +1900,26 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0683%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": "6934 E CHICKEN HAWK LOOP, Nampa   836860000",
+      "units": null,
+      "valuation": 246782.52,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+      "field_evidence": {
+        "address": {
+          "source_name": "Canyon County DSD Building Permit Tracker",
+          "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+          "basis": "exact_opportunity_match"
+        },
+        "valuation": {
+          "source_name": "Canyon County DSD Building Permit Tracker",
+          "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+          "basis": "exact_opportunity_match"
+        }
+      }
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0684",
@@ -1203,7 +1939,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0684%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0686",
@@ -1223,7 +1967,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0686%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0687",
@@ -1243,7 +1995,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0687%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0688",
@@ -1263,7 +2023,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0688%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0689",
@@ -1283,7 +2051,26 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0689%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": "28450 SANDY LN, Wilder   836760000",
+      "units": null,
+      "valuation": 321893.16,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+      "field_evidence": {
+        "address": {
+          "source_name": "Canyon County DSD Building Permit Tracker",
+          "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+          "basis": "exact_opportunity_match"
+        },
+        "valuation": {
+          "source_name": "Canyon County DSD Building Permit Tracker",
+          "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+          "basis": "exact_opportunity_match"
+        }
+      }
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0692",
@@ -1303,7 +2090,26 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0692%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": "14263 RED RIVER AVE, Nampa   836510000",
+      "units": null,
+      "valuation": 341092.76,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+      "field_evidence": {
+        "address": {
+          "source_name": "Canyon County DSD Building Permit Tracker",
+          "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+          "basis": "exact_opportunity_match"
+        },
+        "valuation": {
+          "source_name": "Canyon County DSD Building Permit Tracker",
+          "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+          "basis": "exact_opportunity_match"
+        }
+      }
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0693",
@@ -1323,7 +2129,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0693%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0694",
@@ -1343,7 +2157,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0694%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0695",
@@ -1363,7 +2185,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0695%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0696",
@@ -1383,7 +2213,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0696%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0697",
@@ -1403,7 +2241,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0697%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0699",
@@ -1423,7 +2269,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0699%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0700",
@@ -1443,7 +2297,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0700%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0701",
@@ -1463,7 +2325,26 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0701%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": "18339 BOW LN, Wilder   836760000",
+      "units": null,
+      "valuation": 228607.56,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+      "field_evidence": {
+        "address": {
+          "source_name": "Canyon County DSD Building Permit Tracker",
+          "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+          "basis": "exact_opportunity_match"
+        },
+        "valuation": {
+          "source_name": "Canyon County DSD Building Permit Tracker",
+          "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+          "basis": "exact_opportunity_match"
+        }
+      }
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0702",
@@ -1483,7 +2364,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0702%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0703",
@@ -1503,7 +2392,26 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0703%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": "23250 HOMEDALE RD, Wilder   836760000",
+      "units": null,
+      "valuation": 126043.68,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+      "field_evidence": {
+        "address": {
+          "source_name": "Canyon County DSD Building Permit Tracker",
+          "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+          "basis": "exact_opportunity_match"
+        },
+        "valuation": {
+          "source_name": "Canyon County DSD Building Permit Tracker",
+          "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+          "basis": "exact_opportunity_match"
+        }
+      }
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0704",
@@ -1523,7 +2431,26 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0704%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": "25271 BUR OAK PL, Caldwell   836070000",
+      "units": null,
+      "valuation": 339147.96,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+      "field_evidence": {
+        "address": {
+          "source_name": "Canyon County DSD Building Permit Tracker",
+          "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+          "basis": "exact_opportunity_match"
+        },
+        "valuation": {
+          "source_name": "Canyon County DSD Building Permit Tracker",
+          "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+          "basis": "exact_opportunity_match"
+        }
+      }
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0706",
@@ -1543,7 +2470,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0706%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0707",
@@ -1563,7 +2498,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0707%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0708",
@@ -1583,7 +2526,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0708%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0709",
@@ -1603,7 +2554,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0709%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0710",
@@ -1623,7 +2582,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0710%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0712",
@@ -1643,7 +2610,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0712%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0713",
@@ -1663,7 +2638,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0713%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0714",
@@ -1683,7 +2666,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0714%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0715",
@@ -1703,7 +2694,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0715%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0716",
@@ -1723,7 +2722,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0716%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0717",
@@ -1743,7 +2750,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0717%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0718",
@@ -1763,7 +2778,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0718%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0719",
@@ -1783,7 +2806,26 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0719%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": "13380 BREEZEVIEW LN, Caldwell   836070000",
+      "units": null,
+      "valuation": 502800.48,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+      "field_evidence": {
+        "address": {
+          "source_name": "Canyon County DSD Building Permit Tracker",
+          "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+          "basis": "exact_opportunity_match"
+        },
+        "valuation": {
+          "source_name": "Canyon County DSD Building Permit Tracker",
+          "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+          "basis": "exact_opportunity_match"
+        }
+      }
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0720",
@@ -1803,7 +2845,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0720%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0722",
@@ -1823,7 +2873,26 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0722%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": "14281 RED RIVER AVE, Nampa   836510000",
+      "units": null,
+      "valuation": 348895.92,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+      "field_evidence": {
+        "address": {
+          "source_name": "Canyon County DSD Building Permit Tracker",
+          "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+          "basis": "exact_opportunity_match"
+        },
+        "valuation": {
+          "source_name": "Canyon County DSD Building Permit Tracker",
+          "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+          "basis": "exact_opportunity_match"
+        }
+      }
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0723",
@@ -1843,7 +2912,26 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0723%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": "20572 TRUE LN, Caldwell   836070000",
+      "units": null,
+      "valuation": 152453.04,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+      "field_evidence": {
+        "address": {
+          "source_name": "Canyon County DSD Building Permit Tracker",
+          "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+          "basis": "exact_opportunity_match"
+        },
+        "valuation": {
+          "source_name": "Canyon County DSD Building Permit Tracker",
+          "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+          "basis": "exact_opportunity_match"
+        }
+      }
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0724",
@@ -1863,7 +2951,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0724%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0725",
@@ -1883,7 +2979,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0725%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0726",
@@ -1903,7 +3007,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0726%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0727",
@@ -1923,7 +3035,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0727%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0728",
@@ -1943,7 +3063,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0728%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0730",
@@ -1963,7 +3091,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0730%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0731",
@@ -1983,7 +3119,26 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0731%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": "16978 SPRING MEADOW DR, Caldwell   836070000",
+      "units": null,
+      "valuation": 334490.64,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+      "field_evidence": {
+        "address": {
+          "source_name": "Canyon County DSD Building Permit Tracker",
+          "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+          "basis": "exact_opportunity_match"
+        },
+        "valuation": {
+          "source_name": "Canyon County DSD Building Permit Tracker",
+          "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+          "basis": "exact_opportunity_match"
+        }
+      }
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0732",
@@ -2003,7 +3158,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0732%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0733",
@@ -2023,7 +3186,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0733%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0737",
@@ -2043,7 +3214,26 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0737%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": "9173 MELMONT RD, Melba   836410000",
+      "units": null,
+      "valuation": 143553.12,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+      "field_evidence": {
+        "address": {
+          "source_name": "Canyon County DSD Building Permit Tracker",
+          "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+          "basis": "exact_opportunity_match"
+        },
+        "valuation": {
+          "source_name": "Canyon County DSD Building Permit Tracker",
+          "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+          "basis": "exact_opportunity_match"
+        }
+      }
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0738",
@@ -2063,7 +3253,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0738%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0739",
@@ -2083,7 +3281,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0739%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0740",
@@ -2103,7 +3309,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0740%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0741",
@@ -2123,7 +3337,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0741%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0744",
@@ -2143,7 +3365,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0744%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0745",
@@ -2163,7 +3393,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0745%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0746",
@@ -2183,7 +3421,26 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0746%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": "12733 DRAFT ST, Middleton   836440000",
+      "units": null,
+      "valuation": 266278.96,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+      "field_evidence": {
+        "address": {
+          "source_name": "Canyon County DSD Building Permit Tracker",
+          "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+          "basis": "exact_opportunity_match"
+        },
+        "valuation": {
+          "source_name": "Canyon County DSD Building Permit Tracker",
+          "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+          "basis": "exact_opportunity_match"
+        }
+      }
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0747",
@@ -2203,7 +3460,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0747%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0748",
@@ -2223,7 +3488,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0748%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0749",
@@ -2243,7 +3516,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0749%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0750",
@@ -2263,7 +3544,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0750%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0751",
@@ -2283,7 +3572,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0751%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0752",
@@ -2303,7 +3600,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0752%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0753",
@@ -2323,7 +3628,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0753%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0755",
@@ -2343,7 +3656,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0755%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0761",
@@ -2363,7 +3684,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0761%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0762",
@@ -2383,7 +3712,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0762%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0763",
@@ -2403,7 +3740,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0763%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0764",
@@ -2423,7 +3768,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0764%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0765",
@@ -2443,7 +3796,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0765%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0766",
@@ -2463,7 +3824,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0766%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0768",
@@ -2483,7 +3852,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0768%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0769",
@@ -2503,7 +3880,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0769%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0770",
@@ -2523,7 +3908,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0770%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0771",
@@ -2543,7 +3936,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0771%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0775",
@@ -2563,7 +3964,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0775%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0776",
@@ -2583,7 +3992,26 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0776%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": "6817 FOX DEN LN, Nampa   836860000",
+      "units": null,
+      "valuation": 298605.24,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+      "field_evidence": {
+        "address": {
+          "source_name": "Canyon County DSD Building Permit Tracker",
+          "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+          "basis": "exact_opportunity_match"
+        },
+        "valuation": {
+          "source_name": "Canyon County DSD Building Permit Tracker",
+          "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+          "basis": "exact_opportunity_match"
+        }
+      }
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0777",
@@ -2603,7 +4031,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0777%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0780",
@@ -2623,7 +4059,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0780%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0781",
@@ -2643,7 +4087,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0781%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0783",
@@ -2663,7 +4115,26 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0783%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": "23896 STONE LN, Caldwell",
+      "units": null,
+      "valuation": 244422.48,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+      "field_evidence": {
+        "address": {
+          "source_name": "Canyon County DSD Building Permit Tracker",
+          "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+          "basis": "exact_opportunity_match"
+        },
+        "valuation": {
+          "source_name": "Canyon County DSD Building Permit Tracker",
+          "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+          "basis": "exact_opportunity_match"
+        }
+      }
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0785",
@@ -2683,7 +4154,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0785%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0786",
@@ -2703,7 +4182,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0786%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0787",
@@ -2723,7 +4210,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0787%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0788",
@@ -2743,7 +4238,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0788%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0789",
@@ -2763,7 +4266,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0789%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0790",
@@ -2783,7 +4294,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0790%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0792",
@@ -2803,7 +4322,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0792%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0796",
@@ -2823,7 +4350,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0796%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0798",
@@ -2843,7 +4378,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0798%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0799",
@@ -2863,7 +4406,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0799%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0800",
@@ -2883,7 +4434,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0800%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0801",
@@ -2903,7 +4462,26 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0801%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": "13349 PROMINENCE RIDGE LN, Caldwell   836070000",
+      "units": null,
+      "valuation": 372793.2,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+      "field_evidence": {
+        "address": {
+          "source_name": "Canyon County DSD Building Permit Tracker",
+          "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+          "basis": "exact_opportunity_match"
+        },
+        "valuation": {
+          "source_name": "Canyon County DSD Building Permit Tracker",
+          "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+          "basis": "exact_opportunity_match"
+        }
+      }
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0803",
@@ -2923,7 +4501,26 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0803%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": "17260 GARNET RD, Wilder   836760000",
+      "units": null,
+      "valuation": 133242.96,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+      "field_evidence": {
+        "address": {
+          "source_name": "Canyon County DSD Building Permit Tracker",
+          "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+          "basis": "exact_opportunity_match"
+        },
+        "valuation": {
+          "source_name": "Canyon County DSD Building Permit Tracker",
+          "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+          "basis": "exact_opportunity_match"
+        }
+      }
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0806",
@@ -2943,7 +4540,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0806%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0807",
@@ -2963,7 +4568,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0807%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0809",
@@ -2983,7 +4596,26 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0809%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": "13340 ROUND ROCK CT, Nampa   836510000",
+      "units": null,
+      "valuation": 392448.6,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+      "field_evidence": {
+        "address": {
+          "source_name": "Canyon County DSD Building Permit Tracker",
+          "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+          "basis": "exact_opportunity_match"
+        },
+        "valuation": {
+          "source_name": "Canyon County DSD Building Permit Tracker",
+          "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+          "basis": "exact_opportunity_match"
+        }
+      }
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0811",
@@ -3003,7 +4635,26 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0811%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": "8822 KEMP RD, Middleton   836440000",
+      "units": null,
+      "valuation": 324819.84,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+      "field_evidence": {
+        "address": {
+          "source_name": "Canyon County DSD Building Permit Tracker",
+          "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+          "basis": "exact_opportunity_match"
+        },
+        "valuation": {
+          "source_name": "Canyon County DSD Building Permit Tracker",
+          "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+          "basis": "exact_opportunity_match"
+        }
+      }
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0812",
@@ -3023,7 +4674,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0812%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0813",
@@ -3043,7 +4702,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0813%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0814",
@@ -3063,7 +4730,26 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0814%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": "27246 IRON HORSE DR, Caldwell   836070000",
+      "units": null,
+      "valuation": 296644.32,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+      "field_evidence": {
+        "address": {
+          "source_name": "Canyon County DSD Building Permit Tracker",
+          "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+          "basis": "exact_opportunity_match"
+        },
+        "valuation": {
+          "source_name": "Canyon County DSD Building Permit Tracker",
+          "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+          "basis": "exact_opportunity_match"
+        }
+      }
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0815",
@@ -3083,7 +4769,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0815%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0816",
@@ -3103,7 +4797,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0816%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0817",
@@ -3123,7 +4825,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0817%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0818",
@@ -3143,7 +4853,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0818%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0819",
@@ -3163,7 +4881,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0819%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0823",
@@ -3183,7 +4909,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0823%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0825",
@@ -3203,7 +4937,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0825%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0826",
@@ -3223,7 +4965,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0826%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0827",
@@ -3243,7 +4993,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0827%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0832",
@@ -3263,7 +5021,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0832%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0833",
@@ -3283,7 +5049,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0833%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0834",
@@ -3303,7 +5077,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0834%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0835",
@@ -3323,7 +5105,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0835%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0836",
@@ -3343,7 +5133,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0836%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0837",
@@ -3363,7 +5161,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0837%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0838",
@@ -3383,7 +5189,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0838%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0839",
@@ -3403,7 +5217,26 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0839%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": "14328 SALADO CREEK AVE, Nampa   836510000",
+      "units": null,
+      "valuation": 440886.24,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+      "field_evidence": {
+        "address": {
+          "source_name": "Canyon County DSD Building Permit Tracker",
+          "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+          "basis": "exact_opportunity_match"
+        },
+        "valuation": {
+          "source_name": "Canyon County DSD Building Permit Tracker",
+          "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+          "basis": "exact_opportunity_match"
+        }
+      }
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0842",
@@ -3423,7 +5256,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0842%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0843",
@@ -3443,7 +5284,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0843%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0844",
@@ -3463,7 +5312,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0844%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0845",
@@ -3483,7 +5340,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0845%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0846",
@@ -3503,7 +5368,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0846%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0848",
@@ -3523,7 +5396,26 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0848%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": "14301 RED RIVER AVE, Nampa   836510000",
+      "units": null,
+      "valuation": 366714.48,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+      "field_evidence": {
+        "address": {
+          "source_name": "Canyon County DSD Building Permit Tracker",
+          "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+          "basis": "exact_opportunity_match"
+        },
+        "valuation": {
+          "source_name": "Canyon County DSD Building Permit Tracker",
+          "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+          "basis": "exact_opportunity_match"
+        }
+      }
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0850",
@@ -3543,7 +5435,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0850%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0851",
@@ -3563,7 +5463,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0851%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0852",
@@ -3583,7 +5491,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0852%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0853",
@@ -3603,7 +5519,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0853%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0854",
@@ -3623,7 +5547,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0854%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0856",
@@ -3643,7 +5575,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0856%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0857",
@@ -3663,7 +5603,26 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0857%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": "18427 BOW LN, Wilder   836760000",
+      "units": null,
+      "valuation": 263673.84,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+      "field_evidence": {
+        "address": {
+          "source_name": "Canyon County DSD Building Permit Tracker",
+          "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+          "basis": "exact_opportunity_match"
+        },
+        "valuation": {
+          "source_name": "Canyon County DSD Building Permit Tracker",
+          "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+          "basis": "exact_opportunity_match"
+        }
+      }
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0858",
@@ -3683,7 +5642,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0858%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0859",
@@ -3703,7 +5670,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0859%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0868",
@@ -3723,7 +5698,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0868%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0870",
@@ -3743,7 +5726,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0870%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0871",
@@ -3763,7 +5754,26 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0871%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": "14188 SALADO CREEK AVE, Nampa   836510000",
+      "units": null,
+      "valuation": 537361.08,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+      "field_evidence": {
+        "address": {
+          "source_name": "Canyon County DSD Building Permit Tracker",
+          "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+          "basis": "exact_opportunity_match"
+        },
+        "valuation": {
+          "source_name": "Canyon County DSD Building Permit Tracker",
+          "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+          "basis": "exact_opportunity_match"
+        }
+      }
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0880",
@@ -3783,7 +5793,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0880%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0908",
@@ -3803,7 +5821,15 @@
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0908%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
-      ]
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null
     }
   ]
 }

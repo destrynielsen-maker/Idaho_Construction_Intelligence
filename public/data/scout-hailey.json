@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T00:48:06+00:00",
+  "generated_at": "2026-12-13T03:51:37+00:00",
   "issuer": "Hailey",
   "issue_date_start": "2026-09-14",
   "issue_date_end": "2026-12-12",
@@ -16,7 +16,26 @@
       "issue_date": "2026-10-22",
       "project_name": null,
       "source_url": "https://haileycityhall.org/wp-content/uploads/2026/11/10-October-Detailed-Month_Year-End-Final.pdf#page=1",
-      "named_parties": []
+      "named_parties": [],
+      "address": "181 Sunbeam St",
+      "units": null,
+      "valuation": 722027.02,
+      "county": "Blaine",
+      "city": "Hailey",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://haileycityhall.org/wp-content/uploads/2026/11/10-October-Detailed-Month_Year-End-Final.pdf#page=1",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Hailey detailed issued building permit report",
+          "source_url": "https://haileycityhall.org/wp-content/uploads/2026/11/10-October-Detailed-Month_Year-End-Final.pdf#page=1",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Hailey detailed issued building permit report",
+          "source_url": "https://haileycityhall.org/wp-content/uploads/2026/11/10-October-Detailed-Month_Year-End-Final.pdf#page=1",
+          "basis": "source_reported"
+        }
+      }
     },
     {
       "key": "ID:HAILEY:26-200",
@@ -29,7 +48,26 @@
       "issue_date": "2026-11-02",
       "project_name": null,
       "source_url": "https://haileycityhall.org/wp-content/uploads/2026/12/11-November-Detailed-Month_Year-End-Final.pdf#page=1",
-      "named_parties": []
+      "named_parties": [],
+      "address": "190 Sand Badger Dr.",
+      "units": null,
+      "valuation": 320112.0,
+      "county": "Blaine",
+      "city": "Hailey",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://haileycityhall.org/wp-content/uploads/2026/12/11-November-Detailed-Month_Year-End-Final.pdf#page=1",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Hailey detailed issued building permit report",
+          "source_url": "https://haileycityhall.org/wp-content/uploads/2026/12/11-November-Detailed-Month_Year-End-Final.pdf#page=1",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Hailey detailed issued building permit report",
+          "source_url": "https://haileycityhall.org/wp-content/uploads/2026/12/11-November-Detailed-Month_Year-End-Final.pdf#page=1",
+          "basis": "source_reported"
+        }
+      }
     },
     {
       "key": "ID:HAILEY:26-201",
@@ -42,7 +80,26 @@
       "issue_date": "2026-10-30",
       "project_name": null,
       "source_url": "https://haileycityhall.org/wp-content/uploads/2026/11/10-October-Detailed-Month_Year-End-Final.pdf#page=1",
-      "named_parties": []
+      "named_parties": [],
+      "address": "192 San Badger Dr.",
+      "units": null,
+      "valuation": 320112.0,
+      "county": "Blaine",
+      "city": "Hailey",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://haileycityhall.org/wp-content/uploads/2026/11/10-October-Detailed-Month_Year-End-Final.pdf#page=1",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Hailey detailed issued building permit report",
+          "source_url": "https://haileycityhall.org/wp-content/uploads/2026/11/10-October-Detailed-Month_Year-End-Final.pdf#page=1",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Hailey detailed issued building permit report",
+          "source_url": "https://haileycityhall.org/wp-content/uploads/2026/11/10-October-Detailed-Month_Year-End-Final.pdf#page=1",
+          "basis": "source_reported"
+        }
+      }
     }
   ]
 }

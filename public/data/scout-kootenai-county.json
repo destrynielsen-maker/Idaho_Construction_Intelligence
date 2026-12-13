@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T00:48:06+00:00",
+  "generated_at": "2026-12-13T03:51:37+00:00",
   "issuer": "Kootenai County",
   "issue_date_start": "2026-09-14",
   "issue_date_end": "2026-12-12",
@@ -16,7 +16,26 @@
       "issue_date": "2026-11-10",
       "project_name": null,
       "source_url": "https://kcgov.us/Archive/ViewFile/Item/3620",
-      "named_parties": []
+      "named_parties": [],
+      "address": "2840 [TEMP] S Silver Beach",
+      "units": null,
+      "valuation": 781996.1,
+      "county": "Kootenai",
+      "city": null,
+      "jobsite_area": "unincorporated",
+      "geography_source_url": "https://www.kcgov.us/220/Building",
+      "field_evidence": {
+        "address": {
+          "source_name": "Kootenai County weekly building permit report",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3620",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Kootenai County weekly building permit report",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3620",
+          "basis": "source_reported"
+        }
+      }
     },
     {
       "key": "ID:KOOTENAI COUNTY:RES26-0189",
@@ -29,7 +48,26 @@
       "issue_date": "2026-10-21",
       "project_name": null,
       "source_url": "https://kcgov.us/Archive/ViewFile/Item/3605",
-      "named_parties": []
+      "named_parties": [],
+      "address": "2070 [TEMP] S Signal Point",
+      "units": null,
+      "valuation": 5720.34,
+      "county": "Kootenai",
+      "city": null,
+      "jobsite_area": "unincorporated",
+      "geography_source_url": "https://www.kcgov.us/220/Building",
+      "field_evidence": {
+        "address": {
+          "source_name": "Kootenai County weekly building permit report",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3605",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Kootenai County weekly building permit report",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3605",
+          "basis": "source_reported"
+        }
+      }
     },
     {
       "key": "ID:KOOTENAI COUNTY:RES26-0473",
@@ -42,7 +80,26 @@
       "issue_date": "2026-11-03",
       "project_name": null,
       "source_url": "https://kcgov.us/Archive/ViewFile/Item/3616",
-      "named_parties": []
+      "named_parties": [],
+      "address": "17042 [TEMP] S LAZURITE DR",
+      "units": null,
+      "valuation": 768657.04,
+      "county": "Kootenai",
+      "city": null,
+      "jobsite_area": "unincorporated",
+      "geography_source_url": "https://www.kcgov.us/220/Building",
+      "field_evidence": {
+        "address": {
+          "source_name": "Kootenai County weekly building permit report",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3616",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Kootenai County weekly building permit report",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3616",
+          "basis": "source_reported"
+        }
+      }
     },
     {
       "key": "ID:KOOTENAI COUNTY:RES26-0726",
@@ -55,7 +112,26 @@
       "issue_date": "2026-10-15",
       "project_name": null,
       "source_url": "https://kcgov.us/Archive/ViewFile/Item/3601",
-      "named_parties": []
+      "named_parties": [],
+      "address": "18124 S Rockford Pines Rd",
+      "units": null,
+      "valuation": 424764.86,
+      "county": "Kootenai",
+      "city": null,
+      "jobsite_area": "unincorporated",
+      "geography_source_url": "https://www.kcgov.us/220/Building",
+      "field_evidence": {
+        "address": {
+          "source_name": "Kootenai County weekly building permit report",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3601",
+          "basis": "exact_opportunity_match"
+        },
+        "valuation": {
+          "source_name": "Kootenai County weekly building permit report",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3601",
+          "basis": "exact_opportunity_match"
+        }
+      }
     },
     {
       "key": "ID:KOOTENAI COUNTY:RES26-0747",
@@ -68,7 +144,26 @@
       "issue_date": "2026-11-06",
       "project_name": null,
       "source_url": "https://kcgov.us/Archive/ViewFile/Item/3616",
-      "named_parties": []
+      "named_parties": [],
+      "address": "4820 W Solitaire Rd",
+      "units": null,
+      "valuation": 736870.05,
+      "county": "Kootenai",
+      "city": null,
+      "jobsite_area": "unincorporated",
+      "geography_source_url": "https://www.kcgov.us/220/Building",
+      "field_evidence": {
+        "address": {
+          "source_name": "Kootenai County weekly building permit report",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3616",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Kootenai County weekly building permit report",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3616",
+          "basis": "source_reported"
+        }
+      }
     },
     {
       "key": "ID:KOOTENAI COUNTY:RES26-0791",
@@ -81,7 +176,26 @@
       "issue_date": "2026-10-15",
       "project_name": null,
       "source_url": "https://kcgov.us/Archive/ViewFile/Item/3601",
-      "named_parties": []
+      "named_parties": [],
+      "address": "7993 [TEMP] E SON SHINE",
+      "units": null,
+      "valuation": 520690.4,
+      "county": "Kootenai",
+      "city": null,
+      "jobsite_area": "unincorporated",
+      "geography_source_url": "https://www.kcgov.us/220/Building",
+      "field_evidence": {
+        "address": {
+          "source_name": "Kootenai County weekly building permit report",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3601",
+          "basis": "exact_opportunity_match"
+        },
+        "valuation": {
+          "source_name": "Kootenai County weekly building permit report",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3601",
+          "basis": "exact_opportunity_match"
+        }
+      }
     },
     {
       "key": "ID:KOOTENAI COUNTY:RES26-0925",
@@ -94,7 +208,26 @@
       "issue_date": "2026-10-23",
       "project_name": null,
       "source_url": "https://kcgov.us/Archive/ViewFile/Item/3605",
-      "named_parties": []
+      "named_parties": [],
+      "address": "1041 [TEMP] E Yellow Pine",
+      "units": null,
+      "valuation": 713114.56,
+      "county": "Kootenai",
+      "city": null,
+      "jobsite_area": "unincorporated",
+      "geography_source_url": "https://www.kcgov.us/220/Building",
+      "field_evidence": {
+        "address": {
+          "source_name": "Kootenai County weekly building permit report",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3605",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Kootenai County weekly building permit report",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3605",
+          "basis": "source_reported"
+        }
+      }
     },
     {
       "key": "ID:KOOTENAI COUNTY:RES26-1241",
@@ -107,7 +240,26 @@
       "issue_date": "2026-11-17",
       "project_name": null,
       "source_url": "https://kcgov.us/Archive/ViewFile/Item/3625",
-      "named_parties": []
+      "named_parties": [],
+      "address": "2546 [TEMP] E Sundown Dr",
+      "units": null,
+      "valuation": 271039.78,
+      "county": "Kootenai",
+      "city": null,
+      "jobsite_area": "unincorporated",
+      "geography_source_url": "https://www.kcgov.us/220/Building",
+      "field_evidence": {
+        "address": {
+          "source_name": "Kootenai County weekly building permit report",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3625",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Kootenai County weekly building permit report",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3625",
+          "basis": "source_reported"
+        }
+      }
     },
     {
       "key": "ID:KOOTENAI COUNTY:RES26-1263",
@@ -120,7 +272,26 @@
       "issue_date": "2026-10-14",
       "project_name": null,
       "source_url": "https://kcgov.us/Archive/ViewFile/Item/3601",
-      "named_parties": []
+      "named_parties": [],
+      "address": "4926 [TEMP] S Scenic Drive",
+      "units": null,
+      "valuation": 796131.31,
+      "county": "Kootenai",
+      "city": null,
+      "jobsite_area": "unincorporated",
+      "geography_source_url": "https://www.kcgov.us/220/Building",
+      "field_evidence": {
+        "address": {
+          "source_name": "Kootenai County weekly building permit report",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3601",
+          "basis": "exact_opportunity_match"
+        },
+        "valuation": {
+          "source_name": "Kootenai County weekly building permit report",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3601",
+          "basis": "exact_opportunity_match"
+        }
+      }
     },
     {
       "key": "ID:KOOTENAI COUNTY:RES26-1271",
@@ -133,7 +304,26 @@
       "issue_date": "2026-10-27",
       "project_name": null,
       "source_url": "https://kcgov.us/Archive/ViewFile/Item/3613",
-      "named_parties": []
+      "named_parties": [],
+      "address": "16766 [TEMP] S Citrine Drive",
+      "units": null,
+      "valuation": 925417.31,
+      "county": "Kootenai",
+      "city": null,
+      "jobsite_area": "unincorporated",
+      "geography_source_url": "https://www.kcgov.us/220/Building",
+      "field_evidence": {
+        "address": {
+          "source_name": "Kootenai County weekly building permit report",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3613",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Kootenai County weekly building permit report",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3613",
+          "basis": "source_reported"
+        }
+      }
     },
     {
       "key": "ID:KOOTENAI COUNTY:RES26-1286",
@@ -146,7 +336,26 @@
       "issue_date": "2026-10-19",
       "project_name": null,
       "source_url": "https://kcgov.us/Archive/ViewFile/Item/3605",
-      "named_parties": []
+      "named_parties": [],
+      "address": "11927 [TEMP] N Chase Rd",
+      "units": null,
+      "valuation": 227682.12,
+      "county": "Kootenai",
+      "city": null,
+      "jobsite_area": "unincorporated",
+      "geography_source_url": "https://www.kcgov.us/220/Building",
+      "field_evidence": {
+        "address": {
+          "source_name": "Kootenai County weekly building permit report",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3605",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Kootenai County weekly building permit report",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3605",
+          "basis": "source_reported"
+        }
+      }
     },
     {
       "key": "ID:KOOTENAI COUNTY:RES26-1321",
@@ -159,7 +368,26 @@
       "issue_date": "2026-10-16",
       "project_name": null,
       "source_url": "https://kcgov.us/Archive/ViewFile/Item/3601",
-      "named_parties": []
+      "named_parties": [],
+      "address": "1875 S Gateway Ranch Rd",
+      "units": null,
+      "valuation": 966377.56,
+      "county": "Kootenai",
+      "city": null,
+      "jobsite_area": "unincorporated",
+      "geography_source_url": "https://www.kcgov.us/220/Building",
+      "field_evidence": {
+        "address": {
+          "source_name": "Kootenai County weekly building permit report",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3601",
+          "basis": "exact_opportunity_match"
+        },
+        "valuation": {
+          "source_name": "Kootenai County weekly building permit report",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3601",
+          "basis": "exact_opportunity_match"
+        }
+      }
     },
     {
       "key": "ID:KOOTENAI COUNTY:RES26-1343",
@@ -172,7 +400,26 @@
       "issue_date": "2026-11-16",
       "project_name": null,
       "source_url": "https://kcgov.us/Archive/ViewFile/Item/3625",
-      "named_parties": []
+      "named_parties": [],
+      "address": "18179 W Rice Ave",
+      "units": null,
+      "valuation": 594736.92,
+      "county": "Kootenai",
+      "city": null,
+      "jobsite_area": "unincorporated",
+      "geography_source_url": "https://www.kcgov.us/220/Building",
+      "field_evidence": {
+        "address": {
+          "source_name": "Kootenai County weekly building permit report",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3625",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Kootenai County weekly building permit report",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3625",
+          "basis": "source_reported"
+        }
+      }
     },
     {
       "key": "ID:KOOTENAI COUNTY:RES26-1368",
@@ -185,7 +432,26 @@
       "issue_date": "2026-10-21",
       "project_name": null,
       "source_url": "https://kcgov.us/Archive/ViewFile/Item/3605",
-      "named_parties": []
+      "named_parties": [],
+      "address": "14345 [TEMP] S Highway 3",
+      "units": null,
+      "valuation": 310328.83,
+      "county": "Kootenai",
+      "city": null,
+      "jobsite_area": "unincorporated",
+      "geography_source_url": "https://www.kcgov.us/220/Building",
+      "field_evidence": {
+        "address": {
+          "source_name": "Kootenai County weekly building permit report",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3605",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Kootenai County weekly building permit report",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3605",
+          "basis": "source_reported"
+        }
+      }
     },
     {
       "key": "ID:KOOTENAI COUNTY:RES26-1413",
@@ -198,7 +464,26 @@
       "issue_date": "2026-10-28",
       "project_name": null,
       "source_url": "https://kcgov.us/Archive/ViewFile/Item/3613",
-      "named_parties": []
+      "named_parties": [],
+      "address": "25715 N GATHERING PL",
+      "units": null,
+      "valuation": 844633.41,
+      "county": "Kootenai",
+      "city": null,
+      "jobsite_area": "unincorporated",
+      "geography_source_url": "https://www.kcgov.us/220/Building",
+      "field_evidence": {
+        "address": {
+          "source_name": "Kootenai County weekly building permit report",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3613",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Kootenai County weekly building permit report",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3613",
+          "basis": "source_reported"
+        }
+      }
     },
     {
       "key": "ID:KOOTENAI COUNTY:RES26-1421",
@@ -211,7 +496,26 @@
       "issue_date": "2026-11-20",
       "project_name": null,
       "source_url": "https://kcgov.us/Archive/ViewFile/Item/3625",
-      "named_parties": []
+      "named_parties": [],
+      "address": "1378 [TEMP] E Burma Road",
+      "units": null,
+      "valuation": 939713.08,
+      "county": "Kootenai",
+      "city": null,
+      "jobsite_area": "unincorporated",
+      "geography_source_url": "https://www.kcgov.us/220/Building",
+      "field_evidence": {
+        "address": {
+          "source_name": "Kootenai County weekly building permit report",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3625",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Kootenai County weekly building permit report",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3625",
+          "basis": "source_reported"
+        }
+      }
     },
     {
       "key": "ID:KOOTENAI COUNTY:RES26-1424",
@@ -224,7 +528,26 @@
       "issue_date": "2026-10-13",
       "project_name": null,
       "source_url": "https://kcgov.us/Archive/ViewFile/Item/3601",
-      "named_parties": []
+      "named_parties": [],
+      "address": "14564 [TEMP] E Marie Creek",
+      "units": null,
+      "valuation": 398341.28,
+      "county": "Kootenai",
+      "city": null,
+      "jobsite_area": "unincorporated",
+      "geography_source_url": "https://www.kcgov.us/220/Building",
+      "field_evidence": {
+        "address": {
+          "source_name": "Kootenai County weekly building permit report",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3601",
+          "basis": "exact_opportunity_match"
+        },
+        "valuation": {
+          "source_name": "Kootenai County weekly building permit report",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3601",
+          "basis": "exact_opportunity_match"
+        }
+      }
     },
     {
       "key": "ID:KOOTENAI COUNTY:RES26-1451",
@@ -237,7 +560,26 @@
       "issue_date": "2026-10-14",
       "project_name": null,
       "source_url": "https://kcgov.us/Archive/ViewFile/Item/3601",
-      "named_parties": []
+      "named_parties": [],
+      "address": "2525 E Upper Hayden Lake Rd",
+      "units": null,
+      "valuation": 969458.66,
+      "county": "Kootenai",
+      "city": null,
+      "jobsite_area": "unincorporated",
+      "geography_source_url": "https://www.kcgov.us/220/Building",
+      "field_evidence": {
+        "address": {
+          "source_name": "Kootenai County weekly building permit report",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3601",
+          "basis": "exact_opportunity_match"
+        },
+        "valuation": {
+          "source_name": "Kootenai County weekly building permit report",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3601",
+          "basis": "exact_opportunity_match"
+        }
+      }
     },
     {
       "key": "ID:KOOTENAI COUNTY:RES26-1473",
@@ -250,7 +592,26 @@
       "issue_date": "2026-11-12",
       "project_name": null,
       "source_url": "https://kcgov.us/Archive/ViewFile/Item/3620",
-      "named_parties": []
+      "named_parties": [],
+      "address": "5187 [TEMP] S Melick Road",
+      "units": null,
+      "valuation": 330695.5,
+      "county": "Kootenai",
+      "city": null,
+      "jobsite_area": "unincorporated",
+      "geography_source_url": "https://www.kcgov.us/220/Building",
+      "field_evidence": {
+        "address": {
+          "source_name": "Kootenai County weekly building permit report",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3620",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Kootenai County weekly building permit report",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3620",
+          "basis": "source_reported"
+        }
+      }
     },
     {
       "key": "ID:KOOTENAI COUNTY:RES26-1475",
@@ -263,7 +624,26 @@
       "issue_date": "2026-10-23",
       "project_name": null,
       "source_url": "https://kcgov.us/Archive/ViewFile/Item/3605",
-      "named_parties": []
+      "named_parties": [],
+      "address": "29660 [TEMP] N Sylvan Road",
+      "units": null,
+      "valuation": 569352.66,
+      "county": "Kootenai",
+      "city": null,
+      "jobsite_area": "unincorporated",
+      "geography_source_url": "https://www.kcgov.us/220/Building",
+      "field_evidence": {
+        "address": {
+          "source_name": "Kootenai County weekly building permit report",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3605",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Kootenai County weekly building permit report",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3605",
+          "basis": "source_reported"
+        }
+      }
     },
     {
       "key": "ID:KOOTENAI COUNTY:RES26-1488",
@@ -276,7 +656,26 @@
       "issue_date": "2026-10-22",
       "project_name": null,
       "source_url": "https://kcgov.us/Archive/ViewFile/Item/3605",
-      "named_parties": []
+      "named_parties": [],
+      "address": "10017 W Looking Glass Ln",
+      "units": null,
+      "valuation": 463244.97,
+      "county": "Kootenai",
+      "city": null,
+      "jobsite_area": "unincorporated",
+      "geography_source_url": "https://www.kcgov.us/220/Building",
+      "field_evidence": {
+        "address": {
+          "source_name": "Kootenai County weekly building permit report",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3605",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Kootenai County weekly building permit report",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3605",
+          "basis": "source_reported"
+        }
+      }
     },
     {
       "key": "ID:KOOTENAI COUNTY:RES26-1489",
@@ -289,7 +688,26 @@
       "issue_date": "2026-11-25",
       "project_name": null,
       "source_url": "https://kcgov.us/Archive/ViewFile/Item/3630",
-      "named_parties": []
+      "named_parties": [],
+      "address": "20998 S Watson Rd",
+      "units": null,
+      "valuation": 542596.72,
+      "county": "Kootenai",
+      "city": null,
+      "jobsite_area": "unincorporated",
+      "geography_source_url": "https://www.kcgov.us/220/Building",
+      "field_evidence": {
+        "address": {
+          "source_name": "Kootenai County weekly building permit report",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3630",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Kootenai County weekly building permit report",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3630",
+          "basis": "source_reported"
+        }
+      }
     },
     {
       "key": "ID:KOOTENAI COUNTY:RES26-1493",
@@ -302,7 +720,26 @@
       "issue_date": "2026-10-26",
       "project_name": null,
       "source_url": "https://kcgov.us/Archive/ViewFile/Item/3613",
-      "named_parties": []
+      "named_parties": [],
+      "address": "9237 [TEMP] E BUNCO RD",
+      "units": null,
+      "valuation": 813493.34,
+      "county": "Kootenai",
+      "city": null,
+      "jobsite_area": "unincorporated",
+      "geography_source_url": "https://www.kcgov.us/220/Building",
+      "field_evidence": {
+        "address": {
+          "source_name": "Kootenai County weekly building permit report",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3613",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Kootenai County weekly building permit report",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3613",
+          "basis": "source_reported"
+        }
+      }
     },
     {
       "key": "ID:KOOTENAI COUNTY:RES26-1496",
@@ -315,7 +752,26 @@
       "issue_date": "2026-11-09",
       "project_name": null,
       "source_url": "https://kcgov.us/Archive/ViewFile/Item/3620",
-      "named_parties": []
+      "named_parties": [],
+      "address": "11699 [TEMP] N Fox Hole",
+      "units": null,
+      "valuation": 668098.92,
+      "county": "Kootenai",
+      "city": null,
+      "jobsite_area": "unincorporated",
+      "geography_source_url": "https://www.kcgov.us/220/Building",
+      "field_evidence": {
+        "address": {
+          "source_name": "Kootenai County weekly building permit report",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3620",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Kootenai County weekly building permit report",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3620",
+          "basis": "source_reported"
+        }
+      }
     },
     {
       "key": "ID:KOOTENAI COUNTY:RES26-1501",
@@ -328,7 +784,26 @@
       "issue_date": "2026-10-22",
       "project_name": null,
       "source_url": "https://kcgov.us/Archive/ViewFile/Item/3605",
-      "named_parties": []
+      "named_parties": [],
+      "address": "24990 [TEMP] N Ellington",
+      "units": null,
+      "valuation": 577899.07,
+      "county": "Kootenai",
+      "city": null,
+      "jobsite_area": "unincorporated",
+      "geography_source_url": "https://www.kcgov.us/220/Building",
+      "field_evidence": {
+        "address": {
+          "source_name": "Kootenai County weekly building permit report",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3605",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Kootenai County weekly building permit report",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3605",
+          "basis": "source_reported"
+        }
+      }
     },
     {
       "key": "ID:KOOTENAI COUNTY:RES26-1519",
@@ -341,7 +816,26 @@
       "issue_date": "2026-11-12",
       "project_name": null,
       "source_url": "https://kcgov.us/Archive/ViewFile/Item/3620",
-      "named_parties": []
+      "named_parties": [],
+      "address": "26597 N Asulkan St [TEMP]",
+      "units": null,
+      "valuation": 652226.49,
+      "county": "Kootenai",
+      "city": null,
+      "jobsite_area": "unincorporated",
+      "geography_source_url": "https://www.kcgov.us/220/Building",
+      "field_evidence": {
+        "address": {
+          "source_name": "Kootenai County weekly building permit report",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3620",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Kootenai County weekly building permit report",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3620",
+          "basis": "source_reported"
+        }
+      }
     },
     {
       "key": "ID:KOOTENAI COUNTY:RES26-1527",
@@ -354,7 +848,26 @@
       "issue_date": "2026-10-15",
       "project_name": null,
       "source_url": "https://kcgov.us/Archive/ViewFile/Item/3601",
-      "named_parties": []
+      "named_parties": [],
+      "address": "25875 N Fjord Rd",
+      "units": null,
+      "valuation": 343250.66,
+      "county": "Kootenai",
+      "city": null,
+      "jobsite_area": "unincorporated",
+      "geography_source_url": "https://www.kcgov.us/220/Building",
+      "field_evidence": {
+        "address": {
+          "source_name": "Kootenai County weekly building permit report",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3601",
+          "basis": "exact_opportunity_match"
+        },
+        "valuation": {
+          "source_name": "Kootenai County weekly building permit report",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3601",
+          "basis": "exact_opportunity_match"
+        }
+      }
     },
     {
       "key": "ID:KOOTENAI COUNTY:RES26-1550",
@@ -367,7 +880,26 @@
       "issue_date": "2026-10-29",
       "project_name": null,
       "source_url": "https://kcgov.us/Archive/ViewFile/Item/3613",
-      "named_parties": []
+      "named_parties": [],
+      "address": "32842 N CLAGSTONE RD",
+      "units": null,
+      "valuation": 773854.05,
+      "county": "Kootenai",
+      "city": null,
+      "jobsite_area": "unincorporated",
+      "geography_source_url": "https://www.kcgov.us/220/Building",
+      "field_evidence": {
+        "address": {
+          "source_name": "Kootenai County weekly building permit report",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3613",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Kootenai County weekly building permit report",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3613",
+          "basis": "source_reported"
+        }
+      }
     },
     {
       "key": "ID:KOOTENAI COUNTY:RES26-1563",
@@ -380,7 +912,26 @@
       "issue_date": "2026-10-19",
       "project_name": null,
       "source_url": "https://kcgov.us/Archive/ViewFile/Item/3605",
-      "named_parties": []
+      "named_parties": [],
+      "address": "4605 [TEMP] S WENIGER HILL",
+      "units": null,
+      "valuation": 787805.73,
+      "county": "Kootenai",
+      "city": null,
+      "jobsite_area": "unincorporated",
+      "geography_source_url": "https://www.kcgov.us/220/Building",
+      "field_evidence": {
+        "address": {
+          "source_name": "Kootenai County weekly building permit report",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3605",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Kootenai County weekly building permit report",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3605",
+          "basis": "source_reported"
+        }
+      }
     },
     {
       "key": "ID:KOOTENAI COUNTY:RES26-1568",
@@ -393,7 +944,26 @@
       "issue_date": "2026-11-20",
       "project_name": null,
       "source_url": "https://kcgov.us/Archive/ViewFile/Item/3625",
-      "named_parties": []
+      "named_parties": [],
+      "address": "32411 [TEMP] N Leonard Loop",
+      "units": null,
+      "valuation": 917008.96,
+      "county": "Kootenai",
+      "city": null,
+      "jobsite_area": "unincorporated",
+      "geography_source_url": "https://www.kcgov.us/220/Building",
+      "field_evidence": {
+        "address": {
+          "source_name": "Kootenai County weekly building permit report",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3625",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Kootenai County weekly building permit report",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3625",
+          "basis": "source_reported"
+        }
+      }
     },
     {
       "key": "ID:KOOTENAI COUNTY:RES26-1571",
@@ -406,7 +976,26 @@
       "issue_date": "2026-11-19",
       "project_name": null,
       "source_url": "https://kcgov.us/Archive/ViewFile/Item/3625",
-      "named_parties": []
+      "named_parties": [],
+      "address": "13606 [TEMP] N Hauser Lake",
+      "units": null,
+      "valuation": 1292746.4,
+      "county": "Kootenai",
+      "city": null,
+      "jobsite_area": "unincorporated",
+      "geography_source_url": "https://www.kcgov.us/220/Building",
+      "field_evidence": {
+        "address": {
+          "source_name": "Kootenai County weekly building permit report",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3625",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Kootenai County weekly building permit report",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3625",
+          "basis": "source_reported"
+        }
+      }
     },
     {
       "key": "ID:KOOTENAI COUNTY:RES26-1572",
@@ -419,7 +1008,26 @@
       "issue_date": "2026-11-17",
       "project_name": null,
       "source_url": "https://kcgov.us/Archive/ViewFile/Item/3625",
-      "named_parties": []
+      "named_parties": [],
+      "address": "5773 S Lakeside Dr",
+      "units": null,
+      "valuation": 497352.13,
+      "county": "Kootenai",
+      "city": null,
+      "jobsite_area": "unincorporated",
+      "geography_source_url": "https://www.kcgov.us/220/Building",
+      "field_evidence": {
+        "address": {
+          "source_name": "Kootenai County weekly building permit report",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3625",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Kootenai County weekly building permit report",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3625",
+          "basis": "source_reported"
+        }
+      }
     },
     {
       "key": "ID:KOOTENAI COUNTY:RES26-1573",
@@ -432,7 +1040,26 @@
       "issue_date": "2026-11-17",
       "project_name": null,
       "source_url": "https://kcgov.us/Archive/ViewFile/Item/3625",
-      "named_parties": []
+      "named_parties": [],
+      "address": "5759 S Lakeside Dr",
+      "units": null,
+      "valuation": 318759.04,
+      "county": "Kootenai",
+      "city": null,
+      "jobsite_area": "unincorporated",
+      "geography_source_url": "https://www.kcgov.us/220/Building",
+      "field_evidence": {
+        "address": {
+          "source_name": "Kootenai County weekly building permit report",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3625",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Kootenai County weekly building permit report",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3625",
+          "basis": "source_reported"
+        }
+      }
     },
     {
       "key": "ID:KOOTENAI COUNTY:RES26-1583",
@@ -445,7 +1072,26 @@
       "issue_date": "2026-10-29",
       "project_name": null,
       "source_url": "https://kcgov.us/Archive/ViewFile/Item/3613",
-      "named_parties": []
+      "named_parties": [],
+      "address": "27078 [TEMP] N Dawson Loop",
+      "units": null,
+      "valuation": 687915.06,
+      "county": "Kootenai",
+      "city": null,
+      "jobsite_area": "unincorporated",
+      "geography_source_url": "https://www.kcgov.us/220/Building",
+      "field_evidence": {
+        "address": {
+          "source_name": "Kootenai County weekly building permit report",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3613",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Kootenai County weekly building permit report",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3613",
+          "basis": "source_reported"
+        }
+      }
     },
     {
       "key": "ID:KOOTENAI COUNTY:RES26-1595",
@@ -458,7 +1104,26 @@
       "issue_date": "2026-11-17",
       "project_name": null,
       "source_url": "https://kcgov.us/Archive/ViewFile/Item/3625",
-      "named_parties": []
+      "named_parties": [],
+      "address": "6813 [TEMP] E Yellowbank",
+      "units": null,
+      "valuation": 802467.88,
+      "county": "Kootenai",
+      "city": null,
+      "jobsite_area": "unincorporated",
+      "geography_source_url": "https://www.kcgov.us/220/Building",
+      "field_evidence": {
+        "address": {
+          "source_name": "Kootenai County weekly building permit report",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3625",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Kootenai County weekly building permit report",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3625",
+          "basis": "source_reported"
+        }
+      }
     },
     {
       "key": "ID:KOOTENAI COUNTY:RES26-1634",
@@ -471,7 +1136,26 @@
       "issue_date": "2026-11-25",
       "project_name": null,
       "source_url": "https://kcgov.us/Archive/ViewFile/Item/3630",
-      "named_parties": []
+      "named_parties": [],
+      "address": "2957 [TEMP] E Sundown Drive",
+      "units": null,
+      "valuation": 560321.23,
+      "county": "Kootenai",
+      "city": null,
+      "jobsite_area": "unincorporated",
+      "geography_source_url": "https://www.kcgov.us/220/Building",
+      "field_evidence": {
+        "address": {
+          "source_name": "Kootenai County weekly building permit report",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3630",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Kootenai County weekly building permit report",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3630",
+          "basis": "source_reported"
+        }
+      }
     },
     {
       "key": "ID:KOOTENAI COUNTY:RES26-1642",
@@ -484,7 +1168,21 @@
       "issue_date": "2026-10-21",
       "project_name": null,
       "source_url": "https://kcgov.us/Archive/ViewFile/Item/3605",
-      "named_parties": []
+      "named_parties": [],
+      "address": "31509",
+      "units": null,
+      "valuation": null,
+      "county": "Kootenai",
+      "city": null,
+      "jobsite_area": "unincorporated",
+      "geography_source_url": "https://www.kcgov.us/220/Building",
+      "field_evidence": {
+        "address": {
+          "source_name": "Kootenai County weekly building permit report",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3605",
+          "basis": "source_reported"
+        }
+      }
     },
     {
       "key": "ID:KOOTENAI COUNTY:RES26-1665",
@@ -497,7 +1195,26 @@
       "issue_date": "2026-11-24",
       "project_name": null,
       "source_url": "https://kcgov.us/Archive/ViewFile/Item/3630",
-      "named_parties": []
+      "named_parties": [],
+      "address": "34070 (TEMP) N WANDERING",
+      "units": null,
+      "valuation": 854312.37,
+      "county": "Kootenai",
+      "city": null,
+      "jobsite_area": "unincorporated",
+      "geography_source_url": "https://www.kcgov.us/220/Building",
+      "field_evidence": {
+        "address": {
+          "source_name": "Kootenai County weekly building permit report",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3630",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Kootenai County weekly building permit report",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3630",
+          "basis": "source_reported"
+        }
+      }
     },
     {
       "key": "ID:KOOTENAI COUNTY:RES26-1668",
@@ -510,7 +1227,26 @@
       "issue_date": "2026-11-20",
       "project_name": null,
       "source_url": "https://kcgov.us/Archive/ViewFile/Item/3625",
-      "named_parties": []
+      "named_parties": [],
+      "address": "26337 [TEMP] S Farup Road",
+      "units": null,
+      "valuation": 211414.06,
+      "county": "Kootenai",
+      "city": null,
+      "jobsite_area": "unincorporated",
+      "geography_source_url": "https://www.kcgov.us/220/Building",
+      "field_evidence": {
+        "address": {
+          "source_name": "Kootenai County weekly building permit report",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3625",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Kootenai County weekly building permit report",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3625",
+          "basis": "source_reported"
+        }
+      }
     },
     {
       "key": "ID:KOOTENAI COUNTY:RES26-1680",
@@ -523,7 +1259,26 @@
       "issue_date": "2026-11-10",
       "project_name": null,
       "source_url": "https://kcgov.us/Archive/ViewFile/Item/3620",
-      "named_parties": []
+      "named_parties": [],
+      "address": "11729 [TEMP] N Fox Hole",
+      "units": null,
+      "valuation": 899114.22,
+      "county": "Kootenai",
+      "city": null,
+      "jobsite_area": "unincorporated",
+      "geography_source_url": "https://www.kcgov.us/220/Building",
+      "field_evidence": {
+        "address": {
+          "source_name": "Kootenai County weekly building permit report",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3620",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Kootenai County weekly building permit report",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3620",
+          "basis": "source_reported"
+        }
+      }
     },
     {
       "key": "ID:KOOTENAI COUNTY:RES26-1693",
@@ -536,7 +1291,26 @@
       "issue_date": "2026-11-17",
       "project_name": null,
       "source_url": "https://kcgov.us/Archive/ViewFile/Item/3625",
-      "named_parties": []
+      "named_parties": [],
+      "address": "8979 [TEMP] E Morning Glory",
+      "units": null,
+      "valuation": 805195.98,
+      "county": "Kootenai",
+      "city": null,
+      "jobsite_area": "unincorporated",
+      "geography_source_url": "https://www.kcgov.us/220/Building",
+      "field_evidence": {
+        "address": {
+          "source_name": "Kootenai County weekly building permit report",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3625",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Kootenai County weekly building permit report",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3625",
+          "basis": "source_reported"
+        }
+      }
     },
     {
       "key": "ID:KOOTENAI COUNTY:RES26-1694",
@@ -549,7 +1323,26 @@
       "issue_date": "2026-10-13",
       "project_name": null,
       "source_url": "https://kcgov.us/Archive/ViewFile/Item/3601",
-      "named_parties": []
+      "named_parties": [],
+      "address": "23738 N Ceylon Rd [TEMP]",
+      "units": null,
+      "valuation": 599629.48,
+      "county": "Kootenai",
+      "city": null,
+      "jobsite_area": "unincorporated",
+      "geography_source_url": "https://www.kcgov.us/220/Building",
+      "field_evidence": {
+        "address": {
+          "source_name": "Kootenai County weekly building permit report",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3601",
+          "basis": "exact_opportunity_match"
+        },
+        "valuation": {
+          "source_name": "Kootenai County weekly building permit report",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3601",
+          "basis": "exact_opportunity_match"
+        }
+      }
     },
     {
       "key": "ID:KOOTENAI COUNTY:RES26-1698",
@@ -562,7 +1355,21 @@
       "issue_date": "2026-11-12",
       "project_name": null,
       "source_url": "https://kcgov.us/Archive/ViewFile/Item/3620",
-      "named_parties": []
+      "named_parties": [],
+      "address": "16243 [TEMP]",
+      "units": null,
+      "valuation": null,
+      "county": "Kootenai",
+      "city": null,
+      "jobsite_area": "unincorporated",
+      "geography_source_url": "https://www.kcgov.us/220/Building",
+      "field_evidence": {
+        "address": {
+          "source_name": "Kootenai County weekly building permit report",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3620",
+          "basis": "source_reported"
+        }
+      }
     },
     {
       "key": "ID:KOOTENAI COUNTY:RES26-1705",
@@ -575,7 +1382,26 @@
       "issue_date": "2026-11-12",
       "project_name": null,
       "source_url": "https://kcgov.us/Archive/ViewFile/Item/3620",
-      "named_parties": []
+      "named_parties": [],
+      "address": "32475 [TEMP] N",
+      "units": null,
+      "valuation": 1012214.95,
+      "county": "Kootenai",
+      "city": null,
+      "jobsite_area": "unincorporated",
+      "geography_source_url": "https://www.kcgov.us/220/Building",
+      "field_evidence": {
+        "address": {
+          "source_name": "Kootenai County weekly building permit report",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3620",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Kootenai County weekly building permit report",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3620",
+          "basis": "source_reported"
+        }
+      }
     },
     {
       "key": "ID:KOOTENAI COUNTY:RES26-1734",
@@ -588,7 +1414,26 @@
       "issue_date": "2026-11-20",
       "project_name": null,
       "source_url": "https://kcgov.us/Archive/ViewFile/Item/3625",
-      "named_parties": []
+      "named_parties": [],
+      "address": "32558 [TEMP] N Tahoe Drive",
+      "units": null,
+      "valuation": 633438.88,
+      "county": "Kootenai",
+      "city": null,
+      "jobsite_area": "unincorporated",
+      "geography_source_url": "https://www.kcgov.us/220/Building",
+      "field_evidence": {
+        "address": {
+          "source_name": "Kootenai County weekly building permit report",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3625",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Kootenai County weekly building permit report",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3625",
+          "basis": "source_reported"
+        }
+      }
     },
     {
       "key": "ID:KOOTENAI COUNTY:RES26-1776",
@@ -601,7 +1446,26 @@
       "issue_date": "2026-11-10",
       "project_name": null,
       "source_url": "https://kcgov.us/Archive/ViewFile/Item/3620",
-      "named_parties": []
+      "named_parties": [],
+      "address": "15529 [TEMP] N Mountain",
+      "units": null,
+      "valuation": 872525.32,
+      "county": "Kootenai",
+      "city": null,
+      "jobsite_area": "unincorporated",
+      "geography_source_url": "https://www.kcgov.us/220/Building",
+      "field_evidence": {
+        "address": {
+          "source_name": "Kootenai County weekly building permit report",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3620",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Kootenai County weekly building permit report",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3620",
+          "basis": "source_reported"
+        }
+      }
     },
     {
       "key": "ID:KOOTENAI COUNTY:RES26-1786",
@@ -614,7 +1478,26 @@
       "issue_date": "2026-10-23",
       "project_name": null,
       "source_url": "https://kcgov.us/Archive/ViewFile/Item/3605",
-      "named_parties": []
+      "named_parties": [],
+      "address": "23826 N Eclipse Rd [TEMP]",
+      "units": null,
+      "valuation": 603123.83,
+      "county": "Kootenai",
+      "city": null,
+      "jobsite_area": "unincorporated",
+      "geography_source_url": "https://www.kcgov.us/220/Building",
+      "field_evidence": {
+        "address": {
+          "source_name": "Kootenai County weekly building permit report",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3605",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Kootenai County weekly building permit report",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3605",
+          "basis": "source_reported"
+        }
+      }
     },
     {
       "key": "ID:KOOTENAI COUNTY:RES26-1791",
@@ -627,7 +1510,26 @@
       "issue_date": "2026-11-02",
       "project_name": null,
       "source_url": "https://kcgov.us/Archive/ViewFile/Item/3616",
-      "named_parties": []
+      "named_parties": [],
+      "address": "30211 N ARCHER RD",
+      "units": null,
+      "valuation": 662318.85,
+      "county": "Kootenai",
+      "city": null,
+      "jobsite_area": "unincorporated",
+      "geography_source_url": "https://www.kcgov.us/220/Building",
+      "field_evidence": {
+        "address": {
+          "source_name": "Kootenai County weekly building permit report",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3616",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Kootenai County weekly building permit report",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3616",
+          "basis": "source_reported"
+        }
+      }
     },
     {
       "key": "ID:KOOTENAI COUNTY:RES26-1795",
@@ -640,7 +1542,26 @@
       "issue_date": "2026-10-29",
       "project_name": null,
       "source_url": "https://kcgov.us/Archive/ViewFile/Item/3613",
-      "named_parties": []
+      "named_parties": [],
+      "address": "23948 [TEMP] N Ceylon Road",
+      "units": null,
+      "valuation": 744357.58,
+      "county": "Kootenai",
+      "city": null,
+      "jobsite_area": "unincorporated",
+      "geography_source_url": "https://www.kcgov.us/220/Building",
+      "field_evidence": {
+        "address": {
+          "source_name": "Kootenai County weekly building permit report",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3613",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Kootenai County weekly building permit report",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3613",
+          "basis": "source_reported"
+        }
+      }
     },
     {
       "key": "ID:KOOTENAI COUNTY:RES26-1799",
@@ -653,7 +1574,26 @@
       "issue_date": "2026-11-23",
       "project_name": null,
       "source_url": "https://kcgov.us/Archive/ViewFile/Item/3630",
-      "named_parties": []
+      "named_parties": [],
+      "address": "32608 [TEMP] N LEONARD",
+      "units": null,
+      "valuation": 765563.05,
+      "county": "Kootenai",
+      "city": null,
+      "jobsite_area": "unincorporated",
+      "geography_source_url": "https://www.kcgov.us/220/Building",
+      "field_evidence": {
+        "address": {
+          "source_name": "Kootenai County weekly building permit report",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3630",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Kootenai County weekly building permit report",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3630",
+          "basis": "source_reported"
+        }
+      }
     },
     {
       "key": "ID:KOOTENAI COUNTY:RES26-1819",
@@ -666,7 +1606,26 @@
       "issue_date": "2026-11-23",
       "project_name": null,
       "source_url": "https://kcgov.us/Archive/ViewFile/Item/3630",
-      "named_parties": []
+      "named_parties": [],
+      "address": "26920 [TEMP] N Asulkan",
+      "units": null,
+      "valuation": 815093.86,
+      "county": "Kootenai",
+      "city": null,
+      "jobsite_area": "unincorporated",
+      "geography_source_url": "https://www.kcgov.us/220/Building",
+      "field_evidence": {
+        "address": {
+          "source_name": "Kootenai County weekly building permit report",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3630",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Kootenai County weekly building permit report",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3630",
+          "basis": "source_reported"
+        }
+      }
     },
     {
       "key": "ID:KOOTENAI COUNTY:RES26-1846",
@@ -679,7 +1638,26 @@
       "issue_date": "2026-11-19",
       "project_name": null,
       "source_url": "https://kcgov.us/Archive/ViewFile/Item/3625",
-      "named_parties": []
+      "named_parties": [],
+      "address": "11055 temp E Highway 54",
+      "units": null,
+      "valuation": 759644.89,
+      "county": "Kootenai",
+      "city": null,
+      "jobsite_area": "unincorporated",
+      "geography_source_url": "https://www.kcgov.us/220/Building",
+      "field_evidence": {
+        "address": {
+          "source_name": "Kootenai County weekly building permit report",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3625",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Kootenai County weekly building permit report",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3625",
+          "basis": "source_reported"
+        }
+      }
     },
     {
       "key": "ID:KOOTENAI COUNTY:RES26-1853",
@@ -692,7 +1670,26 @@
       "issue_date": "2026-11-05",
       "project_name": null,
       "source_url": "https://kcgov.us/Archive/ViewFile/Item/3616",
-      "named_parties": []
+      "named_parties": [],
+      "address": "4384 (TEMP) W GEMINI LN",
+      "units": null,
+      "valuation": 576982.3,
+      "county": "Kootenai",
+      "city": null,
+      "jobsite_area": "unincorporated",
+      "geography_source_url": "https://www.kcgov.us/220/Building",
+      "field_evidence": {
+        "address": {
+          "source_name": "Kootenai County weekly building permit report",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3616",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Kootenai County weekly building permit report",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3616",
+          "basis": "source_reported"
+        }
+      }
     },
     {
       "key": "ID:KOOTENAI COUNTY:RES26-1902",
@@ -705,7 +1702,26 @@
       "issue_date": "2026-11-25",
       "project_name": null,
       "source_url": "https://kcgov.us/Archive/ViewFile/Item/3630",
-      "named_parties": []
+      "named_parties": [],
+      "address": "4833 (TEMP) W HIGHLAND",
+      "units": null,
+      "valuation": 494594.01,
+      "county": "Kootenai",
+      "city": null,
+      "jobsite_area": "unincorporated",
+      "geography_source_url": "https://www.kcgov.us/220/Building",
+      "field_evidence": {
+        "address": {
+          "source_name": "Kootenai County weekly building permit report",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3630",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Kootenai County weekly building permit report",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3630",
+          "basis": "source_reported"
+        }
+      }
     },
     {
       "key": "ID:KOOTENAI COUNTY:RES26-1912",
@@ -718,7 +1734,26 @@
       "issue_date": "2026-11-23",
       "project_name": null,
       "source_url": "https://kcgov.us/Archive/ViewFile/Item/3630",
-      "named_parties": []
+      "named_parties": [],
+      "address": "24270 [TEMP] N CEYLON RD",
+      "units": null,
+      "valuation": 830909.93,
+      "county": "Kootenai",
+      "city": null,
+      "jobsite_area": "unincorporated",
+      "geography_source_url": "https://www.kcgov.us/220/Building",
+      "field_evidence": {
+        "address": {
+          "source_name": "Kootenai County weekly building permit report",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3630",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Kootenai County weekly building permit report",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3630",
+          "basis": "source_reported"
+        }
+      }
     }
   ]
 }

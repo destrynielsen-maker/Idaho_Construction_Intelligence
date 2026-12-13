@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T00:48:06+00:00",
+  "generated_at": "2026-12-13T03:51:37+00:00",
   "issuer": "Bannock County",
   "issue_date_start": "2026-09-14",
   "issue_date_end": "2026-12-12",
@@ -16,7 +16,26 @@
       "issue_date": "2026-10-06",
       "project_name": null,
       "source_url": "https://www.bannockcounty.gov/wp-content/uploads/2026/11/OCTOBER-2026-MONTHLY-BUILDING-PERMIT-REPORT.pdf#page=1",
-      "named_parties": []
+      "named_parties": [],
+      "address": null,
+      "units": 1,
+      "valuation": 120000.0,
+      "county": "Bannock",
+      "city": "Arimo",
+      "jobsite_area": null,
+      "geography_source_url": "https://www.bannockcounty.gov/wp-content/uploads/2026/11/OCTOBER-2026-MONTHLY-BUILDING-PERMIT-REPORT.pdf#page=1",
+      "field_evidence": {
+        "units": {
+          "source_name": "Bannock County monthly issued building permits",
+          "source_url": "https://www.bannockcounty.gov/wp-content/uploads/2026/11/OCTOBER-2026-MONTHLY-BUILDING-PERMIT-REPORT.pdf#page=1",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Bannock County monthly issued building permits",
+          "source_url": "https://www.bannockcounty.gov/wp-content/uploads/2026/11/OCTOBER-2026-MONTHLY-BUILDING-PERMIT-REPORT.pdf#page=1",
+          "basis": "source_reported"
+        }
+      }
     },
     {
       "key": "ID:BANNOCK COUNTY:RDP-26-61",
@@ -29,7 +48,26 @@
       "issue_date": "2026-09-17",
       "project_name": null,
       "source_url": "https://www.bannockcounty.gov/wp-content/uploads/2026/11/SEPTEMBER-2026-MONTHLY-BUILDING-PERMIT-REPORT.pdf",
-      "named_parties": []
+      "named_parties": [],
+      "address": null,
+      "units": 1,
+      "valuation": 570000.0,
+      "county": "Bannock",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.bannockcounty.gov/wp-content/uploads/2026/11/SEPTEMBER-2026-MONTHLY-BUILDING-PERMIT-REPORT.pdf",
+      "field_evidence": {
+        "units": {
+          "source_name": "Bannock County monthly issued building permits",
+          "source_url": "https://www.bannockcounty.gov/wp-content/uploads/2026/11/SEPTEMBER-2026-MONTHLY-BUILDING-PERMIT-REPORT.pdf",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Bannock County monthly issued building permits",
+          "source_url": "https://www.bannockcounty.gov/wp-content/uploads/2026/11/SEPTEMBER-2026-MONTHLY-BUILDING-PERMIT-REPORT.pdf",
+          "basis": "source_reported"
+        }
+      }
     },
     {
       "key": "ID:BANNOCK COUNTY:RDP-26-76",
@@ -42,7 +80,26 @@
       "issue_date": "2026-09-16",
       "project_name": null,
       "source_url": "https://www.bannockcounty.gov/wp-content/uploads/2026/11/SEPTEMBER-2026-MONTHLY-BUILDING-PERMIT-REPORT.pdf",
-      "named_parties": []
+      "named_parties": [],
+      "address": null,
+      "units": 1,
+      "valuation": 500000.0,
+      "county": "Bannock",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.bannockcounty.gov/wp-content/uploads/2026/11/SEPTEMBER-2026-MONTHLY-BUILDING-PERMIT-REPORT.pdf",
+      "field_evidence": {
+        "units": {
+          "source_name": "Bannock County monthly issued building permits",
+          "source_url": "https://www.bannockcounty.gov/wp-content/uploads/2026/11/SEPTEMBER-2026-MONTHLY-BUILDING-PERMIT-REPORT.pdf",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Bannock County monthly issued building permits",
+          "source_url": "https://www.bannockcounty.gov/wp-content/uploads/2026/11/SEPTEMBER-2026-MONTHLY-BUILDING-PERMIT-REPORT.pdf",
+          "basis": "source_reported"
+        }
+      }
     },
     {
       "key": "ID:BANNOCK COUNTY:RDP-26-77",
@@ -55,7 +112,26 @@
       "issue_date": "2026-09-23",
       "project_name": null,
       "source_url": "https://www.bannockcounty.gov/wp-content/uploads/2026/11/SEPTEMBER-2026-MONTHLY-BUILDING-PERMIT-REPORT.pdf",
-      "named_parties": []
+      "named_parties": [],
+      "address": null,
+      "units": 1,
+      "valuation": 460000.0,
+      "county": "Bannock",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.bannockcounty.gov/wp-content/uploads/2026/11/SEPTEMBER-2026-MONTHLY-BUILDING-PERMIT-REPORT.pdf",
+      "field_evidence": {
+        "units": {
+          "source_name": "Bannock County monthly issued building permits",
+          "source_url": "https://www.bannockcounty.gov/wp-content/uploads/2026/11/SEPTEMBER-2026-MONTHLY-BUILDING-PERMIT-REPORT.pdf",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Bannock County monthly issued building permits",
+          "source_url": "https://www.bannockcounty.gov/wp-content/uploads/2026/11/SEPTEMBER-2026-MONTHLY-BUILDING-PERMIT-REPORT.pdf",
+          "basis": "source_reported"
+        }
+      }
     },
     {
       "key": "ID:BANNOCK COUNTY:RDP-26-78",
@@ -68,7 +144,26 @@
       "issue_date": "2026-09-24",
       "project_name": null,
       "source_url": "https://www.bannockcounty.gov/wp-content/uploads/2026/11/SEPTEMBER-2026-MONTHLY-BUILDING-PERMIT-REPORT.pdf",
-      "named_parties": []
+      "named_parties": [],
+      "address": null,
+      "units": 1,
+      "valuation": 390000.0,
+      "county": "Bannock",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.bannockcounty.gov/wp-content/uploads/2026/11/SEPTEMBER-2026-MONTHLY-BUILDING-PERMIT-REPORT.pdf",
+      "field_evidence": {
+        "units": {
+          "source_name": "Bannock County monthly issued building permits",
+          "source_url": "https://www.bannockcounty.gov/wp-content/uploads/2026/11/SEPTEMBER-2026-MONTHLY-BUILDING-PERMIT-REPORT.pdf",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Bannock County monthly issued building permits",
+          "source_url": "https://www.bannockcounty.gov/wp-content/uploads/2026/11/SEPTEMBER-2026-MONTHLY-BUILDING-PERMIT-REPORT.pdf",
+          "basis": "source_reported"
+        }
+      }
     },
     {
       "key": "ID:BANNOCK COUNTY:RDP-26-79",
@@ -81,7 +176,26 @@
       "issue_date": "2026-09-29",
       "project_name": null,
       "source_url": "https://www.bannockcounty.gov/wp-content/uploads/2026/11/SEPTEMBER-2026-MONTHLY-BUILDING-PERMIT-REPORT.pdf",
-      "named_parties": []
+      "named_parties": [],
+      "address": null,
+      "units": 1,
+      "valuation": 550000.0,
+      "county": "Bannock",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.bannockcounty.gov/wp-content/uploads/2026/11/SEPTEMBER-2026-MONTHLY-BUILDING-PERMIT-REPORT.pdf",
+      "field_evidence": {
+        "units": {
+          "source_name": "Bannock County monthly issued building permits",
+          "source_url": "https://www.bannockcounty.gov/wp-content/uploads/2026/11/SEPTEMBER-2026-MONTHLY-BUILDING-PERMIT-REPORT.pdf",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Bannock County monthly issued building permits",
+          "source_url": "https://www.bannockcounty.gov/wp-content/uploads/2026/11/SEPTEMBER-2026-MONTHLY-BUILDING-PERMIT-REPORT.pdf",
+          "basis": "source_reported"
+        }
+      }
     },
     {
       "key": "ID:BANNOCK COUNTY:RDP-26-80",
@@ -94,7 +208,26 @@
       "issue_date": "2026-10-01",
       "project_name": null,
       "source_url": "https://www.bannockcounty.gov/wp-content/uploads/2026/11/OCTOBER-2026-MONTHLY-BUILDING-PERMIT-REPORT.pdf",
-      "named_parties": []
+      "named_parties": [],
+      "address": null,
+      "units": 1,
+      "valuation": 700000.0,
+      "county": "Bannock",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.bannockcounty.gov/wp-content/uploads/2026/11/OCTOBER-2026-MONTHLY-BUILDING-PERMIT-REPORT.pdf",
+      "field_evidence": {
+        "units": {
+          "source_name": "Bannock County monthly issued building permits",
+          "source_url": "https://www.bannockcounty.gov/wp-content/uploads/2026/11/OCTOBER-2026-MONTHLY-BUILDING-PERMIT-REPORT.pdf",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Bannock County monthly issued building permits",
+          "source_url": "https://www.bannockcounty.gov/wp-content/uploads/2026/11/OCTOBER-2026-MONTHLY-BUILDING-PERMIT-REPORT.pdf",
+          "basis": "source_reported"
+        }
+      }
     },
     {
       "key": "ID:BANNOCK COUNTY:RDP-26-81",
@@ -107,7 +240,26 @@
       "issue_date": "2026-09-29",
       "project_name": null,
       "source_url": "https://www.bannockcounty.gov/wp-content/uploads/2026/11/SEPTEMBER-2026-MONTHLY-BUILDING-PERMIT-REPORT.pdf",
-      "named_parties": []
+      "named_parties": [],
+      "address": null,
+      "units": 1,
+      "valuation": 1300000.0,
+      "county": "Bannock",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.bannockcounty.gov/wp-content/uploads/2026/11/SEPTEMBER-2026-MONTHLY-BUILDING-PERMIT-REPORT.pdf",
+      "field_evidence": {
+        "units": {
+          "source_name": "Bannock County monthly issued building permits",
+          "source_url": "https://www.bannockcounty.gov/wp-content/uploads/2026/11/SEPTEMBER-2026-MONTHLY-BUILDING-PERMIT-REPORT.pdf",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Bannock County monthly issued building permits",
+          "source_url": "https://www.bannockcounty.gov/wp-content/uploads/2026/11/SEPTEMBER-2026-MONTHLY-BUILDING-PERMIT-REPORT.pdf",
+          "basis": "source_reported"
+        }
+      }
     },
     {
       "key": "ID:BANNOCK COUNTY:RDP-26-84",
@@ -120,7 +272,26 @@
       "issue_date": "2026-10-22",
       "project_name": null,
       "source_url": "https://www.bannockcounty.gov/wp-content/uploads/2026/11/OCTOBER-2026-MONTHLY-BUILDING-PERMIT-REPORT.pdf",
-      "named_parties": []
+      "named_parties": [],
+      "address": null,
+      "units": 1,
+      "valuation": 400000.0,
+      "county": "Bannock",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.bannockcounty.gov/wp-content/uploads/2026/11/OCTOBER-2026-MONTHLY-BUILDING-PERMIT-REPORT.pdf",
+      "field_evidence": {
+        "units": {
+          "source_name": "Bannock County monthly issued building permits",
+          "source_url": "https://www.bannockcounty.gov/wp-content/uploads/2026/11/OCTOBER-2026-MONTHLY-BUILDING-PERMIT-REPORT.pdf",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Bannock County monthly issued building permits",
+          "source_url": "https://www.bannockcounty.gov/wp-content/uploads/2026/11/OCTOBER-2026-MONTHLY-BUILDING-PERMIT-REPORT.pdf",
+          "basis": "source_reported"
+        }
+      }
     }
   ]
 }
