@@ -23,6 +23,16 @@ verified source scope or accepted jobsite values. County-only evidence can leave
 municipality unknown. An unincorporated designation requires supported jurisdiction
 scope and does not become a city option.
 
+Canyon County building use and work scope are independent. The County tracker
+supplies the description and, for current observations, its raw subtype and
+classification. Use and scope derived from that evidence appear in the building
+table, details, filtered CSV, and progress and Scout exports. Counts labeled by
+building use include all work scopes. The work scope filter isolates supported
+new construction, additions, and other explicitly identified work. Older
+descriptions with no clear subtype or scope stay unknown or unspecified. The
+county can close a permit administratively, and an official issuance date or
+closed status does not verify inspection activity or project completion.
+
 Each row has separate agency navigation and **View details** actions. Details use
 the exact published key and expose the available public fields, source wording,
 dates and original nested evidence. Where the same key occurs in both datasets,

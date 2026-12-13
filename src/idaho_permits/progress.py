@@ -11,6 +11,7 @@ from urllib.parse import urlsplit
 from zoneinfo import ZoneInfo
 
 from .collectors.bonneville import AGENDA_URL as BONNEVILLE_AGENDA_URL
+from .collectors.canyon_work import classify_canyon_work
 from .collectors.rexburg import AGENDA_URL as REXBURG_AGENDA_URL
 
 DATE_FIELDS = ('received_date', 'review_date', 'issue_date', 'closed_date')
@@ -34,7 +35,7 @@ PARTY_ROLES = {'owner', 'developer', 'builder', 'general_contractor', 'contracto
                'licensed_professional', 'framing_contractor', 'manufacturer'}
 SOURCE_EVIDENCE_FIELDS = {'BP_ReceivedDate', 'BP_Building_Review_Result', 'BP_Building_Review_ResultDate',
                           'PemitIssued', 'PermitIssuedDate', 'BP_DateClosed', 'pdf_page', 'pdf_sha256', 'permit_type',
-                          'application_complete_date', 'site_address'}
+                          'application_complete_date', 'site_address', 'BP_SubType', 'BP_Classficiation'}
 DETAIL_FIELDS = ('address', 'units', 'valuation')
 JOBSITE_FIELDS = ('city', 'county', 'jobsite_area', 'geography_source_url')
 FIELD_BASES = {'exact_opportunity_match', 'source_reported'}
@@ -183,6 +184,14 @@ def _observed_detail_evidence(row):
     return evidence
 
 
+def _canyon_work_fields(row):
+    if (row['state'], row['issuer'], row['record_kind'], row['progress_evidence_version']) != (
+            'ID', 'Canyon County', 'building_permit', 'canyon-tracker-v1'):
+        return {}
+    evidence = row['source_evidence']
+    return classify_canyon_work(row['project_name'], evidence.get('BP_SubType'), evidence.get('BP_Classficiation'))
+
+
 def _permit(row, today):
     if not isinstance(row, dict):
         raise ValueError('Expected a permit progress record')
@@ -227,6 +236,7 @@ def _permit(row, today):
     version = row.get('progress_evidence_version')
     result['progress_evidence_version'] = _text(version) if version is not None else None
     result.update(_optional_fields(row))
+    result.update(_canyon_work_fields(result))
     return result
 
 
@@ -334,6 +344,9 @@ def _refresh_row(old, row, now, *, complete):
                         event_date=None if reopened and field == 'stage' else _event_date(field, row))
                    for field in TRACKED_FIELDS if old[field] != stored[field]]
     stored['changes'] = old['changes'] + changes
+    for field in ('building_subtype', 'work_scope'):
+        stored.pop(field, None)
+    stored.update(_canyon_work_fields(stored))
     return stored
 
 

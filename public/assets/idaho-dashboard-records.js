@@ -2,6 +2,20 @@
   'use strict';
 
   const classifications = ['SINGLE_FAMILY', 'MULTIFAMILY', 'COMMERCIAL', 'OTHER', 'UNKNOWN'];
+  const buildingUseLabels = Object.freeze({
+    single_family: 'Single-family', townhome: 'Townhome', multifamily: 'Multifamily',
+    commercial: 'Commercial', accessory_other: 'Accessory or other',
+    residential_unspecified: 'Residential, subtype unspecified', unknown: 'Unknown',
+  });
+  const workScopeLabels = Object.freeze({
+    new_construction: 'New construction', addition: 'Addition', remodel_alteration: 'Remodel or alteration',
+    tenant_improvement: 'Tenant improvement', trade_work: 'Trade work', accessory_structure: 'Accessory structure',
+    demolition: 'Demolition', unspecified: 'Unspecified',
+  });
+  const useClassifications = {
+    single_family: 'SINGLE_FAMILY', multifamily: 'MULTIFAMILY', commercial: 'COMMERCIAL',
+    townhome: 'OTHER', accessory_other: 'OTHER', residential_unspecified: 'OTHER', unknown: 'UNKNOWN',
+  };
   const opportunityDateKinds = ['issued', 'application received', 'planning'];
   const contractorRoles = ['registered_contractor', 'general_contractor', 'builder', 'contractor', 'licensed_professional'];
 
@@ -92,6 +106,8 @@
     const match = matchingKind ? candidate : null;
     const sourceEvidence = record.source_evidence || {};
     const ledgerType = record.permit_type || sourceEvidence.permit_type || '';
+    const useClassification = Object.hasOwn(useClassifications, record.building_subtype)
+      ? useClassifications[record.building_subtype] : '';
     const permitType = ledgerType || match?.permit_type || '';
     const namedParty = contractorFromLedger(record.named_parties);
     const ledgerValue = isBuilding ? reportedValue(record.valuation) : null;
@@ -110,7 +126,7 @@
       city: record.city || match?.city || '',
       permit_type: permitType,
       classification: isBuilding
-        ? knownClassification(record.classification) || classificationFromType(ledgerType)
+        ? useClassification || knownClassification(record.classification) || classificationFromType(ledgerType)
           || knownClassification(match?.classification) || 'UNKNOWN'
         : 'UNKNOWN',
       contractor: namedParty?.name || match?.contractor || '',
@@ -170,8 +186,10 @@
       const projected = projectOpportunity(record, options);
       const facts = projected.record_kind === 'building_permit' ? buildingsByKey.get(record.key) : null;
       if (!facts) return projected;
-      const {address, county, city, jobsite_area, geography_source_url, units, units_origin, valuation, valuation_origin} = facts;
-      return {...projected, address, county, city, jobsite_area, geography_source_url, units, units_origin, valuation, valuation_origin};
+      const {address, county, city, jobsite_area, geography_source_url, units, units_origin, valuation, valuation_origin,
+        building_subtype, work_scope} = facts;
+      return {...projected, address, county, city, jobsite_area, geography_source_url, units, units_origin, valuation, valuation_origin,
+        building_subtype, work_scope};
     })};
   }
 
@@ -207,7 +225,7 @@
     };
   }
 
-  const model = {datasets, projectLedgerRecord, summarize};
+  const model = {datasets, projectLedgerRecord, summarize, buildingUseLabels, workScopeLabels};
   if (typeof module === 'object' && module.exports) module.exports = model;
   else root.IdahoDashboardRecords = model;
 })(typeof window === 'object' ? window : globalThis);

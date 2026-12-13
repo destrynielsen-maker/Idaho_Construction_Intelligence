@@ -208,7 +208,7 @@ test('later opportunity data refreshes already visible progress links without ch
 
 function detailsRuntime() {
   let lookup;
-  const window = {PermitUI: {
+  const window = {IdahoDashboardRecords: model, PermitUI: {
     safeExternalUrl(value) {try {const u = new URL(value); return /^https?:$/.test(u.protocol) && !u.username && !u.password && ![...u.searchParams.keys()].some(k => /token|signature/i.test(k)) ? u.href : null;} catch {return null;}},
     detailHref: key => '#permit/' + encodeURIComponent(key),
     installDetails(callback) {lookup = callback; return () => {};}
@@ -295,4 +295,37 @@ test('native portal links remain bound to their issuer and supplied case identit
   assert.equal(api.evidenceLink({...nampa, raw: {...nampa.raw, case_id: caseId}}).rank, 5);
   assert.ok(api.evidenceLink({...nampa, raw: {...nampa.raw, case_id: '00000000-0000-0000-0000-000000000000'}}).rank < 5);
   assert.ok(api.evidenceLink({...eagle, raw: {...eagle.raw, listing: {...eagle.raw.listing, permit_number: 'WRONG-ID'}}}).rank < 5);
+});
+
+test('Canyon work scope filters the matching export and preserves official stage in details', async () => {
+  const examples = new Map([
+    ['BP2023-0982', ['single_family', 'new_construction']],
+    ['BP2023-0980', ['single_family', 'addition']],
+    ['BP2023-0981', ['unknown', 'unspecified']],
+  ]);
+  const records = progress.permits.filter(row => row.issuer === 'Canyon County' && examples.has(row.permit_id))
+    .map(row => {
+      const [building_subtype, work_scope] = examples.get(row.permit_id);
+      return {...row, building_subtype, work_scope};
+    });
+  assert.equal(records.length, 3);
+  const fetcher = async url => ({ok: true, json: async () => url.startsWith('data/permit-progress.json')
+    ? {...progress, permits: records} : fixture(url)});
+  const {context, element} = runner({withDetails: true, fetcher});
+  await context.boot();
+  choose(element, 'work-scope', 'addition');
+  const [addition] = exported(context);
+  assert.equal(addition.permit_number, 'BP2023-0980');
+  assert.equal(addition.building_subtype, 'single_family');
+  assert.equal(addition.work_scope, 'addition');
+  assert.equal(addition.verified_issue_date, '2023-12-27');
+  assert.equal(addition.observed_stage, 'closed');
+  assert.match(element('rows').innerHTML, /Work scope: Addition/);
+  assert.doesNotMatch(element('rows').innerHTML, /BP2023-098[12]/);
+  const detail = context.window.IdahoPermitDetails.details(addition.key);
+  assert.equal(detail.officialDate, '2023-12-27');
+  assert.equal(new Map(detail.facts).get('Work scope'), 'Addition');
+  assert.equal(new Map(detail.facts).get('Building use'), 'Single-family');
+  choose(element, 'work-scope', 'new_construction');
+  assert.deepEqual(exported(context).map(row => row.permit_number), ['BP2023-0982']);
 });

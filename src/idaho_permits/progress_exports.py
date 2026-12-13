@@ -19,7 +19,7 @@ RECORD_FIELDS = (
     'source_status_url', 'first_observed_at', 'last_observed_at', 'named_parties', 'source_evidence', 'evidence_conflicts',
 )
 BUILDING_FACT_FIELDS = ('address', 'units', 'valuation', 'county', 'city', 'jobsite_area',
-                        'geography_source_url', 'field_evidence')
+                        'geography_source_url', 'field_evidence', 'building_subtype', 'work_scope')
 BUILDING_RECORD_FIELDS = RECORD_FIELDS + BUILDING_FACT_FIELDS
 EVENT_FIELDS = (
     'event_id', 'permit_key', 'state', 'issuer', 'permit_id', 'field', 'previous_value', 'new_value',
