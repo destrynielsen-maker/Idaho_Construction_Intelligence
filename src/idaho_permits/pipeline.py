@@ -9,6 +9,7 @@ from .collectors.bingham_county import BinghamCountyPermitCollector
 from .collectors.blackfoot import BlackfootPermitCollector
 from .collectors.boise import BoiseDevelopmentCollector,BoiseIssuedPermitCollector
 from .collectors.caldwell import CaldwellCompassCollector
+from .collectors.caldwell_reviewed import apply_reviewed_caldwell
 from .collectors.canyon_county import CanyonCountyPermitCollector
 from .collectors.driggs import ISSUER as DRIGGS, SOURCE as DRIGGS_SOURCE, DriggsPlanningCollector
 from .collectors.coeur_dalene import CoeurDAleneCollector
@@ -275,6 +276,8 @@ def run(root: Path):
             statuses.append(failure)
     if archive_status := apply_reviewed_archive(root, existing, progress, now):
         statuses.append(archive_status)
+    if caldwell_status := apply_reviewed_caldwell(root, existing, progress, now):
+        statuses.append(caldwell_status)
     permits=list(existing.values())
     for p in permits: classify_permit(p)
     _verify_history(historic_first_seen,existing)

@@ -3,6 +3,7 @@ from .collectors.elmore_county import LANDING as ELMORE_PLANNING
 from .collectors.idaho_falls import LAYER_URL as IDAHO_FALLS_LAYER
 from .collectors.ketchum import LANDING as KETCHUM_REPORTS
 from .collectors.rexburg import LANDING as REXBURG_AGENDAS
+from .collectors.caldwell_reviewed import ARCHIVE_URL as CALDWELL_BUILDING_REPORTS
 from .collectors.fruitland_reviewed import ARCHIVE_URL as FRUITLAND_ARCHIVE
 from .collectors.mccall import LANDING as MCCALL_PLANNING
 from .collectors.driggs import INDEX as DRIGGS_PLANNING
@@ -29,7 +30,7 @@ SOURCES = [
  {'market':'Canyon County Planning','grade':'A+ early lead','mode':'planning','url':'https://www.canyoncounty.id.gov/elected-officials/commissioners/development-services/dsd-gis/','use':'Planning & zoning application tracker'},
  {'market':'Caldwell','grade':'A+ early lead','mode':'automated-planning','url':'https://compassidaho.org/development-review-checklists-2026/','use':'Official COMPASS development-review feed filtered to City of Caldwell projects; early planning/development opportunities'},
  {'market':'Caldwell Citizenserve','grade':'B manual-detail','mode':'rep-research','url':'https://www2.citizenserve.com/Portal/PortalController?Action=showSearchPage&ctzPagePrefix=Portal_&type=Permit&installationID=263','use':'Official City permit detail lookup; unattended search POST returns HTTP 401 on GitHub Actions'},
- {'market':'Caldwell Building Reports','grade':'B manual-detail','mode':'rep-report','url':'https://www.cityofcaldwell.org/Departments/Community-Development/Building-Safety-Division/Building-Bulletins-Reports','use':'Official City monthly building reports; City host returns HTTP 403 to GitHub Actions'},
+ {'market':'Caldwell Building Reports','grade':'A reviewed archive','mode':'manual-review','url':CALDWELL_BUILDING_REPORTS,'use':'Six City-issued detached homes verified on page 16 of the November 2026 report. Partial edition. Scheduled runs republish the reviewed records. The City host has returned HTTP 403 to GitHub Actions.'},
  {'market':'Star','grade':'B','mode':'rep-research','url':'https://www.staridaho.org/departments/building/','use':'Search existing permits'},
  {'market':'Middleton','grade':'B','mode':'rep-research','url':'https://www4.citizenserve.com/Portal/PortalController?Action=showHomePage&ctzPagePrefix=Portal_&installationID=242&original_contactID=0&original_iid=0','use':'Building permit portal'},
  {'market':'Post Falls','grade':'A+','mode':'automated-gis','url':'https://gis.postfalls.gov/server/rest/services/Building_Permits/FeatureServer/17','use':'Official rolling issued building-permit GIS with permit number, issued date, valuation, work type, building type, address and status; ground-up SFR, duplex/townhouse/multifamily and commercial only'},
