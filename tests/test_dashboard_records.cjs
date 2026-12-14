@@ -329,3 +329,32 @@ test('Canyon work scope filters the matching export and preserves official stage
   choose(element, 'work-scope', 'new_construction');
   assert.deepEqual(exported(context).map(row => row.permit_number), ['BP2023-0982']);
 });
+
+test('finds the same Maplewood planning record and notice date by both official IDs', async () => {
+  const row = {
+    key: 'ID:POST FALLS:SUBD-26-7', state: 'ID', issuer: 'Post Falls', permit_id: 'SUBD-26-7',
+    project_name: 'Maplewood Annexation and Subdivision', record_kind: 'planning', stage: 'planning',
+    source_url: 'https://www.postfalls.gov/447/Maplewood-Annexation-Subdivision',
+    matched_case_evidence: {
+      official_case_ids: ['SUBD-26-7', 'ANNX-26-14'],
+      notice_date: '2026-11-28', scheduled_hearing_date: '2026-12-16', proposed_lots: 28
+    }
+  };
+  const fetcher = async url => ({ok: true, json: async () => url.startsWith('data/permit-progress.json')
+    ? {...progress, permits: [row]} : fixture(url)});
+  const {context, element} = runner({fetcher});
+  await context.boot();
+  assert.equal(matching(context).length, 0);
+  choose(element, 'record-view', 'planning');
+  for (const caseId of row.matched_case_evidence.official_case_ids) {
+    element('search').value = caseId;
+    element('search').events.input();
+    assert.deepEqual(matching(context), [row.key]);
+    const [exportedRow] = exported(context);
+    assert.equal(exportedRow.source_date, '2026-11-28');
+    assert.equal(exportedRow.date_evidence, 'planning notice');
+    assert.equal(exportedRow.verified_issue_date, '');
+    assert.equal(exportedRow.units, '');
+    assert.match(element('rows').innerHTML, /Planning notice date/);
+  }
+});
