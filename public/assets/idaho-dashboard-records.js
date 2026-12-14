@@ -79,6 +79,7 @@
       ['review approved', record.stage === 'review_approved_no_issue' && review],
       ['planning meeting', record.record_kind === 'planning' && meeting],
       ['planning notice', record.record_kind === 'planning' && officialDay(record.matched_case_evidence?.notice_date)],
+      ['planning case report', record.record_kind === 'planning' && officialDay(record.source_evidence?.caldwell_planning_case_date)],
       ['application completed', completed],
       ['application received', received],
     ]);

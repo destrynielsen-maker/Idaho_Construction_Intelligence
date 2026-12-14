@@ -46,6 +46,7 @@ SOURCE_EVIDENCE_FIELDS = {'BP_ReceivedDate', 'BP_Building_Review_Result', 'BP_Bu
                           'caldwell_report_type', 'caldwell_report_subtype', 'caldwell_reported_units',
                           'caldwell_reported_square_feet', 'caldwell_original_description',
                           'caldwell_design_review_case', 'caldwell_design_review_url',
+                          'caldwell_planning_case_date', 'caldwell_planning_description',
                           'parcel_number', 'reported_applied_date', 'reported_expiration_date',
                           'reported_case_status', 'reported_valuation', 'case_details_reviewed_at'}
 DETAIL_FIELDS = ('address', 'units', 'valuation')
@@ -114,7 +115,9 @@ def _parties(values):
 def _evidence(values):
     if not isinstance(values, dict):
         raise ValueError('Expected a permit evidence object')
-    evidence = {key: _text(value, max_length=ADDRESS_LENGTH if key in {'site_address', 'caldwell_original_description'} else 240)
+    length_limits = {'site_address': ADDRESS_LENGTH, 'caldwell_original_description': ADDRESS_LENGTH,
+                     'caldwell_planning_description': 1024}
+    evidence = {key: _text(value, max_length=length_limits.get(key, 240))
                 if value is not None else None for key, value in values.items() if key in SOURCE_EVIDENCE_FIELDS}
     if 'unit_count' in values:
         count = values['unit_count']
@@ -252,6 +255,10 @@ def _permit(row, today):
     result['project_name'] = _text(row['project_name']) if row.get('project_name') is not None else None
     result['named_parties'] = _parties(row.get('named_parties', []))
     result['source_evidence'] = _evidence(row.get('source_evidence', {}))
+    if 'caldwell_planning_case_date' in result['source_evidence']:
+        if kind != 'planning' or issuer != 'Caldwell':
+            raise ValueError('Caldwell case dates belong only to City planning records')
+        _iso_date(result['source_evidence']['caldwell_planning_case_date'], today)
     if 'application_complete_date' in result['source_evidence']:
         _iso_date(result['source_evidence']['application_complete_date'], today)
     if 'planning_agendas' in result['source_evidence']:
