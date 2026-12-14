@@ -88,10 +88,17 @@ async function run(from,to,type=TYPE) {
   const period=windowOf(from,to);
   const browser=await chromium.launch({headless:true,...(process.env.NAMPA_USE_SYSTEM_CHROME==='1'?{channel:'chrome'}:{})});
   let restricted=false;
+  let providerError=false;
   try {
     const page=await browser.newPage();
     page.setDefaultTimeout(10000);
-    page.on('response',r=>{ const u=new URL(r.url()); if(u.origin===HOST&&[401,403,429].includes(r.status())&&['document','xhr','fetch'].includes(r.request().resourceType()))restricted=true; });
+    page.on('response', response => {
+      if (new URL(response.url()).origin !== HOST ||
+          !['document', 'xhr', 'fetch'].includes(response.request().resourceType())) return;
+      const status = response.status();
+      if ([401, 403, 429].includes(status)) restricted = true;
+      if (status >= 500 && status < 600) providerError = true;
+    });
     // The user-facing search path; only the public form is submitted.
     await page.goto(SEARCH,{waitUntil:'domcontentloaded'});
     await guard(page);
@@ -120,11 +127,19 @@ async function run(from,to,type=TYPE) {
     await page.getByRole('button',{name:/Search$/}).click();
     const counter=page.getByText(/^Found \d+ results?$/).filter({visible:true}).first();
     const empty=page.getByText('No results were found',{exact:true}).filter({visible:true}).first();
-    await (type === TYPE ? counter : counter.or(empty).first()).waitFor({state:'visible'});
+    await counter.or(empty).first().waitFor({state:'visible'});
     if (restricted) throw Error('portal access restricted');
     await guard(page);
-    if (type !== TYPE && await empty.isVisible() && !await counter.isVisible()) {
-      return {scope:type,period,count:0,observedCount:0,detailUnavailable:0,rows:[]};
+    if (await empty.isVisible()) {
+      const hasCounter = await counter.isVisible();
+      if (type === TYPE) {
+        if (restricted) throw Error('portal access restricted');
+        if (providerError) throw Object.assign(Error('provider HTTP error'), {publicProviderError:true});
+        if (hasCounter || await page.getByRole('link', {name:permitId}).first().isVisible())
+          throw Error('contradictory public residential results');
+        return {scope:type,period,count:0,observedCount:0,detailUnavailable:0,rows:[],emptyResult:true};
+      }
+      if (!hasCounter) return {scope:type,period,count:0,observedCount:0,detailUnavailable:0,rows:[]};
     }
     const count=Number((await counter.innerText()).match(/\d+/)[0]);
     const limit = type === TYPE ? RESIDENTIAL_RESULT_LIMIT : COMMERCIAL_RESULT_LIMIT;
@@ -182,8 +197,27 @@ async function run(from,to,type=TYPE) {
     return {scope:type,period,count:reviewed.rows.length,observedCount:count,...reviewed};
   } catch (error) {
     if (restricted) throw Error('portal access restricted');
+    if (providerError && error.name === 'TimeoutError') error.publicProviderError = true;
     throw error;
   } finally {await browser.close();}
 }
-module.exports={iso,windowOf,validate,mergeDetail,collectVerified,DetailUnavailableError,TYPE,COMMERCIAL_TYPE,run};
-if(require.main===module)run(process.argv[2],process.argv[3]).then(x=>console.log(JSON.stringify({...x,rows:process.argv.includes('--full')?x.rows:x.rows.map(r=>({id:r.id,issued:r.issued,contractor:r.contractor}))},null,2))).catch(e=>{console.error(e.message);process.exitCode=1;});
+function residentialFailureCode(error) {
+  if (error.message === 'portal access restricted' ||
+      error.message === 'portal access and verification gate') return 'access-restricted';
+  if (error.publicProviderError) return 'provider-error';
+  if (error.name === 'TimeoutError') return 'browser-timeout';
+  if (error.message === 'no case details verified') return 'details-unavailable';
+  return 'unverified-results';
+}
+
+module.exports={iso,windowOf,validate,mergeDetail,collectVerified,DetailUnavailableError,TYPE,COMMERCIAL_TYPE,run,residentialFailureCode};
+if (require.main === module) {
+  run(process.argv[2], process.argv[3]).then(batch => {
+    const rows = process.argv.includes('--full') ? batch.rows : batch.rows.map(
+      row => ({id:row.id, issued:row.issued, contractor:row.contractor}));
+    console.log(JSON.stringify({...batch, rows}, null, 2));
+  }).catch(error => {
+    console.error(residentialFailureCode(error));
+    process.exitCode = 1;
+  });
+}

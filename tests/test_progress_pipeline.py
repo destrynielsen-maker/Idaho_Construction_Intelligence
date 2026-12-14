@@ -1,3 +1,4 @@
+import csv
 import json
 from dataclasses import replace
 from datetime import datetime, timezone
@@ -10,11 +11,115 @@ from xml.etree import ElementTree
 
 from idaho_permits import pipeline
 from idaho_permits.collectors.base import CollectorResult
+from idaho_permits.collectors.nampa_commercial import SOURCE as NAMPA_COMMERCIAL_SOURCE
+from idaho_permits.collectors.nampa_css import (
+    PROGRESS_SOURCE, REVIEWED_ARCHIVE, REVIEWED_SOURCE, SEARCH_TYPE, SITE, parse_batch,
+)
+from idaho_permits.progress import PermitProgress
 from idaho_permits.models import Permit
 from idaho_permits.storage import save_permits
 
 
 class ProgressPipelineTest(TestCase):
+    def test_nampa_residential_empty_checks_retained_and_reviewed_issuance(self):
+        from datetime import date
+
+        def browser_row(permit_id, issued, case_suffix):
+            return dict(id=permit_id, issued=issued, address='1 Example Way', type=SEARCH_TYPE,
+                        status='Issued', description='NEW SFD LOT 1', contractor=None,
+                        url=SITE + '#/permit/11111111-1111-1111-1111-' + case_suffix)
+
+        def period(start, end):
+            return dict(lo=start, hi=end)
+
+        def empty(start, end):
+            payload = dict(scope=SEARCH_TYPE, period=period(start, end), rows=[], count=0,
+                           observedCount=0, detailUnavailable=0, emptyResult=True)
+            return parse_batch(payload, date.fromisoformat(start), date.fromisoformat(end), allow_empty=True)
+
+        dated_row = browser_row('RES-10000-2026', '2026-11-24', '111111111110')
+        dated_window = dict(scope=SEARCH_TYPE, period=period('2026-11-22', '2026-11-28'), count=1, rows=[dated_row])
+        positive = parse_batch(dated_window, date(2026, 11, 22), date(2026, 11, 28))
+        clean = empty('2026-11-28', '2026-12-04')
+        automatic_conflict = empty('2026-11-22', '2026-11-28')
+        reviewed_conflict = empty('2026-11-09', '2026-11-15')
+        source = SimpleNamespace(
+            name='Nampa', landing_url=SITE+'#/search',
+            collect=Mock(side_effect=[positive, clean, automatic_conflict, reviewed_conflict, reviewed_conflict]),
+        )
+        with TemporaryDirectory() as directory, patch.object(pipeline, 'COLLECTORS', [source]), \
+                patch.object(pipeline, 'datetime', wraps=datetime) as clock:
+            root = Path(directory)
+            data = root/'public'/'data'
+            ledger = root/'data'/'permit-progress.json'
+            reviewed = root/REVIEWED_ARCHIVE
+            reviewed.parent.mkdir(parents=True)
+            reviewed.write_text(json.dumps({
+                'reviewed_at': '2026-11-27T10:00:00+00:00',
+                'windows': [dict(scope=SEARCH_TYPE, period=period('2026-11-09', '2026-11-15'), count=1,
+                                 rows=[browser_row('RES-10001-2026', '2026-11-12', '111111111111')])],
+            }), encoding='utf-8')
+            # A commercial issue in the clean window must not disqualify a residential zero.
+            retained = PermitProgress()
+            retained.observe(NAMPA_COMMERCIAL_SOURCE, SITE+'#/search', [
+                dict(state='ID', issuer='Nampa', permit_id='COM-10000-2026', record_kind='building_permit',
+                     stage='issued', issue_date='2026-11-29', source_url=SITE+'#/permit/11111111-1111-1111-1111-111111111112')
+            ], '2026-11-29T12:00:00+00:00')
+            retained.save(ledger, data/'permit-progress.json')
+            clock.now.return_value = datetime(2026, 11, 29, 17, tzinfo=timezone.utc)
+            pipeline.run(root)
+            accepted_rows = json.loads(ledger.read_bytes())['permits']
+            self.assertEqual({row['source_name'] for row in accepted_rows},
+                             {PROGRESS_SOURCE, REVIEWED_SOURCE, NAMPA_COMMERCIAL_SOURCE})
+
+            clock.now.return_value = datetime(2026, 12, 4, 17, tzinfo=timezone.utc)
+            result = pipeline.run(root)
+            status = result['sources'][0]
+            self.assertEqual((status['status'], status['records_seen'], status['progress_success_at']),
+                             ('degraded', 0, '2026-12-04T17:00:00+00:00'))
+            snapshot = ledger.read_bytes()
+            self.assertEqual(json.loads(snapshot)['permits'], accepted_rows)
+            self.assertEqual((data/'permit-progress.json').read_bytes(), snapshot)
+            snapshots = json.loads((data/'sources.json').read_text(encoding='utf-8'))
+            report = next(row for row in snapshots['reporting_v1']['sources'] if row['id'] == 'nampa')
+            self.assertEqual((report['collection_outcome'], report['observed_records'], report['last_success_at']),
+                             ('success', 0, '2026-12-04T17:00:00+00:00'))
+
+            def health():
+                with (data/'source-health.csv').open(encoding='utf-8', newline='') as stream:
+                    return next(row for row in csv.DictReader(stream) if row['source_name'] == PROGRESS_SOURCE)
+
+            initial_health = health()
+            self.assertEqual(initial_health['status'], 'partial')
+            preserved = {key: initial_health[key] for key in (
+                'last_successful_refresh', 'latest_official_record_date', 'coverage_start', 'coverage_end')}
+            self.assertEqual(preserved, dict(last_successful_refresh='2026-12-04T17:00:00+00:00',
+                latest_official_record_date='2026-11-24', coverage_start='2026-11-28', coverage_end='2026-12-04'))
+
+            for day, permit_id in ((5, 'RES-10000-2026'), (6, 'RES-10001-2026')):
+                with self.subTest(permit_id=permit_id):
+                    clock.now.return_value = datetime(2026, 12, day, 17, tzinfo=timezone.utc)
+                    rejected = pipeline.run(root)['sources'][0]
+                    self.assertEqual(rejected['status'], 'error')
+                    self.assertIn(f'conflicts with verified permit {permit_id}', rejected['note'])
+                    self.assertEqual(ledger.read_bytes(), snapshot)
+                    self.assertEqual((data/'permit-progress.json').read_bytes(), snapshot)
+                    health_after = health()
+                    self.assertEqual(health_after['status'], 'failed')
+                    self.assertEqual({key: health_after[key] for key in preserved}, preserved)
+
+            # A fresh checkout may have the validated archive before its reviewed rows are in the ledger.
+            with TemporaryDirectory() as new_directory:
+                fresh = Path(new_directory)
+                fresh_archive = fresh/REVIEWED_ARCHIVE
+                fresh_archive.parent.mkdir(parents=True)
+                fresh_archive.write_bytes(reviewed.read_bytes())
+                rejected = pipeline.run(fresh)['sources'][0]
+                self.assertEqual(rejected['status'], 'error')
+                self.assertIn('conflicts with verified permit RES-10001-2026', rejected['note'])
+                rows = json.loads((fresh/'data'/'permit-progress.json').read_bytes())['permits']
+                self.assertEqual([row['source_name'] for row in rows], [REVIEWED_SOURCE])
+
     def test_planning_status_only_records_change_once_and_preserves_absent_cases(self):
         url = 'https://example.invalid/city-planning'
         row = dict(state='ID', issuer='Victor', permit_id='LU2026-01', record_kind='planning', stage='planning',

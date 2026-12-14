@@ -20,7 +20,9 @@ from .collectors.meridian_gis import COLLECTOR as MERIDIAN_GIS_COLLECTOR
 from .collectors.nampa_commercial import (
     COLLECTOR as NAMPA_COMMERCIAL_COLLECTOR, REVIEWED_COLLECTOR as NAMPA_COMMERCIAL_REVIEWED,
 )
-from .collectors.nampa_css import REVIEWED_COLLECTOR as NAMPA_RESIDENTIAL_REVIEWED
+from .collectors.nampa_css import (
+    PROGRESS_SOURCE as NAMPA_RESIDENTIAL_SOURCE, REVIEWED_COLLECTOR as NAMPA_RESIDENTIAL_REVIEWED,
+)
 from .collectors.twin_falls_city_gis import COLLECTOR as TWIN_FALLS_GIS, SOURCE as TWIN_FALLS_GIS_SOURCE
 from .collectors.valley_county import ISSUER as VALLEY_COUNTY
 
@@ -217,7 +219,12 @@ def reporting_report(statuses, observations, permits, original_ids, previous, no
         scoped_success = ((name == NAMPA_COMMERCIAL_COLLECTOR and state == 'degraded'
                            or name in {KETCHUM, ELMORE_COUNTY, MCCALL, BONNEVILLE} and state in {'degraded', 'stale'})
                           and bool(status.get('progress_success_at')))
-        partial=state in {'degraded','stale'} and has_evidence
+        verified_nampa_empty = (
+            name == 'Nampa' and state == 'degraded' and status.get('progress_success_at')
+            and status.get('progress_source_name') == NAMPA_RESIDENTIAL_SOURCE
+            and status.get('records_seen') == 0
+        )
+        partial=state in {'degraded','stale'} and (has_evidence or verified_nampa_empty)
         succeeded=state=='ok' and has_evidence
         if progress_only:
             if kind == 'application':
@@ -232,11 +239,11 @@ def reporting_report(statuses, observations, permits, original_ids, previous, no
         # a successful current data collection. Never call the index healthy or
         # move the comparable baseline for partial discovery.
         verified_fallback=name=='Meridian' and partial and bool(observed and report_date)
-        data_success=succeeded or verified_fallback or scoped_success
+        data_success=succeeded or verified_fallback or scoped_success or verified_nampa_empty
         if succeeded:
             availability,outcome='reachable','success'
         elif partial:
-            availability,outcome='partial','unknown'
+            availability,outcome='partial','success' if verified_nampa_empty else 'unknown'
         elif state=='error':
             availability,outcome='unavailable','error'
         else:
@@ -266,7 +273,7 @@ def reporting_report(statuses, observations, permits, original_ids, previous, no
         latest=max((d for d in (current,prior_success_date) if d),default=None)
         comparable=not progress_only and succeeded and bool(old.get('last_success_at')) and old.get('comparable_success_baseline') is True and original_ids is not None
         observed_count = len(observed) if observed or (name in {'Idaho Falls', TWIN_FALLS_GIS} and succeeded) else None
-        if progress_only:
+        if progress_only or verified_nampa_empty:
             observed_count = status.get('records_seen')
         rows.append(dict(id=ident,label=label,mode='automatic',coverage=COVERAGE[name],
             last_attempt_at=now,last_success_at=(status.get('progress_success_at') or now) if data_success else old.get('last_success_at'),

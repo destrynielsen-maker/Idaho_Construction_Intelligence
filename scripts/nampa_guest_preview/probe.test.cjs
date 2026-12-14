@@ -1,7 +1,7 @@
 'use strict';
 const {test}=require('node:test');
 const a=require('node:assert/strict');
-const {iso,windowOf,validate,mergeDetail,collectVerified,DetailUnavailableError,TYPE}=require('./probe.cjs');
+const {iso,windowOf,validate,mergeDetail,collectVerified,DetailUnavailableError,TYPE,residentialFailureCode}=require('./probe.cjs');
 const period={lo:'2026-11-23',hi:'2026-11-27'};
 const r={id:'RES-19147-2026',url:'https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/67c45e8c-0403-4a93-b806-7c66d943b526',issued:'11/24/2026',status:'Issued',type:TYPE,address:'1 TEST WAY'};
 const d={id:r.id,issued:r.issued,scope:'NEW SFD LT14 BLK01 STODDARD CROSSING',contractors:['Example Home LLC']};
@@ -32,4 +32,17 @@ test('an access restriction or identity mismatch still invalidates the batch',as
   let restricted=false;
   await a.rejects(collectVerified([r],async()=>{restricted=true;return d;},()=>restricted),/portal access restricted/);
   await a.rejects(collectVerified([r],async()=>({...d,id:'RES-00001-2026'}),()=>false),/identity/);
+});
+test('reports bounded residential reasons without exposing browser error text', () => {
+  const cases = [
+    [Error('portal access restricted'), 'access-restricted'],
+    [Error('portal access and verification gate'), 'access-restricted'],
+    [Object.assign(Error('wait failed'), {name:'TimeoutError', publicProviderError:true}), 'provider-error'],
+    [Object.assign(Error('wait failed with browser context'), {name:'TimeoutError'}), 'browser-timeout'],
+    [Error('no case details verified'), 'details-unavailable'],
+    [Error('contradictory public residential results'), 'unverified-results'],
+    [Error('detail identity, date or new-build scope not proved'), 'unverified-results'],
+    [Error('unexpected provider response body'), 'unverified-results'],
+  ];
+  for (const [error, expected] of cases) a.equal(residentialFailureCode(error), expected);
 });
