@@ -282,7 +282,7 @@ def run(root: Path):
         statuses.append(caldwell_status)
     if bonner_status := apply_reviewed_bonner_planning(root, progress, now):
         statuses.append(bonner_status)
-    if maplewood_status := apply_reviewed_maplewood_planning(progress, now):
+    if maplewood_status := apply_reviewed_maplewood_planning(root, progress, now):
         statuses.append(maplewood_status)
     permits=list(existing.values())
     for p in permits: classify_permit(p)

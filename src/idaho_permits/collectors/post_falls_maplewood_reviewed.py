@@ -1,5 +1,6 @@
 """Replay the reviewed City of Post Falls Maplewood hearing notice."""
 from datetime import datetime
+import json
 
 COLLECTOR = "Post Falls Maplewood Planning"
 ISSUER = "Post Falls"
@@ -9,6 +10,7 @@ CASE_ID = "SUBD-26-7"
 ANNEXATION_ID = "ANNX-26-14"
 CASE_KEY = f"ID:{ISSUER.upper()}:{CASE_ID}"
 CASE_NAME = "Maplewood Annexation and Subdivision"
+ARCHIVE = "data/post-falls-maplewood-reviewed.json"
 NOTICE_DAY = "2026-11-28"
 SCHEDULED_HEARING_DAY = "2026-12-16"
 REVIEWED_AT = "2026-12-14T00:32:00+00:00"
@@ -18,10 +20,17 @@ STAFF_REPORT = "https://www.postfalls.gov/DocumentCenter/View/6548/Maplewood-Sta
 STAFF_SHA256 = "907ce1de88ad4ffd77f946b1eecc4056f5ecef9b0c8b4a2e7057196b665ab509"
 
 
-def apply_reviewed_maplewood_planning(progress, generated_at):
-    """Apply one published notice without making network requests."""
-    if datetime.fromisoformat(generated_at) < datetime.fromisoformat(REVIEWED_AT):
+def apply_reviewed_maplewood_planning(root, progress, generated_at):
+    """Apply one checkout-local reviewed notice without making network requests."""
+    archive = root / ARCHIVE
+    if not archive.is_file() or datetime.fromisoformat(generated_at) < datetime.fromisoformat(REVIEWED_AT):
         return None
+    reviewed = json.loads(archive.read_text(encoding="utf-8"))
+    if reviewed != {
+            "schema_version": 1, "case_ids": [CASE_ID, ANNEXATION_ID], "reviewed_at": REVIEWED_AT,
+            "notice_sha256": NOTICE_SHA256, "staff_report_sha256": STAFF_SHA256,
+    }:
+        raise ValueError("Maplewood reviewed archive lacks the exact case and document evidence.")
     record = {
         "state": "ID", "issuer": ISSUER, "permit_id": CASE_ID,
         "record_kind": "planning", "stage": "planning", "project_name": CASE_NAME,

@@ -5,19 +5,34 @@ from tempfile import TemporaryDirectory
 from unittest import TestCase
 
 from idaho_permits.collectors.post_falls_maplewood_reviewed import (
-    CASE_KEY, NOTICE_DAY, REVIEWED_AT, SCHEDULED_HEARING_DAY, SOURCE, apply_reviewed_maplewood_planning,
+    ARCHIVE, CASE_KEY, NOTICE_DAY, REVIEWED_AT, SCHEDULED_HEARING_DAY, SOURCE, apply_reviewed_maplewood_planning,
 )
 from idaho_permits.progress import PermitProgress
 from idaho_permits.progress_exports import write_progress_exports
 from idaho_permits.reporting import reporting_report
 
 
+REPO = Path(__file__).resolve().parents[1]
+
+
 class MaplewoodPlanningTest(TestCase):
+    def test_unrelated_roots_and_unverified_archives_do_not_publish_case(self):
+        ledger = PermitProgress()
+        with TemporaryDirectory() as directory:
+            root = Path(directory)
+            self.assertIsNone(apply_reviewed_maplewood_planning(root, ledger, REVIEWED_AT))
+            archive = root / ARCHIVE
+            archive.parent.mkdir()
+            archive.write_text('{"schema_version":1,"case_ids":["ANNX-26-14"]}', encoding="utf-8")
+            with self.assertRaisesRegex(ValueError, "exact case and document evidence"):
+                apply_reviewed_maplewood_planning(root, ledger, REVIEWED_AT)
+        self.assertEqual((ledger.permits, ledger.sources), ({}, {}))
+
     def test_reviewed_notice_replays_once_and_stays_out_of_issued_exports(self):
         ledger = PermitProgress()
-        self.assertIsNone(apply_reviewed_maplewood_planning(ledger, "2026-12-14T00:31:59+00:00"))
+        self.assertIsNone(apply_reviewed_maplewood_planning(REPO, ledger, "2026-12-14T00:31:59+00:00"))
         self.assertEqual(ledger.permits, {})
-        status = apply_reviewed_maplewood_planning(ledger, REVIEWED_AT)
+        status = apply_reviewed_maplewood_planning(REPO, ledger, REVIEWED_AT)
         self.assertEqual(list(ledger.permits), [CASE_KEY])
         row = ledger.permits[CASE_KEY]
         self.assertEqual((row["record_kind"], row["stage"]), ("planning", "planning"))
@@ -43,7 +58,7 @@ class MaplewoodPlanningTest(TestCase):
             ledger.save(history, data / "permit-progress.json")
             reloaded = PermitProgress.load(history)
             later = "2026-12-15T13:45:00+00:00"
-            self.assertEqual(apply_reviewed_maplewood_planning(reloaded, later), status)
+            self.assertEqual(apply_reviewed_maplewood_planning(REPO, reloaded, later), status)
             self.assertEqual(reloaded.permits, ledger.permits)
             self.assertEqual(reloaded.sources, ledger.sources)
             self.assertEqual(reloaded.permits[CASE_KEY]["changes"], [])
