@@ -1,10 +1,51 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T00:56:32+00:00",
+  "generated_at": "2026-12-14T01:20:25+00:00",
   "issuer": "Caldwell",
   "issue_date_start": "2026-09-15",
   "issue_date_end": "2026-12-13",
   "permits": [
+    {
+      "key": "ID:CALDWELL:BC26-000095",
+      "state": "ID",
+      "issuer": "Caldwell",
+      "permit_id": "BC26-000095",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-13",
+      "project_name": "Arrowrock Sub Pump house",
+      "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=1",
+      "named_parties": [
+        {
+          "name": "STOR MOR SHEDS",
+          "role": "contractor",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=1",
+          "source_role": "Contractor"
+        }
+      ],
+      "address": "Arrowrock Farm SUB #1",
+      "units": null,
+      "valuation": 15000.0,
+      "county": "Canyon",
+      "city": "Caldwell",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofcaldwell.org/Departments/Community-Development/Building-Safety-Division/Building-Bulletins-Reports",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=1",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=1",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "accessory_other",
+      "work_scope": "utility_structure"
+    },
     {
       "key": "ID:CALDWELL:BC26-000120",
       "state": "ID",
@@ -81,6 +122,47 @@
         "valuation": {
           "source_name": "City of Caldwell manually reviewed issued building reports",
           "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/november-2026-building-report.pdf#page=1",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "accessory_other",
+      "work_scope": "utility_structure"
+    },
+    {
+      "key": "ID:CALDWELL:BC26-000136",
+      "state": "ID",
+      "issuer": "Caldwell",
+      "permit_id": "BC26-000136",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-16",
+      "project_name": "Pump House for Wagers Acres",
+      "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=1",
+      "named_parties": [
+        {
+          "name": "STOR MOR SHEDS",
+          "role": "contractor",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=1",
+          "source_role": "Contractor"
+        }
+      ],
+      "address": "Wager's Acres",
+      "units": null,
+      "valuation": 12000.0,
+      "county": "Canyon",
+      "city": "Caldwell",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofcaldwell.org/Departments/Community-Development/Building-Safety-Division/Building-Bulletins-Reports",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=1",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=1",
           "basis": "source_reported"
         }
       },
@@ -457,6 +539,1110 @@
       "work_scope": "repair"
     },
     {
+      "key": "ID:CALDWELL:BR26-001078",
+      "state": "ID",
+      "issuer": "Caldwell",
+      "permit_id": "BR26-001078",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-01",
+      "project_name": "NEW 2 FAMILY DUPLEX - HIGHGARDEN ESTATES",
+      "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=18",
+      "named_parties": [
+        {
+          "name": "Bear Homes",
+          "role": "contractor",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=18",
+          "source_role": "Contractor"
+        }
+      ],
+      "address": "4316 IRONBORN ST UNIT A & B",
+      "units": 2,
+      "valuation": 380000.0,
+      "county": "Canyon",
+      "city": "Caldwell",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofcaldwell.org/Departments/Community-Development/Building-Safety-Division/Building-Bulletins-Reports",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=18",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=18",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=18",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "multifamily",
+      "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:CALDWELL:BR26-001079",
+      "state": "ID",
+      "issuer": "Caldwell",
+      "permit_id": "BR26-001079",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-01",
+      "project_name": "NEW 2 FAMILY DUPLEX - HIGHGARDEN ESTATES",
+      "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=18",
+      "named_parties": [
+        {
+          "name": "Bear Homes",
+          "role": "contractor",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=18",
+          "source_role": "Contractor"
+        }
+      ],
+      "address": "4322 IRONBORN ST Unit A & B",
+      "units": 2,
+      "valuation": 380000.0,
+      "county": "Canyon",
+      "city": "Caldwell",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofcaldwell.org/Departments/Community-Development/Building-Safety-Division/Building-Bulletins-Reports",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=18",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=18",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=18",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "multifamily",
+      "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:CALDWELL:BR26-001080",
+      "state": "ID",
+      "issuer": "Caldwell",
+      "permit_id": "BR26-001080",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-01",
+      "project_name": "NEW 2 FAMILY DUPLEX- HIGHGARDEN ESTATES",
+      "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=18",
+      "named_parties": [
+        {
+          "name": "Bear Homes",
+          "role": "contractor",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=18",
+          "source_role": "Contractor"
+        }
+      ],
+      "address": "4602 HIGHGARDEN WAY UNIT A & B",
+      "units": 2,
+      "valuation": 370000.0,
+      "county": "Canyon",
+      "city": "Caldwell",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofcaldwell.org/Departments/Community-Development/Building-Safety-Division/Building-Bulletins-Reports",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=18",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=18",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=18",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "multifamily",
+      "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:CALDWELL:BR26-001081",
+      "state": "ID",
+      "issuer": "Caldwell",
+      "permit_id": "BR26-001081",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-01",
+      "project_name": "NEW 2 FAMILY DUPLEX - HIGHGARDEN ESTATES",
+      "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=18",
+      "named_parties": [
+        {
+          "name": "Bear Homes",
+          "role": "contractor",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=18",
+          "source_role": "Contractor"
+        }
+      ],
+      "address": "4606 HIGHGARDEN WAY UNIT A & B",
+      "units": 2,
+      "valuation": 380000.0,
+      "county": "Canyon",
+      "city": "Caldwell",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofcaldwell.org/Departments/Community-Development/Building-Safety-Division/Building-Bulletins-Reports",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=18",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=18",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=18",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "multifamily",
+      "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:CALDWELL:BR26-001083",
+      "state": "ID",
+      "issuer": "Caldwell",
+      "permit_id": "BR26-001083",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-06",
+      "project_name": "NEW 2 FAMILY DUPLEX - HIGHGARDEN ESTATES",
+      "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+      "named_parties": [
+        {
+          "name": "Bear Homes",
+          "role": "contractor",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "source_role": "Contractor"
+        }
+      ],
+      "address": "4315 IRONBORN ST UNIT A & B",
+      "units": 2,
+      "valuation": 370000.0,
+      "county": "Canyon",
+      "city": "Caldwell",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofcaldwell.org/Departments/Community-Development/Building-Safety-Division/Building-Bulletins-Reports",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "multifamily",
+      "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:CALDWELL:BR26-001084",
+      "state": "ID",
+      "issuer": "Caldwell",
+      "permit_id": "BR26-001084",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-06",
+      "project_name": "NEW 2 FAMILY DUPLEX - HIGHGARDEN ESTATES",
+      "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+      "named_parties": [
+        {
+          "name": "Bear Homes",
+          "role": "contractor",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "source_role": "Contractor"
+        }
+      ],
+      "address": "4319 IRONBORN ST Unit A & B",
+      "units": 2,
+      "valuation": 370000.0,
+      "county": "Canyon",
+      "city": "Caldwell",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofcaldwell.org/Departments/Community-Development/Building-Safety-Division/Building-Bulletins-Reports",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "multifamily",
+      "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:CALDWELL:BR26-001085",
+      "state": "ID",
+      "issuer": "Caldwell",
+      "permit_id": "BR26-001085",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-06",
+      "project_name": "NEW 2 FAMILY DUPLEX - HIGHGARDEN ESTATES",
+      "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+      "named_parties": [
+        {
+          "name": "Bear Homes",
+          "role": "contractor",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "source_role": "Contractor"
+        }
+      ],
+      "address": "4325 IRONBORN ST Unit A & B",
+      "units": 2,
+      "valuation": 370000.0,
+      "county": "Canyon",
+      "city": "Caldwell",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofcaldwell.org/Departments/Community-Development/Building-Safety-Division/Building-Bulletins-Reports",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "multifamily",
+      "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:CALDWELL:BR26-001086",
+      "state": "ID",
+      "issuer": "Caldwell",
+      "permit_id": "BR26-001086",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-06",
+      "project_name": "NEW 2 FAMILY DUPLEX - HIGHGARDEN ESTATES",
+      "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+      "named_parties": [
+        {
+          "name": "Bear Homes",
+          "role": "contractor",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "source_role": "Contractor"
+        }
+      ],
+      "address": "4407 IRONBORN ST Unit A & B",
+      "units": 2,
+      "valuation": 370000.0,
+      "county": "Canyon",
+      "city": "Caldwell",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofcaldwell.org/Departments/Community-Development/Building-Safety-Division/Building-Bulletins-Reports",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "multifamily",
+      "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:CALDWELL:BR26-001087",
+      "state": "ID",
+      "issuer": "Caldwell",
+      "permit_id": "BR26-001087",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-06",
+      "project_name": "NEW 2 FAMILY DUPLEX - HIGHGARDEN ESTATES",
+      "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+      "named_parties": [
+        {
+          "name": "Bear Homes",
+          "role": "contractor",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "source_role": "Contractor"
+        }
+      ],
+      "address": "4411 IRONBORN ST Unit A & B",
+      "units": 2,
+      "valuation": 370000.0,
+      "county": "Canyon",
+      "city": "Caldwell",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofcaldwell.org/Departments/Community-Development/Building-Safety-Division/Building-Bulletins-Reports",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "multifamily",
+      "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:CALDWELL:BR26-001088",
+      "state": "ID",
+      "issuer": "Caldwell",
+      "permit_id": "BR26-001088",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-06",
+      "project_name": "NEW 2 FAMILY DUPLEX - HIGHGARDEN ESTATES",
+      "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+      "named_parties": [
+        {
+          "name": "Bear Homes",
+          "role": "contractor",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "source_role": "Contractor"
+        }
+      ],
+      "address": "4415 IRONBORN ST Unit A & B",
+      "units": 2,
+      "valuation": 370000.0,
+      "county": "Canyon",
+      "city": "Caldwell",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofcaldwell.org/Departments/Community-Development/Building-Safety-Division/Building-Bulletins-Reports",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "multifamily",
+      "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:CALDWELL:BR26-001089",
+      "state": "ID",
+      "issuer": "Caldwell",
+      "permit_id": "BR26-001089",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-06",
+      "project_name": "NEW 2 FAMILY DUPLEX - HIGHGARDEN ESTATES",
+      "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+      "named_parties": [
+        {
+          "name": "Bear Homes",
+          "role": "contractor",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "source_role": "Contractor"
+        }
+      ],
+      "address": "4419 IRONBORN ST Unit A & B",
+      "units": 2,
+      "valuation": 370000.0,
+      "county": "Canyon",
+      "city": "Caldwell",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofcaldwell.org/Departments/Community-Development/Building-Safety-Division/Building-Bulletins-Reports",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "multifamily",
+      "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:CALDWELL:BR26-001107",
+      "state": "ID",
+      "issuer": "Caldwell",
+      "permit_id": "BR26-001107",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-12",
+      "project_name": "NEW SFD - HUNTINGTON RIDGE EAST #2",
+      "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+      "named_parties": [
+        {
+          "name": "Hayden homes, LLC",
+          "role": "contractor",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "source_role": "Contractor"
+        }
+      ],
+      "address": "3319 Tekulve ST",
+      "units": 1,
+      "valuation": 147481.08,
+      "county": "Canyon",
+      "city": "Caldwell",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofcaldwell.org/Departments/Community-Development/Building-Safety-Division/Building-Bulletins-Reports",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:CALDWELL:BR26-001167",
+      "state": "ID",
+      "issuer": "Caldwell",
+      "permit_id": "BR26-001167",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-14",
+      "project_name": "NEW SFD - VALENCIA VILLAGE #2 - TOWNHOME",
+      "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+      "named_parties": [
+        {
+          "name": "COREY BARTON HOMES INC",
+          "role": "contractor",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "source_role": "Contractor"
+        }
+      ],
+      "address": "19645 Ormond Loop",
+      "units": 1,
+      "valuation": 11880.0,
+      "county": "Canyon",
+      "city": "Caldwell",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofcaldwell.org/Departments/Community-Development/Building-Safety-Division/Building-Bulletins-Reports",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "townhome",
+      "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:CALDWELL:BR26-001170",
+      "state": "ID",
+      "issuer": "Caldwell",
+      "permit_id": "BR26-001170",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-26",
+      "project_name": "NEW SFD VALENCIA VILLAGE #2 TOWNHOME",
+      "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+      "named_parties": [
+        {
+          "name": "COREY BARTON HOMES INC",
+          "role": "contractor",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "source_role": "Contractor"
+        }
+      ],
+      "address": "19635 Red Eagle WAY",
+      "units": 1,
+      "valuation": 94990.0,
+      "county": "Canyon",
+      "city": "Caldwell",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofcaldwell.org/Departments/Community-Development/Building-Safety-Division/Building-Bulletins-Reports",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "townhome",
+      "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:CALDWELL:BR26-001171",
+      "state": "ID",
+      "issuer": "Caldwell",
+      "permit_id": "BR26-001171",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-26",
+      "project_name": "NEW SFD - VALENCIA VILLAGE #2 - TOWNHOME",
+      "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+      "named_parties": [
+        {
+          "name": "COREY BARTON HOMES INC",
+          "role": "contractor",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "source_role": "Contractor"
+        }
+      ],
+      "address": "19629 Red Eagle WAY",
+      "units": 1,
+      "valuation": 111416.1,
+      "county": "Canyon",
+      "city": "Caldwell",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofcaldwell.org/Departments/Community-Development/Building-Safety-Division/Building-Bulletins-Reports",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "townhome",
+      "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:CALDWELL:BR26-001173",
+      "state": "ID",
+      "issuer": "Caldwell",
+      "permit_id": "BR26-001173",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-13",
+      "project_name": "NEW SFD - VALENCIA VILLAGE #2 TOWNHOME",
+      "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+      "named_parties": [
+        {
+          "name": "COREY BARTON HOMES INC",
+          "role": "contractor",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "source_role": "Contractor"
+        }
+      ],
+      "address": "19615 Red Eagle WAY",
+      "units": 1,
+      "valuation": 101173.0,
+      "county": "Canyon",
+      "city": "Caldwell",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofcaldwell.org/Departments/Community-Development/Building-Safety-Division/Building-Bulletins-Reports",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "townhome",
+      "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:CALDWELL:BR26-001175",
+      "state": "ID",
+      "issuer": "Caldwell",
+      "permit_id": "BR26-001175",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-13",
+      "project_name": "NEW SFD - VALENCIA VILLAGE #2 TOWNHOME",
+      "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+      "named_parties": [
+        {
+          "name": "COREY BARTON HOMES INC",
+          "role": "contractor",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "source_role": "Contractor"
+        }
+      ],
+      "address": "19609 Red Eagle WAY",
+      "units": 1,
+      "valuation": 111441.1,
+      "county": "Canyon",
+      "city": "Caldwell",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofcaldwell.org/Departments/Community-Development/Building-Safety-Division/Building-Bulletins-Reports",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "townhome",
+      "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:CALDWELL:BR26-001176",
+      "state": "ID",
+      "issuer": "Caldwell",
+      "permit_id": "BR26-001176",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-13",
+      "project_name": "NEW SFD - VALENCIA VILLAGE #2 TOWNHOME",
+      "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+      "named_parties": [
+        {
+          "name": "COREY BARTON HOMES INC",
+          "role": "contractor",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "source_role": "Contractor"
+        }
+      ],
+      "address": "19603 Red Eagle WAY",
+      "units": 1,
+      "valuation": 101188.0,
+      "county": "Canyon",
+      "city": "Caldwell",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofcaldwell.org/Departments/Community-Development/Building-Safety-Division/Building-Bulletins-Reports",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "townhome",
+      "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:CALDWELL:BR26-001187",
+      "state": "ID",
+      "issuer": "Caldwell",
+      "permit_id": "BR26-001187",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-30",
+      "project_name": "NEW SFD - VALENCIA VILLAGE #2 - TOWNHOME",
+      "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=20",
+      "named_parties": [
+        {
+          "name": "COREY BARTON HOMES INC",
+          "role": "contractor",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=20",
+          "source_role": "Contractor"
+        }
+      ],
+      "address": "19597 Red Eagle WAY",
+      "units": 1,
+      "valuation": 100603.0,
+      "county": "Canyon",
+      "city": "Caldwell",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofcaldwell.org/Departments/Community-Development/Building-Safety-Division/Building-Bulletins-Reports",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=20",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=20",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=20",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "townhome",
+      "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:CALDWELL:BR26-001188",
+      "state": "ID",
+      "issuer": "Caldwell",
+      "permit_id": "BR26-001188",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-30",
+      "project_name": "NEW SFD VALENCIA VILLAGE #2 TOWNHOME",
+      "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=20",
+      "named_parties": [
+        {
+          "name": "COREY BARTON HOMES INC",
+          "role": "contractor",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=20",
+          "source_role": "Contractor"
+        }
+      ],
+      "address": "19591 Red Eagle WAY",
+      "units": 1,
+      "valuation": 99990.0,
+      "county": "Canyon",
+      "city": "Caldwell",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofcaldwell.org/Departments/Community-Development/Building-Safety-Division/Building-Bulletins-Reports",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=20",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=20",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=20",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "townhome",
+      "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:CALDWELL:BR26-001189",
+      "state": "ID",
+      "issuer": "Caldwell",
+      "permit_id": "BR26-001189",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-30",
+      "project_name": "NEW SFD - VALENCIA VILLAGE #2 - TOWNHOME",
+      "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=20",
+      "named_parties": [
+        {
+          "name": "COREY BARTON HOMES INC",
+          "role": "contractor",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=20",
+          "source_role": "Contractor"
+        }
+      ],
+      "address": "19585 Red Eagle WAY",
+      "units": 1,
+      "valuation": 111221.1,
+      "county": "Canyon",
+      "city": "Caldwell",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofcaldwell.org/Departments/Community-Development/Building-Safety-Division/Building-Bulletins-Reports",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=20",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=20",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=20",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "townhome",
+      "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:CALDWELL:BR26-001190",
+      "state": "ID",
+      "issuer": "Caldwell",
+      "permit_id": "BR26-001190",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-30",
+      "project_name": "NEW SFD VALENCIA VILLAGE #2",
+      "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=20",
+      "named_parties": [
+        {
+          "name": "COREY BARTON HOMES INC",
+          "role": "contractor",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=20",
+          "source_role": "Contractor"
+        }
+      ],
+      "address": "19581 Red Eagle WAY",
+      "units": 1,
+      "valuation": 94990.0,
+      "county": "Canyon",
+      "city": "Caldwell",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofcaldwell.org/Departments/Community-Development/Building-Safety-Division/Building-Bulletins-Reports",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=20",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=20",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=20",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "townhome",
+      "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:CALDWELL:BR26-001211",
+      "state": "ID",
+      "issuer": "Caldwell",
+      "permit_id": "BR26-001211",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-20",
+      "project_name": "NEW SFD - Construction of a new single-family infill home.",
+      "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+      "named_parties": [
+        {
+          "name": "PANORAMA CONSTRUCTION COMPANY INC",
+          "role": "contractor",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "source_role": "Contractor"
+        }
+      ],
+      "address": "1510 N PLATEAU AVE",
+      "units": 1,
+      "valuation": 210000.0,
+      "county": "Canyon",
+      "city": "Caldwell",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofcaldwell.org/Departments/Community-Development/Building-Safety-Division/Building-Bulletins-Reports",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:CALDWELL:BR26-001222",
+      "state": "ID",
+      "issuer": "Caldwell",
+      "permit_id": "BR26-001222",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-07",
+      "project_name": "NEW SFD - SOLSTICE #1",
+      "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+      "named_parties": [
+        {
+          "name": "(TH Construction LLC) DBA Tresidio Homes",
+          "role": "contractor",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "source_role": "Contractor"
+        }
+      ],
+      "address": "4405 Tropic WAY",
+      "units": 1,
+      "valuation": 353598.75,
+      "county": "Canyon",
+      "city": "Caldwell",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofcaldwell.org/Departments/Community-Development/Building-Safety-Division/Building-Bulletins-Reports",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
+    },
+    {
       "key": "ID:CALDWELL:BR26-001229",
       "state": "ID",
       "issuer": "Caldwell",
@@ -489,6 +1675,926 @@
       },
       "building_subtype": "accessory_other",
       "work_scope": "accessory_structure"
+    },
+    {
+      "key": "ID:CALDWELL:BR26-001234",
+      "state": "ID",
+      "issuer": "Caldwell",
+      "permit_id": "BR26-001234",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-12",
+      "project_name": "NEW SFD - HUNTINGTON RIDGE #2",
+      "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+      "named_parties": [
+        {
+          "name": "Hayden homes, LLC",
+          "role": "contractor",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "source_role": "Contractor"
+        }
+      ],
+      "address": "3321 Tekulve ST",
+      "units": 1,
+      "valuation": 155449.02,
+      "county": "Canyon",
+      "city": "Caldwell",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofcaldwell.org/Departments/Community-Development/Building-Safety-Division/Building-Bulletins-Reports",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:CALDWELL:BR26-001247",
+      "state": "ID",
+      "issuer": "Caldwell",
+      "permit_id": "BR26-001247",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-19",
+      "project_name": "NEW SFD - HUNTINGTON RIDGE EAST #2",
+      "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+      "named_parties": [
+        {
+          "name": "Hayden homes, LLC",
+          "role": "contractor",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "source_role": "Contractor"
+        }
+      ],
+      "address": "3320 Tekulve ST",
+      "units": 1,
+      "valuation": 155339.12,
+      "county": "Canyon",
+      "city": "Caldwell",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofcaldwell.org/Departments/Community-Development/Building-Safety-Division/Building-Bulletins-Reports",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:CALDWELL:BR26-001252",
+      "state": "ID",
+      "issuer": "Caldwell",
+      "permit_id": "BR26-001252",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-21",
+      "project_name": "NEW SFD - SOLSTICE #1",
+      "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+      "named_parties": [
+        {
+          "name": "(TH Construction LLC) DBA Tresidio Homes",
+          "role": "contractor",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "source_role": "Contractor"
+        }
+      ],
+      "address": "3321 HELIOS ST",
+      "units": 1,
+      "valuation": 346665.0,
+      "county": "Canyon",
+      "city": "Caldwell",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofcaldwell.org/Departments/Community-Development/Building-Safety-Division/Building-Bulletins-Reports",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:CALDWELL:BR26-001259",
+      "state": "ID",
+      "issuer": "Caldwell",
+      "permit_id": "BR26-001259",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-05",
+      "project_name": "NEW SFD PASSERO RIDGE #5",
+      "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=18",
+      "named_parties": [
+        {
+          "name": "TOLL BROTHERS",
+          "role": "contractor",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=18",
+          "source_role": "Contractor"
+        }
+      ],
+      "address": "14864 BOATWATCH DR",
+      "units": 1,
+      "valuation": 253927.64,
+      "county": "Canyon",
+      "city": "Caldwell",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofcaldwell.org/Departments/Community-Development/Building-Safety-Division/Building-Bulletins-Reports",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=18",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=18",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=18",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:CALDWELL:BR26-001275",
+      "state": "ID",
+      "issuer": "Caldwell",
+      "permit_id": "BR26-001275",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-06",
+      "project_name": "NEW SFD - MAPLE HILL #3",
+      "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+      "named_parties": [
+        {
+          "name": "KB Home Idaho LLC",
+          "role": "contractor",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "source_role": "Contractor"
+        }
+      ],
+      "address": "11218 CARIBOU RIDGE DR",
+      "units": 1,
+      "valuation": 135334.56,
+      "county": "Canyon",
+      "city": "Caldwell",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofcaldwell.org/Departments/Community-Development/Building-Safety-Division/Building-Bulletins-Reports",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:CALDWELL:BR26-001278",
+      "state": "ID",
+      "issuer": "Caldwell",
+      "permit_id": "BR26-001278",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-05",
+      "project_name": "NEW SFD GREENMONT",
+      "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+      "named_parties": [
+        {
+          "name": "Hubble Homes",
+          "role": "contractor",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "source_role": "Contractor"
+        }
+      ],
+      "address": "4412 Dawnstar AVE",
+      "units": 1,
+      "valuation": 331120.0,
+      "county": "Canyon",
+      "city": "Caldwell",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofcaldwell.org/Departments/Community-Development/Building-Safety-Division/Building-Bulletins-Reports",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:CALDWELL:BR26-001279",
+      "state": "ID",
+      "issuer": "Caldwell",
+      "permit_id": "BR26-001279",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-07",
+      "project_name": "NEW SFD - MAPLE HILL #4",
+      "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+      "named_parties": [
+        {
+          "name": "KB Home Idaho LLC",
+          "role": "contractor",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "source_role": "Contractor"
+        }
+      ],
+      "address": "20633 HUMMOCKS AVE",
+      "units": 1,
+      "valuation": 180140.55,
+      "county": "Canyon",
+      "city": "Caldwell",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofcaldwell.org/Departments/Community-Development/Building-Safety-Division/Building-Bulletins-Reports",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:CALDWELL:BR26-001280",
+      "state": "ID",
+      "issuer": "Caldwell",
+      "permit_id": "BR26-001280",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-06",
+      "project_name": "NEW SFD THE CHARLES #1",
+      "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+      "named_parties": [
+        {
+          "name": "KB Home Idaho LLC",
+          "role": "contractor",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "source_role": "Contractor"
+        }
+      ],
+      "address": "16435 LADYBUG AVE",
+      "units": 1,
+      "valuation": 159211.49,
+      "county": "Canyon",
+      "city": "Caldwell",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofcaldwell.org/Departments/Community-Development/Building-Safety-Division/Building-Bulletins-Reports",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:CALDWELL:BR26-001282",
+      "state": "ID",
+      "issuer": "Caldwell",
+      "permit_id": "BR26-001282",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-05",
+      "project_name": "NEW SFD GREENMONT",
+      "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+      "named_parties": [
+        {
+          "name": "Hubble Homes",
+          "role": "contractor",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "source_role": "Contractor"
+        }
+      ],
+      "address": "4408 Dawnstar AVE",
+      "units": 1,
+      "valuation": 259228.0,
+      "county": "Canyon",
+      "city": "Caldwell",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofcaldwell.org/Departments/Community-Development/Building-Safety-Division/Building-Bulletins-Reports",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:CALDWELL:BR26-001283",
+      "state": "ID",
+      "issuer": "Caldwell",
+      "permit_id": "BR26-001283",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-05",
+      "project_name": "NEW SFD - GREENMONT",
+      "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+      "named_parties": [
+        {
+          "name": "Hubble Homes",
+          "role": "contractor",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "source_role": "Contractor"
+        }
+      ],
+      "address": "4322 Dawnstar AVE",
+      "units": 1,
+      "valuation": 253112.0,
+      "county": "Canyon",
+      "city": "Caldwell",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofcaldwell.org/Departments/Community-Development/Building-Safety-Division/Building-Bulletins-Reports",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:CALDWELL:BR26-001292",
+      "state": "ID",
+      "issuer": "Caldwell",
+      "permit_id": "BR26-001292",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-07",
+      "project_name": "NEW SFD JAYHAWK CREEK",
+      "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+      "named_parties": [
+        {
+          "name": "LENNAR HOMES",
+          "role": "contractor",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "source_role": "Contractor"
+        }
+      ],
+      "address": "2801 Kennesaw DR",
+      "units": 1,
+      "valuation": 298753.0,
+      "county": "Canyon",
+      "city": "Caldwell",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofcaldwell.org/Departments/Community-Development/Building-Safety-Division/Building-Bulletins-Reports",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:CALDWELL:BR26-001298",
+      "state": "ID",
+      "issuer": "Caldwell",
+      "permit_id": "BR26-001298",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-09",
+      "project_name": "NEW SFD - JAYHAWK CREEK",
+      "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+      "named_parties": [
+        {
+          "name": "LENNAR HOMES",
+          "role": "contractor",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "source_role": "Contractor"
+        }
+      ],
+      "address": "2806 Fall Line ST",
+      "units": 1,
+      "valuation": 308803.0,
+      "county": "Canyon",
+      "city": "Caldwell",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofcaldwell.org/Departments/Community-Development/Building-Safety-Division/Building-Bulletins-Reports",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:CALDWELL:BR26-001300",
+      "state": "ID",
+      "issuer": "Caldwell",
+      "permit_id": "BR26-001300",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-07",
+      "project_name": "NEW SFD JAYHAWK CREEK",
+      "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+      "named_parties": [
+        {
+          "name": "LENNAR HOMES",
+          "role": "contractor",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "source_role": "Contractor"
+        }
+      ],
+      "address": "2811 Kennesaw DR",
+      "units": 1,
+      "valuation": 308803.0,
+      "county": "Canyon",
+      "city": "Caldwell",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofcaldwell.org/Departments/Community-Development/Building-Safety-Division/Building-Bulletins-Reports",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:CALDWELL:BR26-001320",
+      "state": "ID",
+      "issuer": "Caldwell",
+      "permit_id": "BR26-001320",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-30",
+      "project_name": "NEW SFD - LIBERTY SPRINGS",
+      "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=20",
+      "named_parties": [
+        {
+          "name": "COREY BARTON HOMES INC",
+          "role": "contractor",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=20",
+          "source_role": "Contractor"
+        }
+      ],
+      "address": "2715 Martin CT",
+      "units": 1,
+      "valuation": 114990.0,
+      "county": "Canyon",
+      "city": "Caldwell",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofcaldwell.org/Departments/Community-Development/Building-Safety-Division/Building-Bulletins-Reports",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=20",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=20",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=20",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:CALDWELL:BR26-001321",
+      "state": "ID",
+      "issuer": "Caldwell",
+      "permit_id": "BR26-001321",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-26",
+      "project_name": "NEW SFD - LIBERTY SPRINGS",
+      "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=20",
+      "named_parties": [
+        {
+          "name": "COREY BARTON HOMES INC",
+          "role": "contractor",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=20",
+          "source_role": "Contractor"
+        }
+      ],
+      "address": "2709 Martin CT",
+      "units": 1,
+      "valuation": 107990.0,
+      "county": "Canyon",
+      "city": "Caldwell",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofcaldwell.org/Departments/Community-Development/Building-Safety-Division/Building-Bulletins-Reports",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=20",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=20",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=20",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:CALDWELL:BR26-001322",
+      "state": "ID",
+      "issuer": "Caldwell",
+      "permit_id": "BR26-001322",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-26",
+      "project_name": "NEW SFD - LIBERTY SPRINGS",
+      "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=20",
+      "named_parties": [
+        {
+          "name": "COREY BARTON HOMES INC",
+          "role": "contractor",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=20",
+          "source_role": "Contractor"
+        }
+      ],
+      "address": "2704 Martin CT",
+      "units": 1,
+      "valuation": 19085.0,
+      "county": "Canyon",
+      "city": "Caldwell",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofcaldwell.org/Departments/Community-Development/Building-Safety-Division/Building-Bulletins-Reports",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=20",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=20",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=20",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:CALDWELL:BR26-001323",
+      "state": "ID",
+      "issuer": "Caldwell",
+      "permit_id": "BR26-001323",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-26",
+      "project_name": "NEW SFD - LIBERTY SPRINGS",
+      "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=20",
+      "named_parties": [
+        {
+          "name": "COREY BARTON HOMES INC",
+          "role": "contractor",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=20",
+          "source_role": "Contractor"
+        }
+      ],
+      "address": "2708 Martin CT",
+      "units": 1,
+      "valuation": 16505.0,
+      "county": "Canyon",
+      "city": "Caldwell",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofcaldwell.org/Departments/Community-Development/Building-Safety-Division/Building-Bulletins-Reports",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=20",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=20",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=20",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:CALDWELL:BR26-001325",
+      "state": "ID",
+      "issuer": "Caldwell",
+      "permit_id": "BR26-001325",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-26",
+      "project_name": "NEW SFD - LIBERTY SPRINGS",
+      "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=20",
+      "named_parties": [
+        {
+          "name": "COREY BARTON HOMES INC",
+          "role": "contractor",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=20",
+          "source_role": "Contractor"
+        }
+      ],
+      "address": "2800 Martin CT",
+      "units": 1,
+      "valuation": 18055.0,
+      "county": "Canyon",
+      "city": "Caldwell",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofcaldwell.org/Departments/Community-Development/Building-Safety-Division/Building-Bulletins-Reports",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=20",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=20",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=20",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:CALDWELL:BR26-001326",
+      "state": "ID",
+      "issuer": "Caldwell",
+      "permit_id": "BR26-001326",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-26",
+      "project_name": "NEW SFD - LIBERTY SPRINGS",
+      "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=20",
+      "named_parties": [
+        {
+          "name": "COREY BARTON HOMES INC",
+          "role": "contractor",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=20",
+          "source_role": "Contractor"
+        }
+      ],
+      "address": "2722 Martin CT",
+      "units": 1,
+      "valuation": 180161.2,
+      "county": "Canyon",
+      "city": "Caldwell",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofcaldwell.org/Departments/Community-Development/Building-Safety-Division/Building-Bulletins-Reports",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=20",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=20",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=20",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:CALDWELL:BR26-001327",
+      "state": "ID",
+      "issuer": "Caldwell",
+      "permit_id": "BR26-001327",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-26",
+      "project_name": "NEW SFD - LIBERTY SPRINGS",
+      "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=20",
+      "named_parties": [
+        {
+          "name": "COREY BARTON HOMES INC",
+          "role": "contractor",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=20",
+          "source_role": "Contractor"
+        }
+      ],
+      "address": "2716 Martin CT",
+      "units": 1,
+      "valuation": 104990.0,
+      "county": "Canyon",
+      "city": "Caldwell",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofcaldwell.org/Departments/Community-Development/Building-Safety-Division/Building-Bulletins-Reports",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=20",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=20",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=20",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:CALDWELL:BR26-001332",
@@ -626,6 +2732,52 @@
         }
       },
       "building_subtype": "townhome",
+      "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:CALDWELL:BR26-001337",
+      "state": "ID",
+      "issuer": "Caldwell",
+      "permit_id": "BR26-001337",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-08",
+      "project_name": "NEW SFD - PASSERO RIDGE #5",
+      "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+      "named_parties": [
+        {
+          "name": "TOLL BROTHERS",
+          "role": "contractor",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "source_role": "Contractor"
+        }
+      ],
+      "address": "14776 BOATWATCH DR",
+      "units": 1,
+      "valuation": 246100.04,
+      "county": "Canyon",
+      "city": "Caldwell",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofcaldwell.org/Departments/Community-Development/Building-Safety-Division/Building-Bulletins-Reports",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
       "work_scope": "new_construction"
     },
     {
@@ -767,6 +2919,236 @@
       "work_scope": "new_construction"
     },
     {
+      "key": "ID:CALDWELL:BR26-001344",
+      "state": "ID",
+      "issuer": "Caldwell",
+      "permit_id": "BR26-001344",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-08",
+      "project_name": "NEW SFD - PASSERO RIDGE #6",
+      "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+      "named_parties": [
+        {
+          "name": "TOLL BROTHERS",
+          "role": "contractor",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "source_role": "Contractor"
+        }
+      ],
+      "address": "14857 COOPER SUNRISE DR",
+      "units": 1,
+      "valuation": 249369.56,
+      "county": "Canyon",
+      "city": "Caldwell",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofcaldwell.org/Departments/Community-Development/Building-Safety-Division/Building-Bulletins-Reports",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:CALDWELL:BR26-001345",
+      "state": "ID",
+      "issuer": "Caldwell",
+      "permit_id": "BR26-001345",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-08",
+      "project_name": "NEW SFD - PASSER RIDGE #5",
+      "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+      "named_parties": [
+        {
+          "name": "TOLL BROTHERS",
+          "role": "contractor",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "source_role": "Contractor"
+        }
+      ],
+      "address": "14790 BOATWATCH DR",
+      "units": 1,
+      "valuation": 186802.32,
+      "county": "Canyon",
+      "city": "Caldwell",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofcaldwell.org/Departments/Community-Development/Building-Safety-Division/Building-Bulletins-Reports",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:CALDWELL:BR26-001350",
+      "state": "ID",
+      "issuer": "Caldwell",
+      "permit_id": "BR26-001350",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-08",
+      "project_name": "NEW SFD - PASSERO RIDGE #6",
+      "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+      "named_parties": [
+        {
+          "name": "TOLL BROTHERS",
+          "role": "contractor",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "source_role": "Contractor"
+        }
+      ],
+      "address": "14803 COOPER SUNRISE DR",
+      "units": 1,
+      "valuation": 305641.5,
+      "county": "Canyon",
+      "city": "Caldwell",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofcaldwell.org/Departments/Community-Development/Building-Safety-Division/Building-Bulletins-Reports",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:CALDWELL:BR26-001351",
+      "state": "ID",
+      "issuer": "Caldwell",
+      "permit_id": "BR26-001351",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-08",
+      "project_name": "NEW SFD - MAPLE HILL #4",
+      "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+      "named_parties": [
+        {
+          "name": "KB Home Idaho LLC",
+          "role": "contractor",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "source_role": "Contractor"
+        }
+      ],
+      "address": "11346 Caribou Ridge DR",
+      "units": 1,
+      "valuation": 136953.81,
+      "county": "Canyon",
+      "city": "Caldwell",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofcaldwell.org/Departments/Community-Development/Building-Safety-Division/Building-Bulletins-Reports",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:CALDWELL:BR26-001352",
+      "state": "ID",
+      "issuer": "Caldwell",
+      "permit_id": "BR26-001352",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-30",
+      "project_name": "NEW SFD - LIBERTY SPRINGS",
+      "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=20",
+      "named_parties": [
+        {
+          "name": "COREY BARTON HOMES INC",
+          "role": "contractor",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=20",
+          "source_role": "Contractor"
+        }
+      ],
+      "address": "2811 Martin ST",
+      "units": 1,
+      "valuation": 17160.0,
+      "county": "Canyon",
+      "city": "Caldwell",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofcaldwell.org/Departments/Community-Development/Building-Safety-Division/Building-Bulletins-Reports",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=20",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=20",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=20",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
+    },
+    {
       "key": "ID:CALDWELL:BR26-001353",
       "state": "ID",
       "issuer": "Caldwell",
@@ -859,6 +3241,190 @@
       "work_scope": "new_construction"
     },
     {
+      "key": "ID:CALDWELL:BR26-001355",
+      "state": "ID",
+      "issuer": "Caldwell",
+      "permit_id": "BR26-001355",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-26",
+      "project_name": "NEW SFD - LIBERTY SPRINGS",
+      "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=20",
+      "named_parties": [
+        {
+          "name": "COREY BARTON HOMES INC",
+          "role": "contractor",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=20",
+          "source_role": "Contractor"
+        }
+      ],
+      "address": "705 Marmaros AVE",
+      "units": 1,
+      "valuation": 18715.0,
+      "county": "Canyon",
+      "city": "Caldwell",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofcaldwell.org/Departments/Community-Development/Building-Safety-Division/Building-Bulletins-Reports",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=20",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=20",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=20",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:CALDWELL:BR26-001356",
+      "state": "ID",
+      "issuer": "Caldwell",
+      "permit_id": "BR26-001356",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-26",
+      "project_name": "NEW SFD - LIBERTY SPRINGS",
+      "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=20",
+      "named_parties": [
+        {
+          "name": "COREY BARTON HOMES INC",
+          "role": "contractor",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=20",
+          "source_role": "Contractor"
+        }
+      ],
+      "address": "711 Marmaros AVE",
+      "units": 1,
+      "valuation": 17360.0,
+      "county": "Canyon",
+      "city": "Caldwell",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofcaldwell.org/Departments/Community-Development/Building-Safety-Division/Building-Bulletins-Reports",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=20",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=20",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=20",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:CALDWELL:BR26-001357",
+      "state": "ID",
+      "issuer": "Caldwell",
+      "permit_id": "BR26-001357",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-26",
+      "project_name": "NEW SFD - LIBERTY SPRINGS",
+      "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=20",
+      "named_parties": [
+        {
+          "name": "COREY BARTON HOMES INC",
+          "role": "contractor",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=20",
+          "source_role": "Contractor"
+        }
+      ],
+      "address": "2723 Sarah ST",
+      "units": 1,
+      "valuation": 16415.0,
+      "county": "Canyon",
+      "city": "Caldwell",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofcaldwell.org/Departments/Community-Development/Building-Safety-Division/Building-Bulletins-Reports",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=20",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=20",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=20",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:CALDWELL:BR26-001362",
+      "state": "ID",
+      "issuer": "Caldwell",
+      "permit_id": "BR26-001362",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-26",
+      "project_name": "NEW SFD HUNTINGTON RIDGE PH #2",
+      "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=20",
+      "named_parties": [
+        {
+          "name": "Hayden homes, LLC",
+          "role": "contractor",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=20",
+          "source_role": "Contractor"
+        }
+      ],
+      "address": "3309 Tekulve ST",
+      "units": 1,
+      "valuation": 175375.12,
+      "county": "Canyon",
+      "city": "Caldwell",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofcaldwell.org/Departments/Community-Development/Building-Safety-Division/Building-Bulletins-Reports",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=20",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=20",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=20",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
+    },
+    {
       "key": "ID:CALDWELL:BR26-001367",
       "state": "ID",
       "issuer": "Caldwell",
@@ -898,6 +3464,52 @@
       },
       "building_subtype": "residential_unspecified",
       "work_scope": "repair"
+    },
+    {
+      "key": "ID:CALDWELL:BR26-001368",
+      "state": "ID",
+      "issuer": "Caldwell",
+      "permit_id": "BR26-001368",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-19",
+      "project_name": "NEW SFD - HUNTINGTON RIDGE #2",
+      "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+      "named_parties": [
+        {
+          "name": "Hayden homes, LLC",
+          "role": "contractor",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "source_role": "Contractor"
+        }
+      ],
+      "address": "3403 Tekulve ST",
+      "units": 1,
+      "valuation": 150064.89,
+      "county": "Canyon",
+      "city": "Caldwell",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofcaldwell.org/Departments/Community-Development/Building-Safety-Division/Building-Bulletins-Reports",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:CALDWELL:BR26-001369",
@@ -946,6 +3558,52 @@
       "work_scope": "new_construction"
     },
     {
+      "key": "ID:CALDWELL:BR26-001370",
+      "state": "ID",
+      "issuer": "Caldwell",
+      "permit_id": "BR26-001370",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-26",
+      "project_name": "NEW SFD - LIBERTY SPRINGS",
+      "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+      "named_parties": [
+        {
+          "name": "COREY BARTON HOMES INC",
+          "role": "contractor",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "source_role": "Contractor"
+        }
+      ],
+      "address": "2801 Sarah ST",
+      "units": 1,
+      "valuation": 20130.0,
+      "county": "Canyon",
+      "city": "Caldwell",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofcaldwell.org/Departments/Community-Development/Building-Safety-Division/Building-Bulletins-Reports",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
+    },
+    {
       "key": "ID:CALDWELL:BR26-001371",
       "state": "ID",
       "issuer": "Caldwell",
@@ -985,6 +3643,52 @@
         "valuation": {
           "source_name": "City of Caldwell manually reviewed issued building reports",
           "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/november-2026-building-report.pdf#page=16",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:CALDWELL:BR26-001372",
+      "state": "ID",
+      "issuer": "Caldwell",
+      "permit_id": "BR26-001372",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-26",
+      "project_name": "NEW SFD - LIBERTY SPRINGS",
+      "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+      "named_parties": [
+        {
+          "name": "COREY BARTON HOMES INC",
+          "role": "contractor",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "source_role": "Contractor"
+        }
+      ],
+      "address": "2809 Sarah ST",
+      "units": 1,
+      "valuation": 190990.0,
+      "county": "Canyon",
+      "city": "Caldwell",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofcaldwell.org/Departments/Community-Development/Building-Safety-Division/Building-Bulletins-Reports",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
           "basis": "source_reported"
         }
       },
@@ -1123,6 +3827,52 @@
         "valuation": {
           "source_name": "City of Caldwell manually reviewed issued building reports",
           "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/november-2026-building-report.pdf#page=17",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:CALDWELL:BR26-001376",
+      "state": "ID",
+      "issuer": "Caldwell",
+      "permit_id": "BR26-001376",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-26",
+      "project_name": "NEW SFD - HUNTINGTON RIDGE #2",
+      "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=20",
+      "named_parties": [
+        {
+          "name": "Hayden homes, LLC",
+          "role": "contractor",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=20",
+          "source_role": "Contractor"
+        }
+      ],
+      "address": "3315 Tekulve ST",
+      "units": 1,
+      "valuation": 164155.35,
+      "county": "Canyon",
+      "city": "Caldwell",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofcaldwell.org/Departments/Community-Development/Building-Safety-Division/Building-Bulletins-Reports",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=20",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=20",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=20",
           "basis": "source_reported"
         }
       },
@@ -1360,6 +4110,413 @@
       "work_scope": "new_construction"
     },
     {
+      "key": "ID:CALDWELL:BR26-001383",
+      "state": "ID",
+      "issuer": "Caldwell",
+      "permit_id": "BR26-001383",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-08",
+      "project_name": "NEW SFD - PASSERO RIDGE #4",
+      "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+      "named_parties": [
+        {
+          "name": "TOLL BROTHERS",
+          "role": "contractor",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "source_role": "Contractor"
+        }
+      ],
+      "address": "14895 WING SPREAD DR",
+      "units": 1,
+      "valuation": 206819.9,
+      "county": "Canyon",
+      "city": "Caldwell",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofcaldwell.org/Departments/Community-Development/Building-Safety-Division/Building-Bulletins-Reports",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:CALDWELL:BR26-001384",
+      "state": "ID",
+      "issuer": "Caldwell",
+      "permit_id": "BR26-001384",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-08",
+      "project_name": "NEW SFD - PASSERO RIDGE #5",
+      "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+      "named_parties": [
+        {
+          "name": "TOLL BROTHERS",
+          "role": "contractor",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "source_role": "Contractor"
+        }
+      ],
+      "address": "14680 BOATWATCH DR",
+      "units": 1,
+      "valuation": 219412.54,
+      "county": "Canyon",
+      "city": "Caldwell",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofcaldwell.org/Departments/Community-Development/Building-Safety-Division/Building-Bulletins-Reports",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:CALDWELL:BR26-001385",
+      "state": "ID",
+      "issuer": "Caldwell",
+      "permit_id": "BR26-001385",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-26",
+      "project_name": "NEW SFD - LIBERTY SPRINGS",
+      "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=20",
+      "named_parties": [
+        {
+          "name": "COREY BARTON HOMES INC",
+          "role": "contractor",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=20",
+          "source_role": "Contractor"
+        }
+      ],
+      "address": "2705 Martin CT",
+      "units": 1,
+      "valuation": 158990.0,
+      "county": "Canyon",
+      "city": "Caldwell",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofcaldwell.org/Departments/Community-Development/Building-Safety-Division/Building-Bulletins-Reports",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=20",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=20",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=20",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:CALDWELL:BR26-001387",
+      "state": "ID",
+      "issuer": "Caldwell",
+      "permit_id": "BR26-001387",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-08",
+      "project_name": "NEW SFD - PASSERO RIDGE #5",
+      "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+      "named_parties": [
+        {
+          "name": "TOLL BROTHERS",
+          "role": "contractor",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "source_role": "Contractor"
+        }
+      ],
+      "address": "14659 BOATWATCH DR",
+      "units": 1,
+      "valuation": 180937.68,
+      "county": "Canyon",
+      "city": "Caldwell",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofcaldwell.org/Departments/Community-Development/Building-Safety-Division/Building-Bulletins-Reports",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:CALDWELL:BR26-001388",
+      "state": "ID",
+      "issuer": "Caldwell",
+      "permit_id": "BR26-001388",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-08",
+      "project_name": "NEW SFD - GREENMONT #1",
+      "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+      "named_parties": [
+        {
+          "name": "HUBBLE HOMES LLC",
+          "role": "contractor",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "source_role": "Contractor"
+        }
+      ],
+      "address": "4309 Belethor AVE",
+      "units": 1,
+      "valuation": 253112.0,
+      "county": "Canyon",
+      "city": "Caldwell",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofcaldwell.org/Departments/Community-Development/Building-Safety-Division/Building-Bulletins-Reports",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:CALDWELL:BR26-001389",
+      "state": "ID",
+      "issuer": "Caldwell",
+      "permit_id": "BR26-001389",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-08",
+      "project_name": "NEW SFD - GREENMONT #1",
+      "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+      "named_parties": [],
+      "address": "4313 Belethor AVE",
+      "units": 1,
+      "valuation": 235322.0,
+      "county": "Canyon",
+      "city": "Caldwell",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofcaldwell.org/Departments/Community-Development/Building-Safety-Division/Building-Bulletins-Reports",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:CALDWELL:BR26-001390",
+      "state": "ID",
+      "issuer": "Caldwell",
+      "permit_id": "BR26-001390",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-08",
+      "project_name": "NEW SFD - PASSERO RIDGE #6",
+      "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+      "named_parties": [
+        {
+          "name": "TOLL BROTHERS",
+          "role": "contractor",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "source_role": "Contractor"
+        }
+      ],
+      "address": "15279 SPARROW NEST AVE",
+      "units": 1,
+      "valuation": 308941.53,
+      "county": "Canyon",
+      "city": "Caldwell",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofcaldwell.org/Departments/Community-Development/Building-Safety-Division/Building-Bulletins-Reports",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:CALDWELL:BR26-001392",
+      "state": "ID",
+      "issuer": "Caldwell",
+      "permit_id": "BR26-001392",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-08",
+      "project_name": "NEW SFD PASSERO RIDGE #5",
+      "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+      "named_parties": [
+        {
+          "name": "TOLL BROTHERS",
+          "role": "contractor",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "source_role": "Contractor"
+        }
+      ],
+      "address": "14795 BOATWATCH DR",
+      "units": 1,
+      "valuation": 267682.53,
+      "county": "Canyon",
+      "city": "Caldwell",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofcaldwell.org/Departments/Community-Development/Building-Safety-Division/Building-Bulletins-Reports",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:CALDWELL:BR26-001394",
+      "state": "ID",
+      "issuer": "Caldwell",
+      "permit_id": "BR26-001394",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-12",
+      "project_name": "NEW SFD - PASSERO RIDGE #6",
+      "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+      "named_parties": [
+        {
+          "name": "TOLL BROTHERS",
+          "role": "contractor",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "source_role": "Contractor"
+        }
+      ],
+      "address": "14947 COOPER SUNRISE DR",
+      "units": 1,
+      "valuation": 189918.9,
+      "county": "Canyon",
+      "city": "Caldwell",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofcaldwell.org/Departments/Community-Development/Building-Safety-Division/Building-Bulletins-Reports",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
+    },
+    {
       "key": "ID:CALDWELL:BR26-001395",
       "state": "ID",
       "issuer": "Caldwell",
@@ -1544,6 +4701,52 @@
       "work_scope": "new_construction"
     },
     {
+      "key": "ID:CALDWELL:BR26-001400",
+      "state": "ID",
+      "issuer": "Caldwell",
+      "permit_id": "BR26-001400",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-27",
+      "project_name": "NEW SFD - THE CHARLES #1",
+      "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=20",
+      "named_parties": [
+        {
+          "name": "KB Home Idaho LLC",
+          "role": "contractor",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=20",
+          "source_role": "Contractor"
+        }
+      ],
+      "address": "16415 LADYBUG AVE",
+      "units": 1,
+      "valuation": 212440.49,
+      "county": "Canyon",
+      "city": "Caldwell",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofcaldwell.org/Departments/Community-Development/Building-Safety-Division/Building-Bulletins-Reports",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=20",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=20",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=20",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
+    },
+    {
       "key": "ID:CALDWELL:BR26-001401",
       "state": "ID",
       "issuer": "Caldwell",
@@ -1583,6 +4786,236 @@
         "valuation": {
           "source_name": "City of Caldwell manually reviewed issued building reports",
           "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/november-2026-building-report.pdf#page=16",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:CALDWELL:BR26-001404",
+      "state": "ID",
+      "issuer": "Caldwell",
+      "permit_id": "BR26-001404",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-27",
+      "project_name": "NEW SFD - PASSERO RIDGE #6",
+      "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=20",
+      "named_parties": [
+        {
+          "name": "TOLL BROTHERS",
+          "role": "contractor",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=20",
+          "source_role": "Contractor"
+        }
+      ],
+      "address": "14752 COOPER SUNRISE DR",
+      "units": 1,
+      "valuation": 222114.89,
+      "county": "Canyon",
+      "city": "Caldwell",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofcaldwell.org/Departments/Community-Development/Building-Safety-Division/Building-Bulletins-Reports",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=20",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=20",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=20",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:CALDWELL:BR26-001405",
+      "state": "ID",
+      "issuer": "Caldwell",
+      "permit_id": "BR26-001405",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-23",
+      "project_name": "NEW SFD - GREENMONT",
+      "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+      "named_parties": [
+        {
+          "name": "Hubble Homes",
+          "role": "contractor",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "source_role": "Contractor"
+        }
+      ],
+      "address": "4317 Belethor AVE",
+      "units": 1,
+      "valuation": 229343.0,
+      "county": "Canyon",
+      "city": "Caldwell",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofcaldwell.org/Departments/Community-Development/Building-Safety-Division/Building-Bulletins-Reports",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:CALDWELL:BR26-001407",
+      "state": "ID",
+      "issuer": "Caldwell",
+      "permit_id": "BR26-001407",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-27",
+      "project_name": "NEW SFD THE CHARLES #1",
+      "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=20",
+      "named_parties": [
+        {
+          "name": "KB Home Idaho LLC",
+          "role": "contractor",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=20",
+          "source_role": "Contractor"
+        }
+      ],
+      "address": "16403 LADYBUG AVE",
+      "units": 1,
+      "valuation": 210316.87,
+      "county": "Canyon",
+      "city": "Caldwell",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofcaldwell.org/Departments/Community-Development/Building-Safety-Division/Building-Bulletins-Reports",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=20",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=20",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=20",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:CALDWELL:BR26-001408",
+      "state": "ID",
+      "issuer": "Caldwell",
+      "permit_id": "BR26-001408",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-27",
+      "project_name": "NEW SFD THE CHARELS #1 LOT 7 BLK 6",
+      "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=20",
+      "named_parties": [
+        {
+          "name": "KB Home Idaho LLC",
+          "role": "contractor",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=20",
+          "source_role": "Contractor"
+        }
+      ],
+      "address": "16391 LADYBUG AVE",
+      "units": 1,
+      "valuation": 212367.3,
+      "county": "Canyon",
+      "city": "Caldwell",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofcaldwell.org/Departments/Community-Development/Building-Safety-Division/Building-Bulletins-Reports",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=20",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=20",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=20",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:CALDWELL:BR26-001409",
+      "state": "ID",
+      "issuer": "Caldwell",
+      "permit_id": "BR26-001409",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-27",
+      "project_name": "NEW SFD - PASSERO RIDGE #6",
+      "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=20",
+      "named_parties": [
+        {
+          "name": "TOLL BROTHERS",
+          "role": "contractor",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=20",
+          "source_role": "Contractor"
+        }
+      ],
+      "address": "14955 COOPER SUNRISE DR",
+      "units": 1,
+      "valuation": 474384.48,
+      "county": "Canyon",
+      "city": "Caldwell",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofcaldwell.org/Departments/Community-Development/Building-Safety-Division/Building-Bulletins-Reports",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=20",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=20",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=20",
           "basis": "source_reported"
         }
       },
@@ -1764,6 +5197,98 @@
       "work_scope": "trade_work"
     },
     {
+      "key": "ID:CALDWELL:BR26-001418",
+      "state": "ID",
+      "issuer": "Caldwell",
+      "permit_id": "BR26-001418",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-27",
+      "project_name": "NEW SFD - PASSERO RIDGE #5",
+      "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=20",
+      "named_parties": [
+        {
+          "name": "TOLL BROTHERS",
+          "role": "contractor",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=20",
+          "source_role": "Contractor"
+        }
+      ],
+      "address": "14672 BOATWATCH DR",
+      "units": 1,
+      "valuation": 222114.89,
+      "county": "Canyon",
+      "city": "Caldwell",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofcaldwell.org/Departments/Community-Development/Building-Safety-Division/Building-Bulletins-Reports",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=20",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=20",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=20",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:CALDWELL:BR26-001419",
+      "state": "ID",
+      "issuer": "Caldwell",
+      "permit_id": "BR26-001419",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-27",
+      "project_name": "NEW SFD - PASSERO RIDGE #6",
+      "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=20",
+      "named_parties": [
+        {
+          "name": "TOLL BROTHERS",
+          "role": "contractor",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=20",
+          "source_role": "Contractor"
+        }
+      ],
+      "address": "14768 COOPER SUNRISE DR",
+      "units": 1,
+      "valuation": 409676.43,
+      "county": "Canyon",
+      "city": "Caldwell",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofcaldwell.org/Departments/Community-Development/Building-Safety-Division/Building-Bulletins-Reports",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=20",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=20",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=20",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
+    },
+    {
       "key": "ID:CALDWELL:BR26-001420",
       "state": "ID",
       "issuer": "Caldwell",
@@ -1849,6 +5374,52 @@
         "valuation": {
           "source_name": "City of Caldwell manually reviewed issued building reports",
           "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/november-2026-building-report.pdf#page=16",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:CALDWELL:BR26-001422",
+      "state": "ID",
+      "issuer": "Caldwell",
+      "permit_id": "BR26-001422",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-20",
+      "project_name": "NEW SFD - PASSERO RIDGE #4",
+      "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+      "named_parties": [
+        {
+          "name": "TOLL BROTHERS",
+          "role": "contractor",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "source_role": "Contractor"
+        }
+      ],
+      "address": "14959 WING SPREAD DR",
+      "units": 1,
+      "valuation": 332614.5,
+      "county": "Canyon",
+      "city": "Caldwell",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofcaldwell.org/Departments/Community-Development/Building-Safety-Division/Building-Bulletins-Reports",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=19",
           "basis": "source_reported"
         }
       },
