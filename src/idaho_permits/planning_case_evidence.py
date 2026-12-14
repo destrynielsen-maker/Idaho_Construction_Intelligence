@@ -7,6 +7,13 @@ from .collectors.bonner_planning_reviewed import (
     DECISION_MINUTES as BONNER_DECISION_MINUTES, DECISION_SHA256 as BONNER_DECISION_SHA256,
     LANDING as BONNER_DOSSIER,
 )
+from .collectors.post_falls_maplewood_reviewed import (
+    ANNEXATION_ID as MAPLEWOOD_ANNEXATION_ID, CASE_ID as MAPLEWOOD_CASE_ID,
+    CASE_KEY as MAPLEWOOD_CASE_KEY, CASE_NAME as MAPLEWOOD_CASE_NAME, LANDING as MAPLEWOOD_DOSSIER,
+    NOTICE as MAPLEWOOD_NOTICE, NOTICE_DAY as MAPLEWOOD_NOTICE_DAY, NOTICE_SHA256 as MAPLEWOOD_NOTICE_SHA256,
+    SCHEDULED_HEARING_DAY as MAPLEWOOD_HEARING_DAY, STAFF_REPORT as MAPLEWOOD_STAFF,
+    STAFF_SHA256 as MAPLEWOOD_STAFF_SHA256,
+)
 
 
 _CASE_URL = "https://www.valleycountyid.gov/departments/PlanningZoning/RedRidgeVillage"
@@ -79,6 +86,30 @@ _GOLDEN_TEE = {
 }
 
 
+_MAPLEWOOD = {
+    "reviewed_on": "2026-12-13",
+    "official_case_ids": [MAPLEWOOD_CASE_ID, MAPLEWOOD_ANNEXATION_ID],
+    "notice_date": MAPLEWOOD_NOTICE_DAY,
+    "scheduled_hearing_date": MAPLEWOOD_HEARING_DAY,
+    "proposed_lots": 28,
+    "named_parties": [
+        {"name": "Chubbs LLC", "role": "owner", "source_role": "Owner", "source_url": MAPLEWOOD_STAFF + "#page=1"},
+        {"name": "Whipple Consulting Engineers", "role": "applicant", "source_role": "Applicant",
+         "source_url": MAPLEWOOD_STAFF + "#page=1"},
+    ],
+    "documents": [
+        {"label": "City case page and hearing reschedule", "source_url": MAPLEWOOD_DOSSIER},
+        {"label": "November 28 public notice · December 16 hearing scheduled",
+         "source_url": MAPLEWOOD_NOTICE + "#page=1", "document_date": MAPLEWOOD_NOTICE_DAY,
+         "pdf_sha256": MAPLEWOOD_NOTICE_SHA256},
+        {"label": "Staff report · proposal and reported parties", "source_url": MAPLEWOOD_STAFF + "#page=1",
+         "document_date": "2026-11-20", "pdf_sha256": MAPLEWOOD_STAFF_SHA256},
+        {"label": "Exhibit A-4 · 28-lot preliminary plat", "source_url": MAPLEWOOD_STAFF + "#page=26",
+         "pdf_sha256": MAPLEWOOD_STAFF_SHA256},
+    ],
+}
+
+
 _REVIEWED_CASES = {
     "ID:VALLEY COUNTY:PUD 26-001": ("Red Ridge Village", _RED_RIDGE_VILLAGE),
     BONNER_CASE_KEY: (BONNER_CASE_NAME, _GOLDEN_TEE),
@@ -88,7 +119,11 @@ _REVIEWED_CASES = {
 def attach_reviewed_planning_case_evidence(record):
     """Attach firm roles and official documents only for matching reviewed planning records."""
     case = _REVIEWED_CASES.get(record["key"])
-    if (case and record["record_kind"] == "planning" and record["project_name"] == case[0]
+    if (record["key"] == MAPLEWOOD_CASE_KEY and record["record_kind"] == "planning"
+            and record["project_name"] == MAPLEWOOD_CASE_NAME and record["source_url"] == MAPLEWOOD_DOSSIER
+            and record["source_evidence"].get("pdf_sha256") == MAPLEWOOD_NOTICE_SHA256):
+        record["matched_case_evidence"] = deepcopy(_MAPLEWOOD)
+    elif (case and record["record_kind"] == "planning" and record["project_name"] == case[0]
             and record["source_evidence"].get("planning_agendas")):
         record["matched_case_evidence"] = deepcopy(case[1])
     else:

@@ -38,6 +38,7 @@ from .collectors.nampa_commercial import (
     SOURCE as NAMPA_COMMERCIAL_SOURCE, NampaCommercialCollector,
 )
 from .collectors.post_falls import PostFallsPermitCollector
+from .collectors.post_falls_maplewood_reviewed import apply_reviewed_maplewood_planning
 from .collectors.post_falls_reports import (
     COLLECTOR as POST_FALLS_MONTHLY, ISSUER as POST_FALLS, SOURCE as POST_FALLS_MONTHLY_SOURCE,
     PostFallsMonthlyReportCollector,
@@ -281,6 +282,8 @@ def run(root: Path):
         statuses.append(caldwell_status)
     if bonner_status := apply_reviewed_bonner_planning(root, progress, now):
         statuses.append(bonner_status)
+    if maplewood_status := apply_reviewed_maplewood_planning(progress, now):
+        statuses.append(maplewood_status)
     permits=list(existing.values())
     for p in permits: classify_permit(p)
     _verify_history(historic_first_seen,existing)

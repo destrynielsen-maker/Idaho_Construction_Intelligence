@@ -513,7 +513,8 @@ function progressRow(permit){
 function selectProgressRows(rows,kind,issuer,stage,query=''){
   const needle=query.trim().toLowerCase();
   return rows.filter(row=>row.record_kind===kind&&(!issuer||progressIssuerKey(row)===issuer)&&
-    (kind==='planning'||!stage||progressStage(row)===stage)&&(!needle||String(row.permit_id??'').toLowerCase().includes(needle)));
+    (kind==='planning'||!stage||progressStage(row)===stage)&&
+    (!needle||[row.permit_id,...(row.matched_case_evidence?.official_case_ids||[])].join(' ').toLowerCase().includes(needle)));
 }
 function matchProgressSource(permit,sources){
   const candidates=sources.filter(source=>progressIssuerKey(source)===progressIssuerKey(permit));
@@ -625,6 +626,7 @@ const sourceProfiles={
   'McCall':['mccall-planning-agendas','City of McCall Planning and Zoning Commission','Planning only','City agenda case listings within city limits'],
   Rexburg:['rexburg-council-agendas','City of Rexburg Council agendas','Planning only','City agenda case listings with publication evidence'],
   'Post Falls':['post-falls','Post Falls','Issued building permits','City of Post Falls rolling 90-day building permit window'],
+  'Post Falls Maplewood Planning':['post-falls-maplewood-planning','City of Post Falls reviewed Maplewood planning notice','Planning only','One reviewed Maplewood annexation and subdivision notice'],
   'Post Falls monthly reports':['post-falls-monthly-reports','City of Post Falls monthly reports','Issued building permits','City monthly issued residential, multifamily and commercial primary buildings'],
   'Meridian':['meridian','Meridian','Issued building permits','City of Meridian building permit reports'],
   'Meridian New Construction GIS':['meridian-new-construction-gis','City of Meridian new construction GIS','Issued building permits','Verified city GIS issue dates in Permit Progress'],
@@ -792,7 +794,7 @@ const byId=id=>document.querySelector('#'+id);
 const viewNames={building:'Building permits',planning:'Planning records',opportunities:'Sales opportunities'};
 const typeLabels={SINGLE_FAMILY:'Single-family',MULTIFAMILY:'Multifamily',COMMERCIAL:'Commercial',OTHER:'Other',UNKNOWN:'Unknown'};
 const dateLabels={issued:'Issue date',closed:'Closed date',unknown:'Date unknown',unverified:'Unverified listing date',planning:'Planning listing date',
-  'review approved':'Review approval date','planning meeting':'Planning meeting date','application completed':'Application completion date','application received':'Application received date'};
+  'review approved':'Review approval date','planning meeting':'Planning meeting date','planning notice':'Planning notice date','application completed':'Application completion date','application received':'Application received date'};
 const opportunityStages={issued:'Verified issued','application received':'Application received',planning:'Planning',unverified:'Unverified listing date'};
 const buildingStages=Object.fromEntries(Object.entries(progressStages).filter(([key])=>key!=='planning'));
 buildingStages.issued='Verified issued';
@@ -870,7 +872,8 @@ function render(){
   const high=custom?strictSourceDay(byId('date-to').value):windowDays==='0'?null:today;
   const invalid=low&&high&&low>high;
   matchingRows=invalid?[]:permits.filter(p=>{
-    const searchText=[p.permit_number,p.project_name,p.address,p.contractor,p.jurisdiction,p.permit_type].join(' ').toLowerCase();
+    const searchText=[p.permit_number,p.project_name,p.address,p.contractor,p.jurisdiction,p.permit_type,
+      ...(p.matched_case_evidence?.official_case_ids||[])].join(' ').toLowerCase();
     const day=recordDate(p).value;
     return (!q||searchText.includes(q))&&(!issuer||p.jurisdiction===issuer)&&matchesStage(p,stage)
       &&(!cls||p.classification===cls||(cls==='OTHER_UNKNOWN'&&['OTHER','UNKNOWN'].includes(p.classification)))
