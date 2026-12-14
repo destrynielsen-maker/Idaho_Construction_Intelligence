@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T06:44:16+00:00",
+  "generated_at": "2026-12-14T07:07:58+00:00",
   "issuer": "Jerome",
-  "issue_date_start": "2026-09-15",
-  "issue_date_end": "2026-12-13",
+  "issue_date_start": "2026-09-16",
+  "issue_date_end": "2026-12-14",
   "permits": [
     {
       "key": "ID:JEROME:BLD-26-00148",
@@ -34,40 +34,6 @@
           "source_name": "City of Jerome monthly issued building permit report",
           "source_url": "https://ci.jerome.id.us/DocumentCenter/View/1810/October-2026-Permit-Report#page=1",
           "basis": "source_reported"
-        }
-      },
-      "building_subtype": null,
-      "work_scope": null
-    },
-    {
-      "key": "ID:JEROME:BLD-26-00163",
-      "state": "ID",
-      "issuer": "Jerome",
-      "permit_id": "BLD-26-00163",
-      "record_kind": "building_permit",
-      "stage": "issued",
-      "issued_flag": true,
-      "issue_date": "2026-09-15",
-      "project_name": null,
-      "source_url": "https://ci.jerome.id.us/DocumentCenter/View/1799/September-2026-Issued-Permits#page=1",
-      "named_parties": [],
-      "address": "2108 REGAN ST",
-      "units": null,
-      "valuation": 270743.28,
-      "county": "Jerome",
-      "city": "Jerome",
-      "jobsite_area": null,
-      "geography_source_url": "https://ci.jerome.id.us/DocumentCenter/View/1799/September-2026-Issued-Permits#page=1",
-      "field_evidence": {
-        "address": {
-          "source_name": "City of Jerome monthly issued building permit report",
-          "source_url": "https://ci.jerome.id.us/DocumentCenter/View/1799/September-2026-Issued-Permits#page=1",
-          "basis": "exact_opportunity_match"
-        },
-        "valuation": {
-          "source_name": "City of Jerome monthly issued building permit report",
-          "source_url": "https://ci.jerome.id.us/DocumentCenter/View/1799/September-2026-Issued-Permits#page=1",
-          "basis": "exact_opportunity_match"
         }
       },
       "building_subtype": null,

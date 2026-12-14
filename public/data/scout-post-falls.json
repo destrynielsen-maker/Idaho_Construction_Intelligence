@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T06:44:16+00:00",
+  "generated_at": "2026-12-14T07:07:58+00:00",
   "issuer": "Post Falls",
-  "issue_date_start": "2026-09-15",
-  "issue_date_end": "2026-12-13",
+  "issue_date_start": "2026-09-16",
+  "issue_date_end": "2026-12-14",
   "permits": [
     {
       "key": "ID:POST FALLS:BLDC-23-136",
@@ -1216,45 +1216,6 @@
       "address": "12283 W BODINE AVE, POST FALLS ID 83854",
       "units": 1,
       "valuation": 151446.09,
-      "county": "Kootenai",
-      "city": "Post Falls",
-      "jobsite_area": null,
-      "geography_source_url": "https://gis.postfalls.gov/server/rest/services/Building_Permits/FeatureServer/17",
-      "field_evidence": {
-        "address": {
-          "source_name": "City of Post Falls Building Permits GIS",
-          "source_url": "https://gis.postfalls.gov/server/rest/services/Building_Permits/FeatureServer/17",
-          "basis": "source_reported"
-        },
-        "units": {
-          "source_name": "City of Post Falls Building Permits GIS",
-          "source_url": "https://gis.postfalls.gov/server/rest/services/Building_Permits/FeatureServer/17",
-          "basis": "source_reported"
-        },
-        "valuation": {
-          "source_name": "City of Post Falls Building Permits GIS",
-          "source_url": "https://gis.postfalls.gov/server/rest/services/Building_Permits/FeatureServer/17",
-          "basis": "source_reported"
-        }
-      },
-      "building_subtype": null,
-      "work_scope": null
-    },
-    {
-      "key": "ID:POST FALLS:BLDR-26-763",
-      "state": "ID",
-      "issuer": "Post Falls",
-      "permit_id": "BLDR-26-763",
-      "record_kind": "building_permit",
-      "stage": "issued",
-      "issued_flag": true,
-      "issue_date": "2026-09-15",
-      "project_name": null,
-      "source_url": "https://gis.postfalls.gov/server/rest/services/Building_Permits/FeatureServer/17",
-      "named_parties": [],
-      "address": "2055 N WABASH DR, POST FALLS ID 83854",
-      "units": 1,
-      "valuation": 188548.62,
       "county": "Kootenai",
       "city": "Post Falls",
       "jobsite_area": null,

@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T06:44:16+00:00",
+  "generated_at": "2026-12-14T07:07:58+00:00",
   "issuer": "Nampa",
-  "issue_date_start": "2026-09-15",
-  "issue_date_end": "2026-12-13",
+  "issue_date_start": "2026-09-16",
+  "issue_date_end": "2026-12-14",
   "permits": [
     {
       "key": "ID:NAMPA:COM-05001-2025",
@@ -313,6 +313,78 @@
       "work_scope": null
     },
     {
+      "key": "ID:NAMPA:RES-18964-2026",
+      "state": "ID",
+      "issuer": "Nampa",
+      "permit_id": "RES-18964-2026",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-11-18",
+      "project_name": "NEW SFD LT64 BLK07 HARVEST CREEK#5",
+      "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/bc6bc45b-6c84-4468-9e62-5fc91ca40599",
+      "named_parties": [
+        {
+          "name": "Hayden Homes Idaho LLC",
+          "role": "contractor",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/bc6bc45b-6c84-4468-9e62-5fc91ca40599",
+          "source_role": "Registered Building Contractor"
+        }
+      ],
+      "address": "4160 S Harvest Creek Pl Nampa ID 83686",
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": "Nampa",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofnampa.us/427/Permit-Reports",
+      "field_evidence": {
+        "address": {
+          "source_name": "Nampa Civic Access reviewed November new detached homes",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/bc6bc45b-6c84-4468-9e62-5fc91ca40599",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:NAMPA:RES-18965-2026",
+      "state": "ID",
+      "issuer": "Nampa",
+      "permit_id": "RES-18965-2026",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-11-12",
+      "project_name": "NEW SFD LT25 BLK 03 HARVEST CREEK",
+      "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/3515440f-f215-4ab7-9219-8ec50ef72330",
+      "named_parties": [
+        {
+          "name": "Hayden Homes Idaho LLC",
+          "role": "contractor",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/3515440f-f215-4ab7-9219-8ec50ef72330",
+          "source_role": "Registered Building Contractor"
+        }
+      ],
+      "address": "4001 S Harvest Creek Way Nampa ID 83686",
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": "Nampa",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofnampa.us/427/Permit-Reports",
+      "field_evidence": {
+        "address": {
+          "source_name": "Nampa Civic Access reviewed November new detached homes",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/3515440f-f215-4ab7-9219-8ec50ef72330",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
+    },
+    {
       "key": "ID:NAMPA:RES-18985-2026",
       "state": "ID",
       "issuer": "Nampa",
@@ -385,6 +457,582 @@
       "work_scope": null
     },
     {
+      "key": "ID:NAMPA:RES-19011-2026",
+      "state": "ID",
+      "issuer": "Nampa",
+      "permit_id": "RES-19011-2026",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-11-12",
+      "project_name": "NEW SFD LT24 BLK03 Harvest Creek",
+      "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/1b1210a3-5359-48d0-8afd-5648829118ff",
+      "named_parties": [
+        {
+          "name": "Hayden Homes Idaho LLC",
+          "role": "contractor",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/1b1210a3-5359-48d0-8afd-5648829118ff",
+          "source_role": "Registered Building Contractor"
+        }
+      ],
+      "address": "4021 S Harvest Creek Way Nampa ID 83686",
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": "Nampa",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofnampa.us/427/Permit-Reports",
+      "field_evidence": {
+        "address": {
+          "source_name": "Nampa Civic Access reviewed November new detached homes",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/1b1210a3-5359-48d0-8afd-5648829118ff",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:NAMPA:RES-19031-2026",
+      "state": "ID",
+      "issuer": "Nampa",
+      "permit_id": "RES-19031-2026",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-11-10",
+      "project_name": "NEW SFD LT16 BLK06 CHISUM ESTATES #1",
+      "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/6ff3b9ad-fe98-4d73-9c02-2499de03810f",
+      "named_parties": [
+        {
+          "name": "Clayton Properties DBA Berkeley Building CO.",
+          "role": "contractor",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/6ff3b9ad-fe98-4d73-9c02-2499de03810f",
+          "source_role": "Registered Building Contractor"
+        }
+      ],
+      "address": "964 S Maximus Ave Nampa ID 83687",
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": "Nampa",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofnampa.us/427/Permit-Reports",
+      "field_evidence": {
+        "address": {
+          "source_name": "Nampa Civic Access reviewed November new detached homes",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/6ff3b9ad-fe98-4d73-9c02-2499de03810f",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:NAMPA:RES-19047-2026",
+      "state": "ID",
+      "issuer": "Nampa",
+      "permit_id": "RES-19047-2026",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-11-09",
+      "project_name": "NEW SFD LT07 BLK11 SPRING SHORES #4",
+      "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/3c56bfd7-2c80-4821-ab15-a21a14ff61b3",
+      "named_parties": [
+        {
+          "name": "CBH Homes Inc",
+          "role": "contractor",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/3c56bfd7-2c80-4821-ab15-a21a14ff61b3",
+          "source_role": "Registered Building Contractor"
+        }
+      ],
+      "address": "7092 E Spring Shores Dr Nampa ID 83687",
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": "Nampa",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofnampa.us/427/Permit-Reports",
+      "field_evidence": {
+        "address": {
+          "source_name": "Nampa Civic Access reviewed November new detached homes",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/3c56bfd7-2c80-4821-ab15-a21a14ff61b3",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:NAMPA:RES-19048-2026",
+      "state": "ID",
+      "issuer": "Nampa",
+      "permit_id": "RES-19048-2026",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-11-10",
+      "project_name": "NEW SFD LT 08 BLK11 SPRING SHORES #4",
+      "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/e5b44203-e4f4-402a-8eb0-e00f91fb3534",
+      "named_parties": [
+        {
+          "name": "CBH Homes Inc",
+          "role": "contractor",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/e5b44203-e4f4-402a-8eb0-e00f91fb3534",
+          "source_role": "Registered Building Contractor"
+        }
+      ],
+      "address": "7076 E Spring Shores Dr Nampa ID 83687",
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": "Nampa",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofnampa.us/427/Permit-Reports",
+      "field_evidence": {
+        "address": {
+          "source_name": "Nampa Civic Access reviewed November new detached homes",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/e5b44203-e4f4-402a-8eb0-e00f91fb3534",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:NAMPA:RES-19049-2026",
+      "state": "ID",
+      "issuer": "Nampa",
+      "permit_id": "RES-19049-2026",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-11-09",
+      "project_name": "NEW SFD LT05 BLK 12 SPRING SHORES #4",
+      "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/0bf25681-9d90-4a9a-af7d-c87b7ee12ffe",
+      "named_parties": [
+        {
+          "name": "CBH Homes Inc",
+          "role": "contractor",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/0bf25681-9d90-4a9a-af7d-c87b7ee12ffe",
+          "source_role": "Registered Building Contractor"
+        }
+      ],
+      "address": "7233 E Alpine Springs Dr Nampa ID 83687",
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": "Nampa",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofnampa.us/427/Permit-Reports",
+      "field_evidence": {
+        "address": {
+          "source_name": "Nampa Civic Access reviewed November new detached homes",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/0bf25681-9d90-4a9a-af7d-c87b7ee12ffe",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:NAMPA:RES-19050-2026",
+      "state": "ID",
+      "issuer": "Nampa",
+      "permit_id": "RES-19050-2026",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-11-09",
+      "project_name": "NEW SFD LT06 BLK12 SPRING SHORES #4",
+      "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/ae39455c-9c83-4cbc-85e9-9385f2c91a8b",
+      "named_parties": [
+        {
+          "name": "CBH Homes Inc",
+          "role": "contractor",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/ae39455c-9c83-4cbc-85e9-9385f2c91a8b",
+          "source_role": "Registered Building Contractor"
+        }
+      ],
+      "address": "7217 E Alpine Springs Dr Nampa ID 83687",
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": "Nampa",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofnampa.us/427/Permit-Reports",
+      "field_evidence": {
+        "address": {
+          "source_name": "Nampa Civic Access reviewed November new detached homes",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/ae39455c-9c83-4cbc-85e9-9385f2c91a8b",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:NAMPA:RES-19051-2026",
+      "state": "ID",
+      "issuer": "Nampa",
+      "permit_id": "RES-19051-2026",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-11-09",
+      "project_name": "NEW SFD LT07 BLK 12 SPRING SHORES #4",
+      "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/c7f1f8aa-a109-43c0-8ed8-01acd7b9ce4e",
+      "named_parties": [
+        {
+          "name": "CBH Homes Inc",
+          "role": "contractor",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/c7f1f8aa-a109-43c0-8ed8-01acd7b9ce4e",
+          "source_role": "Registered Building Contractor"
+        }
+      ],
+      "address": "7201 E Alpine Springs Dr Nampa ID 83687",
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": "Nampa",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofnampa.us/427/Permit-Reports",
+      "field_evidence": {
+        "address": {
+          "source_name": "Nampa Civic Access reviewed November new detached homes",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/c7f1f8aa-a109-43c0-8ed8-01acd7b9ce4e",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:NAMPA:RES-19052-2026",
+      "state": "ID",
+      "issuer": "Nampa",
+      "permit_id": "RES-19052-2026",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-11-12",
+      "project_name": "NEW SFD LT08 BLK12 SPRING SHORES #4",
+      "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/93bd0b5e-f25e-4894-83ec-0ebdd269ecce",
+      "named_parties": [
+        {
+          "name": "CBH Homes Inc",
+          "role": "contractor",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/93bd0b5e-f25e-4894-83ec-0ebdd269ecce",
+          "source_role": "Registered Building Contractor"
+        }
+      ],
+      "address": "7185 E Alpine Springs Dr Nampa ID 83687",
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": "Nampa",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofnampa.us/427/Permit-Reports",
+      "field_evidence": {
+        "address": {
+          "source_name": "Nampa Civic Access reviewed November new detached homes",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/93bd0b5e-f25e-4894-83ec-0ebdd269ecce",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:NAMPA:RES-19053-2026",
+      "state": "ID",
+      "issuer": "Nampa",
+      "permit_id": "RES-19053-2026",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-11-12",
+      "project_name": "NEW SFD LT09 BLK12 SPRING SHORES #4",
+      "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/777dd7dc-2122-417e-9e99-a97e1a296a48",
+      "named_parties": [
+        {
+          "name": "CBH Homes Inc",
+          "role": "contractor",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/777dd7dc-2122-417e-9e99-a97e1a296a48",
+          "source_role": "Registered Building Contractor"
+        }
+      ],
+      "address": "7169 E Alpine Springs Dr Nampa ID 83687",
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": "Nampa",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofnampa.us/427/Permit-Reports",
+      "field_evidence": {
+        "address": {
+          "source_name": "Nampa Civic Access reviewed November new detached homes",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/777dd7dc-2122-417e-9e99-a97e1a296a48",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:NAMPA:RES-19054-2026",
+      "state": "ID",
+      "issuer": "Nampa",
+      "permit_id": "RES-19054-2026",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-11-12",
+      "project_name": "NEW SFD LT10 BLK12 SPRING SHORES #4",
+      "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/8b1c62ca-b5c5-480e-a172-ba53bd026270",
+      "named_parties": [
+        {
+          "name": "CBH Homes Inc",
+          "role": "contractor",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/8b1c62ca-b5c5-480e-a172-ba53bd026270",
+          "source_role": "Registered Building Contractor"
+        }
+      ],
+      "address": "7153 E Alpine Springs Dr Nampa ID 83687",
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": "Nampa",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofnampa.us/427/Permit-Reports",
+      "field_evidence": {
+        "address": {
+          "source_name": "Nampa Civic Access reviewed November new detached homes",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/8b1c62ca-b5c5-480e-a172-ba53bd026270",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:NAMPA:RES-19066-2026",
+      "state": "ID",
+      "issuer": "Nampa",
+      "permit_id": "RES-19066-2026",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-11-13",
+      "project_name": "NEW SFD LT07 BLK13 SPRING SHORES #4",
+      "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/81ee31fa-9b63-44e9-93b1-a86eef1aaacd",
+      "named_parties": [
+        {
+          "name": "CBH Homes Inc",
+          "role": "contractor",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/81ee31fa-9b63-44e9-93b1-a86eef1aaacd",
+          "source_role": "Registered Building Contractor"
+        }
+      ],
+      "address": "17538 N Downata Springs Ave Nampa ID 83687",
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": "Nampa",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofnampa.us/427/Permit-Reports",
+      "field_evidence": {
+        "address": {
+          "source_name": "Nampa Civic Access reviewed November new detached homes",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/81ee31fa-9b63-44e9-93b1-a86eef1aaacd",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:NAMPA:RES-19067-2026",
+      "state": "ID",
+      "issuer": "Nampa",
+      "permit_id": "RES-19067-2026",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-11-12",
+      "project_name": "NEW SFD LT08 BLK13 SPRING SHORES #4",
+      "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/08a68e18-a947-4296-b877-cbd602f51943",
+      "named_parties": [
+        {
+          "name": "CBH Homes Inc",
+          "role": "contractor",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/08a68e18-a947-4296-b877-cbd602f51943",
+          "source_role": "Registered Building Contractor"
+        }
+      ],
+      "address": "17520 N Downata Springs Ave Nampa ID 83687",
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": "Nampa",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofnampa.us/427/Permit-Reports",
+      "field_evidence": {
+        "address": {
+          "source_name": "Nampa Civic Access reviewed November new detached homes",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/08a68e18-a947-4296-b877-cbd602f51943",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:NAMPA:RES-19068-2026",
+      "state": "ID",
+      "issuer": "Nampa",
+      "permit_id": "RES-19068-2026",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-11-09",
+      "project_name": "NEW SFD LT07 BLK14 SPRING SHORES #4",
+      "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/833afb94-98b6-4f5a-a1a6-5dea64a264d6",
+      "named_parties": [
+        {
+          "name": "CBH Homes Inc",
+          "role": "contractor",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/833afb94-98b6-4f5a-a1a6-5dea64a264d6",
+          "source_role": "Registered Building Contractor"
+        }
+      ],
+      "address": "7123 E Spring Shores Dr Nampa ID 83687",
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": "Nampa",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofnampa.us/427/Permit-Reports",
+      "field_evidence": {
+        "address": {
+          "source_name": "Nampa Civic Access reviewed November new detached homes",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/833afb94-98b6-4f5a-a1a6-5dea64a264d6",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:NAMPA:RES-19069-2026",
+      "state": "ID",
+      "issuer": "Nampa",
+      "permit_id": "RES-19069-2026",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-11-09",
+      "project_name": "NEW SFD LT08 BLK14 SPRING SHORES #4",
+      "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/68497010-c4ef-42d3-88da-e6bba4c407d7",
+      "named_parties": [
+        {
+          "name": "CBH Homes Inc",
+          "role": "contractor",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/68497010-c4ef-42d3-88da-e6bba4c407d7",
+          "source_role": "Registered Building Contractor"
+        }
+      ],
+      "address": "7122 E Alpine Springs Dr Nampa ID 83687",
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": "Nampa",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofnampa.us/427/Permit-Reports",
+      "field_evidence": {
+        "address": {
+          "source_name": "Nampa Civic Access reviewed November new detached homes",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/68497010-c4ef-42d3-88da-e6bba4c407d7",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:NAMPA:RES-19070-2026",
+      "state": "ID",
+      "issuer": "Nampa",
+      "permit_id": "RES-19070-2026",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-11-09",
+      "project_name": "NEW SFD LT09 BLK14 SPRING SHORES #4",
+      "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/647bbac7-4c9b-461e-9afc-cf159400f916",
+      "named_parties": [
+        {
+          "name": "CBH Homes Inc",
+          "role": "contractor",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/647bbac7-4c9b-461e-9afc-cf159400f916",
+          "source_role": "Registered Building Contractor"
+        }
+      ],
+      "address": "7138 E Alpine Springs Dr Nampa ID 83687",
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": "Nampa",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofnampa.us/427/Permit-Reports",
+      "field_evidence": {
+        "address": {
+          "source_name": "Nampa Civic Access reviewed November new detached homes",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/647bbac7-4c9b-461e-9afc-cf159400f916",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:NAMPA:RES-19071-2026",
+      "state": "ID",
+      "issuer": "Nampa",
+      "permit_id": "RES-19071-2026",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-11-19",
+      "project_name": "NEW SFD LT10 BLK14 Spring Shores #4",
+      "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/1b425532-65a4-4db2-8182-5ef03d650308",
+      "named_parties": [
+        {
+          "name": "CBH Homes Inc",
+          "role": "contractor",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/1b425532-65a4-4db2-8182-5ef03d650308",
+          "source_role": "Registered Building Contractor"
+        }
+      ],
+      "address": "7154 E Alpine Springs Dr Nampa ID 83687",
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": "Nampa",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofnampa.us/427/Permit-Reports",
+      "field_evidence": {
+        "address": {
+          "source_name": "Nampa Civic Access reviewed November new detached homes",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/1b425532-65a4-4db2-8182-5ef03d650308",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
+    },
+    {
       "key": "ID:NAMPA:RES-19072-2026",
       "state": "ID",
       "issuer": "Nampa",
@@ -419,6 +1067,42 @@
       },
       "building_subtype": null,
       "work_scope": null
+    },
+    {
+      "key": "ID:NAMPA:RES-19073-2026",
+      "state": "ID",
+      "issuer": "Nampa",
+      "permit_id": "RES-19073-2026",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-11-19",
+      "project_name": "NEW SFD LT12 BLK14 Spring Shores #4",
+      "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/3d558f7f-88c5-4ecb-a2e2-4ea6585f3eb9",
+      "named_parties": [
+        {
+          "name": "CBH Homes Inc",
+          "role": "contractor",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/3d558f7f-88c5-4ecb-a2e2-4ea6585f3eb9",
+          "source_role": "Registered Building Contractor"
+        }
+      ],
+      "address": "7186 E Alpine Springs Dr Nampa ID 83687",
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": "Nampa",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofnampa.us/427/Permit-Reports",
+      "field_evidence": {
+        "address": {
+          "source_name": "Nampa Civic Access reviewed November new detached homes",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/3d558f7f-88c5-4ecb-a2e2-4ea6585f3eb9",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:NAMPA:RES-19078-2026",
@@ -457,6 +1141,42 @@
       "work_scope": null
     },
     {
+      "key": "ID:NAMPA:RES-19081-2026",
+      "state": "ID",
+      "issuer": "Nampa",
+      "permit_id": "RES-19081-2026",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-11-12",
+      "project_name": "NEW SFD LT19 BLK02 Chisum Estates #1",
+      "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/36d956ca-60e1-4c37-ab15-9259e22b9d9c",
+      "named_parties": [
+        {
+          "name": "Tresidio Homes DBA TH Construction",
+          "role": "contractor",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/36d956ca-60e1-4c37-ab15-9259e22b9d9c",
+          "source_role": "Registered Building Contractor"
+        }
+      ],
+      "address": "4592 E La Grande St Nampa ID 83687",
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": "Nampa",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofnampa.us/427/Permit-Reports",
+      "field_evidence": {
+        "address": {
+          "source_name": "Nampa Civic Access reviewed November new detached homes",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/36d956ca-60e1-4c37-ab15-9259e22b9d9c",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
+    },
+    {
       "key": "ID:NAMPA:RES-19083-2026",
       "state": "ID",
       "issuer": "Nampa",
@@ -491,6 +1211,42 @@
       },
       "building_subtype": null,
       "work_scope": null
+    },
+    {
+      "key": "ID:NAMPA:RES-19086-2026",
+      "state": "ID",
+      "issuer": "Nampa",
+      "permit_id": "RES-19086-2026",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-11-10",
+      "project_name": "NEW SFD LT12 BLK12 FRANKLIN VILLAGE NORTH #4",
+      "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/ef5e24ea-a25b-4a35-b2db-a9853b365fcc",
+      "named_parties": [
+        {
+          "name": "Hubble Homes LLC",
+          "role": "contractor",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/ef5e24ea-a25b-4a35-b2db-a9853b365fcc",
+          "source_role": "Registered Building Contractor"
+        }
+      ],
+      "address": "7572 E Dixon St Nampa ID 83687",
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": "Nampa",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofnampa.us/427/Permit-Reports",
+      "field_evidence": {
+        "address": {
+          "source_name": "Nampa Civic Access reviewed November new detached homes",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/ef5e24ea-a25b-4a35-b2db-a9853b365fcc",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:NAMPA:RES-19089-2026",
@@ -558,6 +1314,294 @@
       "work_scope": null
     },
     {
+      "key": "ID:NAMPA:RES-19092-2026",
+      "state": "ID",
+      "issuer": "Nampa",
+      "permit_id": "RES-19092-2026",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-11-10",
+      "project_name": "NEW SFD LT27 BLK08 CHERRY GROVE #5",
+      "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/321f63a2-a049-493a-8b84-750b98c6a014",
+      "named_parties": [
+        {
+          "name": "KB Home Idaho LLC",
+          "role": "contractor",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/321f63a2-a049-493a-8b84-750b98c6a014",
+          "source_role": "Registered Building Contractor"
+        }
+      ],
+      "address": "7676 E Myrtle Beach Dr Nampa ID 83687",
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": "Nampa",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofnampa.us/427/Permit-Reports",
+      "field_evidence": {
+        "address": {
+          "source_name": "Nampa Civic Access reviewed November new detached homes",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/321f63a2-a049-493a-8b84-750b98c6a014",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:NAMPA:RES-19093-2026",
+      "state": "ID",
+      "issuer": "Nampa",
+      "permit_id": "RES-19093-2026",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-11-12",
+      "project_name": "NEW SFD LT06 BLK06 REFLECTIONS EDGE #3",
+      "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/21c8a3b3-0ddf-472a-9f0b-688dc53ae321",
+      "named_parties": [
+        {
+          "name": "KB Home Idaho LLC",
+          "role": "contractor",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/21c8a3b3-0ddf-472a-9f0b-688dc53ae321",
+          "source_role": "Registered Building Contractor"
+        }
+      ],
+      "address": "1681 S Barneston Ave Nampa ID 83687",
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": "Nampa",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofnampa.us/427/Permit-Reports",
+      "field_evidence": {
+        "address": {
+          "source_name": "Nampa Civic Access reviewed November new detached homes",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/21c8a3b3-0ddf-472a-9f0b-688dc53ae321",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:NAMPA:RES-19094-2026",
+      "state": "ID",
+      "issuer": "Nampa",
+      "permit_id": "RES-19094-2026",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-11-16",
+      "project_name": "NEW SFD LT33 BLK11 Franklin Village North #4",
+      "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/2dd534b1-1fa1-4e71-940f-56610e9f3431",
+      "named_parties": [
+        {
+          "name": "Hubble Homes LLC",
+          "role": "contractor",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/2dd534b1-1fa1-4e71-940f-56610e9f3431",
+          "source_role": "Registered Building Contractor"
+        }
+      ],
+      "address": "7629 E Dixon St Nampa ID 83687",
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": "Nampa",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofnampa.us/427/Permit-Reports",
+      "field_evidence": {
+        "address": {
+          "source_name": "Nampa Civic Access reviewed November new detached homes",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/2dd534b1-1fa1-4e71-940f-56610e9f3431",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:NAMPA:RES-19096-2026",
+      "state": "ID",
+      "issuer": "Nampa",
+      "permit_id": "RES-19096-2026",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-11-10",
+      "project_name": "NEW SFD LT58 BLK05 CHERRY GROVE #5",
+      "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/9aae5b1b-fc23-4407-8686-df92d368cbec",
+      "named_parties": [
+        {
+          "name": "KB Home Idaho LLC",
+          "role": "contractor",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/9aae5b1b-fc23-4407-8686-df92d368cbec",
+          "source_role": "Registered Building Contractor"
+        }
+      ],
+      "address": "7692 E Bullhead St Nampa ID 83687",
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": "Nampa",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofnampa.us/427/Permit-Reports",
+      "field_evidence": {
+        "address": {
+          "source_name": "Nampa Civic Access reviewed November new detached homes",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/9aae5b1b-fc23-4407-8686-df92d368cbec",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:NAMPA:RES-19097-2026",
+      "state": "ID",
+      "issuer": "Nampa",
+      "permit_id": "RES-19097-2026",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-11-12",
+      "project_name": "NEW SFD LT32 BLK08 CHERRY GROVE #5",
+      "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/d55bc95f-fa2b-4985-b0bf-c74aba47ee58",
+      "named_parties": [
+        {
+          "name": "KB Home Idaho LLC",
+          "role": "contractor",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/d55bc95f-fa2b-4985-b0bf-c74aba47ee58",
+          "source_role": "Registered Building Contractor"
+        }
+      ],
+      "address": "7736 E Myrtle Beach Dr Nampa ID 83687",
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": "Nampa",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofnampa.us/427/Permit-Reports",
+      "field_evidence": {
+        "address": {
+          "source_name": "Nampa Civic Access reviewed November new detached homes",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/d55bc95f-fa2b-4985-b0bf-c74aba47ee58",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:NAMPA:RES-19098-2026",
+      "state": "ID",
+      "issuer": "Nampa",
+      "permit_id": "RES-19098-2026",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-11-10",
+      "project_name": "NEW SFD LT09 BLK06 REFLECTIONS EDGE #3",
+      "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/72e35c67-eb20-4a2a-ad06-169923f3d600",
+      "named_parties": [
+        {
+          "name": "KB Home Idaho LLC",
+          "role": "contractor",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/72e35c67-eb20-4a2a-ad06-169923f3d600",
+          "source_role": "Registered Building Contractor"
+        }
+      ],
+      "address": "1639 S Barneston Ave Nampa ID 83687",
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": "Nampa",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofnampa.us/427/Permit-Reports",
+      "field_evidence": {
+        "address": {
+          "source_name": "Nampa Civic Access reviewed November new detached homes",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/72e35c67-eb20-4a2a-ad06-169923f3d600",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:NAMPA:RES-19102-2026",
+      "state": "ID",
+      "issuer": "Nampa",
+      "permit_id": "RES-19102-2026",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-11-18",
+      "project_name": "NEW SFD LT57 BLK07 HARVEST CREEK #5",
+      "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/2a32d9d4-87c9-424b-abcf-f1cedd9ac762",
+      "named_parties": [
+        {
+          "name": "Hayden Homes Idaho LLC",
+          "role": "contractor",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/2a32d9d4-87c9-424b-abcf-f1cedd9ac762",
+          "source_role": "Registered Building Contractor"
+        }
+      ],
+      "address": "4121 S Harvest Creek Pl Nampa ID 83686",
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": "Nampa",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofnampa.us/427/Permit-Reports",
+      "field_evidence": {
+        "address": {
+          "source_name": "Nampa Civic Access reviewed November new detached homes",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/2a32d9d4-87c9-424b-abcf-f1cedd9ac762",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:NAMPA:RES-19103-2026",
+      "state": "ID",
+      "issuer": "Nampa",
+      "permit_id": "RES-19103-2026",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-11-16",
+      "project_name": "NEW SFD LT 29 BLK 11 FRANKLIN VILLAGE NORTH #4",
+      "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/8574d33b-7ccc-4fe0-85dc-2cb0adbac1f8",
+      "named_parties": [
+        {
+          "name": "Hubble Homes LLC",
+          "role": "contractor",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/8574d33b-7ccc-4fe0-85dc-2cb0adbac1f8",
+          "source_role": "Registered Building Contractor"
+        }
+      ],
+      "address": "7669 E Dixon St Nampa ID 83687",
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": "Nampa",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofnampa.us/427/Permit-Reports",
+      "field_evidence": {
+        "address": {
+          "source_name": "Nampa Civic Access reviewed November new detached homes",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/8574d33b-7ccc-4fe0-85dc-2cb0adbac1f8",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
+    },
+    {
       "key": "ID:NAMPA:RES-19105-2026",
       "state": "ID",
       "issuer": "Nampa",
@@ -592,6 +1636,78 @@
       },
       "building_subtype": null,
       "work_scope": null
+    },
+    {
+      "key": "ID:NAMPA:RES-19107-2026",
+      "state": "ID",
+      "issuer": "Nampa",
+      "permit_id": "RES-19107-2026",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-11-12",
+      "project_name": "NEW SFD LT10 BLK10 CHERRY GROVE #5",
+      "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/18fdf7fa-f118-47c5-91a2-3b49df553a60",
+      "named_parties": [
+        {
+          "name": "KB Home Idaho LLC",
+          "role": "contractor",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/18fdf7fa-f118-47c5-91a2-3b49df553a60",
+          "source_role": "Registered Building Contractor"
+        }
+      ],
+      "address": "7665 E Myrtle Beach Dr Nampa ID 83687",
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": "Nampa",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofnampa.us/427/Permit-Reports",
+      "field_evidence": {
+        "address": {
+          "source_name": "Nampa Civic Access reviewed November new detached homes",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/18fdf7fa-f118-47c5-91a2-3b49df553a60",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:NAMPA:RES-19108-2026",
+      "state": "ID",
+      "issuer": "Nampa",
+      "permit_id": "RES-19108-2026",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-11-10",
+      "project_name": "NEW SFD LT07 BLK04 REFLECTIONS EDGE #2",
+      "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/77498171-e648-48e2-9814-9bd850e37e17",
+      "named_parties": [
+        {
+          "name": "KB Home Idaho LLC",
+          "role": "contractor",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/77498171-e648-48e2-9814-9bd850e37e17",
+          "source_role": "Registered Building Contractor"
+        }
+      ],
+      "address": "4640 E Cohos Trail St Nampa ID 83687",
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": "Nampa",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofnampa.us/427/Permit-Reports",
+      "field_evidence": {
+        "address": {
+          "source_name": "Nampa Civic Access reviewed November new detached homes",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/77498171-e648-48e2-9814-9bd850e37e17",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:NAMPA:RES-19111-2026",
@@ -664,6 +1780,42 @@
       },
       "building_subtype": null,
       "work_scope": null
+    },
+    {
+      "key": "ID:NAMPA:RES-19120-2026",
+      "state": "ID",
+      "issuer": "Nampa",
+      "permit_id": "RES-19120-2026",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-11-20",
+      "project_name": "NEW SFD LT01 BLK02 REFLECTIONS EDGE #1",
+      "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/0fb2d838-7d58-4047-94ac-6d44a27fa5a1",
+      "named_parties": [
+        {
+          "name": "KB Home Idaho LLC",
+          "role": "contractor",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/0fb2d838-7d58-4047-94ac-6d44a27fa5a1",
+          "source_role": "Registered Building Contractor"
+        }
+      ],
+      "address": "4491 E Briscoe Dr Nampa ID 83687",
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": "Nampa",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofnampa.us/427/Permit-Reports",
+      "field_evidence": {
+        "address": {
+          "source_name": "Nampa Civic Access reviewed November new detached homes",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/0fb2d838-7d58-4047-94ac-6d44a27fa5a1",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:NAMPA:RES-19123-2026",

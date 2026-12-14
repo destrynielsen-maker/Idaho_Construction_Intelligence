@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T06:44:16+00:00",
+  "generated_at": "2026-12-14T07:07:58+00:00",
   "issuer": "Canyon County",
-  "issue_date_start": "2026-09-15",
-  "issue_date_end": "2026-12-13",
+  "issue_date_start": "2026-09-16",
+  "issue_date_end": "2026-12-14",
   "permits": [
     {
       "key": "ID:CANYON COUNTY:BP2025-0580",
@@ -1238,36 +1238,6 @@
       },
       "building_subtype": "single_family",
       "work_scope": "new_construction"
-    },
-    {
-      "key": "ID:CANYON COUNTY:BP2026-0653",
-      "state": "ID",
-      "issuer": "Canyon County",
-      "permit_id": "BP2026-0653",
-      "record_kind": "building_permit",
-      "stage": "closed",
-      "issued_flag": true,
-      "issue_date": "2026-09-15",
-      "project_name": "11X34 PATIO COVER ADDITION",
-      "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0653%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor%2CBP_SubType%2CBP_Classficiation&returnGeometry=false&f=pjson",
-      "named_parties": [
-        {
-          "name": "PATIO COVERS UNLIMITED OF IDAHO",
-          "role": "contractor",
-          "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0653%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor%2CBP_SubType%2CBP_Classficiation&returnGeometry=false&f=pjson",
-          "source_role": "BP_Contractor"
-        }
-      ],
-      "address": null,
-      "units": null,
-      "valuation": null,
-      "county": "Canyon",
-      "city": null,
-      "jobsite_area": null,
-      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
-      "field_evidence": null,
-      "building_subtype": "residential_unspecified",
-      "work_scope": "unspecified"
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0656",
