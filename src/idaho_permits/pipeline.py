@@ -44,6 +44,7 @@ from .collectors.post_falls_reports import (
     PostFallsMonthlyReportCollector,
 )
 from .collectors.report_pages import MeridianCollector
+from .collectors.tetonia_pinnacle_reviewed import apply_reviewed_tetonia_planning
 from .collectors.twin_falls_city import TwinFallsCityPermitCollector
 from .collectors.twin_falls_city_gis import (
     COLLECTOR as TWIN_FALLS_GIS, ISSUER as TWIN_FALLS_ISSUER,
@@ -288,6 +289,8 @@ def run(root: Path):
     if nampa_review_status := apply_reviewed_nampa_commercial(root, progress, now):
         statuses.append(nampa_review_status)
     enrich_reviewed_nampa_cases(root, progress, now)
+    if tetonia_status := apply_reviewed_tetonia_planning(root, progress, now):
+        statuses.append(tetonia_status)
     permits=list(existing.values())
     for p in permits: classify_permit(p)
     _verify_history(historic_first_seen,existing)
