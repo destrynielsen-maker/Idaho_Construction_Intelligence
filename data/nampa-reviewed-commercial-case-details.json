@@ -1,0 +1,99 @@
+{
+  "reviewed_at": "2026-12-14T02:28:49+00:00",
+  "cases": [
+    {
+      "permit_id": "COM-05001-2025",
+      "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/1a7b62f0-ce01-4744-aa55-9c395aa83648",
+      "issue_date": "2026-11-12",
+      "permit_type": "Commercial New Building Shell",
+      "reported_status": "Issued",
+      "description": "Cherry Business Center #4 Building \"C\"",
+      "address": "17159 N Figjam Ave, Nampa, ID 83687",
+      "parcel_number": "R3085601000",
+      "applied_date": "2025-08-12",
+      "expiration_date": "2027-04-04",
+      "reported_valuation": "$2,126,440.00",
+      "companies": [
+        {
+          "name": "Straight-Line Building Solutions, LLC",
+          "source_role": "Applicant"
+        },
+        {
+          "name": "ADP Architects",
+          "source_role": "Applicant"
+        },
+        {
+          "name": "ADP Architects",
+          "source_role": "Architect"
+        },
+        {
+          "name": "Aspen Engineers",
+          "source_role": "Civil Engineer"
+        },
+        {
+          "name": "Straight-Line Building Solutions, LLC",
+          "source_role": "Foreman"
+        },
+        {
+          "name": "South Beck & Baird",
+          "source_role": "Landscape Architect"
+        },
+        {
+          "name": "Bennett Industries",
+          "source_role": "Owner 1"
+        },
+        {
+          "name": "Straight-Line Building Solutions, LLC",
+          "source_role": "Registered Building Contractor"
+        },
+        {
+          "name": "SEC Idaho",
+          "source_role": "Structural Engineer"
+        }
+      ]
+    },
+    {
+      "permit_id": "COM-05552-2026",
+      "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/912ee993-1c03-4933-bcc8-5e9b15305fe1",
+      "issue_date": "2026-11-18",
+      "permit_type": "Commercial New Complete Building With Tenant",
+      "reported_status": "Issued",
+      "description": "Nova Auto Group",
+      "address": "2450 W Karcher Rd, Nampa, ID 83651",
+      "parcel_number": "R2445600700",
+      "applied_date": "2026-07-15",
+      "expiration_date": "2027-06-07",
+      "reported_valuation": "$250,000.00",
+      "companies": [
+        {
+          "name": "Idaho Contracting Experts",
+          "source_role": "Agency to Notify"
+        },
+        {
+          "name": "Maxey Tookey Architects",
+          "source_role": "Applicant"
+        },
+        {
+          "name": "Maxey Tookey Architects",
+          "source_role": "Architect"
+        },
+        {
+          "name": "Provost & Pritchard",
+          "source_role": "Civil Engineer"
+        },
+        {
+          "name": "Nova Auto Group",
+          "source_role": "Owner 1"
+        },
+        {
+          "name": "Strux Engineering, LLC",
+          "source_role": "Structural Engineer"
+        },
+        {
+          "name": "Nova Auto Group",
+          "source_role": "Tenant"
+        }
+      ]
+    }
+  ]
+}
