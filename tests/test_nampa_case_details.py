@@ -13,6 +13,7 @@ from idaho_permits.progress import PermitProgress
 REPO = Path(__file__).resolve().parents[1]
 REVIEW = '2026-12-14T02:28:49+00:00'
 SCOPE_REVIEW = '2026-12-14T05:42:36.551Z'
+PLAN_REVIEW = '2026-12-14T06:00:00Z'
 SHELL = 'ID:NAMPA:COM-05001-2025'
 COMPLETE = 'ID:NAMPA:COM-05552-2026'
 ORIGINAL_FIELDS = ('issue_date', 'issued_flag', 'stage', 'received_date', 'source_status', 'source_status_url',
@@ -55,6 +56,17 @@ class NampaCaseDetailsTest(unittest.TestCase):
         self.assertEqual(complete['source_evidence']['new_building_square_feet'], '1775')
         self.assertNotIn('total_building_square_feet', complete['source_evidence'])
         self.assertIn('2 detailing shops', complete['source_evidence']['reported_scope_of_work'])
+        self.assertNotIn('related_design_review_url', complete['source_evidence'])
+        enrich_reviewed_nampa_cases(REPO, progress, PLAN_REVIEW)
+        self.assertNotIn('related_design_review_url', shell['source_evidence'])
+        self.assertEqual(complete['source_evidence']['related_design_review_case'], 'DR-00433-2026')
+        self.assertTrue(complete['source_evidence']['related_design_review_url'].endswith(
+            '/plan/26548a4b-7dbb-4978-98fc-a1fc9535b808'))
+        self.assertEqual(complete['source_evidence']['related_design_review_status'], 'Approved with Conditions')
+        self.assertEqual(complete['source_evidence']['related_design_review_decision_date'], '2026-04-29')
+        self.assertIn('A1.0 Plans, Elevations.pdf', complete['source_evidence']['related_design_review_attachments'])
+        self.assertEqual(complete['source_evidence']['related_design_review_drawing_address'],
+                         '2409 Sundance Rd, Nampa, Idaho')
         self.assertEqual({key: {field: row[field] for field in ORIGINAL_FIELDS} for key, row in progress.permits.items()},
                          {key: {field: row[field] for field in ORIGINAL_FIELDS} for key, row in before.items()})
 
@@ -83,6 +95,7 @@ class NampaCaseDetailsTest(unittest.TestCase):
                 self.assertEqual(json.loads(rows[COMPLETE]['named_parties']), complete['named_parties'])
                 if filename == 'permit-progress.csv':
                     self.assertEqual(json.loads(rows[SHELL]['source_evidence']), shell['source_evidence'])
+                    self.assertEqual(json.loads(rows[COMPLETE]['source_evidence']), complete['source_evidence'])
 
     def test_matched_review_does_not_replace_stronger_values_or_create_missing_records(self):
         progress = PermitProgress()

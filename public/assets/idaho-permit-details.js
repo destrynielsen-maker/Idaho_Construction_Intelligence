@@ -105,12 +105,19 @@
     const designReview = progress?.source_evidence?.caldwell_design_review_case;
     const designReviewUrl = safe(progress?.source_evidence?.caldwell_design_review_url);
     const documents = [...(caseEvidence?.documents || [])];
+    const relatedReviewUrl = safe(caseFacts?.related_design_review_url);
+    if (relatedReviewUrl && caseFacts.related_design_review_case) {
+      documents.push({label: `City design review ${caseFacts.related_design_review_case} · Attachments`, source_url: relatedReviewUrl});
+    }
     const issuePanel = safe(progress?.source_evidence?.caldwell_report_issue_url);
     if (issuePanel) {
+      const contractorPanel = safe(progress.source_evidence.caldwell_report_contractor_units_url);
       const panels = [
+        ['City report · jobsite address', progress.source_evidence.caldwell_report_address_url],
         ['City report · scope', progress.source_evidence.caldwell_report_description_url],
-        ['City report · status and contractor', progress.source_status_url],
-        ['City report · issue date, units and valuation', issuePanel],
+        [contractorPanel ? 'City report · status and structure' : 'City report · status and contractor', progress.source_status_url],
+        ['City report · contractor and units', contractorPanel],
+        [contractorPanel ? 'City report · issue date and valuation' : 'City report · issue date, units and valuation', issuePanel],
       ];
       for (const [label, url] of panels) {
         const sourceUrl = safe(url);
@@ -159,7 +166,11 @@
           ['Status in reviewed City case', caseFacts.reported_case_status],
           ['Parcel number', caseFacts.parcel_number],
           ['New building area (sq ft)', caseFacts.new_building_square_feet],
-          ['Total building area (sq ft)', caseFacts.total_building_square_feet]] : []),
+          ['Total building area (sq ft)', caseFacts.total_building_square_feet],
+          ['Design review status', caseFacts.related_design_review_status],
+          ['Design review decision date', caseFacts.related_design_review_decision_date],
+          ['Opened design review attachments', caseFacts.related_design_review_attachments],
+          ['Design review drawing title-block address', caseFacts.related_design_review_drawing_address]] : []),
         ['Listing source date', opportunity?.issued_date],
         ['Listing date evidence', opportunity ? labels.evidence?.(opportunity) : null], ['Source', record.source_name],
         ['Last observed', progress?.last_observed_at || opportunity?.last_seen_at]],
