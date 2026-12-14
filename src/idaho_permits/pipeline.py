@@ -35,7 +35,7 @@ from .collectors.moscow import MoscowPermitCollector
 from .collectors.nampa import NampaPermitCollector
 from .collectors.nampa_commercial import (
     COLLECTOR as NAMPA_COMMERCIAL_COLLECTOR, ISSUER as NAMPA_ISSUER,
-    SOURCE as NAMPA_COMMERCIAL_SOURCE, NampaCommercialCollector,
+    SOURCE as NAMPA_COMMERCIAL_SOURCE, NampaCommercialCollector, apply_reviewed_nampa_commercial,
 )
 from .collectors.post_falls import PostFallsPermitCollector
 from .collectors.post_falls_maplewood_reviewed import apply_reviewed_maplewood_planning
@@ -284,6 +284,8 @@ def run(root: Path):
         statuses.append(bonner_status)
     if maplewood_status := apply_reviewed_maplewood_planning(root, progress, now):
         statuses.append(maplewood_status)
+    if nampa_review_status := apply_reviewed_nampa_commercial(root, progress, now):
+        statuses.append(nampa_review_status)
     permits=list(existing.values())
     for p in permits: classify_permit(p)
     _verify_history(historic_first_seen,existing)
