@@ -251,7 +251,7 @@ jobs:
           returned = {permit.permit_number: permit.issued_date for permit in result.permits}
           assert controls.items() <= returned.items()
           assert result.progress_complete and result.progress_coverage_start == '2026-12-08'
-          assert result.progress_coverage_end == '2026-12-14'
+          assert result.report_period_end == '2026-12-14'
           print(f'Verified two dated controls across {len(returned)} distinct official cases.')
 
           empty_day = date(2026, 12, 13)
