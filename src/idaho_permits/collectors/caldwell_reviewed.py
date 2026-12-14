@@ -21,16 +21,28 @@ REPORT_URL = "https://www.cityofcaldwell.org/files/assets/city/v/1/building/docu
 ARCHIVE_FILE = "data/caldwell-reviewed-archive.json"
 SUPPLEMENT_FILE = "data/caldwell-reviewed-november-supplement.json"
 EDITIONS_DIR = "data/caldwell-reviewed-editions"
-AUGUST_PANEL_LAYOUT = "august-2026-six-panel"
-AUGUST_REPORT_URL = (
-    "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/august-2026.pdf"
+JULY_REPORT_URL = (
+    "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/"
+    "july-2026-building-report.pdf"
 )
-AUGUST_REPORT_SHA256 = "3bad1ba1d05ce966ef1a1aa0f2d99d71eb7ac42fa1df34a233e5381d8cb1bb2c"
+JULY_REPORT_SHA256 = "0267505967f5a1c8dfb0319633eb38067fe4fc905e14a7be403ef3c332d37a19"
+SIX_PANEL_EDITIONS = {
+    "2026-07": {
+        "panel_layout": "july-2026-six-panel", "report_url": JULY_REPORT_URL, "report_sha256": JULY_REPORT_SHA256,
+        "pdf_pages": 144, "identity_pages": range(20, 25), "detached_label": "Single Family Dwellin",
+    },
+    "2026-08": {
+        "panel_layout": "august-2026-six-panel",
+        "report_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/august-2026.pdf",
+        "report_sha256": "3bad1ba1d05ce966ef1a1aa0f2d99d71eb7ac42fa1df34a233e5381d8cb1bb2c",
+        "pdf_pages": 138, "identity_pages": range(20, 24), "detached_label": "Single Family Dwe",
+    },
+}
 REVIEWED_PAGE = 16
 SCOPE = "New single-family dwelling"
 
 
-def reviewed_new_residential_use(description, structure_type=None):
+def reviewed_new_residential_use(description, structure_type=None, *, july_lot_prefix=False):
     """Classify a primary building only when the reviewed work text supports it."""
     text = ' '.join(str(description or '').upper().split())
     if re.search(r'FIRE\s*WALL|\bREVISION\b|\bPLAN\s+MOD|OCCUPANCY GROUP|\bMANUAL J\b|\bFEE\b', text):
@@ -39,7 +51,9 @@ def reviewed_new_residential_use(description, structure_type=None):
         return "multifamily"
     explicit_detached = (structure_type == "Single Family Dwelling"
                          and text.startswith("RESIDENTIAL NEW CONSTRUCTION "))
-    if not explicit_detached and not re.match(r'^NEW (?:SFD|SINGLE FAMILY DWELLING|TOWN\s*(?:HOME|HOUSE))\b', text):
+    lot_first_detached = (july_lot_prefix and structure_type == "Single Family Dwelling"
+                          and re.fullmatch(r"[0-9]+-[0-9]+ .+ - NEW SINGLE FAMILY DWELLING", text))
+    if not explicit_detached and not lot_first_detached and not re.match(r'^NEW (?:SFD|SINGLE FAMILY DWELLING|TOWN\s*(?:HOME|HOUSE))\b', text):
         return None
     # Some City rows say NEW SFD in the description and identify Townhome
     # explicitly in the separate Structure Type column.
@@ -290,11 +304,11 @@ def _reviewed_edition(path, generated):
     if observed > generated:
         return None
 
-    panel_layout = review.get("panel_layout")
-    august = panel_layout == AUGUST_PANEL_LAYOUT
-    if (review["edition"] == "2026-08" or panel_layout is not None) and (not august or (
-            review["edition"], review["report_url"], review["report_sha256"], review["pdf_pages"]
-    ) != ("2026-08", AUGUST_REPORT_URL, AUGUST_REPORT_SHA256, 138)):
+    july = review["edition"] == "2026-07"
+    six_panel = SIX_PANEL_EDITIONS.get(review["edition"])
+    layout_fields = ("panel_layout", "report_url", "report_sha256", "pdf_pages")
+    if ((six_panel and any(review.get(field) != six_panel[field] for field in layout_fields))
+            or (six_panel is None and review.get("panel_layout") is not None)):
         raise ValueError("Caldwell reviewed edition panel layout does not match its official source.")
 
     accepted = {}
@@ -305,7 +319,7 @@ def _reviewed_edition(path, generated):
         publisher_scope = section["source_type"], section["source_subtype"]
         primary = publisher_scope == ("Residential Permit", "New Construction")
         if (publisher_scope in sections or (not primary and publisher_scope not in SECONDARY_SCOPES)
-                or (august and not primary)):
+                or (six_panel and not primary)):
             raise ValueError("Caldwell reviewed edition section is duplicate or unsupported.")
         sections.add(publisher_scope)
         totals = [0, 0, 0, Decimal(0), Decimal(0)]
@@ -314,7 +328,8 @@ def _reviewed_edition(path, generated):
             status, issued_date = row["status"], row["issue_date"]
             if status == "Issued" and isinstance(issued_date, str):
                 reported_date = date.fromisoformat(issued_date)
-            elif (status == "Under Review" and issued_date is None and row.get("withheld_reason")
+            elif ((status == "Under Review" or (july and status == "Approved"))
+                  and issued_date is None and row.get("withheld_reason")
                   and row.get("withheld_kind") == "non_issued_status"):
                 reported_date = date.fromisoformat(row["reported_issue_column_date"])
             else:
@@ -333,12 +348,12 @@ def _reviewed_edition(path, generated):
                     or (contractor is not None and not 0 < len(contractor.strip()) <= 240)):
                 raise ValueError("Caldwell reviewed edition row failed source validation.")
             panels = row.get("evidence_panels")
-            if august:
+            if six_panel:
                 span = review["pdf_pages"] // 6
                 expected = {"address": page + span, "description": page + 2 * span, "status": page + 3 * span,
                             "contractor_units": page + 4 * span, "issue": page + 5 * span}
-                if not 20 <= page <= 23 or panels != expected:
-                    raise ValueError("Caldwell August evidence panels are out of sequence.")
+                if page not in six_panel["identity_pages"] or panels != expected:
+                    raise ValueError("Caldwell reviewed six-panel evidence is out of sequence.")
             elif panels is not None:
                 panel_span, remainder = divmod(review["pdf_pages"], 5)
                 expected = {"description": page + panel_span, "status": page + 2 * panel_span,
@@ -352,15 +367,15 @@ def _reviewed_edition(path, generated):
                 continue
             structure_type = row["source_structure_type"]
             printed_structure = None
-            if august:
+            if six_panel:
                 printed_structure = structure_type
-                if structure_type == "Single Family Dwe":
+                if structure_type == six_panel["detached_label"]:
                     structure_type = "Single Family Dwelling"
                 elif structure_type != "Townhome":
-                    raise ValueError("Caldwell August issued building use lacks a readable structure label.")
+                    raise ValueError("Caldwell issued building use lacks a readable structure label.")
             design = row.get("matched_design_review")
             if primary:
-                use = reviewed_new_residential_use(description, structure_type)
+                use = reviewed_new_residential_use(description, structure_type, july_lot_prefix=july)
                 required_units = 2 if use == "multifamily" else 1
                 scope = (use, "new_construction") if use and units == required_units and area > 0 and not design else None
             elif design:
