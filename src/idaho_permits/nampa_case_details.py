@@ -1,0 +1,95 @@
+"""Preserve separately reviewed facts for two matched Nampa permit cases."""
+from datetime import datetime
+from decimal import Decimal
+import json
+from pathlib import Path
+import re
+from urllib.parse import urlsplit
+
+from .collectors.nampa_commercial import REVIEWED_CONTROLS, REVIEWED_SOURCE, REVIEWED_WINDOW, _issued_progress
+from .progress import _evidence, _iso_date, _optional_fields, _parties, _text
+
+
+ARCHIVE = Path('data/nampa-reviewed-commercial-case-details.json')
+CASE_SOURCE = 'City of Nampa Civic Access permit detail'
+COMPANY_ROLES = {
+    'Agency to Notify': 'agency_to_notify',
+    'Applicant': 'applicant',
+    'Architect': 'architect',
+    'Civil Engineer': 'civil_engineer',
+    'Foreman': 'foreman',
+    'Landscape Architect': 'landscape_architect',
+    'Owner 1': 'owner',
+    'Registered Building Contractor': 'contractor',
+    'Structural Engineer': 'structural_engineer',
+    'Tenant': 'tenant',
+}
+
+
+def _verified_facts(case, reviewed_at):
+    number, url = case['permit_id'], case['source_url']
+    issue, kind, status = case['issue_date'], case['permit_type'], case['reported_status']
+    _issued_progress({'id': number, 'type': kind, 'issued': issue, 'url': url, 'status': status},
+                     kind, *REVIEWED_WINDOW)
+    identity = (number, issue, kind, urlsplit(url).fragment.lower())
+    if identity not in {control[:4] for control in REVIEWED_CONTROLS} or status != 'Issued':
+        raise ValueError('Nampa detail case differs from its previously verified issuance')
+    applied = _iso_date(case['applied_date'])
+    expires = _iso_date(case['expiration_date'])
+    if not applied or not expires or not applied <= issue <= expires:
+        raise ValueError('Nampa detail case dates are inconsistent')
+    valuation = case['reported_valuation']
+    if not isinstance(valuation, str) or not re.fullmatch(r'\$[0-9]{1,3}(?:,[0-9]{3})*\.[0-9]{2}', valuation):
+        raise ValueError('Nampa detail case valuation must preserve the City display')
+    address = _text(case['address'], max_length=512)
+    description = _text(case['description'])
+    source = dict(source_name=CASE_SOURCE, source_url=url, basis='source_reported')
+    details = _optional_fields(dict(address=address, valuation=float(Decimal(valuation[1:].replace(',', ''))),
+                                    field_evidence={'address': source, 'valuation': source}))
+    parties = _parties([
+        dict(name=party['name'], role=COMPANY_ROLES[party['source_role']],
+             source_role=party['source_role'], source_url=url)
+        for party in case['companies']
+    ])
+    evidence = _evidence(dict(site_address=address, parcel_number=case['parcel_number'],
+                              reported_applied_date=applied, reported_expiration_date=expires,
+                              reported_case_status=status, reported_valuation=valuation,
+                              case_details_reviewed_at=reviewed_at))
+    return f'ID:NAMPA:{number}', issue, url, description, details, parties, evidence
+
+
+def enrich_reviewed_nampa_cases(root, progress, generated_at):
+    """Fill facts on the two retained case identities without adding observations or events."""
+    path = root / ARCHIVE
+    if not path.is_file():
+        return
+    archive = json.loads(path.read_text(encoding='utf-8'))
+    reviewed_at = archive['reviewed_at']
+    reviewed = datetime.fromisoformat(reviewed_at)
+    if reviewed.utcoffset() is None:
+        raise ValueError('Nampa detail review requires a timezone')
+    if reviewed > datetime.fromisoformat(generated_at):
+        return
+
+    facts = [_verified_facts(case, reviewed_at) for case in archive['cases']]
+    keys = {case[0] for case in facts}
+    if len(facts) != len(REVIEWED_CONTROLS) or keys != {f'ID:NAMPA:{case[0]}' for case in REVIEWED_CONTROLS}:
+        raise ValueError('Nampa detail review must cover exactly the two reviewed cases')
+    for key, issue, url, description, details, parties, evidence in facts:
+        record = progress.permits.get(key)
+        if (not record or record['record_kind'] != 'building_permit' or record['source_name'] != REVIEWED_SOURCE
+                or record['issue_date'] != issue or record['source_url'] != url):
+            continue
+        if not record.get('project_name'):
+            record['project_name'] = description
+        field_evidence = dict(record.get('field_evidence', {}))
+        for field in ('address', 'valuation'):
+            if record.get(field) is None:
+                record[field] = details[field]
+                field_evidence[field] = details['field_evidence'][field]
+        if field_evidence:
+            record['field_evidence'] = field_evidence
+        record['source_evidence'] = {**evidence, **record['source_evidence']}
+        record['named_parties'] = record['named_parties'] + [
+            party for party in parties if party not in record['named_parties']
+        ]

@@ -37,12 +37,16 @@ AGENDA_EVIDENCE = {
     'Bonner County': BONNER_AGENDA_URL,
 }
 PARTY_ROLES = {'owner', 'developer', 'builder', 'general_contractor', 'contractor',
-               'licensed_professional', 'framing_contractor', 'manufacturer'}
+               'licensed_professional', 'framing_contractor', 'manufacturer', 'agency_to_notify',
+               'applicant', 'architect', 'civil_engineer', 'foreman', 'landscape_architect',
+               'structural_engineer', 'tenant'}
 SOURCE_EVIDENCE_FIELDS = {'BP_ReceivedDate', 'BP_Building_Review_Result', 'BP_Building_Review_ResultDate',
                           'PemitIssued', 'PermitIssuedDate', 'BP_DateClosed', 'pdf_page', 'pdf_sha256', 'permit_type',
                           'application_complete_date', 'site_address', 'BP_SubType', 'BP_Classficiation',
                           'caldwell_report_type', 'caldwell_report_subtype', 'caldwell_reported_units',
-                          'caldwell_reported_square_feet', 'caldwell_original_description'}
+                          'caldwell_reported_square_feet', 'caldwell_original_description',
+                          'parcel_number', 'reported_applied_date', 'reported_expiration_date',
+                          'reported_case_status', 'reported_valuation', 'case_details_reviewed_at'}
 DETAIL_FIELDS = ('address', 'units', 'valuation')
 JOBSITE_FIELDS = ('city', 'county', 'jobsite_area', 'geography_source_url')
 FIELD_BASES = {'exact_opportunity_match', 'source_reported'}

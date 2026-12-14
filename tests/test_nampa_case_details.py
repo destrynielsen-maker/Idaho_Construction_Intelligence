@@ -1,0 +1,83 @@
+import csv
+from copy import deepcopy
+import json
+from pathlib import Path
+from tempfile import TemporaryDirectory
+import unittest
+
+from idaho_permits.collectors.nampa_commercial import apply_reviewed_nampa_commercial
+from idaho_permits.nampa_case_details import enrich_reviewed_nampa_cases
+from idaho_permits.progress import PermitProgress
+
+
+REPO = Path(__file__).resolve().parents[1]
+REVIEW = '2026-12-14T02:28:49+00:00'
+SHELL = 'ID:NAMPA:COM-05001-2025'
+COMPLETE = 'ID:NAMPA:COM-05552-2026'
+ORIGINAL_FIELDS = ('issue_date', 'issued_flag', 'stage', 'received_date', 'source_status', 'source_status_url',
+                   'first_observed_at', 'last_observed_at', 'changes')
+
+
+class NampaCaseDetailsTest(unittest.TestCase):
+    def test_accepted_case_facts_preserve_milestones_across_restore(self):
+        progress = PermitProgress()
+        status = apply_reviewed_nampa_commercial(REPO, progress, REVIEW)
+        before = deepcopy(progress.permits)
+        enrich_reviewed_nampa_cases(REPO, progress, '2026-12-14T02:28:48+00:00')
+        self.assertEqual(progress.permits, before)
+        enrich_reviewed_nampa_cases(REPO, progress, REVIEW)
+        self.assertEqual(list(progress.permits), list(before))
+        for key, record in progress.permits.items():
+            self.assertEqual({k: record[k] for k in ORIGINAL_FIELDS}, {k: before[key][k] for k in ORIGINAL_FIELDS})
+            self.assertEqual(record['field_evidence']['address']['source_url'], before[key]['source_url'])
+            self.assertEqual(record['field_evidence']['valuation']['basis'], 'source_reported')
+        shell, complete = progress.permits[SHELL], progress.permits[COMPLETE]
+        self.assertEqual((shell['project_name'], shell['address'], shell['valuation']),
+                         ('Cherry Business Center #4 Building "C"', '17159 N Figjam Ave, Nampa, ID 83687', 2126440))
+        self.assertEqual((complete['project_name'], complete['address'], complete['valuation']),
+                         ('Nova Auto Group', '2450 W Karcher Rd, Nampa, ID 83651', 250000))
+        self.assertEqual((len(shell['named_parties']), len(complete['named_parties'])), (9, 7))
+        self.assertIn(('Straight-Line Building Solutions, LLC', 'contractor', 'Registered Building Contractor'),
+                      [(row['name'], row['role'], row['source_role']) for row in shell['named_parties']])
+        self.assertEqual([(row['role'], row['source_role']) for row in complete['named_parties']
+                          if row['name'] == 'Idaho Contracting Experts'], [('agency_to_notify', 'Agency to Notify')])
+        self.assertEqual(shell['source_evidence']['reported_applied_date'], '2025-08-12')
+        self.assertEqual(complete['source_evidence']['reported_expiration_date'], '2027-06-07')
+        self.assertEqual((shell['source_evidence']['parcel_number'], complete['source_evidence']['parcel_number']),
+                         ('R3085601000', 'R2445600700'))
+
+        from idaho_permits.progress_exports import write_progress_exports
+        from idaho_permits.reporting import reporting_report
+
+        with TemporaryDirectory() as directory:
+            root = Path(directory)
+            public = root / 'public'
+            data = public / 'data'
+            canonical = root / 'history.json'
+            progress.save(canonical, data / 'permit-progress.json')
+            restored = PermitProgress.load(canonical)
+            enrich_reviewed_nampa_cases(REPO, restored, '2026-12-15T01:00:00+00:00')
+            self.assertEqual((restored.permits, restored.sources), (progress.permits, progress.sources))
+            (data / 'sources.json').write_text('{}', encoding='utf-8')
+            report = reporting_report([status], {}, [], set(), {}, REVIEW)
+            write_progress_exports(public, restored, [status], report, REVIEW)
+            self.assertEqual(json.loads((data / 'permit-events.json').read_text(encoding='utf-8'))['events'], [])
+            for filename in ('permit-progress.csv', 'scout-nampa.csv'):
+                with (data / filename).open(newline='', encoding='utf-8') as stream:
+                    rows = {record['key']: record for record in csv.DictReader(stream)}
+                self.assertEqual(set(rows), {SHELL, COMPLETE})
+                self.assertEqual(rows[SHELL]['address'], shell['address'])
+                self.assertEqual(float(rows[COMPLETE]['valuation']), complete['valuation'])
+                self.assertEqual(json.loads(rows[COMPLETE]['named_parties']), complete['named_parties'])
+
+    def test_matched_review_does_not_replace_stronger_values_or_create_missing_records(self):
+        progress = PermitProgress()
+        enrich_reviewed_nampa_cases(REPO, progress, REVIEW)
+        self.assertEqual(progress.permits, {})
+        apply_reviewed_nampa_commercial(REPO, progress, REVIEW)
+        progress.permits[SHELL]['address'] = 'Manually confirmed jobsite'
+        progress.permits[COMPLETE]['issue_date'] = '2026-11-19'
+        conflict = deepcopy(progress.permits[COMPLETE])
+        enrich_reviewed_nampa_cases(REPO, progress, REVIEW)
+        self.assertEqual(progress.permits[SHELL]['address'], 'Manually confirmed jobsite')
+        self.assertEqual(progress.permits[COMPLETE], conflict)
