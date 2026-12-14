@@ -74,8 +74,8 @@ class CaldwellEditionTest(TestCase):
                              Counter(accessory_structure=7, repair=3, tenant_improvement=2, addition=1,
                                      remodel_alteration=1, trade_work=2, utility_structure=2, new_construction=1))
             before_replay = dict(progress.permits)
-            next_day = (datetime.fromisoformat(NOW) + timedelta(days=1)).isoformat()
-            self.assertEqual(apply_reviewed_caldwell(ROOT, opportunities, progress, next_day), current)
+            later = (datetime.fromisoformat(NOW) + timedelta(seconds=1)).isoformat()
+            self.assertEqual(apply_reviewed_caldwell(ROOT, opportunities, progress, later), current)
             self.assertEqual(progress.permits, before_replay)
 
     def test_mismatched_printed_section_or_conflicting_id_fails_before_mutation(self):

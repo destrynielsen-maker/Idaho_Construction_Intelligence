@@ -20,6 +20,7 @@ from .collectors.meridian_gis import COLLECTOR as MERIDIAN_GIS_COLLECTOR
 from .collectors.nampa_commercial import (
     COLLECTOR as NAMPA_COMMERCIAL_COLLECTOR, REVIEWED_COLLECTOR as NAMPA_COMMERCIAL_REVIEWED,
 )
+from .collectors.nampa_css import REVIEWED_COLLECTOR as NAMPA_RESIDENTIAL_REVIEWED
 from .collectors.twin_falls_city_gis import COLLECTOR as TWIN_FALLS_GIS, SOURCE as TWIN_FALLS_GIS_SOURCE
 from .collectors.valley_county import ISSUER as VALLEY_COUNTY
 
@@ -50,6 +51,8 @@ SOURCES = {
     'Nampa': ('nampa', 'Nampa', 'issued', {'Nampa weekly permit activity report','Nampa permit report'}),
     NAMPA_COMMERCIAL_COLLECTOR: ('nampa-commercial-issued', 'City of Nampa commercial permits', 'issued', set()),
     NAMPA_COMMERCIAL_REVIEWED: ('nampa-reviewed-commercial-issues', 'City of Nampa reviewed commercial permits',
+                                'issued', set()),
+    NAMPA_RESIDENTIAL_REVIEWED: ('nampa-reviewed-residential-issues', 'City of Nampa reviewed detached homes',
                                 'issued', set()),
     'Garden City': ('garden-city', 'Garden City', 'issued', {'Garden City issued building permit CSV'}),
     'Hailey': ('hailey', 'Hailey', 'issued', {'City of Hailey detailed issued building permit report'}),
@@ -189,7 +192,7 @@ def reporting_report(statuses, observations, permits, original_ids, previous, no
             continue
         ident,label,kind,source_names=SOURCES[name]
         if name in {CALDWELL_REVIEWED, FRUITLAND, BONNER, POST_FALLS_MAPLEWOOD, NAMPA_COMMERCIAL_REVIEWED,
-                    TETONIA_PINNACLE, CALDWELL_PLANNING}:
+                    NAMPA_RESIDENTIAL_REVIEWED, TETONIA_PINNACLE, CALDWELL_PLANNING}:
             date_field = 'latest_planning_date' if kind == 'planning' else 'latest_issued_date'
             official_date = validated(status[date_field], today)
             reviewed = status['manual_review_at']

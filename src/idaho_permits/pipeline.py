@@ -38,6 +38,7 @@ from .collectors.nampa_commercial import (
     COLLECTOR as NAMPA_COMMERCIAL_COLLECTOR, ISSUER as NAMPA_ISSUER,
     SOURCE as NAMPA_COMMERCIAL_SOURCE, NampaCommercialCollector, apply_reviewed_nampa_commercial,
 )
+from .collectors.nampa_css import apply_reviewed_nampa_residential
 from .collectors.post_falls import PostFallsPermitCollector
 from .collectors.post_falls_maplewood_reviewed import apply_reviewed_maplewood_planning
 from .collectors.post_falls_reports import (
@@ -291,6 +292,8 @@ def run(root: Path):
         statuses.append(maplewood_status)
     if nampa_review_status := apply_reviewed_nampa_commercial(root, progress, now):
         statuses.append(nampa_review_status)
+    if nampa_residential_status := apply_reviewed_nampa_residential(root, progress, now):
+        statuses.append(nampa_residential_status)
     enrich_reviewed_nampa_cases(root, progress, now)
     if tetonia_status := apply_reviewed_tetonia_planning(root, progress, now):
         statuses.append(tetonia_status)

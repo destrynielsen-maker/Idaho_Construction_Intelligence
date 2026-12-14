@@ -49,6 +49,17 @@ On recovery, validate all accepted issue dates against the requested window and
 deduplicate by permit key. Recovery is fixture-tested, not live-confirmed.
 
 
+### Nampa reviewed residential history
+
+The November 9–15 and November 16–22 Civic Access issue-date searches returned
+25 and 7 entries. The reviewed snapshot includes 24 and 7 exact official case
+details for issued new detached homes. One unavailable detail remains unresolved.
+The snapshot adds building-ledger history with case evidence and the portal's
+registered contractor company. It does not contribute to opportunity ranking or
+RSS, represent a rolling refresh, or establish permit scope beyond those cases.
+Search by issue date on the existing public Civic Access portal. The weekly
+residential fallback reports its own freshness and coverage.
+
 ### Eagle and Nampa collector scope
 - Eagle: ingest new identities only from the official iWorQ listing/detail path and only with an explicitly labeled issue date, never a generic listing or application date. Keep existing Eagle rows in their existing history and publication paths even if a new detail response disagrees. Any correction/removal of historical leads is separate. An unavailable portal is not evidence of zero permits.
 - Nampa: use City Permit Activity Type PDFs with matching issue-report periods and in-period dates. A City-linked fallback can still be stale. Contractor organization requires a single explicit registered-building-contractor/Associated Company pairing, not the applicant or owner or independent GC verification. Permit history and first-seen timestamps are retained.

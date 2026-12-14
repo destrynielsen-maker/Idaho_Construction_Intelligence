@@ -17,6 +17,10 @@ NAME = 'City of Nampa Civic Access'
 RESIDENTIAL_RESULT_LIMIT = 50
 SEARCH_TYPE = 'Residential (New Single Family Dwelling, Townhouse, and/or Duplex)'
 PROBE = Path(__file__).resolve().parents[3] / 'scripts/nampa_guest_preview/probe.cjs'
+REVIEWED_ARCHIVE = 'data/nampa-reviewed-residential-2026-11.json'
+REVIEWED_COLLECTOR = 'Nampa reviewed November new detached homes'
+REVIEWED_SOURCE = 'Nampa Civic Access reviewed November new detached homes'
+REVIEWED_VERSION = 'nampa-civic-access-reviewed-detached-v1'
 
 def enabled():
     return os.getenv('NAMPA_CSS_FALLBACK') == '1'
@@ -77,6 +81,55 @@ def parse_batch(payload, lo, hi):
                                   source_role=permit.raw.get('contractor_role')) for permit in permits],
         progress_complete=unavailable == 0, progress_coverage_start=lo.isoformat(),
         progress_source_name='Nampa Civic Access (issued new dwellings only)')
+
+def apply_reviewed_nampa_residential(root, progress, generated_at):
+    """Replay the reviewed November cases in the building ledger only."""
+    path = root / REVIEWED_ARCHIVE
+    if not path.is_file():
+        return None
+    archive = json.loads(path.read_text(encoding='utf-8'))
+    reviewed = archive['reviewed_at']
+    if datetime.fromisoformat(generated_at) < datetime.fromisoformat(reviewed):
+        return None
+
+    batches = []
+    prior_end = None
+    for window in archive['windows']:
+        lo = date.fromisoformat(window['period']['lo'])
+        hi = date.fromisoformat(window['period']['hi'])
+        if hi != lo + timedelta(days=6) or (prior_end is not None and lo <= prior_end):
+            raise ValueError('Reviewed Nampa windows must be ordered, separate seven-day issue searches')
+        batches.append(parse_batch(window, lo, hi))
+        prior_end = hi
+
+    records = {}
+    links = set()
+    for batch in batches:
+        for permit in batch.permits:
+            if (permit.permit_type != 'New single-family dwelling' or permit.status != 'Issued'
+                    or permit.key in records or permit.source_url in links):
+                raise ValueError('Reviewed Nampa case is duplicated or lacks detached-home issuance evidence')
+            row = issued_progress(permit, evidence_version=REVIEWED_VERSION, party_role='contractor',
+                                  source_role=permit.raw.get('contractor_role'))
+            row['source_evidence']['permit_type'] = permit.permit_type
+            records[permit.key] = row
+            links.add(permit.source_url)
+
+    latest = max(row['issue_date'] for row in records.values())
+    new_rows = [row for key, row in records.items() if key not in progress.permits]
+    if new_rows:
+        progress.observe(REVIEWED_SOURCE, SITE + '#/search', new_rows, reviewed,
+                         latest_official_record_date=latest)
+    retained = sum(progress.permits[key]['source_name'] == REVIEWED_SOURCE for key in records)
+    return dict(source=REVIEWED_COLLECTOR, source_url=SITE + '#/search', status='manual',
+                manual_review_at=reviewed, last_attempt_at=reviewed, latest_issued_date=latest,
+                records_seen=len(records), qualifying_records=0, progress_retained_records=retained,
+                progress_issuer='Nampa', progress_source_name=REVIEWED_SOURCE, progress_only=True,
+                progress_complete=False,
+                note='Reviewed November 9–22 Civic Access issue windows. Verified 31 of 32 search results '
+                     'as new detached homes. One case detail was unavailable. The rolling residential '
+                     'collector reports its own coverage and freshness.')
+
 
 def collect_css(today=None):
     hi = today or datetime.now(ZoneInfo('America/Boise')).date()

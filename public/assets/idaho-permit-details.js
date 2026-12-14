@@ -105,6 +105,18 @@
     const designReview = progress?.source_evidence?.caldwell_design_review_case;
     const designReviewUrl = safe(progress?.source_evidence?.caldwell_design_review_url);
     const documents = [...(caseEvidence?.documents || [])];
+    const issuePanel = safe(progress?.source_evidence?.caldwell_report_issue_url);
+    if (issuePanel) {
+      const panels = [
+        ['City report · scope', progress.source_evidence.caldwell_report_description_url],
+        ['City report · status and contractor', progress.source_status_url],
+        ['City report · issue date, units and valuation', issuePanel],
+      ];
+      for (const [label, url] of panels) {
+        const sourceUrl = safe(url);
+        if (sourceUrl) documents.push({label, source_url: sourceUrl});
+      }
+    }
     if (designReview && designReviewUrl) {
       documents.push({label: `City design review ${designReview}`, source_url: designReviewUrl});
     }
@@ -135,6 +147,7 @@
           ['Work scope', window.IdahoDashboardRecords.workScopeLabels[facts.work_scope]],
         ] : []),
         ['Unit-count source', facts?.units == null ? null : facts?.units_origin],
+        ['Reported square footage', issuePanel && progress?.source_evidence?.caldwell_reported_square_feet],
         ['Reported valuation source', facts?.valuation_origin],
         ['Verified issue date', verified], ['Application received', progress?.received_date || raw.received_date],
         ['Review result', progress?.review_result], ['Review date', progress?.review_date], ['Closed date', progress?.closed_date],
