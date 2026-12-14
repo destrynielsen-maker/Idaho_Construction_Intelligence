@@ -1,5 +1,5 @@
 {
-  "reviewed_at": "2026-12-14T05:33:30+00:00",
+  "reviewed_at": "2026-12-14T06:02:32.250Z",
   "windows": [
     {
       "scope": "Residential (New Single Family Dwelling, Townhouse, and/or Duplex)",
@@ -7,7 +7,7 @@
         "lo": "2026-11-09",
         "hi": "2026-11-15"
       },
-      "count": 24,
+      "count": 25,
       "observedCount": 25,
       "rows": [
         {
@@ -249,9 +249,19 @@
           "address": "7665 E Myrtle Beach Dr Nampa ID 83687",
           "description": "NEW SFD LT10 BLK10 CHERRY GROVE #5",
           "contractor": "KB Home Idaho LLC"
+        },
+        {
+          "id": "RES-18965-2026",
+          "url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/3515440f-f215-4ab7-9219-8ec50ef72330",
+          "issued": "2026-11-12",
+          "status": "Issued",
+          "type": "Residential (New Single Family Dwelling, Townhouse, and/or Duplex)",
+          "address": "4001 S Harvest Creek Way Nampa ID 83686",
+          "description": "NEW SFD LT25 BLK 03 HARVEST CREEK",
+          "contractor": "Hayden Homes Idaho LLC"
         }
       ],
-      "detailUnavailable": 1
+      "detailUnavailable": 0
     },
     {
       "scope": "Residential (New Single Family Dwelling, Townhouse, and/or Duplex)",

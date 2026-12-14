@@ -127,9 +127,9 @@ def apply_reviewed_nampa_residential(root, progress, generated_at):
                 records_seen=len(records), qualifying_records=0, progress_retained_records=retained,
                 progress_issuer='Nampa', progress_source_name=REVIEWED_SOURCE, progress_only=True,
                 progress_complete=False,
-                note='Reviewed November 9–22 Civic Access issue windows. Verified 31 of 32 search results '
-                     'as new detached homes. One case detail was unavailable. The rolling residential '
-                     'collector reports its own coverage and freshness.')
+                note='Reviewed November 9–22 Civic Access issue windows. All 32 returned cases were '
+                     'verified as issued new detached homes. The rolling residential collector reports '
+                     'its own coverage and freshness.')
 
 
 def collect_css(today=None):

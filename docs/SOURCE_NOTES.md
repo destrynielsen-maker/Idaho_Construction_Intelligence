@@ -52,8 +52,8 @@ deduplicate by permit key. Recovery is fixture-tested, not live-confirmed.
 ### Nampa reviewed residential history
 
 The November 9–15 and November 16–22 Civic Access issue-date searches returned
-25 and 7 entries. The reviewed snapshot includes 24 and 7 exact official case
-details for issued new detached homes. One unavailable detail remains unresolved.
+25 and 7 entries. The reviewed snapshot reconciles all 32 exact official case
+details for issued new detached homes.
 Permit Progress and the bounded issued-building readers carry these archived
 records, exact case links and the portal's registered contractor company.
 Search by issue date through the [City's Civic Access portal link](https://www.cityofnampa.us/1508/Online-Permits).

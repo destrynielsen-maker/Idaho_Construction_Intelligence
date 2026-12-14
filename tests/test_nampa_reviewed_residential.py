@@ -15,15 +15,15 @@ from idaho_permits.reporting import reporting_report
 
 
 ROOT = Path(__file__).resolve().parents[1]
-AFTER_REVIEW = '2026-12-14T06:00:00+00:00'
+AFTER_REVIEW = '2026-12-14T06:15:00+00:00'
 
 
 class NampaReviewedResidentialTests(unittest.TestCase):
     def test_replay_preserves_existing_state_and_exposes_verified_facts(self):
         archive = json.loads((ROOT / REVIEWED_ARCHIVE).read_text(encoding='utf-8'))
         expected = {'ID:NAMPA:' + row['id']: row for window in archive['windows'] for row in window['rows']}
-        self.assertEqual((len(expected), sum(w['observedCount'] for w in archive['windows'])), (31, 32))
-        self.assertEqual(sum(w.get('detailUnavailable', 0) for w in archive['windows']), 1)
+        self.assertEqual((len(expected), sum(w['observedCount'] for w in archive['windows'])), (32, 32))
+        self.assertEqual(sum(w.get('detailUnavailable', 0) for w in archive['windows']), 0)
 
         progress = PermitProgress()
         prior_key = 'ID:NAMPA:RES-19071-2026'
@@ -41,7 +41,7 @@ class NampaReviewedResidentialTests(unittest.TestCase):
         with patch('idaho_permits.collectors.nampa_css.subprocess.run', side_effect=AssertionError('Unexpected live pull')):
             status = apply_reviewed_nampa_residential(ROOT, progress, AFTER_REVIEW)
             self.assertEqual((status['records_seen'], status['progress_retained_records'],
-                              status['qualifying_records'], status['status']), (31, 30, 0, 'manual'))
+                              status['qualifying_records'], status['status']), (32, 31, 0, 'manual'))
             self.assertEqual(set(progress.permits), set(expected))
             self.assertEqual(progress.permits[prior_key], prior)
             self.assertEqual(progress.sources[('ID', 'NAMPA', live_source)], prior_source)
