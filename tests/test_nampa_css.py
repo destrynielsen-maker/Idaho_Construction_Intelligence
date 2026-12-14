@@ -1,10 +1,11 @@
 import os
+import subprocess
 from datetime import date
 from types import SimpleNamespace
 import unittest
 from unittest.mock import patch
 from idaho_permits.collectors.base import CollectorResult
-from idaho_permits.collectors.nampa_css import parse_batch, collect_css, SEARCH_TYPE, SITE
+from idaho_permits.collectors.nampa_css import CivicAccessError, parse_batch, collect_css, SEARCH_TYPE, SITE
 from idaho_permits.classify import classify_permit
 
 LO,HI=date(2026,11,23),date(2026,11,27)
@@ -79,6 +80,63 @@ class NampaCSSTest(unittest.TestCase):
         historical=CollectorResult('Nampa','https://www.cityofnampa.us',[],'old',status='stale')
         with patch.dict(os.environ,{'NAMPA_CSS_FALLBACK':'1'}),patch.object(NampaPermitCollector,'_collect_pdf',return_value=historical),patch('idaho_permits.collectors.nampa_css.collect_css',side_effect=RuntimeError):
             self.assertIs(NampaPermitCollector().collect(),historical)
+
+    def test_only_the_rolling_collector_accepts_an_explicit_reconciled_empty_result(self):
+        import json
+
+        empty = fixture()
+        empty.update(count=0, observedCount=0, detailUnavailable=0, rows=[], emptyResult=True)
+        with self.assertRaises(ValueError):
+            parse_batch(empty, LO, HI)
+        for invalid in (
+            dict(emptyResult=False), dict(count=False), dict(observedCount=1),
+            dict(detailUnavailable=1), dict(rows=fixture()['rows']),
+        ):
+            with self.subTest(invalid=invalid), self.assertRaises(ValueError):
+                parse_batch(dict(empty, **invalid), LO, HI, allow_empty=True)
+        missing_marker = dict(empty)
+        del missing_marker['emptyResult']
+        with self.assertRaises(ValueError):
+            parse_batch(missing_marker, LO, HI, allow_empty=True)
+
+        empty['period']['lo'] = '2026-11-21'
+        with patch('idaho_permits.collectors.nampa_css.subprocess.run',
+                   return_value=SimpleNamespace(stdout=json.dumps(empty).encode())):
+            result = collect_css(HI)
+        self.assertEqual((result.status, result.permits, result.progress), ('degraded', [], []))
+        self.assertTrue(result.progress_complete)
+        self.assertIsNone(result.latest_issued_date)
+        self.assertEqual((result.progress_coverage_start, result.progress_coverage_end),
+                         ('2026-11-21', '2026-11-27'))
+
+    def test_reports_only_safe_browser_reasons(self):
+        cases = (
+            (b'provider-error', 'HTTP 5xx'),
+            (b'details-unavailable', 'no case details were verified'),
+            (b'access-restricted', 'public access restriction'),
+            (b'unverified-results', 'could not verify the public result set or case evidence'),
+            (b'browser-timeout', 'timed out before the public results could be verified'),
+            (b'unexpected private browser debug detail', 'without a recognized browser result'),
+        )
+        for stderr, note in cases:
+            with self.subTest(stderr=stderr), patch(
+                'idaho_permits.collectors.nampa_css.subprocess.run',
+                side_effect=subprocess.CalledProcessError(1, 'node', stderr=stderr),
+            ):
+                with self.assertRaisesRegex(CivicAccessError, note):
+                    collect_css(HI)
+
+    def test_keeps_failure_reason_when_weekly_pdf_is_unavailable(self):
+        from idaho_permits.collectors.nampa import NampaPermitCollector
+
+        with patch.dict(os.environ, {'NAMPA_CSS_FALLBACK': '1'}), patch.object(
+            NampaPermitCollector, '_collect_pdf', side_effect=RuntimeError,
+        ), patch(
+            'idaho_permits.collectors.nampa_css.collect_css',
+            side_effect=CivicAccessError('Civic Access fallback encountered a public access restriction'),
+        ):
+            with self.assertRaisesRegex(CivicAccessError, 'City weekly PDF unavailable; Civic Access fallback encountered a public access restriction'):
+                NampaPermitCollector().collect()
 
     def test_existing_path_untouched_without_opt_in(self):
         from idaho_permits.collectors.nampa import NampaPermitCollector

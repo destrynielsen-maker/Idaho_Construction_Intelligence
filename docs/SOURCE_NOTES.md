@@ -57,7 +57,10 @@ details for issued new detached homes.
 Permit Progress and the bounded issued-building readers carry these archived
 records, exact case links and the portal's registered contractor company.
 Search by issue date through the [City's Civic Access portal link](https://www.cityofnampa.us/1508/Online-Permits).
-The weekly residential fallback reports its own freshness and coverage.
+The weekly residential fallback reports its own freshness and coverage. An explicit,
+reconciled empty response advances only the searched new-dwelling window. An empty result
+that conflicts with an existing same-class official issue fails the collection. Provider
+errors, access restrictions, and unverifiable results retain the previous successful window.
 
 The reviewed commercial cases include the permit-reported scope of work and new building
 area. Nova Auto Group's permit links to the same-site City design review by exact address

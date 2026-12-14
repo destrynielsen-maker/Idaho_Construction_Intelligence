@@ -14,6 +14,7 @@ from ..models import Permit
 
 SITE = 'https://nampaid-energovpub.tylerhost.net/Apps/SelfService'
 NAME = 'City of Nampa Civic Access'
+PROGRESS_SOURCE = 'Nampa Civic Access (issued new dwellings only)'
 RESIDENTIAL_RESULT_LIMIT = 50
 SEARCH_TYPE = 'Residential (New Single Family Dwelling, Townhouse, and/or Duplex)'
 PROBE = Path(__file__).resolve().parents[3] / 'scripts/nampa_guest_preview/probe.cjs'
@@ -23,13 +24,36 @@ REVIEWED_SOURCE = 'Nampa Civic Access reviewed November new detached homes'
 REVIEWED_PORTAL_INDEX = 'https://www.cityofnampa.us/1508/Online-Permits'
 REVIEWED_VERSION = 'nampa-civic-access-reviewed-detached-v1'
 
+_BROWSER_FAILURES = {
+    b'access-restricted': 'encountered a public access restriction',
+    b'provider-error': 'encountered an HTTP 5xx response while verifying the public result',
+    b'browser-timeout': 'timed out before the public results could be verified',
+    b'details-unavailable': 'returned search records but no case details were verified',
+    b'unverified-results': 'could not verify the public result set or case evidence',
+}
+
+
+class CivicAccessError(RuntimeError):
+    """A sanitized collection failure suitable for source health."""
+
 def enabled():
     return os.getenv('NAMPA_CSS_FALLBACK') == '1'
 
-def parse_batch(payload, lo, hi):
+def parse_batch(payload, lo, hi, *, allow_empty=False):
     if payload.get('scope') != SEARCH_TYPE or payload.get('period') != {'lo':lo.isoformat(),'hi':hi.isoformat()}:
         raise ValueError('unverified Civic Access window')
     rows = payload.get('rows')
+    if 'emptyResult' in payload:
+        counts = (payload.get('count'), payload.get('observedCount'), payload.get('detailUnavailable'))
+        if (not allow_empty or payload['emptyResult'] is not True or rows != []
+                or not all(type(count) is int and count == 0 for count in counts)):
+            raise ValueError('Incomplete or contradictory Civic Access empty result')
+        note = f'No issued new-dwelling permits returned for {lo.isoformat()} through {hi.isoformat()}.'
+        return CollectorResult(
+            'Nampa', SITE+'#/search', [], note, status='degraded', report_period_end=hi.isoformat(),
+            progress=[], progress_complete=True, progress_source_name=PROGRESS_SOURCE,
+            progress_coverage_start=lo.isoformat(), progress_coverage_end=hi.isoformat(),
+        )
     if not isinstance(rows, list) or not 1 <= len(rows) <= RESIDENTIAL_RESULT_LIMIT or type(payload.get('count')) is not int or payload['count'] != len(rows):
         raise ValueError('incomplete Civic Access result set')
     observed = payload.get('observedCount', len(rows))
@@ -81,17 +105,16 @@ def parse_batch(payload, lo, hi):
         progress=[issued_progress(permit, evidence_version='nampa-civic-access-v1', party_role='contractor',
                                   source_role=permit.raw.get('contractor_role')) for permit in permits],
         progress_complete=unavailable == 0, progress_coverage_start=lo.isoformat(),
-        progress_source_name='Nampa Civic Access (issued new dwellings only)')
+        progress_source_name=PROGRESS_SOURCE)
 
-def apply_reviewed_nampa_residential(root, progress, generated_at):
-    """Replay the reviewed November cases in the building ledger only."""
+def _reviewed_residential_records(root, generated_at):
     path = root / REVIEWED_ARCHIVE
     if not path.is_file():
-        return None
+        return None, {}
     archive = json.loads(path.read_text(encoding='utf-8'))
     reviewed = archive['reviewed_at']
     if datetime.fromisoformat(generated_at) < datetime.fromisoformat(reviewed):
-        return None
+        return None, {}
 
     batches = []
     prior_end = None
@@ -116,6 +139,42 @@ def apply_reviewed_nampa_residential(root, progress, generated_at):
             records[permit.key] = row
             links.add(permit.source_url)
 
+    return reviewed, records
+
+
+def verify_empty_residential_window(result, retained_progress, retained_permits, root, generated_at):
+    start, end = result.progress_coverage_start, result.progress_coverage_end
+
+    def in_window(issue_date):
+        return issue_date is not None and start <= issue_date <= end
+
+    conflict = next((
+        row['permit_id'] for row in retained_progress
+        if row['state'] == 'ID' and row['issuer'] == 'Nampa' and row['record_kind'] == 'building_permit'
+        and row.get('source_name') in {PROGRESS_SOURCE, REVIEWED_SOURCE} and in_window(row.get('issue_date'))
+    ), None)
+    if conflict is None:
+        conflict = next((
+            permit.permit_number for permit in retained_permits
+            if permit.state == 'ID' and permit.jurisdiction == 'Nampa' and permit.source_name == NAME
+            and permit.raw.get('issue_date_verified') is True and in_window(permit.issued_date)
+        ), None)
+    if conflict is None:
+        _, reviewed_records = _reviewed_residential_records(root, generated_at)
+        conflict = next((
+            row['permit_id'] for row in reviewed_records.values() if in_window(row['issue_date'])
+        ), None)
+    if conflict is not None:
+        raise CivicAccessError(
+            f'Civic Access residential empty result for {start} through {end} conflicts with verified permit {conflict}'
+        )
+
+
+def apply_reviewed_nampa_residential(root, progress, generated_at):
+    """Replay the reviewed November cases in the building ledger only."""
+    reviewed, records = _reviewed_residential_records(root, generated_at)
+    if reviewed is None:
+        return None
     latest = max(row['issue_date'] for row in records.values())
     new_rows = [row for key, row in records.items() if key not in progress.permits]
     if new_rows:
@@ -140,6 +199,13 @@ def collect_css(today=None):
                                 timeout=150,capture_output=True,check=True)
         if not 1 <= len(result.stdout) <= 150000:
             raise ValueError('Civic Access output exceeded preview bounds')
-        return parse_batch(json.loads(result.stdout),lo,hi)
-    except (subprocess.SubprocessError, OSError, ValueError, TypeError, AttributeError) as e:
-        raise RuntimeError('Civic Access fallback did not return a verified batch') from e
+        return parse_batch(json.loads(result.stdout),lo,hi,allow_empty=True)
+    except subprocess.CalledProcessError as exc:
+        reason = _BROWSER_FAILURES.get((exc.stderr or b'').strip(), 'failed without a recognized browser result')
+        raise CivicAccessError(f'Civic Access fallback {reason}') from exc
+    except subprocess.TimeoutExpired as exc:
+        raise CivicAccessError('Civic Access fallback exceeded its collection time limit') from exc
+    except OSError as exc:
+        raise CivicAccessError('Civic Access fallback could not start the browser job') from exc
+    except (ValueError, TypeError, AttributeError) as exc:
+        raise CivicAccessError('Civic Access fallback did not return a verified batch') from exc

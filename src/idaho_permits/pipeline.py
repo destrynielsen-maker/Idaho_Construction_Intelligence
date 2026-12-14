@@ -38,7 +38,11 @@ from .collectors.nampa_commercial import (
     COLLECTOR as NAMPA_COMMERCIAL_COLLECTOR, ISSUER as NAMPA_ISSUER,
     SOURCE as NAMPA_COMMERCIAL_SOURCE, NampaCommercialCollector, apply_reviewed_nampa_commercial,
 )
-from .collectors.nampa_css import apply_reviewed_nampa_residential
+from .collectors.nampa_css import (
+    PROGRESS_SOURCE as NAMPA_RESIDENTIAL_SOURCE, SITE as NAMPA_CIVIC_ACCESS,
+    CivicAccessError, apply_reviewed_nampa_residential,
+    verify_empty_residential_window,
+)
 from .collectors.post_falls import PostFallsPermitCollector
 from .collectors.post_falls_maplewood_reviewed import apply_reviewed_maplewood_planning
 from .collectors.post_falls_reports import (
@@ -168,6 +172,12 @@ def run(root: Path):
         progress_kind = getattr(c, 'progress_kind', 'application')
         try:
             r=c.collect()
+            nampa_empty = (
+                c.name == NAMPA_ISSUER and r.progress_source_name == NAMPA_RESIDENTIAL_SOURCE
+                and r.progress_complete and r.progress == []
+            )
+            if nampa_empty:
+                verify_empty_residential_window(r, progress.permits.values(), existing.values(), root, now)
             event_date = _verify_progress_only(c.name, r, progress_kind) if progress_only else None
             # A current-only source observation is not a deletion instruction.
             # Omitted keys keep their historical row and last_seen timestamp;
@@ -256,6 +266,8 @@ def run(root: Path):
                         status['status'] = 'error'
                         status['note'] = status['progress_error']
                 else:
+                    if nampa_empty:
+                        status['progress_success_at'] = observed_at
                     if progress_only:
                         status['records_seen'] = len(r.progress)
                         status['progress_retained_records'] = sum(row['issuer'] == issuer and row['source_name'] == progress_source
@@ -275,8 +287,10 @@ def run(root: Path):
                 failure['progress_issuer'], failure['progress_source_name'] = SCOPED_PROGRESS_SOURCES[c.name]
             elif c.name == 'Eagle' and failure['source_url'] == EAGLE_REPORT_DIRECTORY:
                 failure['progress_issuer'], failure['progress_source_name'] = 'Eagle', EAGLE_REPORT_SOURCE
-            elif c.name == 'Nampa':
-                failure['progress_issuer'] = 'Nampa'
+            elif c.name == NAMPA_ISSUER:
+                failure['progress_issuer'] = NAMPA_ISSUER
+                if isinstance(e, CivicAccessError):
+                    failure.update(progress_source_name=NAMPA_RESIDENTIAL_SOURCE, source_url=NAMPA_CIVIC_ACCESS+'#/search')
             if progress_only:
                 failure['progress_only'] = True
             statuses.append(failure)
