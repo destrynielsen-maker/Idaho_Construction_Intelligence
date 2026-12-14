@@ -28,8 +28,10 @@ SCOPE = "New single-family dwelling"
 def reviewed_new_residential_use(description, structure_type=None):
     """Classify a primary building only when the reviewed work text supports it."""
     text = ' '.join(str(description or '').upper().split())
-    if re.search(r'FIRE\s*WALL|\bREVISION\b|\bPLAN\s+MOD|OCCUPANCY GROUP|\bFEE\b', text):
+    if re.search(r'FIRE\s*WALL|\bREVISION\b|\bPLAN\s+MOD|OCCUPANCY GROUP|\bMANUAL J\b|\bFEE\b', text):
         return None
+    if structure_type == "Two Family Dwelling" and re.match(r"^NEW (?:2|TWO) FAMILY DUPLEX\b", text):
+        return "multifamily"
     if not re.match(r'^NEW (?:SFD|SINGLE FAMILY DWELLING|TOWN\s*(?:HOME|HOUSE))\b', text):
         return None
     # Some City rows say NEW SFD in the description and identify Townhome
@@ -305,13 +307,15 @@ def _reviewed_edition(path, generated):
             structure_type = row["source_structure_type"]
             if primary:
                 use = reviewed_new_residential_use(description, structure_type)
-                scope = (use, "new_construction") if use and units > 0 and area > 0 else None
+                required_units = 2 if use == "multifamily" else 1
+                scope = (use, "new_construction") if use and units == required_units and area > 0 else None
             else:
                 scope = reviewed_secondary_use_and_work(*publisher_scope, structure_type, description)
             if not scope or tuple(row["reviewed_classification"]) != scope:
                 raise ValueError("Caldwell reviewed building use and work scope are unsupported.")
             use, _ = scope
-            permit_type = ({"single_family": SCOPE, "townhome": "New townhome dwelling"}[use]
+            permit_type = ({"single_family": SCOPE, "townhome": "New townhome dwelling",
+                            "multifamily": "New two-family dwelling"}[use]
                            if primary else publisher_scope[1])
             permit = Permit(
                 state="ID", jurisdiction=ISSUER, permit_number=permit_id, issued_date=issue.isoformat(),
@@ -326,11 +330,7 @@ def _reviewed_edition(path, generated):
                      "source_units": units, "source_square_feet": area, "source_valuation": valuation,
                      "source_conflict": None},
             )
-            if primary:
-                permit = classify_permit(permit)
-                if use == "single_family" and not permit.qualifies:
-                    raise ValueError("Caldwell reviewed dwelling failed the existing opportunity classifier.")
-            accepted[permit.key] = (permit, use if primary else None)
+            accepted[permit.key] = (permit, None)
         printed = section["printed_totals"]
         if totals != [printed["records"], printed["units"], printed["square_feet"],
                       Decimal(printed["valuation"]), Decimal(printed["fees"])]:

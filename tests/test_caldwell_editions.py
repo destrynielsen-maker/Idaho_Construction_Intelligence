@@ -1,3 +1,5 @@
+from collections import Counter
+from datetime import datetime, timedelta
 import json
 from pathlib import Path
 from tempfile import TemporaryDirectory
@@ -10,7 +12,8 @@ from idaho_permits.progress import PermitProgress
 
 ROOT = Path(__file__).resolve().parents[1]
 OCTOBER = Path(EDITIONS_DIR) / '2026-10.json'
-NOW = '2026-12-14T00:35:00+00:00'
+EDITION = json.loads((ROOT / OCTOBER).read_text(encoding='utf-8'))
+NOW = EDITION['reviewed_at']
 UTILITY = {
     'ID:CALDWELL:BC26-000095': ('2026-10-13', 'Arrowrock Farm SUB #1', 15000),
     'ID:CALDWELL:BC26-000136': ('2026-10-16', "Wager's Acres", 12000),
@@ -18,7 +21,7 @@ UTILITY = {
 
 
 class CaldwellEditionTest(TestCase):
-    def test_october_utility_issues_replay_without_advancing_latest_issue_or_leads(self):
+    def test_october_building_issues_replay_without_advancing_latest_issue_or_leads(self):
         progress, opportunities = PermitProgress(), {}
         with patch('socket.socket.connect', side_effect=AssertionError('manual replay attempted network')):
             prior = apply_reviewed_caldwell(ROOT, opportunities, progress, '2026-12-13T12:00:00+00:00')
@@ -26,12 +29,29 @@ class CaldwellEditionTest(TestCase):
             prior_opps = dict(opportunities)
             self.assertEqual((len(prior_rows), prior['progress_retained_records']), (90, 90))
             current = apply_reviewed_caldwell(ROOT, opportunities, progress, NOW)
-            self.assertEqual(set(progress.permits) - set(prior_rows), UTILITY.keys())
+            added = {key: row for key, row in progress.permits.items() if key not in prior_rows}
+            self.assertEqual(len(added), 78)
+            self.assertLessEqual(UTILITY.keys(), added.keys())
+            dwelling = [row for key, row in added.items() if key not in UTILITY]
+            self.assertEqual(Counter(row['building_subtype'] for row in dwelling),
+                             Counter(single_family=55, multifamily=11, townhome=10))
+            self.assertEqual(sum(row['units'] for row in dwelling), 87)
+            self.assertTrue(all(row['work_scope'] == 'new_construction' and row['changes'] == [] for row in dwelling))
+            residential = EDITION['sections'][1]['rows']
+            self.assertEqual({row['permit_id'] for row in residential if row.get('withheld_reason')},
+                             {'BR26-001163', 'BR26-001164', 'BR26-001165', 'BR26-001166', 'BR26-001168', 'BR26-001169'})
+            for record in residential:
+                key = 'ID:CALDWELL:' + record['permit_id']
+                if record.get('withheld_reason'):
+                    self.assertNotIn(key, progress.permits)
+                else:
+                    self.assertEqual((added[key]['issue_date'], added[key]['units'], added[key]['address']),
+                                     (record['issue_date'], record['reported_units'], record['address']))
             self.assertEqual((opportunities, {key: progress.permits[key] for key in prior_rows}), (prior_opps, prior_rows))
             self.assertEqual((current['status'], current['progress_complete'], current['report_period_end'],
                               current['latest_issued_date'], current['progress_retained_records'], current['records_seen']),
-                             ('manual', False, '2026-11-30', '2026-11-30', 92, 110))
-            self.assertIn('2026-10 (2 building issues from 11 reviewed section rows)', current['note'])
+                             ('manual', False, '2026-11-30', '2026-11-30', 168, 192))
+            self.assertIn('2026-10 (78 building issues from 93 reviewed section rows)', current['note'])
             for key, values in UTILITY.items():
                 row = progress.permits[key]
                 self.assertEqual(tuple(row[field] for field in ('issue_date', 'address', 'valuation')), values)
@@ -43,7 +63,8 @@ class CaldwellEditionTest(TestCase):
                 self.assertTrue(row['source_url'].endswith('october-2026-building-report.pdf#page=1'))
                 self.assertEqual(row['changes'], [])
             before_replay = dict(progress.permits)
-            self.assertEqual(apply_reviewed_caldwell(ROOT, opportunities, progress, '2026-12-15T00:30:00+00:00'), current)
+            next_day = (datetime.fromisoformat(NOW) + timedelta(days=1)).isoformat()
+            self.assertEqual(apply_reviewed_caldwell(ROOT, opportunities, progress, next_day), current)
             self.assertEqual(progress.permits, before_replay)
 
     def test_mismatched_printed_section_or_conflicting_id_fails_before_mutation(self):
