@@ -115,6 +115,7 @@ SOURCE_SCOPES = {
     ),
     ("Nampa", "City of Nampa Civic Access"): NAMPA_PORTAL,
     ("Nampa", "Nampa Civic Access (issued new dwellings only)"): NAMPA_PORTAL,
+    ("Nampa", "Nampa Civic Access reviewed November new detached homes"): NAMPA_PORTAL,
     ("Nampa", "Nampa Civic Access (two commercial building permit types)"): NAMPA_PORTAL,
     ("Nampa", "Nampa permit report"): NAMPA_REPORT,
     ("Nampa", "Nampa weekly permit activity report"): NAMPA_REPORT,

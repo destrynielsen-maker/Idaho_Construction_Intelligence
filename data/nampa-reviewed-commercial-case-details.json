@@ -50,7 +50,10 @@
           "name": "SEC Idaho",
           "source_role": "Structural Engineer"
         }
-      ]
+      ],
+      "scope_of_work": "1-story buildings shell and core only, with no tenants. Total square footage is 25,200 sq. ft. The building will be fire-sprinklered and equipped with a fire alarm monitoring system. EMP's. Permit is only for Shell no offices at this time.",
+      "new_building_square_feet": "25200",
+      "total_building_square_feet": "25200"
     },
     {
       "permit_id": "COM-05552-2026",
@@ -93,7 +96,24 @@
           "name": "Nova Auto Group",
           "source_role": "Tenant"
         }
-      ]
+      ],
+      "scope_of_work": "Construct a 1 story light gauge metal building to house 2 offices, 2 bathrooms, and 2 detailing shops. There will also be the associated site work with the construction of the new 1,775 s.f. building. EMPs",
+      "new_building_square_feet": "1775",
+      "design_review": {
+        "permit_id": "DR-00433-2026",
+        "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/plan/26548a4b-7dbb-4978-98fc-a1fc9535b808",
+        "address": "2450 W Karcher Rd, Nampa, ID 83651",
+        "parcel_number": "R2445600700",
+        "status": "Approved with Conditions",
+        "reviewed_at": "2026-12-14T05:56:42.928Z",
+        "attachment_labels": [
+          "DR-00433-2026_Nova Auto Group-DR Decision Letter 04-29-2026.pdf",
+          "A1.0 Plans, Elevations.pdf"
+        ],
+        "decision_date": "2026-04-29",
+        "drawing_address_as_printed": "2409 Sundance Rd, Nampa, Idaho"
+      }
     }
-  ]
+  ],
+  "scope_reviewed_at": "2026-12-14T05:42:36.551Z"
 }

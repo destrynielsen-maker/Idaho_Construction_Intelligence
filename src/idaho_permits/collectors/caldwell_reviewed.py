@@ -21,6 +21,11 @@ REPORT_URL = "https://www.cityofcaldwell.org/files/assets/city/v/1/building/docu
 ARCHIVE_FILE = "data/caldwell-reviewed-archive.json"
 SUPPLEMENT_FILE = "data/caldwell-reviewed-november-supplement.json"
 EDITIONS_DIR = "data/caldwell-reviewed-editions"
+AUGUST_PANEL_LAYOUT = "august-2026-six-panel"
+AUGUST_REPORT_URL = (
+    "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/august-2026.pdf"
+)
+AUGUST_REPORT_SHA256 = "3bad1ba1d05ce966ef1a1aa0f2d99d71eb7ac42fa1df34a233e5381d8cb1bb2c"
 REVIEWED_PAGE = 16
 SCOPE = "New single-family dwelling"
 
@@ -32,7 +37,9 @@ def reviewed_new_residential_use(description, structure_type=None):
         return None
     if structure_type == "Two Family Dwelling" and re.match(r"^NEW (?:2|TWO) FAMILY DUPLEX\b", text):
         return "multifamily"
-    if not re.match(r'^NEW (?:SFD|SINGLE FAMILY DWELLING|TOWN\s*(?:HOME|HOUSE))\b', text):
+    explicit_detached = (structure_type == "Single Family Dwelling"
+                         and text.startswith("RESIDENTIAL NEW CONSTRUCTION "))
+    if not explicit_detached and not re.match(r'^NEW (?:SFD|SINGLE FAMILY DWELLING|TOWN\s*(?:HOME|HOUSE))\b', text):
         return None
     # Some City rows say NEW SFD in the description and identify Townhome
     # explicitly in the separate Structure Type column.
@@ -283,6 +290,13 @@ def _reviewed_edition(path, generated):
     if observed > generated:
         return None
 
+    panel_layout = review.get("panel_layout")
+    august = panel_layout == AUGUST_PANEL_LAYOUT
+    if (review["edition"] == "2026-08" or panel_layout is not None) and (not august or (
+            review["edition"], review["report_url"], review["report_sha256"], review["pdf_pages"]
+    ) != ("2026-08", AUGUST_REPORT_URL, AUGUST_REPORT_SHA256, 138)):
+        raise ValueError("Caldwell reviewed edition panel layout does not match its official source.")
+
     accepted = {}
     permit_ids = set()
     sections = set()
@@ -290,19 +304,27 @@ def _reviewed_edition(path, generated):
     for section in review["sections"]:
         publisher_scope = section["source_type"], section["source_subtype"]
         primary = publisher_scope == ("Residential Permit", "New Construction")
-        if publisher_scope in sections or (not primary and publisher_scope not in SECONDARY_SCOPES):
+        if (publisher_scope in sections or (not primary and publisher_scope not in SECONDARY_SCOPES)
+                or (august and not primary)):
             raise ValueError("Caldwell reviewed edition section is duplicate or unsupported.")
         sections.add(publisher_scope)
         totals = [0, 0, 0, Decimal(0), Decimal(0)]
         for row in section["rows"]:
             permit_id, page = row["permit_id"], row["page"]
-            issue = date.fromisoformat(row["issue_date"])
+            status, issued_date = row["status"], row["issue_date"]
+            if status == "Issued" and isinstance(issued_date, str):
+                reported_date = date.fromisoformat(issued_date)
+            elif (status == "Under Review" and issued_date is None and row.get("withheld_reason")
+                  and row.get("withheld_kind") == "non_issued_status"):
+                reported_date = date.fromisoformat(row["reported_issue_column_date"])
+            else:
+                raise ValueError("Caldwell reviewed edition row failed source status validation.")
             description, address = row["description"], row["address"]
             units, area = row["reported_units"], row["square_feet"]
             valuation, fee = row["valuation_as_printed"], row["fees_as_printed"]
             contractor = row.get("contractor_company")
             if (not re.fullmatch(r"B[CR][0-9]{2}-[0-9]{6}", permit_id) or permit_id in permit_ids
-                    or row["status"] != "Issued" or not start <= issue <= end
+                    or not start <= reported_date <= end
                     or type(page) is not int or not 1 <= page <= review["pdf_pages"]
                     or not description.strip() or not address.strip()
                     or type(units) is not int or units < 0 or type(area) is not int or area < 0
@@ -310,12 +332,32 @@ def _reviewed_edition(path, generated):
                     or not re.fullmatch(r"[0-9]+(?:\.[0-9]{1,2})?", fee)
                     or (contractor is not None and not 0 < len(contractor.strip()) <= 240)):
                 raise ValueError("Caldwell reviewed edition row failed source validation.")
+            panels = row.get("evidence_panels")
+            if august:
+                span = review["pdf_pages"] // 6
+                expected = {"address": page + span, "description": page + 2 * span, "status": page + 3 * span,
+                            "contractor_units": page + 4 * span, "issue": page + 5 * span}
+                if not 20 <= page <= 23 or panels != expected:
+                    raise ValueError("Caldwell August evidence panels are out of sequence.")
+            elif panels is not None:
+                panel_span, remainder = divmod(review["pdf_pages"], 5)
+                expected = {"description": page + panel_span, "status": page + 2 * panel_span,
+                            "issue": page + 3 * panel_span}
+                if remainder or not panel_span < page <= 2 * panel_span or panels != expected:
+                    raise ValueError("Caldwell reviewed edition evidence panels are out of sequence.")
             permit_ids.add(permit_id)
             for index, value in enumerate((1, units, area, Decimal(valuation), Decimal(fee))):
                 totals[index] += value
             if row.get("withheld_reason"):
                 continue
             structure_type = row["source_structure_type"]
+            printed_structure = None
+            if august:
+                printed_structure = structure_type
+                if structure_type == "Single Family Dwe":
+                    structure_type = "Single Family Dwelling"
+                elif structure_type != "Townhome":
+                    raise ValueError("Caldwell August issued building use lacks a readable structure label.")
             design = row.get("matched_design_review")
             if primary:
                 use = reviewed_new_residential_use(description, structure_type)
@@ -339,17 +381,20 @@ def _reviewed_edition(path, generated):
                             "multifamily": "New two-family dwelling"}[use]
                            if primary else publisher_scope[1])
             permit = Permit(
-                state="ID", jurisdiction=ISSUER, permit_number=permit_id, issued_date=issue.isoformat(),
+                state="ID", jurisdiction=ISSUER, permit_number=permit_id, issued_date=reported_date.isoformat(),
                 permit_type=permit_type, address=address, source_name=SOURCE, city=ISSUER, county="Canyon",
                 source_url=f'{review["report_url"]}#page={page}', project_name=description,
                 valuation=float(valuation), units=units if primary else None, contractor=contractor, status="Issued",
                 first_seen_at=review["reviewed_at"], last_seen_at=review["reviewed_at"],
                 raw={"source_pdf_sha256": review["report_sha256"], "source_pdf_page": page,
                      "reviewed_edition": True,
-                     "source_structure_type": structure_type, "secondary": not primary,
+                     "source_structure_type": structure_type, "source_structure_as_printed": printed_structure,
+                     "secondary": not primary,
                      "source_type": publisher_scope[0], "source_subtype": publisher_scope[1],
                      "source_units": units, "source_square_feet": area, "source_valuation": valuation,
-                     "source_conflict": row.get("scope_note"), "matched_design_review": design},
+                     "source_conflict": row.get("scope_note"), "matched_design_review": design,
+                     "evidence_panels": {name: f'{review["report_url"]}#page={panel}'
+                                         for name, panel in (panels or {}).items()}},
             )
             accepted[permit.key] = (permit, None)
         printed = section["printed_totals"]
@@ -408,6 +453,26 @@ def apply_reviewed_caldwell(root, existing, progress, generated_at):
                 row.update(city=permit.city, county=permit.county, jobsite_area="municipal",
                            geography_source_url=ARCHIVE_URL,
                            field_evidence={field: evidence for field in ("address", "units", "valuation") if field in row})
+                if panels := permit.raw.get("evidence_panels"):
+                    row["source_status_url"] = panels["status"]
+                    row["source_evidence"].update(
+                        caldwell_report_description_url=panels["description"],
+                        caldwell_report_issue_url=panels["issue"],
+                        caldwell_reported_square_feet=str(permit.raw["source_square_feet"]),
+                        reported_valuation=permit.raw["source_valuation"],
+                    )
+                    fact_panels = {"units": panels.get("contractor_units", panels["issue"]),
+                                   "valuation": panels["issue"]}
+                    if "address" in panels:
+                        fact_panels["address"] = panels["address"]
+                        row["source_evidence"].update(
+                            caldwell_report_address_url=panels["address"],
+                            caldwell_report_contractor_units_url=panels["contractor_units"],
+                            caldwell_report_structure_as_printed=permit.raw["source_structure_as_printed"],
+                        )
+                    for field, link in fact_panels.items():
+                        if field in row["field_evidence"]:
+                            row["field_evidence"][field] = {**evidence, "source_url": link}
                 if structure_type := permit.raw.get("source_structure_type"):
                     row["source_evidence"]["permit_type"] = structure_type
                 if permit.raw.get("secondary"):
@@ -425,7 +490,9 @@ def apply_reviewed_caldwell(root, existing, progress, generated_at):
                         row["evidence_conflicts"] = [conflict]
                 if permit.contractor:
                     row["named_parties"] = [{"name": permit.contractor, "role": "contractor",
-                                             "source_role": "Contractor", "source_url": permit.source_url}]
+                                             "source_role": "Contractor",
+                                             "source_url": permit.raw.get("evidence_panels", {}).get(
+                                                 "contractor_units", row.get("source_status_url", permit.source_url))}]
                 progress_rows.append(row)
         batch_latest = max(permit.issued_date for permit, _ in permits.values())
         progress.observe(SOURCE, ARCHIVE_URL, progress_rows, observed_at,

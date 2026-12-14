@@ -1,0 +1,1958 @@
+{
+  "schema_version": 1,
+  "edition": "2026-09",
+  "report_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/september-2026-building-report.pdf",
+  "report_sha256": "7be8417692c3b4403f0650eea76478fc6d6162ff3653f180615dcbcd22b1303f",
+  "reviewed_at": "2026-12-14T05:34:39+00:00",
+  "pdf_pages": 115,
+  "sections": [
+    {
+      "source_type": "Residential Permit",
+      "source_subtype": "New Construction",
+      "printed_totals": {
+        "records": 85,
+        "units": 86,
+        "square_feet": 220243,
+        "valuation": "16580280.75",
+        "fees": "2052023.17"
+      },
+      "rows": [
+        {
+          "permit_id": "BR26-001135",
+          "page": 43,
+          "issue_date": "2026-09-01",
+          "address": "19218 Anders AVE",
+          "description": "NEW SFD - SHADOW GLEN #6",
+          "reported_units": 1,
+          "square_feet": 2309,
+          "valuation_as_printed": "174762.77",
+          "fees_as_printed": "23740.63",
+          "source_structure_type": "Single Family Dwelling",
+          "status": "Issued",
+          "evidence_panels": {
+            "description": 66,
+            "status": 89,
+            "issue": 112
+          },
+          "contractor_company": "Hayden homes, LLC",
+          "reviewed_classification": [
+            "single_family",
+            "new_construction"
+          ]
+        },
+        {
+          "permit_id": "BR26-001148",
+          "page": 43,
+          "issue_date": "2026-09-01",
+          "address": "11433 Catalin DR",
+          "description": "NEW SFD - SHADOW GLEN #1",
+          "reported_units": 1,
+          "square_feet": 2269,
+          "valuation_as_printed": "174102.64",
+          "fees_as_printed": "25028.53",
+          "source_structure_type": "Single Family Dwelling",
+          "status": "Issued",
+          "evidence_panels": {
+            "description": 66,
+            "status": 89,
+            "issue": 112
+          },
+          "contractor_company": "Hayden homes, LLC",
+          "reviewed_classification": [
+            "single_family",
+            "new_construction"
+          ]
+        },
+        {
+          "permit_id": "BR26-000976",
+          "page": 44,
+          "issue_date": "2026-09-02",
+          "address": "11295 ROCK FACE LOOP",
+          "description": "NEW SFD MAPLE HILL #4 LOT 1 BLK 11",
+          "reported_units": 1,
+          "square_feet": 2480,
+          "valuation_as_printed": "156628.23",
+          "fees_as_printed": "25403.98",
+          "source_structure_type": "Single Family Dwelling",
+          "status": "Issued",
+          "evidence_panels": {
+            "description": 67,
+            "status": 90,
+            "issue": 113
+          },
+          "contractor_company": "KB Home Idaho LLC",
+          "reviewed_classification": [
+            "single_family",
+            "new_construction"
+          ]
+        },
+        {
+          "permit_id": "BR26-001177",
+          "page": 44,
+          "issue_date": "2026-09-02",
+          "address": "17557 Moon Ridge PL",
+          "description": "NEW SFD ADAMS RIDGE #8",
+          "reported_units": 1,
+          "square_feet": 2276,
+          "valuation_as_printed": "245228",
+          "fees_as_printed": "19313.01",
+          "source_structure_type": "Single Family Dwelling",
+          "status": "Issued",
+          "evidence_panels": {
+            "description": 67,
+            "status": 90,
+            "issue": 113
+          },
+          "contractor_company": "Hubble Homes",
+          "reviewed_classification": [
+            "single_family",
+            "new_construction"
+          ]
+        },
+        {
+          "permit_id": "BR26-001196",
+          "page": 44,
+          "issue_date": "2026-09-02",
+          "address": "10350 Bellevue Ridge ST",
+          "description": "NEW SFD - ADAMS RIDGE #7",
+          "reported_units": 1,
+          "square_feet": 2143,
+          "valuation_as_printed": "250484",
+          "fees_as_printed": "19905.87",
+          "source_structure_type": "Single Family Dwelling",
+          "status": "Issued",
+          "evidence_panels": {
+            "description": 67,
+            "status": 90,
+            "issue": 113
+          },
+          "contractor_company": "Hubble Homes",
+          "reviewed_classification": [
+            "single_family",
+            "new_construction"
+          ]
+        },
+        {
+          "permit_id": "BR26-000838",
+          "page": 44,
+          "issue_date": "2026-09-03",
+          "address": "19612 Snowyside WAY",
+          "description": "NEW SFD - VALENCIA VILLAGE 2",
+          "reported_units": 1,
+          "square_feet": 2376,
+          "valuation_as_printed": "126701.7",
+          "fees_as_printed": "22218.53",
+          "source_structure_type": "Single Family Dwelling",
+          "status": "Issued",
+          "evidence_panels": {
+            "description": 67,
+            "status": 90,
+            "issue": 113
+          },
+          "contractor_company": "COREY BARTON HOMES INC",
+          "reviewed_classification": [
+            "single_family",
+            "new_construction"
+          ]
+        },
+        {
+          "permit_id": "BR26-000841",
+          "page": 44,
+          "issue_date": "2026-09-03",
+          "address": "19624 Snowyside WAY",
+          "description": "NEW SFD - VALENCIA VILLAGE #2",
+          "reported_units": 1,
+          "square_feet": 2142,
+          "valuation_as_printed": "113990",
+          "fees_as_printed": "22105.84",
+          "source_structure_type": "Single Family Dwelling",
+          "status": "Issued",
+          "evidence_panels": {
+            "description": 67,
+            "status": 90,
+            "issue": 113
+          },
+          "contractor_company": "COREY BARTON HOMES INC",
+          "reviewed_classification": [
+            "single_family",
+            "new_construction"
+          ]
+        },
+        {
+          "permit_id": "BR26-000843",
+          "page": 44,
+          "issue_date": "2026-09-03",
+          "address": "19630 Snowyside WAY",
+          "description": "NEW SFD - VALENCIA VILLAGE #2",
+          "reported_units": 1,
+          "square_feet": 2662,
+          "valuation_as_printed": "143237",
+          "fees_as_printed": "22365.32",
+          "source_structure_type": "Single Family Dwelling",
+          "status": "Issued",
+          "evidence_panels": {
+            "description": 67,
+            "status": 90,
+            "issue": 113
+          },
+          "contractor_company": "COREY BARTON HOMES INC",
+          "reviewed_classification": [
+            "single_family",
+            "new_construction"
+          ]
+        },
+        {
+          "permit_id": "BR26-000846",
+          "page": 44,
+          "issue_date": "2026-09-03",
+          "address": "3402 Tekulve ST",
+          "description": "NEW SFD - HUNTINGTON RIDGE EAST #2",
+          "reported_units": 1,
+          "square_feet": 1839,
+          "valuation_as_printed": "162533.56",
+          "fees_as_printed": "22096.17",
+          "source_structure_type": "Single Family Dwelling",
+          "status": "Issued",
+          "evidence_panels": {
+            "description": 67,
+            "status": 90,
+            "issue": 113
+          },
+          "contractor_company": "Hayden homes, LLC",
+          "reviewed_classification": [
+            "single_family",
+            "new_construction"
+          ]
+        },
+        {
+          "permit_id": "BR26-000873",
+          "page": 44,
+          "issue_date": "2026-09-03",
+          "address": "3408 Tekulve ST",
+          "description": "New SFD build",
+          "reported_units": 1,
+          "square_feet": 2058,
+          "valuation_as_printed": "173864.16",
+          "fees_as_printed": "22196.61",
+          "source_structure_type": "Single Family Dwelling",
+          "status": "Issued",
+          "evidence_panels": {
+            "description": 67,
+            "status": 90,
+            "issue": 113
+          },
+          "contractor_company": "Hayden homes, LLC",
+          "reviewed_classification": [
+            "single_family",
+            "new_construction"
+          ]
+        },
+        {
+          "permit_id": "BR26-001044",
+          "page": 44,
+          "issue_date": "2026-09-03",
+          "address": "13809 Raynor ST",
+          "description": "NEW SFD - CEDARS #5",
+          "reported_units": 1,
+          "square_feet": 3044,
+          "valuation_as_printed": "161404.4",
+          "fees_as_printed": "25527.51",
+          "source_structure_type": "Single Family Dwelling",
+          "status": "Issued",
+          "evidence_panels": {
+            "description": 67,
+            "status": 90,
+            "issue": 113
+          },
+          "contractor_company": "COREY BARTON HOMES INC",
+          "reviewed_classification": [
+            "single_family",
+            "new_construction"
+          ]
+        },
+        {
+          "permit_id": "BR26-001091",
+          "page": 44,
+          "issue_date": "2026-09-03",
+          "address": "13866 Gipson CT",
+          "description": "NEW SFD - CEDARS #5",
+          "reported_units": 1,
+          "square_feet": 2562,
+          "valuation_as_printed": "135990",
+          "fees_as_printed": "24922.77",
+          "source_structure_type": "Single Family Dwelling",
+          "status": "Issued",
+          "evidence_panels": {
+            "description": 67,
+            "status": 90,
+            "issue": 113
+          },
+          "contractor_company": "COREY BARTON HOMES INC",
+          "reviewed_classification": [
+            "single_family",
+            "new_construction"
+          ]
+        },
+        {
+          "permit_id": "BR26-001100",
+          "page": 44,
+          "issue_date": "2026-09-03",
+          "address": "13836 Gipson CT",
+          "description": "NEW SFD - CEDARS #5",
+          "reported_units": 1,
+          "square_feet": 3360,
+          "valuation_as_printed": "180251.2",
+          "fees_as_printed": "25694.59",
+          "source_structure_type": "Single Family Dwelling",
+          "status": "Issued",
+          "evidence_panels": {
+            "description": 67,
+            "status": 90,
+            "issue": 113
+          },
+          "contractor_company": "COREY BARTON HOMES INC",
+          "reviewed_classification": [
+            "single_family",
+            "new_construction"
+          ]
+        },
+        {
+          "permit_id": "BR26-001102",
+          "page": 44,
+          "issue_date": "2026-09-03",
+          "address": "16833 Sentinel AVE",
+          "description": "New Single Family Dwelling",
+          "reported_units": 1,
+          "square_feet": 2335,
+          "valuation_as_printed": "274990",
+          "fees_as_printed": "28608.85",
+          "source_structure_type": "Single Family Dwelling",
+          "status": "Issued",
+          "evidence_panels": {
+            "description": 67,
+            "status": 90,
+            "issue": 113
+          },
+          "contractor_company": "COREY BARTON HOMES INC",
+          "reviewed_classification": [
+            "single_family",
+            "new_construction"
+          ]
+        },
+        {
+          "permit_id": "BR26-001138",
+          "page": 44,
+          "issue_date": "2026-09-03",
+          "address": "13850 Gipson CT",
+          "description": "NEW SFD - CEDARS #5",
+          "reported_units": 1,
+          "square_feet": 2872,
+          "valuation_as_printed": "146291.8",
+          "fees_as_printed": "25393.52",
+          "source_structure_type": "Single Family Dwelling",
+          "status": "Issued",
+          "evidence_panels": {
+            "description": 67,
+            "status": 90,
+            "issue": 113
+          },
+          "contractor_company": "COREY BARTON HOMES INC",
+          "reviewed_classification": [
+            "single_family",
+            "new_construction"
+          ]
+        },
+        {
+          "permit_id": "BR26-001139",
+          "page": 44,
+          "issue_date": "2026-09-03",
+          "address": "16804 Sentinel AVE",
+          "description": "NEW SFD - CHESTNUT HEIGHTS #2",
+          "reported_units": 1,
+          "square_feet": 3560,
+          "valuation_as_printed": "187457",
+          "fees_as_printed": "27837.35",
+          "source_structure_type": "Single Family Dwelling",
+          "status": "Issued",
+          "evidence_panels": {
+            "description": 67,
+            "status": 90,
+            "issue": 113
+          },
+          "contractor_company": "COREY BARTON HOMES INC",
+          "reviewed_classification": [
+            "single_family",
+            "new_construction"
+          ]
+        },
+        {
+          "permit_id": "BR26-001140",
+          "page": 44,
+          "issue_date": "2026-09-03",
+          "address": "16818 Sentinel AVE",
+          "description": "NEW SFD - CHESTNUT HEIGHTS #2",
+          "reported_units": 1,
+          "square_feet": 4046,
+          "valuation_as_printed": "219795",
+          "fees_as_printed": "28124.01",
+          "source_structure_type": "Single Family Dwelling",
+          "status": "Issued",
+          "evidence_panels": {
+            "description": 67,
+            "status": 90,
+            "issue": 113
+          },
+          "contractor_company": "COREY BARTON HOMES INC",
+          "reviewed_classification": [
+            "single_family",
+            "new_construction"
+          ]
+        },
+        {
+          "permit_id": "BR26-001141",
+          "page": 44,
+          "issue_date": "2026-09-03",
+          "address": "16805 Sentinel AVE",
+          "description": "NEW SFD - CHESTNUT HEIGHTS #2",
+          "reported_units": 1,
+          "square_feet": 2586,
+          "valuation_as_printed": "285990",
+          "fees_as_printed": "28706.37",
+          "source_structure_type": "Single Family Dwelling",
+          "status": "Issued",
+          "evidence_panels": {
+            "description": 67,
+            "status": 90,
+            "issue": 113
+          },
+          "contractor_company": "COREY BARTON HOMES INC",
+          "reviewed_classification": [
+            "single_family",
+            "new_construction"
+          ]
+        },
+        {
+          "permit_id": "BR26-001178",
+          "page": 44,
+          "issue_date": "2026-09-03",
+          "address": "13794 Gipson CT",
+          "description": "NEW SFD CEDARS #5",
+          "reported_units": 1,
+          "square_feet": 3440,
+          "valuation_as_printed": "200990",
+          "fees_as_printed": "27722.66",
+          "source_structure_type": "Single Family Dwelling",
+          "status": "Issued",
+          "evidence_panels": {
+            "description": 67,
+            "status": 90,
+            "issue": 113
+          },
+          "contractor_company": "COREY BARTON HOMES INC",
+          "reviewed_classification": [
+            "single_family",
+            "new_construction"
+          ]
+        },
+        {
+          "permit_id": "BR26-001180",
+          "page": 44,
+          "issue_date": "2026-09-03",
+          "address": "16832 Sentinel AVE",
+          "description": "NEW SFD- CHESTNUT HEIGHTS #2",
+          "reported_units": 1,
+          "square_feet": 2752,
+          "valuation_as_printed": "289990",
+          "fees_as_printed": "28746.26",
+          "source_structure_type": "Single Family Dwelling",
+          "status": "Issued",
+          "evidence_panels": {
+            "description": 67,
+            "status": 90,
+            "issue": 113
+          },
+          "contractor_company": "COREY BARTON HOMES INC",
+          "reviewed_classification": [
+            "single_family",
+            "new_construction"
+          ]
+        },
+        {
+          "permit_id": "BR26-001182",
+          "page": 44,
+          "issue_date": "2026-09-03",
+          "address": "16851 Grain Bin WAY",
+          "description": "NEW SFD - WAGERS ACRES #1",
+          "reported_units": 1,
+          "square_feet": 3497,
+          "valuation_as_printed": "195490",
+          "fees_as_printed": "28496.32",
+          "source_structure_type": "Single Family Dwelling",
+          "status": "Issued",
+          "evidence_panels": {
+            "description": 67,
+            "status": 90,
+            "issue": 113
+          },
+          "contractor_company": "COREY BARTON HOMES INC",
+          "reviewed_classification": [
+            "single_family",
+            "new_construction"
+          ]
+        },
+        {
+          "permit_id": "BR26-001193",
+          "page": 44,
+          "issue_date": "2026-09-03",
+          "address": "14789 BOATWATCH DR",
+          "description": "NEW SFD - PASSERO RIDGE #5",
+          "reported_units": 1,
+          "square_feet": 2275,
+          "valuation_as_printed": "187832.93",
+          "fees_as_printed": "23830.34",
+          "source_structure_type": "Single Family Dwelling",
+          "status": "Issued",
+          "evidence_panels": {
+            "description": 67,
+            "status": 90,
+            "issue": 113
+          },
+          "contractor_company": "TOLL BROTHERS",
+          "reviewed_classification": [
+            "single_family",
+            "new_construction"
+          ]
+        },
+        {
+          "permit_id": "BR26-001197",
+          "page": 44,
+          "issue_date": "2026-09-03",
+          "address": "10370 Bellevue Ridge ST",
+          "description": "NEW SFD - ADAMS RIDGE #7",
+          "reported_units": 1,
+          "square_feet": 2025,
+          "valuation_as_printed": "242683",
+          "fees_as_printed": "19836.72",
+          "source_structure_type": "Single Family Dwelling",
+          "status": "Issued",
+          "evidence_panels": {
+            "description": 67,
+            "status": 90,
+            "issue": 113
+          },
+          "contractor_company": "Hubble Homes",
+          "reviewed_classification": [
+            "single_family",
+            "new_construction"
+          ]
+        },
+        {
+          "permit_id": "BR26-001194",
+          "page": 44,
+          "issue_date": "2026-09-08",
+          "address": "16448 SQUASH AVE",
+          "description": "NEW SFD THE CHARLES #1",
+          "reported_units": 1,
+          "square_feet": 2194,
+          "valuation_as_printed": "142416.22",
+          "fees_as_printed": "29994.52",
+          "source_structure_type": "Single Family Dwelling",
+          "status": "Issued",
+          "evidence_panels": {
+            "description": 67,
+            "status": 90,
+            "issue": 113
+          },
+          "contractor_company": "KB Home Idaho LLC",
+          "reviewed_classification": [
+            "single_family",
+            "new_construction"
+          ]
+        },
+        {
+          "permit_id": "BR26-001213",
+          "page": 44,
+          "issue_date": "2026-09-08",
+          "address": "13373 Sepulveda ST",
+          "description": "NEW SFD - CHESTNUT HEIGHTS #2",
+          "reported_units": 1,
+          "square_feet": 3566,
+          "valuation_as_printed": "319990",
+          "fees_as_printed": "28861.72",
+          "source_structure_type": "Single Family Dwelling",
+          "status": "Issued",
+          "evidence_panels": {
+            "description": 67,
+            "status": 90,
+            "issue": 113
+          },
+          "contractor_company": "COREY BARTON HOMES INC",
+          "reviewed_classification": [
+            "single_family",
+            "new_construction"
+          ]
+        },
+        {
+          "permit_id": "BR26-001105",
+          "page": 44,
+          "issue_date": "2026-09-08",
+          "address": "20609 HUMMOCKS AVE",
+          "description": "NEW SFD - MAPLE HILL #4",
+          "reported_units": 1,
+          "square_feet": 3130,
+          "valuation_as_printed": "189194.72",
+          "fees_as_printed": "24065.71",
+          "source_structure_type": "Single Family Dwelling",
+          "status": "Issued",
+          "evidence_panels": {
+            "description": 67,
+            "status": 90,
+            "issue": 113
+          },
+          "contractor_company": "KB Home Idaho LLC",
+          "reviewed_classification": [
+            "single_family",
+            "new_construction"
+          ]
+        },
+        {
+          "permit_id": "BR26-001122",
+          "page": 44,
+          "issue_date": "2026-09-08",
+          "address": "16346 Wyman AVE",
+          "description": "NEW SFD - CEDARS #5",
+          "reported_units": 1,
+          "square_feet": 3562,
+          "valuation_as_printed": "187447",
+          "fees_as_printed": "25343.67",
+          "source_structure_type": "Single Family Dwelling",
+          "status": "Issued",
+          "evidence_panels": {
+            "description": 67,
+            "status": 90,
+            "issue": 113
+          },
+          "contractor_company": "COREY BARTON HOMES INC",
+          "reviewed_classification": [
+            "single_family",
+            "new_construction"
+          ]
+        },
+        {
+          "permit_id": "BR26-001126",
+          "page": 44,
+          "issue_date": "2026-09-08",
+          "address": "16332 Wyman AVE",
+          "description": "NEW SFD - CEDARS #5",
+          "reported_units": 1,
+          "square_feet": 2874,
+          "valuation_as_printed": "146341.8",
+          "fees_as_printed": "25047.68",
+          "source_structure_type": "Single Family Dwelling",
+          "status": "Issued",
+          "evidence_panels": {
+            "description": 67,
+            "status": 90,
+            "issue": 113
+          },
+          "contractor_company": "COREY BARTON HOMES INC",
+          "reviewed_classification": [
+            "single_family",
+            "new_construction"
+          ]
+        },
+        {
+          "permit_id": "BR26-001127",
+          "page": 44,
+          "issue_date": "2026-09-08",
+          "address": "16318 Wyman AVE",
+          "description": "NEW SFD - CEDARS #5",
+          "reported_units": 1,
+          "square_feet": 3354,
+          "valuation_as_printed": "180031.2",
+          "fees_as_printed": "25419.4",
+          "source_structure_type": "Single Family Dwelling",
+          "status": "Issued",
+          "evidence_panels": {
+            "description": 67,
+            "status": 90,
+            "issue": 113
+          },
+          "contractor_company": "COREY BARTON HOMES INC",
+          "reviewed_classification": [
+            "single_family",
+            "new_construction"
+          ]
+        },
+        {
+          "permit_id": "BR26-001223",
+          "page": 44,
+          "issue_date": "2026-09-09",
+          "address": "10147 Bellevue Ridge ST",
+          "description": "NEW SFD - ADAMS RIDGE #8",
+          "reported_units": 1,
+          "square_feet": 2615,
+          "valuation_as_printed": "292990",
+          "fees_as_printed": "20697.97",
+          "source_structure_type": "Single Family Dwelling",
+          "status": "Issued",
+          "evidence_panels": {
+            "description": 67,
+            "status": 90,
+            "issue": 113
+          },
+          "contractor_company": "Hubble Homes",
+          "reviewed_classification": [
+            "single_family",
+            "new_construction"
+          ]
+        },
+        {
+          "permit_id": "BR26-001128",
+          "page": 44,
+          "issue_date": "2026-09-11",
+          "address": "13878 Gipson CT",
+          "description": "NEW SFD - CEDARS #5",
+          "reported_units": 1,
+          "square_feet": 2044,
+          "valuation_as_printed": "117990",
+          "fees_as_printed": "22310.48",
+          "source_structure_type": "Single Family Dwelling",
+          "status": "Issued",
+          "evidence_panels": {
+            "description": 67,
+            "status": 90,
+            "issue": 113
+          },
+          "contractor_company": "COREY BARTON HOMES INC",
+          "reviewed_classification": [
+            "single_family",
+            "new_construction"
+          ]
+        },
+        {
+          "permit_id": "BR26-001129",
+          "page": 44,
+          "issue_date": "2026-09-11",
+          "address": "13884 Gipson CT",
+          "description": "NEW SFD - CEDARS #5",
+          "reported_units": 1,
+          "square_feet": 2223,
+          "valuation_as_printed": "127990",
+          "fees_as_printed": "23020.4",
+          "source_structure_type": "Single Family Dwelling",
+          "status": "Issued",
+          "evidence_panels": {
+            "description": 67,
+            "status": 90,
+            "issue": 113
+          },
+          "contractor_company": "COREY BARTON HOMES INC",
+          "reviewed_classification": [
+            "single_family",
+            "new_construction"
+          ]
+        },
+        {
+          "permit_id": "BR26-001130",
+          "page": 44,
+          "issue_date": "2026-09-11",
+          "address": "13869 Gipson CT",
+          "description": "NEW SFD - CEDARS #5",
+          "reported_units": 1,
+          "square_feet": 2855,
+          "valuation_as_printed": "164990",
+          "fees_as_printed": "23199.06",
+          "source_structure_type": "Single Family Dwelling",
+          "status": "Issued",
+          "evidence_panels": {
+            "description": 67,
+            "status": 90,
+            "issue": 113
+          },
+          "contractor_company": "COREY BARTON HOMES INC",
+          "reviewed_classification": [
+            "single_family",
+            "new_construction"
+          ]
+        },
+        {
+          "permit_id": "BR26-001134",
+          "page": 44,
+          "issue_date": "2026-09-11",
+          "address": "13805 Gipson CT",
+          "description": "NEW SFD - CEDARS #5",
+          "reported_units": 1,
+          "square_feet": 3195,
+          "valuation_as_printed": "169490",
+          "fees_as_printed": "25599.37",
+          "source_structure_type": "Single Family Dwelling",
+          "status": "Issued",
+          "evidence_panels": {
+            "description": 67,
+            "status": 90,
+            "issue": 113
+          },
+          "contractor_company": "COREY BARTON HOMES INC",
+          "reviewed_classification": [
+            "single_family",
+            "new_construction"
+          ]
+        },
+        {
+          "permit_id": "BR26-001143",
+          "page": 44,
+          "issue_date": "2026-09-11",
+          "address": "19577 Ormond Loop",
+          "description": "10.01 MAN J REVISION NEW SFD - VALENCIA VILLAGE #2 TOWNHOME",
+          "reported_units": 1,
+          "square_feet": 1978,
+          "valuation_as_printed": "103936.4",
+          "fees_as_printed": "21481.77",
+          "source_structure_type": "Townhome",
+          "status": "Issued",
+          "evidence_panels": {
+            "description": 67,
+            "status": 90,
+            "issue": 113
+          },
+          "contractor_company": "COREY BARTON HOMES INC",
+          "withheld_kind": "revision_or_routing",
+          "withheld_reason": "The City description records a routing, fee or drawing revision. The row does not independently identify original new-building scope."
+        },
+        {
+          "permit_id": "BR26-001144",
+          "page": 44,
+          "issue_date": "2026-09-11",
+          "address": "19583 Ormond LOOP",
+          "description": "10.1 MAN J REVISION NEW SFD - VALENCIA VILLAGE #2",
+          "reported_units": 1,
+          "square_feet": 1952,
+          "valuation_as_printed": "102205.5",
+          "fees_as_printed": "20285.3",
+          "source_structure_type": "Townhome",
+          "status": "Issued",
+          "evidence_panels": {
+            "description": 67,
+            "status": 90,
+            "issue": 113
+          },
+          "contractor_company": "COREY BARTON HOMES INC",
+          "withheld_kind": "revision_or_routing",
+          "withheld_reason": "The City description records a routing, fee or drawing revision. The row does not independently identify original new-building scope."
+        },
+        {
+          "permit_id": "BR26-001145",
+          "page": 44,
+          "issue_date": "2026-09-11",
+          "address": "19589 Ormond LOOP",
+          "description": "NEW SFD - VALENCIA VILLAGE #2",
+          "reported_units": 1,
+          "square_feet": 1952,
+          "valuation_as_printed": "102205.5",
+          "fees_as_printed": "20967.47",
+          "source_structure_type": "Townhome",
+          "status": "Issued",
+          "evidence_panels": {
+            "description": 67,
+            "status": 90,
+            "issue": 113
+          },
+          "contractor_company": "COREY BARTON HOMES INC",
+          "reviewed_classification": [
+            "townhome",
+            "new_construction"
+          ]
+        },
+        {
+          "permit_id": "BR26-001146",
+          "page": 44,
+          "issue_date": "2026-09-11",
+          "address": "19595 Ormond LOOP",
+          "description": "REVISED MANUAL J 10.01** NEW SFD - VALENCIA VILLAGE #2 TOWNHOME",
+          "reported_units": 1,
+          "square_feet": 1978,
+          "valuation_as_printed": "103936.4",
+          "fees_as_printed": "21337.45",
+          "source_structure_type": "Townhome",
+          "status": "Issued",
+          "evidence_panels": {
+            "description": 67,
+            "status": 90,
+            "issue": 113
+          },
+          "contractor_company": "COREY BARTON HOMES INC",
+          "withheld_kind": "revision_or_routing",
+          "withheld_reason": "The City description records a routing, fee or drawing revision. The row does not independently identify original new-building scope."
+        },
+        {
+          "permit_id": "BR26-001155",
+          "page": 44,
+          "issue_date": "2026-09-11",
+          "address": "13793 Gipson CT",
+          "description": "NEW SFD - CEDARS #5",
+          "reported_units": 1,
+          "square_feet": 2325,
+          "valuation_as_printed": "124990",
+          "fees_as_printed": "27058.73",
+          "source_structure_type": "Single Family Dwelling",
+          "status": "Issued",
+          "evidence_panels": {
+            "description": 67,
+            "status": 90,
+            "issue": 113
+          },
+          "contractor_company": "COREY BARTON HOMES INC",
+          "reviewed_classification": [
+            "single_family",
+            "new_construction"
+          ]
+        },
+        {
+          "permit_id": "BR26-001156",
+          "page": 44,
+          "issue_date": "2026-09-11",
+          "address": "13792 Caxton CT",
+          "description": "NEW SFD - CEDARS #5",
+          "reported_units": 1,
+          "square_feet": 2420,
+          "valuation_as_printed": "127990",
+          "fees_as_printed": "27085.33",
+          "source_structure_type": "Single Family Dwelling",
+          "status": "Issued",
+          "evidence_panels": {
+            "description": 67,
+            "status": 90,
+            "issue": 113
+          },
+          "contractor_company": "COREY BARTON HOMES INC",
+          "reviewed_classification": [
+            "single_family",
+            "new_construction"
+          ]
+        },
+        {
+          "permit_id": "BR26-001181",
+          "page": 44,
+          "issue_date": "2026-09-11",
+          "address": "16819 Sentinel AVE",
+          "description": "NEW SFD - CHESTNUT HEIGHTS #2",
+          "reported_units": 1,
+          "square_feet": 2587,
+          "valuation_as_printed": "289990",
+          "fees_as_printed": "28741.82",
+          "source_structure_type": "Single Family Dwelling",
+          "status": "Issued",
+          "evidence_panels": {
+            "description": 67,
+            "status": 90,
+            "issue": 113
+          },
+          "contractor_company": "COREY BARTON HOMES INC",
+          "reviewed_classification": [
+            "single_family",
+            "new_construction"
+          ]
+        },
+        {
+          "permit_id": "BR26-001198",
+          "page": 44,
+          "issue_date": "2026-09-14",
+          "address": "20597 HUMMOCKS AVE",
+          "description": "NEW SFD - MAPLE HILL #4",
+          "reported_units": 1,
+          "square_feet": 1993,
+          "valuation_as_printed": "137215.05",
+          "fees_as_printed": "23604.93",
+          "source_structure_type": "Single Family Dwelling",
+          "status": "Issued",
+          "evidence_panels": {
+            "description": 67,
+            "status": 90,
+            "issue": 113
+          },
+          "contractor_company": "KB Home Idaho LLC",
+          "reviewed_classification": [
+            "single_family",
+            "new_construction"
+          ]
+        },
+        {
+          "permit_id": "BR26-001204",
+          "page": 44,
+          "issue_date": "2026-09-14",
+          "address": "11265 CARIBOU RIDGE DR",
+          "description": "NEW SFD - MAPLE HILL #4",
+          "reported_units": 1,
+          "square_feet": 2644,
+          "valuation_as_printed": "165186.49",
+          "fees_as_printed": "24118.58",
+          "source_structure_type": "Single Family Dwelling",
+          "status": "Issued",
+          "evidence_panels": {
+            "description": 67,
+            "status": 90,
+            "issue": 113
+          },
+          "contractor_company": "KB Home Idaho LLC",
+          "reviewed_classification": [
+            "single_family",
+            "new_construction"
+          ]
+        },
+        {
+          "permit_id": "BR26-001239",
+          "page": 44,
+          "issue_date": "2026-09-14",
+          "address": "14777 COOPER SUNRISE DR",
+          "description": "NEW SFD - PASSERO RIDGE #6",
+          "reported_units": 1,
+          "square_feet": 3302,
+          "valuation_as_printed": "248972.46",
+          "fees_as_printed": "26225.53",
+          "source_structure_type": "Single Family Dwelling",
+          "status": "Issued",
+          "evidence_panels": {
+            "description": 67,
+            "status": 90,
+            "issue": 113
+          },
+          "contractor_company": "TOLL BROTHERS",
+          "reviewed_classification": [
+            "single_family",
+            "new_construction"
+          ]
+        },
+        {
+          "permit_id": "BR26-001241",
+          "page": 44,
+          "issue_date": "2026-09-14",
+          "address": "14948 WING SPREAD DR",
+          "description": "NEW SFD PASSERO RIDGE #4",
+          "reported_units": 1,
+          "square_feet": 2753,
+          "valuation_as_printed": "216868.41",
+          "fees_as_printed": "24323.31",
+          "source_structure_type": "Single Family Dwelling",
+          "status": "Issued",
+          "evidence_panels": {
+            "description": 67,
+            "status": 90,
+            "issue": 113
+          },
+          "contractor_company": "TOLL BROTHERS",
+          "reviewed_classification": [
+            "single_family",
+            "new_construction"
+          ]
+        },
+        {
+          "permit_id": "BR26-001295",
+          "page": 44,
+          "issue_date": "2026-09-14",
+          "address": "2805 Kennesaw DR",
+          "description": "NEW SFD - JAYHAWK CREEK",
+          "reported_units": 1,
+          "square_feet": 3218,
+          "valuation_as_printed": "308803",
+          "fees_as_printed": "24239.41",
+          "source_structure_type": "Single Family Dwelling",
+          "status": "Issued",
+          "evidence_panels": {
+            "description": 67,
+            "status": 90,
+            "issue": 113
+          },
+          "contractor_company": "LENNAR HOMES",
+          "reviewed_classification": [
+            "single_family",
+            "new_construction"
+          ]
+        },
+        {
+          "permit_id": "BR26-001230",
+          "page": 45,
+          "issue_date": "2026-09-15",
+          "address": "11277 CARIBOU RIDGE DR",
+          "description": "NEW SFD - MAPLE HILL #4",
+          "reported_units": 1,
+          "square_feet": 2562,
+          "valuation_as_printed": "162664.87",
+          "fees_as_printed": "23593.72",
+          "source_structure_type": "Single Family Dwelling",
+          "status": "Issued",
+          "evidence_panels": {
+            "description": 68,
+            "status": 91,
+            "issue": 114
+          },
+          "contractor_company": "KB Home Idaho LLC",
+          "reviewed_classification": [
+            "single_family",
+            "new_construction"
+          ]
+        },
+        {
+          "permit_id": "BR26-001240",
+          "page": 45,
+          "issue_date": "2026-09-15",
+          "address": "10378 Bellevue Ridge ST",
+          "description": "NEW SFD - ADAMS RIDGE #7",
+          "reported_units": 1,
+          "square_feet": 2573,
+          "valuation_as_printed": "274278",
+          "fees_as_printed": "20116.81",
+          "source_structure_type": "Single Family Dwelling",
+          "status": "Issued",
+          "evidence_panels": {
+            "description": 68,
+            "status": 91,
+            "issue": 114
+          },
+          "contractor_company": "Hubble Homes",
+          "reviewed_classification": [
+            "single_family",
+            "new_construction"
+          ]
+        },
+        {
+          "permit_id": "BR26-001191",
+          "page": 45,
+          "issue_date": "2026-09-15",
+          "address": "16417 SQUASH AVE",
+          "description": "NEW SFD - THE CHARLES #1",
+          "reported_units": 1,
+          "square_feet": 1965,
+          "valuation_as_printed": "132331.76",
+          "fees_as_printed": "25288.87",
+          "source_structure_type": "Single Family Dwelling",
+          "status": "Issued",
+          "evidence_panels": {
+            "description": 68,
+            "status": 91,
+            "issue": 114
+          },
+          "contractor_company": "KB Home Idaho LLC",
+          "reviewed_classification": [
+            "single_family",
+            "new_construction"
+          ]
+        },
+        {
+          "permit_id": "BR26-001238",
+          "page": 45,
+          "issue_date": "2026-09-16",
+          "address": "15413 MISTWOOD AVE",
+          "description": "NEW SFD - PASSERO #4",
+          "reported_units": 1,
+          "square_feet": 2532,
+          "valuation_as_printed": "188597.46",
+          "fees_as_printed": "20358.03",
+          "source_structure_type": "Single Family Dwelling",
+          "status": "Issued",
+          "evidence_panels": {
+            "description": 68,
+            "status": 91,
+            "issue": 114
+          },
+          "contractor_company": "TOLL BROTHERS",
+          "reviewed_classification": [
+            "single_family",
+            "new_construction"
+          ]
+        },
+        {
+          "permit_id": "BR26-001324",
+          "page": 45,
+          "issue_date": null,
+          "address": "2810 Martin ST",
+          "description": "NEW SFD - LIBERTY SPRINGS",
+          "reported_units": 1,
+          "square_feet": 2761,
+          "valuation_as_printed": "142692.5",
+          "fees_as_printed": "27861.42",
+          "source_structure_type": "Single Family Dwelling",
+          "status": "Under Review",
+          "evidence_panels": {
+            "description": 68,
+            "status": 91,
+            "issue": 114
+          },
+          "contractor_company": "COREY BARTON HOMES INC",
+          "withheld_kind": "non_issued_status",
+          "reported_issue_column_date": "2026-09-16",
+          "withheld_reason": "The City report row does not verify issuance. Preserve its source status and reported date separately."
+        },
+        {
+          "permit_id": "BR26-001152",
+          "page": 45,
+          "issue_date": "2026-09-16",
+          "address": "15291 SPARROW NEST AVE",
+          "description": "NEW SFD - PASSERO RIDGE #6",
+          "reported_units": 1,
+          "square_feet": 3535,
+          "valuation_as_printed": "269047.93",
+          "fees_as_printed": "25702.11",
+          "source_structure_type": "Single Family Dwelling",
+          "status": "Issued",
+          "evidence_panels": {
+            "description": 68,
+            "status": 91,
+            "issue": 114
+          },
+          "contractor_company": "TOLL BROTHERS",
+          "reviewed_classification": [
+            "single_family",
+            "new_construction"
+          ]
+        },
+        {
+          "permit_id": "BR26-001192",
+          "page": 45,
+          "issue_date": "2026-09-17",
+          "address": "16393 SQUASH AVE",
+          "description": "NEW SFD - THE CHARLES #1",
+          "reported_units": 1,
+          "square_feet": 2434,
+          "valuation_as_printed": "145446.27",
+          "fees_as_printed": "23135.01",
+          "source_structure_type": "Single Family Dwelling",
+          "status": "Issued",
+          "evidence_panels": {
+            "description": 68,
+            "status": 91,
+            "issue": 114
+          },
+          "contractor_company": "KB Home Idaho LLC",
+          "reviewed_classification": [
+            "single_family",
+            "new_construction"
+          ]
+        },
+        {
+          "permit_id": "BR26-001195",
+          "page": 45,
+          "issue_date": "2026-09-17",
+          "address": "11262 CARIBOU RIDGE DR",
+          "description": "NEW SFD MAPLE HILL #4",
+          "reported_units": 1,
+          "square_feet": 2069,
+          "valuation_as_printed": "137963.79",
+          "fees_as_printed": "26570.49",
+          "source_structure_type": "Single Family Dwelling",
+          "status": "Issued",
+          "evidence_panels": {
+            "description": 68,
+            "status": 91,
+            "issue": 114
+          },
+          "contractor_company": "KB Home Idaho LLC",
+          "reviewed_classification": [
+            "single_family",
+            "new_construction"
+          ]
+        },
+        {
+          "permit_id": "BR26-001203",
+          "page": 45,
+          "issue_date": "2026-09-17",
+          "address": "13321 Sepulveda ST",
+          "description": "NEW SFD - CHESTNUT HEIGHTS #2",
+          "reported_units": 1,
+          "square_feet": 2907,
+          "valuation_as_printed": "323490",
+          "fees_as_printed": "31270.37",
+          "source_structure_type": "Single Family Dwelling",
+          "status": "Issued",
+          "evidence_panels": {
+            "description": 68,
+            "status": 91,
+            "issue": 114
+          },
+          "contractor_company": "COREY BARTON HOMES INC",
+          "reviewed_classification": [
+            "single_family",
+            "new_construction"
+          ]
+        },
+        {
+          "permit_id": "BR26-001212",
+          "page": 45,
+          "issue_date": "2026-09-17",
+          "address": "13820 Gipson CT",
+          "description": "NEW SFD - CEDARS #5",
+          "reported_units": 1,
+          "square_feet": 3305,
+          "valuation_as_printed": "175490",
+          "fees_as_printed": "25652.37",
+          "source_structure_type": "Single Family Dwelling",
+          "status": "Issued",
+          "evidence_panels": {
+            "description": 68,
+            "status": 91,
+            "issue": 114
+          },
+          "contractor_company": "COREY BARTON HOMES INC",
+          "reviewed_classification": [
+            "single_family",
+            "new_construction"
+          ]
+        },
+        {
+          "permit_id": "BR26-001227",
+          "page": 45,
+          "issue_date": "2026-09-17",
+          "address": "11328 ROCK FACE LOOP",
+          "description": "NEW SFD - MAPLE HILL #4",
+          "reported_units": 1,
+          "square_feet": 2703,
+          "valuation_as_printed": "169727.76",
+          "fees_as_printed": "24749.26",
+          "source_structure_type": "Single Family Dwelling",
+          "status": "Issued",
+          "evidence_panels": {
+            "description": 68,
+            "status": 91,
+            "issue": 114
+          },
+          "contractor_company": "KB Home Idaho LLC",
+          "reviewed_classification": [
+            "single_family",
+            "new_construction"
+          ]
+        },
+        {
+          "permit_id": "BR26-001228",
+          "page": 45,
+          "issue_date": "2026-09-17",
+          "address": "3411 Helios ST",
+          "description": "NEW SFD - SOLSTICE #1",
+          "reported_units": 1,
+          "square_feet": 2668,
+          "valuation_as_printed": "363375",
+          "fees_as_printed": "20778.95",
+          "source_structure_type": "Single Family Dwelling",
+          "status": "Issued",
+          "evidence_panels": {
+            "description": 68,
+            "status": 91,
+            "issue": 114
+          },
+          "contractor_company": "(TH Construction LLC) DBA Tresidio Homes",
+          "reviewed_classification": [
+            "single_family",
+            "new_construction"
+          ]
+        },
+        {
+          "permit_id": "BR26-001231",
+          "page": 45,
+          "issue_date": "2026-09-17",
+          "address": "3401 HELIOS ST",
+          "description": "NEW SFD - SOLSTICE",
+          "reported_units": 1,
+          "square_feet": 2194,
+          "valuation_as_printed": "326415",
+          "fees_as_printed": "20451.31",
+          "source_structure_type": "Single Family Dwelling",
+          "status": "Issued",
+          "evidence_panels": {
+            "description": 68,
+            "status": 91,
+            "issue": 114
+          },
+          "contractor_company": "(TH Construction LLC) DBA Tresidio Homes",
+          "reviewed_classification": [
+            "single_family",
+            "new_construction"
+          ]
+        },
+        {
+          "permit_id": "BR26-001232",
+          "page": 45,
+          "issue_date": "2026-09-17",
+          "address": "3407 HELIOS ST",
+          "description": "NEW SFD - SOLSTICE #1",
+          "reported_units": 1,
+          "square_feet": 2351,
+          "valuation_as_printed": "340665",
+          "fees_as_printed": "20577.64",
+          "source_structure_type": "Single Family Dwelling",
+          "status": "Issued",
+          "evidence_panels": {
+            "description": 68,
+            "status": 91,
+            "issue": 114
+          },
+          "contractor_company": "(TH Construction LLC) DBA Tresidio Homes",
+          "reviewed_classification": [
+            "single_family",
+            "new_construction"
+          ]
+        },
+        {
+          "permit_id": "BR26-001131",
+          "page": 45,
+          "issue_date": "2026-09-18",
+          "address": "13857 Gipson CT",
+          "description": "NEW SFD - CEDARS #5",
+          "reported_units": 1,
+          "square_feet": 2586,
+          "valuation_as_printed": "136990",
+          "fees_as_printed": "27615.48",
+          "source_structure_type": "Single Family Dwelling",
+          "status": "Issued",
+          "evidence_panels": {
+            "description": 68,
+            "status": 91,
+            "issue": 114
+          },
+          "contractor_company": "COREY BARTON HOMES INC",
+          "reviewed_classification": [
+            "single_family",
+            "new_construction"
+          ]
+        },
+        {
+          "permit_id": "BR26-000874",
+          "page": 45,
+          "issue_date": "2026-09-21",
+          "address": "3324 Tekulve ST",
+          "description": "NEW SFD- HUNTINGTON RIDGE EAST #2",
+          "reported_units": 1,
+          "square_feet": 2157,
+          "valuation_as_printed": "176326.05",
+          "fees_as_printed": "22243.44",
+          "source_structure_type": "Single Family Dwelling",
+          "status": "Issued",
+          "evidence_panels": {
+            "description": 68,
+            "status": 91,
+            "issue": 114
+          },
+          "contractor_company": "Hayden homes, LLC",
+          "reviewed_classification": [
+            "single_family",
+            "new_construction"
+          ]
+        },
+        {
+          "permit_id": "BR26-000875",
+          "page": 45,
+          "issue_date": "2026-09-21",
+          "address": "3518 Tekulve CT",
+          "description": "NEW SFD - HUNTINGTON RIDGE EAST #2",
+          "reported_units": 1,
+          "square_feet": 1879,
+          "valuation_as_printed": "164915.49",
+          "fees_as_printed": "22142.29",
+          "source_structure_type": "Single Family Dwelling",
+          "status": "Issued",
+          "evidence_panels": {
+            "description": 68,
+            "status": 91,
+            "issue": 114
+          },
+          "contractor_company": "Hayden homes, LLC",
+          "reviewed_classification": [
+            "single_family",
+            "new_construction"
+          ]
+        },
+        {
+          "permit_id": "BR26-001158",
+          "page": 45,
+          "issue_date": "2026-09-21",
+          "address": "13039 Wormwood ST",
+          "description": "10 02 new route opened for detail sheets- NEW SFD TOWNHOME THE CHARLES #2",
+          "reported_units": 1,
+          "square_feet": 2065,
+          "valuation_as_printed": "138221",
+          "fees_as_printed": "23431.87",
+          "source_structure_type": "Townhome",
+          "status": "Issued",
+          "evidence_panels": {
+            "description": 68,
+            "status": 91,
+            "issue": 114
+          },
+          "contractor_company": "KB Home Idaho LLC",
+          "withheld_kind": "revision_or_routing",
+          "withheld_reason": "The City description records a routing, fee or drawing revision. The row does not independently identify original new-building scope."
+        },
+        {
+          "permit_id": "BR26-001242",
+          "page": 45,
+          "issue_date": "2026-09-21",
+          "address": "11297 CARIBOU RIDGE DR",
+          "description": "NEW SFD - MAPLE HILL #4",
+          "reported_units": 1,
+          "square_feet": 1986,
+          "valuation_as_printed": "138373.6",
+          "fees_as_printed": "23675.2",
+          "source_structure_type": "Single Family Dwelling",
+          "status": "Issued",
+          "evidence_panels": {
+            "description": 68,
+            "status": 91,
+            "issue": 114
+          },
+          "contractor_company": "KB Home Idaho LLC",
+          "reviewed_classification": [
+            "single_family",
+            "new_construction"
+          ]
+        },
+        {
+          "permit_id": "BR26-001160",
+          "page": 45,
+          "issue_date": "2026-09-23",
+          "address": "19601 Ormond Loop",
+          "description": "10.1 MAN J REVISION NEW SFD - VALENCIA VILLAGE #2 - TOWNHOME",
+          "reported_units": 1,
+          "square_feet": 1993,
+          "valuation_as_printed": "104291.4",
+          "fees_as_printed": "21340.59",
+          "source_structure_type": "Townhome",
+          "status": "Issued",
+          "evidence_panels": {
+            "description": 68,
+            "status": 91,
+            "issue": 114
+          },
+          "contractor_company": "COREY BARTON HOMES INC",
+          "withheld_kind": "revision_or_routing",
+          "withheld_reason": "The City description records a routing, fee or drawing revision. The row does not independently identify original new-building scope."
+        },
+        {
+          "permit_id": "BR26-001161",
+          "page": 45,
+          "issue_date": "2026-09-23",
+          "address": "19607 Ormond Loop",
+          "description": "10.01 MAN J REVISION NEW SFD VALENCIA VILLAGE #2 TOWNHOME",
+          "reported_units": 1,
+          "square_feet": 1994,
+          "valuation_as_printed": "95990",
+          "fees_as_printed": "20876.19",
+          "source_structure_type": "Townhome",
+          "status": "Issued",
+          "evidence_panels": {
+            "description": 68,
+            "status": 91,
+            "issue": 114
+          },
+          "contractor_company": "COREY BARTON HOMES INC",
+          "withheld_kind": "revision_or_routing",
+          "withheld_reason": "The City description records a routing, fee or drawing revision. The row does not independently identify original new-building scope."
+        },
+        {
+          "permit_id": "BR26-001162",
+          "page": 45,
+          "issue_date": "2026-09-23",
+          "address": "19613 Ormond Loop",
+          "description": "10.01 MAN J REVISION NEW SFD VALENCIA VILLAGE #2 TOWNHOME",
+          "reported_units": 1,
+          "square_feet": 1978,
+          "valuation_as_printed": "95990",
+          "fees_as_printed": "21230.83",
+          "source_structure_type": "Townhome",
+          "status": "Issued",
+          "evidence_panels": {
+            "description": 68,
+            "status": 91,
+            "issue": 114
+          },
+          "contractor_company": "COREY BARTON HOMES INC",
+          "withheld_kind": "revision_or_routing",
+          "withheld_reason": "The City description records a routing, fee or drawing revision. The row does not independently identify original new-building scope."
+        },
+        {
+          "permit_id": "BR26-001207",
+          "page": 45,
+          "issue_date": "2026-09-23",
+          "address": "13355 Sepulveda ST",
+          "description": "NEW SFD - CHESTNUT HEIGHTS #2",
+          "reported_units": 1,
+          "square_feet": 3276,
+          "valuation_as_printed": "296990",
+          "fees_as_printed": "28657.85",
+          "source_structure_type": "Single Family Dwelling",
+          "status": "Issued",
+          "evidence_panels": {
+            "description": 68,
+            "status": 91,
+            "issue": 114
+          },
+          "contractor_company": "COREY BARTON HOMES INC",
+          "reviewed_classification": [
+            "single_family",
+            "new_construction"
+          ]
+        },
+        {
+          "permit_id": "BR26-001245",
+          "page": 45,
+          "issue_date": "2026-09-24",
+          "address": "10183 Windrock ST",
+          "description": "NEW SFD ARBOR SUB #6",
+          "reported_units": 1,
+          "square_feet": 2724,
+          "valuation_as_printed": "281000",
+          "fees_as_printed": "19040.82",
+          "source_structure_type": "Single Family Dwelling",
+          "status": "Issued",
+          "evidence_panels": {
+            "description": 68,
+            "status": 91,
+            "issue": 114
+          },
+          "contractor_company": "Brighton Homes",
+          "reviewed_classification": [
+            "single_family",
+            "new_construction"
+          ]
+        },
+        {
+          "permit_id": "BR26-001157",
+          "page": 45,
+          "issue_date": "2026-09-25",
+          "address": "13045 Wormwood ST",
+          "description": "10 02 new route opened for detail sheets- NEW SFD - THE CHARLES #2 - TOWNHOME",
+          "reported_units": 1,
+          "square_feet": 2228,
+          "valuation_as_printed": "144347",
+          "fees_as_printed": "23610.04",
+          "source_structure_type": "Townhome",
+          "status": "Issued",
+          "evidence_panels": {
+            "description": 68,
+            "status": 91,
+            "issue": 114
+          },
+          "contractor_company": "KB Home Idaho LLC",
+          "withheld_kind": "revision_or_routing",
+          "withheld_reason": "The City description records a routing, fee or drawing revision. The row does not independently identify original new-building scope."
+        },
+        {
+          "permit_id": "BR26-001277",
+          "page": 45,
+          "issue_date": "2026-09-25",
+          "address": "4318 Dawnstar AVE",
+          "description": "NEW SFD - GREENMONT #1",
+          "reported_units": 1,
+          "square_feet": 2741,
+          "valuation_as_printed": "292990",
+          "fees_as_printed": "24442.94",
+          "source_structure_type": "Single Family Dwelling",
+          "status": "Issued",
+          "evidence_panels": {
+            "description": 68,
+            "status": 91,
+            "issue": 114
+          },
+          "contractor_company": "Hubble Homes",
+          "reviewed_classification": [
+            "single_family",
+            "new_construction"
+          ]
+        },
+        {
+          "permit_id": "BR26-000884",
+          "page": 45,
+          "issue_date": "2026-09-28",
+          "address": "3404 Tekulve ST",
+          "description": "NEW SFD - HUNTINGTON RIDGE EAST #2",
+          "reported_units": 1,
+          "square_feet": 1691,
+          "valuation_as_printed": "154146.58",
+          "fees_as_printed": "22021.82",
+          "source_structure_type": "Single Family Dwelling",
+          "status": "Issued",
+          "evidence_panels": {
+            "description": 68,
+            "status": 91,
+            "issue": 114
+          },
+          "contractor_company": "Hayden homes, LLC",
+          "reviewed_classification": [
+            "single_family",
+            "new_construction"
+          ]
+        },
+        {
+          "permit_id": "BR26-001082",
+          "page": 45,
+          "issue_date": "2026-09-28",
+          "address": "4610 HIGHGARDEN WAY UNIT A & B",
+          "description": "NEW 2 FAMILY DUPLEX - HIGHGARDEN ESTATES",
+          "reported_units": 2,
+          "square_feet": 4488,
+          "valuation_as_printed": "390000",
+          "fees_as_printed": "40795.42",
+          "source_structure_type": "Two Family Dwelling",
+          "status": "Issued",
+          "evidence_panels": {
+            "description": 68,
+            "status": 91,
+            "issue": 114
+          },
+          "contractor_company": "Bear Homes",
+          "reviewed_classification": [
+            "multifamily",
+            "new_construction"
+          ]
+        },
+        {
+          "permit_id": "BR26-001174",
+          "page": 45,
+          "issue_date": "2026-09-28",
+          "address": "5613 WAR EAGLE RD",
+          "description": "New construction for ADU building",
+          "reported_units": 1,
+          "square_feet": 1848,
+          "valuation_as_printed": "180000",
+          "fees_as_printed": "7739.66",
+          "source_structure_type": "Single Family Dwelling",
+          "status": "Issued",
+          "evidence_panels": {
+            "description": 68,
+            "status": 91,
+            "issue": 114
+          },
+          "withheld_kind": "accessory_dwelling_scope",
+          "withheld_reason": "The report explicitly describes new ADU construction. Retain it outside the primary new dwelling scope until accessory dwelling classification is supported."
+        },
+        {
+          "permit_id": "BR26-001255",
+          "page": 45,
+          "issue_date": "2026-09-28",
+          "address": "14765 BOATWATCH DR",
+          "description": "NEW SFD - PASSERO RIDGE #5",
+          "reported_units": 1,
+          "square_feet": 3831,
+          "valuation_as_printed": "271837.26",
+          "fees_as_printed": "29775.1",
+          "source_structure_type": "Single Family Dwelling",
+          "status": "Issued",
+          "evidence_panels": {
+            "description": 68,
+            "status": 91,
+            "issue": 114
+          },
+          "contractor_company": "TOLL BROTHERS",
+          "reviewed_classification": [
+            "single_family",
+            "new_construction"
+          ]
+        },
+        {
+          "permit_id": "BR26-001256",
+          "page": 45,
+          "issue_date": "2026-09-28",
+          "address": "14954 BROWN PELICAN ST",
+          "description": "NEW SFD PASSERO RIDGE #4",
+          "reported_units": 1,
+          "square_feet": 2356,
+          "valuation_as_printed": "194933.04",
+          "fees_as_printed": "19694.58",
+          "source_structure_type": "Single Family Dwelling",
+          "status": "Issued",
+          "evidence_panels": {
+            "description": 68,
+            "status": 91,
+            "issue": 114
+          },
+          "contractor_company": "TOLL BROTHERS",
+          "reviewed_classification": [
+            "single_family",
+            "new_construction"
+          ]
+        },
+        {
+          "permit_id": "BR26-001257",
+          "page": 45,
+          "issue_date": "2026-09-28",
+          "address": "15425 MISTWOOD AVE",
+          "description": "RESIDENTIAL NEW CONSTRUCTION L67 BLK15 PASSERO RIDGE #4",
+          "reported_units": 1,
+          "square_feet": 3396,
+          "valuation_as_printed": "253515.34",
+          "fees_as_printed": "20796.67",
+          "source_structure_type": "Single Family Dwelling",
+          "status": "Issued",
+          "evidence_panels": {
+            "description": 68,
+            "status": 91,
+            "issue": 114
+          },
+          "contractor_company": "TOLL BROTHERS",
+          "reviewed_classification": [
+            "single_family",
+            "new_construction"
+          ]
+        },
+        {
+          "permit_id": "BR26-001260",
+          "page": 45,
+          "issue_date": "2026-09-28",
+          "address": "14784 BOATWATCH DR",
+          "description": "NEW SFD - PASSERO RIDGE #5",
+          "reported_units": 1,
+          "square_feet": 2735,
+          "valuation_as_printed": "217932.77",
+          "fees_as_printed": "24057.17",
+          "source_structure_type": "Single Family Dwelling",
+          "status": "Issued",
+          "evidence_panels": {
+            "description": 68,
+            "status": 91,
+            "issue": 114
+          },
+          "contractor_company": "TOLL BROTHERS",
+          "reviewed_classification": [
+            "single_family",
+            "new_construction"
+          ]
+        },
+        {
+          "permit_id": "BR26-001265",
+          "page": 45,
+          "issue_date": "2026-09-29",
+          "address": "11210 CARIBOU RIDGE DR",
+          "description": "NEW SFD- MAPLE HILL #3",
+          "reported_units": 1,
+          "square_feet": 2236,
+          "valuation_as_printed": "135878.47",
+          "fees_as_printed": "19034.26",
+          "source_structure_type": "Single Family Dwelling",
+          "status": "Issued",
+          "evidence_panels": {
+            "description": 68,
+            "status": 91,
+            "issue": 114
+          },
+          "contractor_company": "KB Home Idaho LLC",
+          "reviewed_classification": [
+            "single_family",
+            "new_construction"
+          ]
+        },
+        {
+          "permit_id": "BR26-001266",
+          "page": 45,
+          "issue_date": "2026-09-29",
+          "address": "16360 SQUASH AVE",
+          "description": "NEW SFD THE CHARLES #1",
+          "reported_units": 1,
+          "square_feet": 1986,
+          "valuation_as_printed": "130620.87",
+          "fees_as_printed": "29675.53",
+          "source_structure_type": "Single Family Dwelling",
+          "status": "Issued",
+          "evidence_panels": {
+            "description": 68,
+            "status": 91,
+            "issue": 114
+          },
+          "contractor_company": "KB Home Idaho LLC",
+          "reviewed_classification": [
+            "single_family",
+            "new_construction"
+          ]
+        },
+        {
+          "permit_id": "BR26-001291",
+          "page": 45,
+          "issue_date": "2026-09-29",
+          "address": "2802 Fall Line ST",
+          "description": "NEW SFD - JAYHAWK CREEK",
+          "reported_units": 1,
+          "square_feet": 2655,
+          "valuation_as_printed": "278653",
+          "fees_as_printed": "24009.6",
+          "source_structure_type": "Single Family Dwelling",
+          "status": "Issued",
+          "evidence_panels": {
+            "description": 68,
+            "status": 91,
+            "issue": 114
+          },
+          "contractor_company": "LENNAR HOMES",
+          "reviewed_classification": [
+            "single_family",
+            "new_construction"
+          ]
+        },
+        {
+          "permit_id": "BR26-001293",
+          "page": 45,
+          "issue_date": "2026-09-29",
+          "address": "2803 Kennesaw DR",
+          "description": "NEW SFD - JAYHAWK CREEK",
+          "reported_units": 1,
+          "square_feet": 2638,
+          "valuation_as_printed": "278653",
+          "fees_as_printed": "23972.14",
+          "source_structure_type": "Single Family Dwelling",
+          "status": "Issued",
+          "evidence_panels": {
+            "description": 68,
+            "status": 91,
+            "issue": 114
+          },
+          "contractor_company": "LENNAR HOMES",
+          "reviewed_classification": [
+            "single_family",
+            "new_construction"
+          ]
+        },
+        {
+          "permit_id": "BR26-001297",
+          "page": 45,
+          "issue_date": "2026-09-29",
+          "address": "2809 Kennesaw DR",
+          "description": "New SFD JAYHAWK CREEK",
+          "reported_units": 1,
+          "square_feet": 2654,
+          "valuation_as_printed": "278653",
+          "fees_as_printed": "23972.14",
+          "source_structure_type": "Single Family Dwelling",
+          "status": "Issued",
+          "evidence_panels": {
+            "description": 68,
+            "status": 91,
+            "issue": 114
+          },
+          "contractor_company": "LENNAR HOMES",
+          "reviewed_classification": [
+            "single_family",
+            "new_construction"
+          ]
+        },
+        {
+          "permit_id": "BR26-001172",
+          "page": 45,
+          "issue_date": "2026-09-30",
+          "address": "19623 Red Eagle WAY",
+          "description": "NEW SFD VALENCIA VILLAGE #2 TOWNHOME",
+          "reported_units": 1,
+          "square_feet": 1941,
+          "valuation_as_printed": "94990",
+          "fees_as_printed": "21213.81",
+          "source_structure_type": "Townhome",
+          "status": "Issued",
+          "evidence_panels": {
+            "description": 68,
+            "status": 91,
+            "issue": 114
+          },
+          "contractor_company": "COREY BARTON HOMES INC",
+          "reviewed_classification": [
+            "townhome",
+            "new_construction"
+          ]
+        }
+      ]
+    }
+  ]
+}

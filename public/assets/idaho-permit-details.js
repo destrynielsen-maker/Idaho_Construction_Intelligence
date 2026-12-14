@@ -105,6 +105,25 @@
     const designReview = progress?.source_evidence?.caldwell_design_review_case;
     const designReviewUrl = safe(progress?.source_evidence?.caldwell_design_review_url);
     const documents = [...(caseEvidence?.documents || [])];
+    const relatedReviewUrl = safe(caseFacts?.related_design_review_url);
+    if (relatedReviewUrl && caseFacts.related_design_review_case) {
+      documents.push({label: `City design review ${caseFacts.related_design_review_case} · Attachments`, source_url: relatedReviewUrl});
+    }
+    const issuePanel = safe(progress?.source_evidence?.caldwell_report_issue_url);
+    if (issuePanel) {
+      const contractorPanel = safe(progress.source_evidence.caldwell_report_contractor_units_url);
+      const panels = [
+        ['City report · jobsite address', progress.source_evidence.caldwell_report_address_url],
+        ['City report · scope', progress.source_evidence.caldwell_report_description_url],
+        [contractorPanel ? 'City report · status and structure' : 'City report · status and contractor', progress.source_status_url],
+        ['City report · contractor and units', contractorPanel],
+        [contractorPanel ? 'City report · issue date and valuation' : 'City report · issue date, units and valuation', issuePanel],
+      ];
+      for (const [label, url] of panels) {
+        const sourceUrl = safe(url);
+        if (sourceUrl) documents.push({label, source_url: sourceUrl});
+      }
+    }
     if (designReview && designReviewUrl) {
       documents.push({label: `City design review ${designReview}`, source_url: designReviewUrl});
     }
@@ -123,7 +142,8 @@
       classification: facts?.permit_type || opportunity?.permit_type || progress?.source_evidence?.permit_type,
       units: facts ? facts.units : progress?.units ?? opportunity?.units,
       valuation: facts ? facts.valuation : progress?.valuation ?? opportunity?.valuation, score: opportunity?.score,
-      description: raw.description || raw.project_description || opportunity?.building_use || progress?.source_evidence?.description || progress?.source_evidence?.caldwell_planning_description,
+      description: caseFacts?.reported_scope_of_work || raw.description || raw.project_description
+        || opportunity?.building_use || progress?.source_evidence?.description || progress?.source_evidence?.caldwell_planning_description,
       evidenceUrl: link.url, evidenceLabel: link.label, sourceUrl: safe(record.source_url), sourceLabel: 'Open original source',
       linkNote: link.rank < 4 ? 'The agency link is a report, dataset or portal. Use the displayed permit number to locate its entry; a permanent individual permit page was not supplied.' : 'The official agency may change access or availability. Collected details remain available here.',
       parties, documents,
@@ -135,6 +155,7 @@
           ['Work scope', window.IdahoDashboardRecords.workScopeLabels[facts.work_scope]],
         ] : []),
         ['Unit-count source', facts?.units == null ? null : facts?.units_origin],
+        ['Reported square footage', issuePanel && progress?.source_evidence?.caldwell_reported_square_feet],
         ['Reported valuation source', facts?.valuation_origin],
         ['Verified issue date', verified], ['Application received', progress?.received_date || raw.received_date],
         ['Review result', progress?.review_result], ['Review date', progress?.review_date], ['Closed date', progress?.closed_date],
@@ -143,7 +164,13 @@
         ...(caseFacts ? [['City case applied date', caseFacts.reported_applied_date],
           ['City case expiration date', caseFacts.reported_expiration_date],
           ['Status in reviewed City case', caseFacts.reported_case_status],
-          ['Parcel number', caseFacts.parcel_number]] : []),
+          ['Parcel number', caseFacts.parcel_number],
+          ['New building area (sq ft)', caseFacts.new_building_square_feet],
+          ['Total building area (sq ft)', caseFacts.total_building_square_feet],
+          ['Design review status', caseFacts.related_design_review_status],
+          ['Design review decision date', caseFacts.related_design_review_decision_date],
+          ['Opened design review attachments', caseFacts.related_design_review_attachments],
+          ['Design review drawing title-block address', caseFacts.related_design_review_drawing_address]] : []),
         ['Listing source date', opportunity?.issued_date],
         ['Listing date evidence', opportunity ? labels.evidence?.(opportunity) : null], ['Source', record.source_name],
         ['Last observed', progress?.last_observed_at || opportunity?.last_seen_at]],

@@ -49,6 +49,23 @@ On recovery, validate all accepted issue dates against the requested window and
 deduplicate by permit key. Recovery is fixture-tested, not live-confirmed.
 
 
+### Nampa reviewed residential history
+
+The November 9–15 and November 16–22 Civic Access issue-date searches returned
+25 and 7 entries. The reviewed snapshot reconciles all 32 exact official case
+details for issued new detached homes.
+Permit Progress and the bounded issued-building readers carry these archived
+records, exact case links and the portal's registered contractor company.
+Search by issue date through the [City's Civic Access portal link](https://www.cityofnampa.us/1508/Online-Permits).
+The weekly residential fallback reports its own freshness and coverage.
+
+The reviewed commercial cases include the permit-reported scope of work and new building
+area. Nova Auto Group's permit links to the same-site City design review by exact address
+and parcel. Open the City Plan case's Attachments tab for the April 29 decision letter
+and the A1.0 plans and elevations. The A1.0 title block says 2409 Sundance Rd.
+The City Plan Locations tab and the issued permit both list 2450 W Karcher Rd.
+The November 18 building issue date comes from the building permit.
+
 ### Eagle and Nampa collector scope
 - Eagle: ingest new identities only from the official iWorQ listing/detail path and only with an explicitly labeled issue date, never a generic listing or application date. Keep existing Eagle rows in their existing history and publication paths even if a new detail response disagrees. Any correction/removal of historical leads is separate. An unavailable portal is not evidence of zero permits.
 - Nampa: use City Permit Activity Type PDFs with matching issue-report periods and in-period dates. A City-linked fallback can still be stale. Contractor organization requires a single explicit registered-building-contractor/Associated Company pairing, not the applicant or owner or independent GC verification. Permit history and first-seen timestamps are retained.
@@ -104,8 +121,17 @@ edition, and scheduled runs replay the reviewed files offline.
 
 ## Caldwell reviewed City building reports
 
-Check the [City building reports index](https://www.cityofcaldwell.org/Departments/Community-Development/Building-Safety-Division/Building-Bulletins-Reports) for the December 2026 edition when posted and for earlier City reports. Caldwell is partial manual coverage. Scheduled runs replay accepted editions from the checkout without fetching reports. The November 2026 review retains its original files and nine held revision entries.
+Check the [City building reports index](https://www.cityofcaldwell.org/Departments/Community-Development/Building-Safety-Division/Building-Bulletins-Reports) for the December 2026 edition when posted and for earlier City reports. Caldwell is partial manual coverage. Scheduled runs replay accepted editions from the checkout without fetching reports. The reviewed archive covers partial August through November 2026 editions.
+The August New Residential section reconciles 155 report rows across six panels. It supplies
+151 issued permits and 151 reported dwelling units, with four held rows. The September section
+reconciles 85 report rows and supplies 75 issued permits and 76 reported dwelling units, with
+ten held rows. Each edition carries its own withheld dispositions.
 
 For an additional month, review the official PDF offline and create a `data/caldwell-reviewed-editions/YYYY-MM.json` manifest using the October manifest as an example. Record the exact public PDF URL, SHA-256, page count and time reviewed. Transcribe each row in a selected section with the printed permit ID, issue date, status, jobsite, page and reported values. Reconcile the printed totals for rows, units, area, valuation and fees. Give unresolved rows a `withheld_reason`. Use the report wording and stated structure type to support building use and work scope. The intake supports residential new construction and the existing secondary work classes. Additional reviewed edition records appear in Permit Progress and the issued-building readers. Source-reported item quantities for secondary work stay in evidence fields.
+
+For split-column editions, match each row across the identity and address, scope,
+status, and issuance panels before transcribing it. The September manifest records exact
+panel page numbers. When the issue column has a date on an Under Review row, record the
+printed value separately from the official issue date and withhold the row.
 
 Review the proposed IDs against the persisted ledger. Replay with the existing acceptance checks before release. Record which edition was newly obtained, which permits were backfilled, the latest verified official issue date, and any coverage still missing.

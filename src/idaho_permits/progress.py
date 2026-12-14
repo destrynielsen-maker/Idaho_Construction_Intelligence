@@ -15,6 +15,7 @@ from .collectors.bonner_planning_reviewed import AGENDA_URL as BONNER_AGENDA_URL
 from .collectors.caldwell_reviewed import (REPORT_URL as CALDWELL_REPORT_URL, reviewed_commercial_design_scope,
                                           reviewed_edition_pdf, reviewed_new_residential_use, reviewed_secondary_use_and_work)
 from .collectors.canyon_work import classify_canyon_work
+from .collectors.nampa_css import REVIEWED_VERSION as NAMPA_RESIDENTIAL_REVIEWED_VERSION
 from .collectors.rexburg import AGENDA_URL as REXBURG_AGENDA_URL
 from .planning_case_evidence import attach_reviewed_planning_case_evidence
 
@@ -46,9 +47,16 @@ SOURCE_EVIDENCE_FIELDS = {'BP_ReceivedDate', 'BP_Building_Review_Result', 'BP_Bu
                           'caldwell_report_type', 'caldwell_report_subtype', 'caldwell_reported_units',
                           'caldwell_reported_square_feet', 'caldwell_original_description',
                           'caldwell_design_review_case', 'caldwell_design_review_url',
+                          'caldwell_report_description_url', 'caldwell_report_issue_url',
+                          'caldwell_report_address_url', 'caldwell_report_contractor_units_url',
+                          'caldwell_report_structure_as_printed',
                           'caldwell_planning_case_date', 'caldwell_planning_description',
                           'parcel_number', 'reported_applied_date', 'reported_expiration_date',
-                          'reported_case_status', 'reported_valuation', 'case_details_reviewed_at'}
+                          'reported_case_status', 'reported_valuation', 'case_details_reviewed_at',
+                          'reported_scope_of_work', 'new_building_square_feet', 'total_building_square_feet',
+                          'scope_reviewed_at', 'related_design_review_case', 'related_design_review_url',
+                          'related_design_review_status', 'related_design_review_attachments',
+                          'related_design_review_decision_date', 'related_design_review_drawing_address'}
 DETAIL_FIELDS = ('address', 'units', 'valuation')
 JOBSITE_FIELDS = ('city', 'county', 'jobsite_area', 'geography_source_url')
 FIELD_BASES = {'exact_opportunity_match', 'source_reported'}
@@ -116,7 +124,8 @@ def _evidence(values):
     if not isinstance(values, dict):
         raise ValueError('Expected a permit evidence object')
     length_limits = {'site_address': ADDRESS_LENGTH, 'caldwell_original_description': ADDRESS_LENGTH,
-                     'caldwell_planning_description': 1024}
+                     'caldwell_planning_description': 1024, 'reported_scope_of_work': 1024,
+                     'related_design_review_attachments': 1024}
     evidence = {key: _text(value, max_length=length_limits.get(key, 240))
                 if value is not None else None for key, value in values.items() if key in SOURCE_EVIDENCE_FIELDS}
     if 'unit_count' in values:
@@ -206,6 +215,9 @@ def _work_fields(row):
     if (issuer, version) == ('Canyon County', 'canyon-tracker-v1'):
         evidence = row['source_evidence']
         return classify_canyon_work(row['project_name'], evidence.get('BP_SubType'), evidence.get('BP_Classficiation'))
+    if ((issuer, version) == ('Nampa', NAMPA_RESIDENTIAL_REVIEWED_VERSION)
+            and row['source_evidence'].get('permit_type') == 'New single-family dwelling'):
+        return {'building_subtype': 'single_family', 'work_scope': 'new_construction'}
     if issuer == 'Caldwell' and (
         (version == 'caldwell-reviewed-v1'
          and row['source_url'] in {f'{CALDWELL_REPORT_URL}#page={page}' for page in (1, 16, 17, 18)})
