@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T01:20:25+00:00",
+  "generated_at": "2026-12-14T02:42:01+00:00",
   "issuer": "Nampa",
   "issue_date_start": "2026-09-15",
   "issue_date_end": "2026-12-13",
@@ -14,17 +14,83 @@
       "stage": "issued",
       "issued_flag": true,
       "issue_date": "2026-11-12",
-      "project_name": null,
+      "project_name": "Cherry Business Center #4 Building \"C\"",
       "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/1a7b62f0-ce01-4744-aa55-9c395aa83648",
-      "named_parties": [],
-      "address": null,
+      "named_parties": [
+        {
+          "name": "Straight-Line Building Solutions, LLC",
+          "role": "applicant",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/1a7b62f0-ce01-4744-aa55-9c395aa83648",
+          "source_role": "Applicant"
+        },
+        {
+          "name": "ADP Architects",
+          "role": "applicant",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/1a7b62f0-ce01-4744-aa55-9c395aa83648",
+          "source_role": "Applicant"
+        },
+        {
+          "name": "ADP Architects",
+          "role": "architect",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/1a7b62f0-ce01-4744-aa55-9c395aa83648",
+          "source_role": "Architect"
+        },
+        {
+          "name": "Aspen Engineers",
+          "role": "civil_engineer",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/1a7b62f0-ce01-4744-aa55-9c395aa83648",
+          "source_role": "Civil Engineer"
+        },
+        {
+          "name": "Straight-Line Building Solutions, LLC",
+          "role": "foreman",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/1a7b62f0-ce01-4744-aa55-9c395aa83648",
+          "source_role": "Foreman"
+        },
+        {
+          "name": "South Beck & Baird",
+          "role": "landscape_architect",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/1a7b62f0-ce01-4744-aa55-9c395aa83648",
+          "source_role": "Landscape Architect"
+        },
+        {
+          "name": "Bennett Industries",
+          "role": "owner",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/1a7b62f0-ce01-4744-aa55-9c395aa83648",
+          "source_role": "Owner 1"
+        },
+        {
+          "name": "Straight-Line Building Solutions, LLC",
+          "role": "contractor",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/1a7b62f0-ce01-4744-aa55-9c395aa83648",
+          "source_role": "Registered Building Contractor"
+        },
+        {
+          "name": "SEC Idaho",
+          "role": "structural_engineer",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/1a7b62f0-ce01-4744-aa55-9c395aa83648",
+          "source_role": "Structural Engineer"
+        }
+      ],
+      "address": "17159 N Figjam Ave, Nampa, ID 83687",
       "units": null,
-      "valuation": null,
+      "valuation": 2126440.0,
       "county": null,
       "city": null,
       "jobsite_area": null,
       "geography_source_url": null,
-      "field_evidence": null,
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Nampa Civic Access permit detail",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/1a7b62f0-ce01-4744-aa55-9c395aa83648",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Nampa Civic Access permit detail",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/1a7b62f0-ce01-4744-aa55-9c395aa83648",
+          "basis": "source_reported"
+        }
+      },
       "building_subtype": null,
       "work_scope": null
     },
@@ -37,17 +103,71 @@
       "stage": "issued",
       "issued_flag": true,
       "issue_date": "2026-11-18",
-      "project_name": null,
+      "project_name": "Nova Auto Group",
       "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/912ee993-1c03-4933-bcc8-5e9b15305fe1",
-      "named_parties": [],
-      "address": null,
+      "named_parties": [
+        {
+          "name": "Idaho Contracting Experts",
+          "role": "agency_to_notify",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/912ee993-1c03-4933-bcc8-5e9b15305fe1",
+          "source_role": "Agency to Notify"
+        },
+        {
+          "name": "Maxey Tookey Architects",
+          "role": "applicant",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/912ee993-1c03-4933-bcc8-5e9b15305fe1",
+          "source_role": "Applicant"
+        },
+        {
+          "name": "Maxey Tookey Architects",
+          "role": "architect",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/912ee993-1c03-4933-bcc8-5e9b15305fe1",
+          "source_role": "Architect"
+        },
+        {
+          "name": "Provost & Pritchard",
+          "role": "civil_engineer",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/912ee993-1c03-4933-bcc8-5e9b15305fe1",
+          "source_role": "Civil Engineer"
+        },
+        {
+          "name": "Nova Auto Group",
+          "role": "owner",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/912ee993-1c03-4933-bcc8-5e9b15305fe1",
+          "source_role": "Owner 1"
+        },
+        {
+          "name": "Strux Engineering, LLC",
+          "role": "structural_engineer",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/912ee993-1c03-4933-bcc8-5e9b15305fe1",
+          "source_role": "Structural Engineer"
+        },
+        {
+          "name": "Nova Auto Group",
+          "role": "tenant",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/912ee993-1c03-4933-bcc8-5e9b15305fe1",
+          "source_role": "Tenant"
+        }
+      ],
+      "address": "2450 W Karcher Rd, Nampa, ID 83651",
       "units": null,
-      "valuation": null,
+      "valuation": 250000.0,
       "county": null,
       "city": null,
       "jobsite_area": null,
       "geography_source_url": null,
-      "field_evidence": null,
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Nampa Civic Access permit detail",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/912ee993-1c03-4933-bcc8-5e9b15305fe1",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Nampa Civic Access permit detail",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/912ee993-1c03-4933-bcc8-5e9b15305fe1",
+          "basis": "source_reported"
+        }
+      },
       "building_subtype": null,
       "work_scope": null
     },

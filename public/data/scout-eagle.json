@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T01:20:25+00:00",
+  "generated_at": "2026-12-14T02:42:01+00:00",
   "issuer": "Eagle",
   "issue_date_start": "2026-09-15",
   "issue_date_end": "2026-12-13",
@@ -245,16 +245,21 @@
       ],
       "address": "6920 W YUMA ST",
       "units": null,
-      "valuation": null,
+      "valuation": 447351,
       "county": "Ada",
       "city": "Eagle",
       "jobsite_area": "municipal",
       "geography_source_url": "https://portal.iworq.net/EAGLE/permit/600/29769679",
       "field_evidence": {
         "address": {
-          "source_name": "Eagle iWorQ Permit Portal",
-          "source_url": "https://portal.iworq.net/EAGLE/permit/600/29769679",
-          "basis": "exact_opportunity_match"
+          "source_name": "City of Eagle weekly building permit report",
+          "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=819195&dbid=0&repo=CityofEagle",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Eagle weekly building permit report",
+          "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=819195&dbid=0&repo=CityofEagle",
+          "basis": "source_reported"
         }
       },
       "building_subtype": null,
@@ -279,18 +284,23 @@
           "source_role": "City report Contractor field"
         }
       ],
-      "address": "6751 N TORYGLEN WAY",
+      "address": "6751 N TORYGLEN",
       "units": null,
-      "valuation": null,
+      "valuation": 605068,
       "county": "Ada",
       "city": "Eagle",
       "jobsite_area": "municipal",
       "geography_source_url": "https://portal.iworq.net/EAGLE/permit/600/29784238",
       "field_evidence": {
         "address": {
-          "source_name": "Eagle iWorQ Permit Portal",
-          "source_url": "https://portal.iworq.net/EAGLE/permit/600/29784238",
-          "basis": "exact_opportunity_match"
+          "source_name": "City of Eagle weekly building permit report",
+          "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=819195&dbid=0&repo=CityofEagle",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Eagle weekly building permit report",
+          "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=819195&dbid=0&repo=CityofEagle",
+          "basis": "source_reported"
         }
       },
       "building_subtype": null,
@@ -461,16 +471,21 @@
       ],
       "address": "5552 W SATINWOOD LN",
       "units": null,
-      "valuation": null,
+      "valuation": 431629,
       "county": "Ada",
       "city": "Eagle",
       "jobsite_area": "municipal",
       "geography_source_url": "https://portal.iworq.net/EAGLE/permit/600/29799654",
       "field_evidence": {
         "address": {
-          "source_name": "Eagle iWorQ Permit Portal",
-          "source_url": "https://portal.iworq.net/EAGLE/permit/600/29799654",
-          "basis": "exact_opportunity_match"
+          "source_name": "City of Eagle weekly building permit report",
+          "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=817286&dbid=0&repo=CityofEagle",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Eagle weekly building permit report",
+          "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=817286&dbid=0&repo=CityofEagle",
+          "basis": "source_reported"
         }
       },
       "building_subtype": null,
@@ -497,16 +512,21 @@
       ],
       "address": "7571 W STARWOOD CT",
       "units": null,
-      "valuation": null,
+      "valuation": 658704,
       "county": "Ada",
       "city": "Eagle",
       "jobsite_area": "municipal",
       "geography_source_url": "https://portal.iworq.net/EAGLE/permit/600/29800530",
       "field_evidence": {
         "address": {
-          "source_name": "Eagle iWorQ Permit Portal",
-          "source_url": "https://portal.iworq.net/EAGLE/permit/600/29800530",
-          "basis": "exact_opportunity_match"
+          "source_name": "City of Eagle weekly building permit report",
+          "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=817286&dbid=0&repo=CityofEagle",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Eagle weekly building permit report",
+          "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=817286&dbid=0&repo=CityofEagle",
+          "basis": "source_reported"
         }
       },
       "building_subtype": null,
@@ -639,18 +659,23 @@
           "source_role": "City report Contractor field"
         }
       ],
-      "address": "7389 N HILLSWICK WAY",
+      "address": "7389 N HILLSWICK",
       "units": null,
-      "valuation": null,
+      "valuation": 1083372,
       "county": "Ada",
       "city": "Eagle",
       "jobsite_area": "municipal",
       "geography_source_url": "https://portal.iworq.net/EAGLE/permit/600/29820758",
       "field_evidence": {
         "address": {
-          "source_name": "Eagle iWorQ Permit Portal",
-          "source_url": "https://portal.iworq.net/EAGLE/permit/600/29820758",
-          "basis": "exact_opportunity_match"
+          "source_name": "City of Eagle weekly building permit report",
+          "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=819195&dbid=0&repo=CityofEagle",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Eagle weekly building permit report",
+          "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=819195&dbid=0&repo=CityofEagle",
+          "basis": "source_reported"
         }
       },
       "building_subtype": null,
@@ -747,18 +772,23 @@
           "source_role": "City report Contractor field"
         }
       ],
-      "address": "6236 W Largo Ct",
+      "address": "6236 W LARGO CT",
       "units": null,
-      "valuation": null,
+      "valuation": 533903,
       "county": "Ada",
       "city": "Eagle",
       "jobsite_area": "municipal",
       "geography_source_url": "https://portal.iworq.net/EAGLE/permit/600/29821799",
       "field_evidence": {
         "address": {
-          "source_name": "Eagle iWorQ Permit Portal",
-          "source_url": "https://portal.iworq.net/EAGLE/permit/600/29821799",
-          "basis": "exact_opportunity_match"
+          "source_name": "City of Eagle weekly building permit report",
+          "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=819195&dbid=0&repo=CityofEagle",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Eagle weekly building permit report",
+          "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=819195&dbid=0&repo=CityofEagle",
+          "basis": "source_reported"
         }
       },
       "building_subtype": null,
@@ -893,16 +923,21 @@
       ],
       "address": "7097 W TOLLAND ST",
       "units": null,
-      "valuation": null,
+      "valuation": 501708,
       "county": "Ada",
       "city": "Eagle",
       "jobsite_area": "municipal",
       "geography_source_url": "https://portal.iworq.net/EAGLE/permit/600/29834477",
       "field_evidence": {
         "address": {
-          "source_name": "Eagle iWorQ Permit Portal",
-          "source_url": "https://portal.iworq.net/EAGLE/permit/600/29834477",
-          "basis": "exact_opportunity_match"
+          "source_name": "City of Eagle weekly building permit report",
+          "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=817286&dbid=0&repo=CityofEagle",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Eagle weekly building permit report",
+          "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=817286&dbid=0&repo=CityofEagle",
+          "basis": "source_reported"
         }
       },
       "building_subtype": null,
@@ -929,16 +964,21 @@
       ],
       "address": "2137 N HONALEE AVE",
       "units": null,
-      "valuation": null,
+      "valuation": 478875,
       "county": "Ada",
       "city": "Eagle",
       "jobsite_area": "municipal",
       "geography_source_url": "https://portal.iworq.net/EAGLE/permit/600/29843121",
       "field_evidence": {
         "address": {
-          "source_name": "Eagle iWorQ Permit Portal",
-          "source_url": "https://portal.iworq.net/EAGLE/permit/600/29843121",
-          "basis": "exact_opportunity_match"
+          "source_name": "City of Eagle weekly building permit report",
+          "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=817286&dbid=0&repo=CityofEagle",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Eagle weekly building permit report",
+          "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=817286&dbid=0&repo=CityofEagle",
+          "basis": "source_reported"
         }
       },
       "building_subtype": null,
@@ -1109,16 +1149,21 @@
       ],
       "address": "3830 N TEMPLETON PL",
       "units": null,
-      "valuation": null,
+      "valuation": 632082,
       "county": "Ada",
       "city": "Eagle",
       "jobsite_area": "municipal",
       "geography_source_url": "https://portal.iworq.net/EAGLE/permit/600/29892463",
       "field_evidence": {
         "address": {
-          "source_name": "Eagle iWorQ Permit Portal",
-          "source_url": "https://portal.iworq.net/EAGLE/permit/600/29892463",
-          "basis": "exact_opportunity_match"
+          "source_name": "City of Eagle weekly building permit report",
+          "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=817286&dbid=0&repo=CityofEagle",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Eagle weekly building permit report",
+          "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=817286&dbid=0&repo=CityofEagle",
+          "basis": "source_reported"
         }
       },
       "building_subtype": null,
@@ -1143,18 +1188,23 @@
           "source_role": "City report Contractor field"
         }
       ],
-      "address": "8329 ROGERS WAY",
+      "address": "8329 Rogers Way",
       "units": null,
-      "valuation": null,
+      "valuation": 325727,
       "county": "Ada",
       "city": "Eagle",
       "jobsite_area": "municipal",
       "geography_source_url": "https://portal.iworq.net/EAGLE/permit/600/29898656",
       "field_evidence": {
         "address": {
-          "source_name": "Eagle iWorQ Permit Portal",
-          "source_url": "https://portal.iworq.net/EAGLE/permit/600/29898656",
-          "basis": "exact_opportunity_match"
+          "source_name": "City of Eagle weekly building permit report",
+          "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=819195&dbid=0&repo=CityofEagle",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Eagle weekly building permit report",
+          "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=819195&dbid=0&repo=CityofEagle",
+          "basis": "source_reported"
         }
       },
       "building_subtype": null,
@@ -1215,18 +1265,23 @@
           "source_role": "City report Contractor field"
         }
       ],
-      "address": "1711 W Deadwood Ct",
+      "address": "1711 W DEADWOOD CT",
       "units": null,
-      "valuation": null,
+      "valuation": 611023,
       "county": "Ada",
       "city": "Eagle",
       "jobsite_area": "municipal",
       "geography_source_url": "https://portal.iworq.net/EAGLE/permit/600/29905085",
       "field_evidence": {
         "address": {
-          "source_name": "Eagle iWorQ Permit Portal",
-          "source_url": "https://portal.iworq.net/EAGLE/permit/600/29905085",
-          "basis": "exact_opportunity_match"
+          "source_name": "City of Eagle weekly building permit report",
+          "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=819195&dbid=0&repo=CityofEagle",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Eagle weekly building permit report",
+          "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=819195&dbid=0&repo=CityofEagle",
+          "basis": "source_reported"
         }
       },
       "building_subtype": null,
@@ -1251,18 +1306,23 @@
           "source_role": "City report Contractor field"
         }
       ],
-      "address": "6158 W Largo Ct",
+      "address": "6158 W LARGO CT",
       "units": null,
-      "valuation": null,
+      "valuation": 557850,
       "county": "Ada",
       "city": "Eagle",
       "jobsite_area": "municipal",
       "geography_source_url": "https://portal.iworq.net/EAGLE/permit/600/29905253",
       "field_evidence": {
         "address": {
-          "source_name": "Eagle iWorQ Permit Portal",
-          "source_url": "https://portal.iworq.net/EAGLE/permit/600/29905253",
-          "basis": "exact_opportunity_match"
+          "source_name": "City of Eagle weekly building permit report",
+          "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=819195&dbid=0&repo=CityofEagle",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Eagle weekly building permit report",
+          "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=819195&dbid=0&repo=CityofEagle",
+          "basis": "source_reported"
         }
       },
       "building_subtype": null,
@@ -1289,16 +1349,21 @@
       ],
       "address": "6423 W One Tree Place",
       "units": null,
-      "valuation": null,
+      "valuation": 495452,
       "county": "Ada",
       "city": "Eagle",
       "jobsite_area": "municipal",
       "geography_source_url": "https://portal.iworq.net/EAGLE/permit/600/29906433",
       "field_evidence": {
         "address": {
-          "source_name": "Eagle iWorQ Permit Portal",
-          "source_url": "https://portal.iworq.net/EAGLE/permit/600/29906433",
-          "basis": "exact_opportunity_match"
+          "source_name": "City of Eagle weekly building permit report",
+          "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=819195&dbid=0&repo=CityofEagle",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Eagle weekly building permit report",
+          "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=819195&dbid=0&repo=CityofEagle",
+          "basis": "source_reported"
         }
       },
       "building_subtype": null,
@@ -1325,16 +1390,21 @@
       ],
       "address": "8337 Maclachlan Dr",
       "units": null,
-      "valuation": null,
+      "valuation": 529167,
       "county": "Ada",
       "city": "Eagle",
       "jobsite_area": "municipal",
       "geography_source_url": "https://portal.iworq.net/EAGLE/permit/600/29907451",
       "field_evidence": {
         "address": {
-          "source_name": "Eagle iWorQ Permit Portal",
-          "source_url": "https://portal.iworq.net/EAGLE/permit/600/29907451",
-          "basis": "exact_opportunity_match"
+          "source_name": "City of Eagle weekly building permit report",
+          "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=819195&dbid=0&repo=CityofEagle",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Eagle weekly building permit report",
+          "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=819195&dbid=0&repo=CityofEagle",
+          "basis": "source_reported"
         }
       },
       "building_subtype": null,
@@ -1361,16 +1431,21 @@
       ],
       "address": "1861 N CAWOOD WAY",
       "units": null,
-      "valuation": null,
+      "valuation": 652849,
       "county": "Ada",
       "city": "Eagle",
       "jobsite_area": "municipal",
       "geography_source_url": "https://portal.iworq.net/EAGLE/permit/600/29909319",
       "field_evidence": {
         "address": {
-          "source_name": "Eagle iWorQ Permit Portal",
-          "source_url": "https://portal.iworq.net/EAGLE/permit/600/29909319",
-          "basis": "exact_opportunity_match"
+          "source_name": "City of Eagle weekly building permit report",
+          "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=819195&dbid=0&repo=CityofEagle",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Eagle weekly building permit report",
+          "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=819195&dbid=0&repo=CityofEagle",
+          "basis": "source_reported"
         }
       },
       "building_subtype": null,
@@ -1397,16 +1472,21 @@
       ],
       "address": "1964 N SAND SPRINGS WAY",
       "units": null,
-      "valuation": null,
+      "valuation": 782100,
       "county": "Ada",
       "city": "Eagle",
       "jobsite_area": "municipal",
       "geography_source_url": "https://portal.iworq.net/EAGLE/permit/600/29910463",
       "field_evidence": {
         "address": {
-          "source_name": "Eagle iWorQ Permit Portal",
-          "source_url": "https://portal.iworq.net/EAGLE/permit/600/29910463",
-          "basis": "exact_opportunity_match"
+          "source_name": "City of Eagle weekly building permit report",
+          "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=819195&dbid=0&repo=CityofEagle",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Eagle weekly building permit report",
+          "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=819195&dbid=0&repo=CityofEagle",
+          "basis": "source_reported"
         }
       },
       "building_subtype": null,
@@ -1431,18 +1511,23 @@
           "source_role": "City report Contractor field"
         }
       ],
-      "address": "7169 N Hillswick Way",
+      "address": "7169 N HILLSWICK",
       "units": null,
-      "valuation": null,
+      "valuation": 571300,
       "county": "Ada",
       "city": "Eagle",
       "jobsite_area": "municipal",
       "geography_source_url": "https://portal.iworq.net/EAGLE/permit/600/29946182",
       "field_evidence": {
         "address": {
-          "source_name": "Eagle iWorQ Permit Portal",
-          "source_url": "https://portal.iworq.net/EAGLE/permit/600/29946182",
-          "basis": "exact_opportunity_match"
+          "source_name": "City of Eagle weekly building permit report",
+          "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=819195&dbid=0&repo=CityofEagle",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Eagle weekly building permit report",
+          "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=819195&dbid=0&repo=CityofEagle",
+          "basis": "source_reported"
         }
       },
       "building_subtype": null,
@@ -1467,18 +1552,23 @@
           "source_role": "City report Contractor field"
         }
       ],
-      "address": "884 E Equine Ln",
+      "address": "884 E EQUINE LN",
       "units": null,
-      "valuation": null,
+      "valuation": 1236640,
       "county": "Ada",
       "city": "Eagle",
       "jobsite_area": "municipal",
       "geography_source_url": "https://portal.iworq.net/EAGLE/permit/600/29959514",
       "field_evidence": {
         "address": {
-          "source_name": "Eagle iWorQ Permit Portal",
-          "source_url": "https://portal.iworq.net/EAGLE/permit/600/29959514",
-          "basis": "exact_opportunity_match"
+          "source_name": "City of Eagle weekly building permit report",
+          "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=819195&dbid=0&repo=CityofEagle",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Eagle weekly building permit report",
+          "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=819195&dbid=0&repo=CityofEagle",
+          "basis": "source_reported"
         }
       },
       "building_subtype": null,
