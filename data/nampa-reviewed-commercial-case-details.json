@@ -50,7 +50,10 @@
           "name": "SEC Idaho",
           "source_role": "Structural Engineer"
         }
-      ]
+      ],
+      "scope_of_work": "1-story buildings shell and core only, with no tenants. Total square footage is 25,200 sq. ft. The building will be fire-sprinklered and equipped with a fire alarm monitoring system. EMP's. Permit is only for Shell no offices at this time.",
+      "new_building_square_feet": "25200",
+      "total_building_square_feet": "25200"
     },
     {
       "permit_id": "COM-05552-2026",
@@ -93,7 +96,10 @@
           "name": "Nova Auto Group",
           "source_role": "Tenant"
         }
-      ]
+      ],
+      "scope_of_work": "Construct a 1 story light gauge metal building to house 2 offices, 2 bathrooms, and 2 detailing shops. There will also be the associated site work with the construction of the new 1,775 s.f. building. EMPs",
+      "new_building_square_feet": "1775"
     }
-  ]
+  ],
+  "scope_reviewed_at": "2026-12-14T05:42:36.551Z"
 }

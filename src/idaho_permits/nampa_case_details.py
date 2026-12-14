@@ -26,7 +26,19 @@ COMPANY_ROLES = {
 }
 
 
-def _verified_facts(case, reviewed_at):
+def _scope_evidence(case, reviewed_at):
+    evidence = {'reported_scope_of_work': case['scope_of_work'], 'scope_reviewed_at': reviewed_at}
+    for field in ('new_building_square_feet', 'total_building_square_feet'):
+        if field == 'total_building_square_feet' and field not in case:
+            continue
+        value = case[field]
+        if not isinstance(value, str) or not re.fullmatch(r'[1-9][0-9]*', value):
+            raise ValueError('Nampa case building area must be an exact positive whole square-foot value')
+        evidence[field] = value
+    return _evidence(evidence)
+
+
+def _verified_facts(case, reviewed_at, scope_reviewed_at):
     number, url = case['permit_id'], case['source_url']
     issue, kind, status = case['issue_date'], case['permit_type'], case['reported_status']
     _issued_progress({'id': number, 'type': kind, 'issued': issue, 'url': url, 'status': status},
@@ -55,6 +67,8 @@ def _verified_facts(case, reviewed_at):
                               reported_applied_date=applied, reported_expiration_date=expires,
                               reported_case_status=status, reported_valuation=valuation,
                               case_details_reviewed_at=reviewed_at))
+    if scope_reviewed_at is not None:
+        evidence.update(_scope_evidence(case, scope_reviewed_at))
     return f'ID:NAMPA:{number}', issue, url, description, details, parties, evidence
 
 
@@ -71,7 +85,15 @@ def enrich_reviewed_nampa_cases(root, progress, generated_at):
     if reviewed > datetime.fromisoformat(generated_at):
         return
 
-    facts = [_verified_facts(case, reviewed_at) for case in archive['cases']]
+    scope_stamp = archive.get('scope_reviewed_at')
+    if scope_stamp is not None:
+        scope_review = datetime.fromisoformat(scope_stamp)
+        if scope_review.utcoffset() is None or scope_review < reviewed:
+            raise ValueError('Nampa scope review requires a timezone and must follow the identity review')
+        if scope_review > datetime.fromisoformat(generated_at):
+            scope_stamp = None
+
+    facts = [_verified_facts(case, reviewed_at, scope_stamp) for case in archive['cases']]
     keys = {case[0] for case in facts}
     if len(facts) != len(REVIEWED_CONTROLS) or keys != {f'ID:NAMPA:{case[0]}' for case in REVIEWED_CONTROLS}:
         raise ValueError('Nampa detail review must cover exactly the two reviewed cases')

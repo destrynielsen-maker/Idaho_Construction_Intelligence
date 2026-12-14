@@ -20,6 +20,7 @@ PROBE = Path(__file__).resolve().parents[3] / 'scripts/nampa_guest_preview/probe
 REVIEWED_ARCHIVE = 'data/nampa-reviewed-residential-2026-11.json'
 REVIEWED_COLLECTOR = 'Nampa reviewed November new detached homes'
 REVIEWED_SOURCE = 'Nampa Civic Access reviewed November new detached homes'
+REVIEWED_PORTAL_INDEX = 'https://www.cityofnampa.us/1508/Online-Permits'
 REVIEWED_VERSION = 'nampa-civic-access-reviewed-detached-v1'
 
 def enabled():
@@ -118,10 +119,10 @@ def apply_reviewed_nampa_residential(root, progress, generated_at):
     latest = max(row['issue_date'] for row in records.values())
     new_rows = [row for key, row in records.items() if key not in progress.permits]
     if new_rows:
-        progress.observe(REVIEWED_SOURCE, SITE + '#/search', new_rows, reviewed,
+        progress.observe(REVIEWED_SOURCE, REVIEWED_PORTAL_INDEX, new_rows, reviewed,
                          latest_official_record_date=latest)
     retained = sum(progress.permits[key]['source_name'] == REVIEWED_SOURCE for key in records)
-    return dict(source=REVIEWED_COLLECTOR, source_url=SITE + '#/search', status='manual',
+    return dict(source=REVIEWED_COLLECTOR, source_url=REVIEWED_PORTAL_INDEX, status='manual',
                 manual_review_at=reviewed, last_attempt_at=reviewed, latest_issued_date=latest,
                 records_seen=len(records), qualifying_records=0, progress_retained_records=retained,
                 progress_issuer='Nampa', progress_source_name=REVIEWED_SOURCE, progress_only=True,

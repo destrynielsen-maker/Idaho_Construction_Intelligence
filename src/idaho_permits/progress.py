@@ -50,7 +50,9 @@ SOURCE_EVIDENCE_FIELDS = {'BP_ReceivedDate', 'BP_Building_Review_Result', 'BP_Bu
                           'caldwell_report_description_url', 'caldwell_report_issue_url',
                           'caldwell_planning_case_date', 'caldwell_planning_description',
                           'parcel_number', 'reported_applied_date', 'reported_expiration_date',
-                          'reported_case_status', 'reported_valuation', 'case_details_reviewed_at'}
+                          'reported_case_status', 'reported_valuation', 'case_details_reviewed_at',
+                          'reported_scope_of_work', 'new_building_square_feet', 'total_building_square_feet',
+                          'scope_reviewed_at'}
 DETAIL_FIELDS = ('address', 'units', 'valuation')
 JOBSITE_FIELDS = ('city', 'county', 'jobsite_area', 'geography_source_url')
 FIELD_BASES = {'exact_opportunity_match', 'source_reported'}
@@ -118,7 +120,7 @@ def _evidence(values):
     if not isinstance(values, dict):
         raise ValueError('Expected a permit evidence object')
     length_limits = {'site_address': ADDRESS_LENGTH, 'caldwell_original_description': ADDRESS_LENGTH,
-                     'caldwell_planning_description': 1024}
+                     'caldwell_planning_description': 1024, 'reported_scope_of_work': 1024}
     evidence = {key: _text(value, max_length=length_limits.get(key, 240))
                 if value is not None else None for key, value in values.items() if key in SOURCE_EVIDENCE_FIELDS}
     if 'unit_count' in values:

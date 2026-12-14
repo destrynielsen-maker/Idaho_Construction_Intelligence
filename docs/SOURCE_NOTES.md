@@ -54,11 +54,10 @@ deduplicate by permit key. Recovery is fixture-tested, not live-confirmed.
 The November 9–15 and November 16–22 Civic Access issue-date searches returned
 25 and 7 entries. The reviewed snapshot includes 24 and 7 exact official case
 details for issued new detached homes. One unavailable detail remains unresolved.
-The snapshot adds building-ledger history with case evidence and the portal's
-registered contractor company. It does not contribute to opportunity ranking or
-RSS, represent a rolling refresh, or establish permit scope beyond those cases.
-Search by issue date on the existing public Civic Access portal. The weekly
-residential fallback reports its own freshness and coverage.
+Permit Progress and the bounded issued-building readers carry these archived
+records, exact case links and the portal's registered contractor company.
+Search by issue date through the [City's Civic Access portal link](https://www.cityofnampa.us/1508/Online-Permits).
+The weekly residential fallback reports its own freshness and coverage.
 
 ### Eagle and Nampa collector scope
 - Eagle: ingest new identities only from the official iWorQ listing/detail path and only with an explicitly labeled issue date, never a generic listing or application date. Keep existing Eagle rows in their existing history and publication paths even if a new detail response disagrees. Any correction/removal of historical leads is separate. An unavailable portal is not evidence of zero permits.
@@ -115,8 +114,16 @@ edition, and scheduled runs replay the reviewed files offline.
 
 ## Caldwell reviewed City building reports
 
-Check the [City building reports index](https://www.cityofcaldwell.org/Departments/Community-Development/Building-Safety-Division/Building-Bulletins-Reports) for the December 2026 edition when posted and for earlier City reports. Caldwell is partial manual coverage. Scheduled runs replay accepted editions from the checkout without fetching reports. The November 2026 review retains its original files and nine held revision entries.
+Check the [City building reports index](https://www.cityofcaldwell.org/Departments/Community-Development/Building-Safety-Division/Building-Bulletins-Reports) for the December 2026 edition when posted and for earlier City reports. Caldwell is partial manual coverage. Scheduled runs replay accepted editions from the checkout without fetching reports. The reviewed archive covers partial September, October, and November 2026 editions.
+The September New Residential section reconciles 85 report rows. It supplies 75 issued permits
+and 76 reported dwelling units. Ten September rows remain held. Keep these dispositions
+separate from the October and November holds.
 
 For an additional month, review the official PDF offline and create a `data/caldwell-reviewed-editions/YYYY-MM.json` manifest using the October manifest as an example. Record the exact public PDF URL, SHA-256, page count and time reviewed. Transcribe each row in a selected section with the printed permit ID, issue date, status, jobsite, page and reported values. Reconcile the printed totals for rows, units, area, valuation and fees. Give unresolved rows a `withheld_reason`. Use the report wording and stated structure type to support building use and work scope. The intake supports residential new construction and the existing secondary work classes. Additional reviewed edition records appear in Permit Progress and the issued-building readers. Source-reported item quantities for secondary work stay in evidence fields.
+
+For split-column editions, match each row across the identity and address, scope,
+status, and issuance panels before transcribing it. The September manifest records exact
+panel page numbers. When the issue column has a date on an Under Review row, record the
+printed value separately from the official issue date and withhold the row.
 
 Review the proposed IDs against the persisted ledger. Replay with the existing acceptance checks before release. Record which edition was newly obtained, which permits were backfilled, the latest verified official issue date, and any coverage still missing.
