@@ -16,6 +16,12 @@ from .collectors.post_falls_maplewood_reviewed import (
 )
 
 
+from .collectors.tetonia_pinnacle_reviewed import (
+    CASE_KEY as PINNACLE_CASE_KEY, CASE_NAME as PINNACLE_CASE_NAME, EVIDENCE as PINNACLE_EVIDENCE,
+    LANDING as PINNACLE_DOSSIER, NOTICE_SHA256 as PINNACLE_NOTICE_SHA256,
+)
+
+
 _CASE_URL = "https://www.valleycountyid.gov/departments/PlanningZoning/RedRidgeVillage"
 _APPLICATION = (
     "https://www.valleycountyid.gov/media/Departments/PlanningZoning/"
@@ -123,6 +129,10 @@ def attach_reviewed_planning_case_evidence(record):
             and record["project_name"] == MAPLEWOOD_CASE_NAME and record["source_url"] == MAPLEWOOD_DOSSIER
             and record["source_evidence"].get("pdf_sha256") == MAPLEWOOD_NOTICE_SHA256):
         record["matched_case_evidence"] = deepcopy(_MAPLEWOOD)
+    elif (record["key"] == PINNACLE_CASE_KEY and record["record_kind"] == "planning"
+          and record["project_name"] == PINNACLE_CASE_NAME and record["source_url"] == PINNACLE_DOSSIER
+          and record["source_evidence"].get("pdf_sha256") == PINNACLE_NOTICE_SHA256):
+        record["matched_case_evidence"] = deepcopy(PINNACLE_EVIDENCE)
     elif (case and record["record_kind"] == "planning" and record["project_name"] == case[0]
             and record["source_evidence"].get("planning_agendas")):
         record["matched_case_evidence"] = deepcopy(case[1])

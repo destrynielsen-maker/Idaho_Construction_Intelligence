@@ -3,7 +3,7 @@
   "edition": "2026-10",
   "report_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf",
   "report_sha256": "a686dad68851c817f3d7ccbe718d1d3f5d672c968bc9355d3a7ab88df0dafa56",
-  "reviewed_at": "2026-12-14T00:44:43+00:00",
+  "reviewed_at": "2026-12-14T02:31:53+00:00",
   "pdf_pages": 20,
   "sections": [
     {
@@ -43,7 +43,22 @@
           "fees_as_printed": "132020.48",
           "source_structure_type": null,
           "status": "Issued",
-          "withheld_reason": "The City lists an issued New commercial permit with a street address and reported enclosed-area field. The project name alone does not independently verify ground-up construction or occupancy class."
+          "reviewed_classification": [
+            "commercial",
+            "new_construction"
+          ],
+          "contractor_company": "McCarter-Moorhouse, LLC",
+          "original_review_hold": "The City lists an issued New commercial permit with a street address and reported enclosed-area field. The project name alone does not independently verify ground-up construction or occupancy class.",
+          "matched_design_review": {
+            "case_id": "DR25-000023",
+            "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/february-2026-city-website.pdf#page=2",
+            "source_type": "Design Review",
+            "work_scope": "New Construction",
+            "status": "Approved",
+            "jobsite_address": "2809 S 10TH AVE",
+            "city_project_name": "Mountain Pine - Caldwell",
+            "matching_project_name": "Mountain Pine"
+          }
         },
         {
           "permit_id": "BC26-000142",
@@ -1642,6 +1657,383 @@
             "new_construction"
           ],
           "contractor_company": "COREY BARTON HOMES INC"
+        }
+      ]
+    },
+    {
+      "source_type": "City Commercial Permit",
+      "source_subtype": "Accessory",
+      "printed_totals": {
+        "records": 3,
+        "units": 1,
+        "square_feet": 4320,
+        "valuation": "173940",
+        "fees": "3334.14"
+      },
+      "rows": [
+        {
+          "permit_id": "BC26-000154",
+          "page": 1,
+          "issue_date": "2026-10-06",
+          "address": "1513 Sky Pointe Lane",
+          "description": "StarPointe on Logan Apartments",
+          "reported_units": 0,
+          "square_feet": 720,
+          "valuation_as_printed": "9075",
+          "fees_as_printed": "347.2",
+          "source_structure_type": null,
+          "status": "Issued",
+          "reviewed_classification": [
+            "accessory_other",
+            "accessory_structure"
+          ],
+          "contractor_company": "SI Construction LLC"
+        },
+        {
+          "permit_id": "BC26-000156",
+          "page": 1,
+          "issue_date": "2026-10-06",
+          "address": "1518 Sky Pointe Lane",
+          "description": "StarPointe on Logan Apartments",
+          "reported_units": 0,
+          "square_feet": 720,
+          "valuation_as_printed": "9075",
+          "fees_as_printed": "347.2",
+          "source_structure_type": null,
+          "status": "Issued",
+          "reviewed_classification": [
+            "accessory_other",
+            "accessory_structure"
+          ],
+          "contractor_company": "SI Construction LLC"
+        },
+        {
+          "permit_id": "BC26-000140",
+          "page": 1,
+          "issue_date": "2026-10-06",
+          "address": "21965 CHICAGO ST",
+          "description": "Canyon Springs RV Resort Maintenance Shop",
+          "reported_units": 1,
+          "square_feet": 2880,
+          "valuation_as_printed": "155790",
+          "fees_as_printed": "2639.74",
+          "source_structure_type": null,
+          "status": "Issued",
+          "reviewed_classification": [
+            "accessory_other",
+            "accessory_structure"
+          ],
+          "contractor_company": "Shurtleff Brothers LLC"
+        }
+      ]
+    },
+    {
+      "source_type": "City Commercial Permit",
+      "source_subtype": "Repair",
+      "printed_totals": {
+        "records": 1,
+        "units": 0,
+        "square_feet": 9478,
+        "valuation": "55982",
+        "fees": "1400.28"
+      },
+      "rows": [
+        {
+          "permit_id": "BC26-000160",
+          "page": 1,
+          "issue_date": "2026-10-27",
+          "address": "5418 CLEVELAND BLVD",
+          "description": "AutoZone 4168 Roof",
+          "reported_units": 0,
+          "square_feet": 9478,
+          "valuation_as_printed": "55982",
+          "fees_as_printed": "1400.28",
+          "source_structure_type": null,
+          "status": "Issued",
+          "reviewed_classification": [
+            "commercial",
+            "repair"
+          ],
+          "contractor_company": "Royatty Roofing USA LLC"
+        }
+      ]
+    },
+    {
+      "source_type": "City Commercial Permit",
+      "source_subtype": "Tenant Improvement",
+      "printed_totals": {
+        "records": 2,
+        "units": 2,
+        "square_feet": 4670,
+        "valuation": "261700",
+        "fees": "3993.1"
+      },
+      "rows": [
+        {
+          "permit_id": "BC26-000147",
+          "page": 1,
+          "issue_date": "2026-10-05",
+          "address": "300 FRONTAGE RD STE 101",
+          "description": "Partition Walls to make offices",
+          "reported_units": 1,
+          "square_feet": 1670,
+          "valuation_as_printed": "700",
+          "fees_as_printed": "135.46",
+          "source_structure_type": null,
+          "status": "Issued",
+          "reviewed_classification": [
+            "commercial",
+            "tenant_improvement"
+          ]
+        },
+        {
+          "permit_id": "BC26-000135",
+          "page": 1,
+          "issue_date": "2026-10-06",
+          "address": "521 N 9TH AVE",
+          "description": "Daybreak Church Addition",
+          "reported_units": 1,
+          "square_feet": 3000,
+          "valuation_as_printed": "261000",
+          "fees_as_printed": "3857.64",
+          "source_structure_type": null,
+          "status": "Issued",
+          "reviewed_classification": [
+            "commercial",
+            "tenant_improvement"
+          ],
+          "contractor_company": "Spruce Custom Homes",
+          "scope_note": "City permit category is Tenant Improvement. The project description refers to an addition."
+        }
+      ]
+    },
+    {
+      "source_type": "Residential Permit",
+      "source_subtype": "Accessory",
+      "printed_totals": {
+        "records": 4,
+        "units": 3,
+        "square_feet": 587,
+        "valuation": "63197",
+        "fees": "1673.03"
+      },
+      "rows": [
+        {
+          "permit_id": "BR26-001246",
+          "page": 18,
+          "issue_date": "2026-10-08",
+          "address": "16887 HATFIELD PL",
+          "description": "12'X20' Shed",
+          "reported_units": 1,
+          "square_feet": 240,
+          "valuation_as_printed": "8397",
+          "fees_as_printed": "267.11",
+          "source_structure_type": "Detached",
+          "status": "Issued",
+          "reviewed_classification": [
+            "accessory_other",
+            "accessory_structure"
+          ],
+          "contractor_company": "Unlimited Landscape"
+        },
+        {
+          "permit_id": "BR26-001314",
+          "page": 18,
+          "issue_date": "2026-10-12",
+          "address": "18822 SMILEY PEAK AVE",
+          "description": "new inground shotcrete pool",
+          "reported_units": 0,
+          "square_feet": 0,
+          "valuation_as_printed": "45000",
+          "fees_as_printed": "968.26",
+          "source_structure_type": "Detached",
+          "status": "Issued",
+          "reviewed_classification": [
+            "accessory_other",
+            "accessory_structure"
+          ],
+          "contractor_company": "Xtreme Aquatic Designs"
+        },
+        {
+          "permit_id": "BR26-001276",
+          "page": 18,
+          "issue_date": "2026-10-14",
+          "address": "2203 COPIOUS CT",
+          "description": "10 x 16 Insulated Roof Cover - Wall Mount",
+          "reported_units": 1,
+          "square_feet": 160,
+          "valuation_as_printed": "4600",
+          "fees_as_printed": "183.07",
+          "source_structure_type": "Attached",
+          "status": "Issued",
+          "reviewed_classification": [
+            "accessory_other",
+            "accessory_structure"
+          ],
+          "contractor_company": "Patio Covers Unlimited of Idaho"
+        },
+        {
+          "permit_id": "BR26-001406",
+          "page": 18,
+          "issue_date": "2026-10-14",
+          "address": "11910 COLONIAL DR",
+          "description": "11 x 17 Insulated Roof Cover - Roof Mount",
+          "reported_units": 1,
+          "square_feet": 187,
+          "valuation_as_printed": "5200",
+          "fees_as_printed": "254.59",
+          "source_structure_type": "Attached",
+          "status": "Issued",
+          "reviewed_classification": [
+            "accessory_other",
+            "accessory_structure"
+          ],
+          "contractor_company": "Patio Covers Unlimited of Idaho"
+        }
+      ]
+    },
+    {
+      "source_type": "Residential Permit",
+      "source_subtype": "Addition",
+      "printed_totals": {
+        "records": 1,
+        "units": 1,
+        "square_feet": 384,
+        "valuation": "50000",
+        "fees": "1071.82"
+      },
+      "rows": [
+        {
+          "permit_id": "BR26-001288",
+          "page": 18,
+          "issue_date": "2026-10-02",
+          "address": "3115 JEFFERSON PKWY",
+          "description": "Addition to garage with restroom - paper submittal",
+          "reported_units": 1,
+          "square_feet": 384,
+          "valuation_as_printed": "50000",
+          "fees_as_printed": "1071.82",
+          "source_structure_type": null,
+          "status": "Issued",
+          "reviewed_classification": [
+            "residential_unspecified",
+            "addition"
+          ],
+          "contractor_company": "A S C INC"
+        }
+      ]
+    },
+    {
+      "source_type": "Residential Permit",
+      "source_subtype": "Alteration",
+      "printed_totals": {
+        "records": 3,
+        "units": 49,
+        "square_feet": 0,
+        "valuation": "62200",
+        "fees": "1528.12"
+      },
+      "rows": [
+        {
+          "permit_id": "BR26-001386",
+          "page": 18,
+          "issue_date": "2026-10-01",
+          "address": "15369 NIMBUS WAY",
+          "description": "15.58 KW Roof Mount Solar array install with tesla battery",
+          "reported_units": 38,
+          "square_feet": 0,
+          "valuation_as_printed": "42000",
+          "fees_as_printed": "918.53",
+          "source_structure_type": "Solar Panels",
+          "status": "Issued",
+          "reviewed_classification": [
+            "residential_unspecified",
+            "trade_work"
+          ],
+          "contractor_company": "BIG DOG RENEWABLE ENERGY"
+        },
+        {
+          "permit_id": "BR26-001267",
+          "page": 18,
+          "issue_date": "2026-10-01",
+          "address": "10548 COPPER ST",
+          "description": "Roof Mount Solar Array with tesla battery to tie into existing roof mount solar install",
+          "reported_units": 10,
+          "square_feet": 0,
+          "valuation_as_printed": "15000",
+          "fees_as_printed": "413.24",
+          "source_structure_type": "Solar Panels",
+          "status": "Issued",
+          "reviewed_classification": [
+            "residential_unspecified",
+            "trade_work"
+          ],
+          "contractor_company": "BIG DOG RENEWABLE ENERGY"
+        },
+        {
+          "permit_id": "BR26-001281",
+          "page": 18,
+          "issue_date": "2026-10-06",
+          "address": "5520 JULIET ROSE AVE",
+          "description": "Opening a wall to between Great Room and Bed 3",
+          "reported_units": 1,
+          "square_feet": 0,
+          "valuation_as_printed": "5200",
+          "fees_as_printed": "196.35",
+          "source_structure_type": "Interior Re-Model",
+          "status": "Issued",
+          "reviewed_classification": [
+            "residential_unspecified",
+            "remodel_alteration"
+          ],
+          "contractor_company": "MAPLE CREEK RENOVATIONS"
+        }
+      ]
+    },
+    {
+      "source_type": "Residential Permit",
+      "source_subtype": "Repair",
+      "printed_totals": {
+        "records": 2,
+        "units": 2,
+        "square_feet": 0,
+        "valuation": "8600",
+        "fees": "481.34"
+      },
+      "rows": [
+        {
+          "permit_id": "BR26-001414",
+          "page": 20,
+          "issue_date": "2026-10-13",
+          "address": "1305 CLEVELAND BLVD",
+          "description": "New Roof",
+          "reported_units": 1,
+          "square_feet": 0,
+          "valuation_as_printed": "8600",
+          "fees_as_printed": "343.34",
+          "source_structure_type": "Re-Roof",
+          "status": "Issued",
+          "reviewed_classification": [
+            "residential_unspecified",
+            "repair"
+          ]
+        },
+        {
+          "permit_id": "BR26-001403",
+          "page": 20,
+          "issue_date": "2026-10-16",
+          "address": "610 ANTELOPE WAY",
+          "description": "Like for Like Window Replacement - PAPER SUBMITTAL",
+          "reported_units": 1,
+          "square_feet": 0,
+          "valuation_as_printed": "0",
+          "fees_as_printed": "138",
+          "source_structure_type": "Windows",
+          "status": "Issued",
+          "reviewed_classification": [
+            "residential_unspecified",
+            "repair"
+          ]
         }
       ]
     }

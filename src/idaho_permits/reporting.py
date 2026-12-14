@@ -10,6 +10,7 @@ from .collectors.elmore_county import ISSUER as ELMORE_COUNTY
 from .collectors.bonneville import ISSUER as BONNEVILLE
 from .collectors.bonner_planning_reviewed import ISSUER as BONNER
 from .collectors.post_falls_maplewood_reviewed import COLLECTOR as POST_FALLS_MAPLEWOOD, SOURCE as MAPLEWOOD_SOURCE
+from .collectors.tetonia_pinnacle_reviewed import COLLECTOR as TETONIA_PINNACLE, SOURCE as PINNACLE_SOURCE
 from .collectors.rexburg import ISSUER as REXBURG
 from .collectors.idaho_falls import SOURCE as IDAHO_FALLS_SOURCE
 from .collectors.ketchum import ISSUER as KETCHUM
@@ -39,6 +40,7 @@ SOURCES = {
     'Jerome': ('jerome', 'City of Jerome', 'issued', {'City of Jerome monthly issued building permit report'}),
     'Post Falls': ('post-falls', 'Post Falls', 'issued', {'City of Post Falls Building Permits GIS'}),
     POST_FALLS_MAPLEWOOD: ('post-falls-maplewood-planning', MAPLEWOOD_SOURCE, 'planning', set()),
+    TETONIA_PINNACLE: ('tetonia-pinnacle-planning', PINNACLE_SOURCE, 'planning', set()),
     'Post Falls monthly reports': ('post-falls-monthly-reports', 'City of Post Falls monthly reports', 'issued',
                                   {'City of Post Falls Monthly Issued Building Reports'}),
     'Meridian': ('meridian', 'Meridian', 'issued', {'Meridian permit report'}),
@@ -184,7 +186,8 @@ def reporting_report(statuses, observations, permits, original_ids, previous, no
         if name not in SOURCES:
             continue
         ident,label,kind,source_names=SOURCES[name]
-        if name in {CALDWELL_REVIEWED, FRUITLAND, BONNER, POST_FALLS_MAPLEWOOD, NAMPA_COMMERCIAL_REVIEWED}:
+        if name in {CALDWELL_REVIEWED, FRUITLAND, BONNER, POST_FALLS_MAPLEWOOD, NAMPA_COMMERCIAL_REVIEWED,
+                    TETONIA_PINNACLE}:
             date_field = 'latest_planning_date' if kind == 'planning' else 'latest_issued_date'
             official_date = validated(status[date_field], today)
             reviewed = status['manual_review_at']

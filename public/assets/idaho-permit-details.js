@@ -96,8 +96,18 @@
     const facts = progress ? window.IdahoDashboardRecords?.projectLedgerRecord(progress, opportunity, labels) : opportunity;
     const link = bestLink(record);
     const verified = progress?.issued_flag === true ? progress.issue_date : labels.evidenceDate?.(opportunity || {}, 'issued');
-    const parties = [...(progress?.named_parties || [])].map(party => ({name: party.name || party.company || party.party_name, role: party.role || party.party_role}));
+    const caseFacts = progress?.source_evidence?.case_details_reviewed_at ? progress.source_evidence : null;
+    const parties = (progress?.named_parties || []).map(party => ({
+      name: party.name || party.company || party.party_name,
+      role: (caseFacts && party.source_role) || party.role || party.party_role
+    }));
     const caseEvidence = progress?.record_kind === 'planning' ? progress.matched_case_evidence : null;
+    const designReview = progress?.source_evidence?.caldwell_design_review_case;
+    const designReviewUrl = safe(progress?.source_evidence?.caldwell_design_review_url);
+    const documents = [...(caseEvidence?.documents || [])];
+    if (designReview && designReviewUrl) {
+      documents.push({label: `City design review ${designReview}`, source_url: designReviewUrl});
+    }
     for (const party of caseEvidence?.named_parties || []) {
       parties.push({name: party.name, role: party.source_role});
     }
@@ -116,7 +126,7 @@
       description: raw.description || raw.project_description || opportunity?.building_use || progress?.source_evidence?.description,
       evidenceUrl: link.url, evidenceLabel: link.label, sourceUrl: safe(record.source_url), sourceLabel: 'Open original source',
       linkNote: link.rank < 4 ? 'The agency link is a report, dataset or portal. Use the displayed permit number to locate its entry; a permanent individual permit page was not supplied.' : 'The official agency may change access or availability. Collected details remain available here.',
-      parties, documents: caseEvidence?.documents,
+      parties, documents,
       facts: [['Jobsite city', facts?.city], ['Jobsite county', facts?.county],
         ['Jobsite area', facts?.jobsite_area === 'unincorporated' ? 'Unincorporated'
           : facts?.jobsite_area === 'municipal' ? 'Municipal' : null],
@@ -128,7 +138,12 @@
         ['Reported valuation source', facts?.valuation_origin],
         ['Verified issue date', verified], ['Application received', progress?.received_date || raw.received_date],
         ['Review result', progress?.review_result], ['Review date', progress?.review_date], ['Closed date', progress?.closed_date],
-        ['Source status', progress?.source_status || opportunity?.status], ['Listing source date', opportunity?.issued_date],
+        ['Source status', progress?.source_status || opportunity?.status],
+        ...(caseFacts ? [['City case applied date', caseFacts.reported_applied_date],
+          ['City case expiration date', caseFacts.reported_expiration_date],
+          ['Status in reviewed City case', caseFacts.reported_case_status],
+          ['Parcel number', caseFacts.parcel_number]] : []),
+        ['Listing source date', opportunity?.issued_date],
         ['Listing date evidence', opportunity ? labels.evidence?.(opportunity) : null], ['Source', record.source_name],
         ['Last observed', progress?.last_observed_at || opportunity?.last_seen_at]],
       collectedRecord: {...(opportunity ? {construction_opportunity: opportunity} : {}), ...(progress ? {permit_progress: progress} : {})}

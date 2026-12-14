@@ -44,6 +44,7 @@ from .collectors.post_falls_reports import (
     PostFallsMonthlyReportCollector,
 )
 from .collectors.report_pages import MeridianCollector
+from .collectors.tetonia_pinnacle_reviewed import apply_reviewed_tetonia_planning
 from .collectors.twin_falls_city import TwinFallsCityPermitCollector
 from .collectors.twin_falls_city_gis import (
     COLLECTOR as TWIN_FALLS_GIS, ISSUER as TWIN_FALLS_ISSUER,
@@ -53,6 +54,7 @@ from .collectors.valley_county import ISSUER as VALLEY_COUNTY, SOURCE as VALLEY_
 from .collectors.victor import VictorPlanningCollector
 from .dashboard import write_public_data
 from .feeds import write_all_feeds
+from .nampa_case_details import enrich_reviewed_nampa_cases
 from .permit_facts import enrich_building_fields
 from .progress import DATE_FIELDS, PermitProgress
 from .progress_exports import write_progress_exports
@@ -286,6 +288,9 @@ def run(root: Path):
         statuses.append(maplewood_status)
     if nampa_review_status := apply_reviewed_nampa_commercial(root, progress, now):
         statuses.append(nampa_review_status)
+    enrich_reviewed_nampa_cases(root, progress, now)
+    if tetonia_status := apply_reviewed_tetonia_planning(root, progress, now):
+        statuses.append(tetonia_status)
     permits=list(existing.values())
     for p in permits: classify_permit(p)
     _verify_history(historic_first_seen,existing)

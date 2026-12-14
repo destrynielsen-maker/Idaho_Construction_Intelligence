@@ -111,6 +111,25 @@ test('Idaho planning details show matched roles and safe official documents', ()
   assert.equal(JSON.stringify(progress), original);
 });
 
+test('Caldwell building details retain the issued report and label the separate design approval', () => {
+  const key = 'ID:CALDWELL:BC25-000210';
+  const b = browser('#permit/' + encodeURIComponent(key));
+  vm.runInNewContext(fs.readFileSync(path.join(__dirname, '../public/assets/idaho-permit-details.js'), 'utf8'),
+    {window: b.window, URL, URLSearchParams});
+  const issue = 'https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=1';
+  const design = 'https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/february-2026-city-website.pdf#page=2';
+  b.window.IdahoPermitDetails.register('progress', [{
+    key, issuer: 'Caldwell', permit_id: 'BC25-000210', record_kind: 'building_permit', stage: 'issued', issued_flag: true,
+    issue_date: '2026-10-07', source_url: issue,
+    source_evidence: {caldwell_design_review_case: 'DR25-000023', caldwell_design_review_url: design},
+  }]);
+  const dialog = descendants(b.document.body, 'dialog')[0];
+  assert.match(dialog.textContent, /2026-10-07/);
+  const links = descendants(dialog, 'a');
+  assert.deepEqual(links.map(link => link.href), [issue, design]);
+  assert.equal(links[1].textContent, 'City design review DR25-000023');
+});
+
 test('Escape closes details, clears only the permit hash, and restores focus', () => {
   const b = browser('#permit/exact-id');
   b.ui.installDetails(() => ({id: 'exact-id', title: 'Permit', collectedRecord: {id: 'exact-id'}}));
