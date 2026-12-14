@@ -1,10 +1,12 @@
-"""Load the six visually verified issuances from Caldwell's public November report."""
+"""Replay reviewed issues from the City of Caldwell building reports."""
 
+from calendar import monthrange
 from collections import Counter
 from datetime import date, datetime, timedelta
 from decimal import Decimal
 import json
 import re
+from urllib.parse import urlsplit
 
 from ..classify import classify_permit
 from ..models import Permit
@@ -18,6 +20,7 @@ ARCHIVE_URL = "https://www.cityofcaldwell.org/Departments/Community-Development/
 REPORT_URL = "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/november-2026-building-report.pdf"
 ARCHIVE_FILE = "data/caldwell-reviewed-archive.json"
 SUPPLEMENT_FILE = "data/caldwell-reviewed-november-supplement.json"
+EDITIONS_DIR = "data/caldwell-reviewed-editions"
 REVIEWED_PAGE = 16
 SCOPE = "New single-family dwelling"
 
@@ -25,8 +28,10 @@ SCOPE = "New single-family dwelling"
 def reviewed_new_residential_use(description, structure_type=None):
     """Classify a primary building only when the reviewed work text supports it."""
     text = ' '.join(str(description or '').upper().split())
-    if re.search(r'FIRE\s*WALL|\bREVISION\b|\bPLAN\s+MOD|OCCUPANCY GROUP|\bFEE\b', text):
+    if re.search(r'FIRE\s*WALL|\bREVISION\b|\bPLAN\s+MOD|OCCUPANCY GROUP|\bMANUAL J\b|\bFEE\b', text):
         return None
+    if structure_type == "Two Family Dwelling" and re.match(r"^NEW (?:2|TWO) FAMILY DUPLEX\b", text):
+        return "multifamily"
     if not re.match(r'^NEW (?:SFD|SINGLE FAMILY DWELLING|TOWN\s*(?:HOME|HOUSE))\b', text):
         return None
     # Some City rows say NEW SFD in the description and identify Townhome
@@ -54,7 +59,8 @@ def reviewed_secondary_use_and_work(source_type, subtype, structure_type, descri
     scope = SECONDARY_SCOPES.get((source_type, subtype))
     if not scope:
         return None
-    if scope == "utility_structure" and not re.match(r'^PUMP\s*HOUSE\b', description.upper()):
+    if scope == "utility_structure" and not re.search(
+            r"^PUMP\s*HOUSE\b|\bSUB PUMP\s*HOUSE$", description.upper()):
         return None
     if scope in {"accessory_structure", "utility_structure"}:
         use = "accessory_other"
@@ -245,6 +251,96 @@ def _read_edition(path):
     return edition, permits
 
 
+def reviewed_edition_pdf(url, *, with_page=False):
+    parts = urlsplit(url)
+    valid_page = bool(re.fullmatch(r"page=[1-9][0-9]*", parts.fragment)) if with_page else not parts.fragment
+    return (parts.scheme == "https" and parts.netloc in {"cityofcaldwell.org", "www.cityofcaldwell.org"}
+            and parts.path.lower().endswith(".pdf") and not parts.query and valid_page)
+
+
+def _reviewed_edition(path, generated):
+    review = json.loads(path.read_text(encoding="utf-8"))
+    observed = datetime.fromisoformat(review["reviewed_at"])
+    start = date.fromisoformat(f'{review["edition"]}-01')
+    end = start.replace(day=monthrange(start.year, start.month)[1])
+    if (review["schema_version"] != 1 or path.stem != review["edition"]
+            or observed.utcoffset() != timedelta(0) or observed.date() < end
+            or not reviewed_edition_pdf(review["report_url"])
+            or not re.fullmatch(r"[a-f0-9]{64}", review["report_sha256"])
+            or type(review["pdf_pages"]) is not int or review["pdf_pages"] < 1):
+        raise ValueError("Caldwell reviewed edition identity failed verification.")
+    if observed > generated:
+        return None
+
+    accepted = {}
+    permit_ids = set()
+    sections = set()
+    count = 0
+    for section in review["sections"]:
+        publisher_scope = section["source_type"], section["source_subtype"]
+        primary = publisher_scope == ("Residential Permit", "New Construction")
+        if publisher_scope in sections or (not primary and publisher_scope not in SECONDARY_SCOPES):
+            raise ValueError("Caldwell reviewed edition section is duplicate or unsupported.")
+        sections.add(publisher_scope)
+        totals = [0, 0, 0, Decimal(0), Decimal(0)]
+        for row in section["rows"]:
+            permit_id, page = row["permit_id"], row["page"]
+            issue = date.fromisoformat(row["issue_date"])
+            description, address = row["description"], row["address"]
+            units, area = row["reported_units"], row["square_feet"]
+            valuation, fee = row["valuation_as_printed"], row["fees_as_printed"]
+            contractor = row.get("contractor_company")
+            if (not re.fullmatch(r"B[CR][0-9]{2}-[0-9]{6}", permit_id) or permit_id in permit_ids
+                    or row["status"] != "Issued" or not start <= issue <= end
+                    or type(page) is not int or not 1 <= page <= review["pdf_pages"]
+                    or not description.strip() or not address.strip()
+                    or type(units) is not int or units < 0 or type(area) is not int or area < 0
+                    or not re.fullmatch(r"[0-9]+(?:\.[0-9]{1,2})?", valuation)
+                    or not re.fullmatch(r"[0-9]+(?:\.[0-9]{1,2})?", fee)
+                    or (contractor is not None and not 0 < len(contractor.strip()) <= 240)):
+                raise ValueError("Caldwell reviewed edition row failed source validation.")
+            permit_ids.add(permit_id)
+            for index, value in enumerate((1, units, area, Decimal(valuation), Decimal(fee))):
+                totals[index] += value
+            if row.get("withheld_reason"):
+                continue
+            structure_type = row["source_structure_type"]
+            if primary:
+                use = reviewed_new_residential_use(description, structure_type)
+                required_units = 2 if use == "multifamily" else 1
+                scope = (use, "new_construction") if use and units == required_units and area > 0 else None
+            else:
+                scope = reviewed_secondary_use_and_work(*publisher_scope, structure_type, description)
+            if not scope or tuple(row["reviewed_classification"]) != scope:
+                raise ValueError("Caldwell reviewed building use and work scope are unsupported.")
+            use, _ = scope
+            permit_type = ({"single_family": SCOPE, "townhome": "New townhome dwelling",
+                            "multifamily": "New two-family dwelling"}[use]
+                           if primary else publisher_scope[1])
+            permit = Permit(
+                state="ID", jurisdiction=ISSUER, permit_number=permit_id, issued_date=issue.isoformat(),
+                permit_type=permit_type, address=address, source_name=SOURCE, city=ISSUER, county="Canyon",
+                source_url=f'{review["report_url"]}#page={page}', project_name=description,
+                valuation=float(valuation), units=units if primary else None, contractor=contractor, status="Issued",
+                first_seen_at=review["reviewed_at"], last_seen_at=review["reviewed_at"],
+                raw={"source_pdf_sha256": review["report_sha256"], "source_pdf_page": page,
+                     "reviewed_edition": True,
+                     "source_structure_type": structure_type, "secondary": not primary,
+                     "source_type": publisher_scope[0], "source_subtype": publisher_scope[1],
+                     "source_units": units, "source_square_feet": area, "source_valuation": valuation,
+                     "source_conflict": None},
+            )
+            accepted[permit.key] = (permit, None)
+        printed = section["printed_totals"]
+        if totals != [printed["records"], printed["units"], printed["square_feet"],
+                      Decimal(printed["valuation"]), Decimal(printed["fees"])]:
+            raise ValueError("Caldwell reviewed edition section differs from its printed totals.")
+        count += totals[0]
+    if not sections:
+        raise ValueError("Caldwell reviewed edition must reconcile at least one printed section.")
+    return review["edition"], end.isoformat(), review["reviewed_at"], count, accepted
+
+
 def apply_reviewed_caldwell(root, existing, progress, generated_at):
     path = root / ARCHIVE_FILE
     if not path.is_file():
@@ -259,9 +355,21 @@ def apply_reviewed_caldwell(root, existing, progress, generated_at):
     if supplemental_at is not None:
         batches.append((supplemental_at, supplemental))
 
+    editions = [edition_review for path in sorted((root / EDITIONS_DIR).glob("*.json"))
+                if (edition_review := _reviewed_edition(path, generated)) is not None]
+    for name, _, observed_at, _, permits in editions:
+        if name == "2026-11":
+            raise ValueError("Caldwell November edition is already reviewed through the existing manifest.")
+        if permits:
+            batches.append((observed_at, permits))
+
     # Reconcile all identities before observing any row or adding any opportunity.
-    for observed_at, permits in batches:
-        for key, (permit, use) in permits.items():
+    seen = set()
+    for _, permits in batches:
+        for key, (permit, _) in permits.items():
+            if key in seen:
+                raise ValueError("Caldwell archived issuance is duplicated across reviewed editions.")
+            seen.add(key)
             prior = existing.get(key)
             prior_progress = progress.permits.get(key) or {}
             if ((prior and prior.issued_date != permit.issued_date)
@@ -273,7 +381,8 @@ def apply_reviewed_caldwell(root, existing, progress, generated_at):
         progress_rows = []
         for key, (permit, use) in permits.items():
             if (progress.permits.get(key) or {}).get("issue_date") is None:
-                row = issued_progress(permit, evidence_version="caldwell-reviewed-v1")
+                version = "caldwell-reviewed-edition-v1" if permit.raw.get("reviewed_edition") else "caldwell-reviewed-v1"
+                row = issued_progress(permit, evidence_version=version)
                 evidence = {"source_name": SOURCE, "source_url": permit.source_url, "basis": "source_reported"}
                 row.update(city=permit.city, county=permit.county, jobsite_area="municipal",
                            geography_source_url=ARCHIVE_URL,
@@ -311,11 +420,18 @@ def apply_reviewed_caldwell(root, existing, progress, generated_at):
                 "The nine townhome revision rows remain outside the issued-building import. "
                 "Trade, fire, planning and administrative sections remain outside this reviewed building scope. "
                 "Townhomes and secondary work are available in the building ledger and Scout issued exports.")
+    if editions:
+        note += " Other partially reviewed City editions: " + "; ".join(
+            f"{name} ({len(permits)} building issues from {count} reviewed section rows)"
+            for name, _, _, count, permits in editions
+        ) + "."
+    last_review = max([supplemental_at or reviewed_at, *(observed for _, _, observed, _, _ in editions)])
     return {
         "source": COLLECTOR, "source_url": ARCHIVE_URL, "status": "manual",
-        "manual_review_at": supplemental_at or reviewed_at, "last_attempt_at": supplemental_at or reviewed_at,
-        "latest_issued_date": latest, "report_period_end": edition["period_end"],
-        "records_seen": 99 if supplemental else 6, "qualifying_records": 60 if supplemental else 6,
+        "manual_review_at": last_review, "last_attempt_at": last_review,
+        "latest_issued_date": latest, "report_period_end": max([edition["period_end"], *(end for _, end, _, _, _ in editions)]),
+        "records_seen": (99 if supplemental else 6) + sum(count for _, _, _, count, _ in editions),
+        "qualifying_records": sum(use == "single_family" for _, permits in batches for _, use in permits.values()),
         "progress_retained_records": sum(key in progress.permits for _, permits in batches for key in permits),
         "progress_issuer": ISSUER, "progress_source_name": SOURCE, "progress_complete": False,
         "note": note + " Scheduled runs republish these reviewed rows without connecting to the City source.",

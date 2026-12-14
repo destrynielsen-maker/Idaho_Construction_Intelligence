@@ -12,7 +12,7 @@ from zoneinfo import ZoneInfo
 
 from .collectors.bonneville import AGENDA_URL as BONNEVILLE_AGENDA_URL
 from .collectors.bonner_planning_reviewed import AGENDA_URL as BONNER_AGENDA_URL
-from .collectors.caldwell_reviewed import (REPORT_URL as CALDWELL_REPORT_URL, reviewed_new_residential_use,
+from .collectors.caldwell_reviewed import (REPORT_URL as CALDWELL_REPORT_URL, reviewed_edition_pdf, reviewed_new_residential_use,
                                           reviewed_secondary_use_and_work)
 from .collectors.canyon_work import classify_canyon_work
 from .collectors.rexburg import AGENDA_URL as REXBURG_AGENDA_URL
@@ -198,8 +198,11 @@ def _work_fields(row):
     if (issuer, version) == ('Canyon County', 'canyon-tracker-v1'):
         evidence = row['source_evidence']
         return classify_canyon_work(row['project_name'], evidence.get('BP_SubType'), evidence.get('BP_Classficiation'))
-    if ((issuer, version) == ('Caldwell', 'caldwell-reviewed-v1')
-            and row['source_url'] in {f'{CALDWELL_REPORT_URL}#page={page}' for page in (1, 16, 17, 18)}):
+    if issuer == 'Caldwell' and (
+        (version == 'caldwell-reviewed-v1'
+         and row['source_url'] in {f'{CALDWELL_REPORT_URL}#page={page}' for page in (1, 16, 17, 18)})
+        or (version == 'caldwell-reviewed-edition-v1' and reviewed_edition_pdf(row['source_url'], with_page=True))
+    ):
         evidence = row['source_evidence']
         if evidence.get('caldwell_report_type'):
             scope = reviewed_secondary_use_and_work(

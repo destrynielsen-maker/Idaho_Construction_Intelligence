@@ -9,12 +9,15 @@ from .collectors.fruitland_reviewed import ISSUER as FRUITLAND, SOURCE as FRUITL
 from .collectors.elmore_county import ISSUER as ELMORE_COUNTY
 from .collectors.bonneville import ISSUER as BONNEVILLE
 from .collectors.bonner_planning_reviewed import ISSUER as BONNER
+from .collectors.post_falls_maplewood_reviewed import COLLECTOR as POST_FALLS_MAPLEWOOD, SOURCE as MAPLEWOOD_SOURCE
 from .collectors.rexburg import ISSUER as REXBURG
 from .collectors.idaho_falls import SOURCE as IDAHO_FALLS_SOURCE
 from .collectors.ketchum import ISSUER as KETCHUM
 from .collectors.mccall import ISSUER as MCCALL
 from .collectors.meridian_gis import COLLECTOR as MERIDIAN_GIS_COLLECTOR
-from .collectors.nampa_commercial import COLLECTOR as NAMPA_COMMERCIAL_COLLECTOR
+from .collectors.nampa_commercial import (
+    COLLECTOR as NAMPA_COMMERCIAL_COLLECTOR, REVIEWED_COLLECTOR as NAMPA_COMMERCIAL_REVIEWED,
+)
 from .collectors.twin_falls_city_gis import COLLECTOR as TWIN_FALLS_GIS, SOURCE as TWIN_FALLS_GIS_SOURCE
 from .collectors.valley_county import ISSUER as VALLEY_COUNTY
 
@@ -35,12 +38,15 @@ SOURCES = {
     TWIN_FALLS_GIS: ('twin-falls-city-gis', 'City of Twin Falls Cityworks', 'issued', {TWIN_FALLS_GIS_SOURCE}),
     'Jerome': ('jerome', 'City of Jerome', 'issued', {'City of Jerome monthly issued building permit report'}),
     'Post Falls': ('post-falls', 'Post Falls', 'issued', {'City of Post Falls Building Permits GIS'}),
+    POST_FALLS_MAPLEWOOD: ('post-falls-maplewood-planning', MAPLEWOOD_SOURCE, 'planning', set()),
     'Post Falls monthly reports': ('post-falls-monthly-reports', 'City of Post Falls monthly reports', 'issued',
                                   {'City of Post Falls Monthly Issued Building Reports'}),
     'Meridian': ('meridian', 'Meridian', 'issued', {'Meridian permit report'}),
     MERIDIAN_GIS_COLLECTOR: ('meridian-new-construction-gis', 'City of Meridian new construction GIS', 'issued', set()),
     'Nampa': ('nampa', 'Nampa', 'issued', {'Nampa weekly permit activity report','Nampa permit report'}),
     NAMPA_COMMERCIAL_COLLECTOR: ('nampa-commercial-issued', 'City of Nampa commercial permits', 'issued', set()),
+    NAMPA_COMMERCIAL_REVIEWED: ('nampa-reviewed-commercial-issues', 'City of Nampa reviewed commercial permits',
+                                'issued', set()),
     'Garden City': ('garden-city', 'Garden City', 'issued', {'Garden City issued building permit CSV'}),
     'Hailey': ('hailey', 'Hailey', 'issued', {'City of Hailey detailed issued building permit report'}),
     'Blackfoot': ('blackfoot', 'Blackfoot', 'issued', {'City of Blackfoot issued building permit report'}),
@@ -178,7 +184,7 @@ def reporting_report(statuses, observations, permits, original_ids, previous, no
         if name not in SOURCES:
             continue
         ident,label,kind,source_names=SOURCES[name]
-        if name in {CALDWELL_REVIEWED, FRUITLAND, BONNER}:
+        if name in {CALDWELL_REVIEWED, FRUITLAND, BONNER, POST_FALLS_MAPLEWOOD, NAMPA_COMMERCIAL_REVIEWED}:
             date_field = 'latest_planning_date' if kind == 'planning' else 'latest_issued_date'
             official_date = validated(status[date_field], today)
             reviewed = status['manual_review_at']

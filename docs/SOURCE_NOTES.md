@@ -101,3 +101,11 @@ exports. The 60 detached homes qualify for existing opportunity and RSS rules.
 Townhomes, secondary building work, other trades, fire and administrative rows
 stay outside those new-building feeds. November remains a partial reviewed
 edition, and scheduled runs replay the reviewed files offline.
+
+## Caldwell reviewed City building reports
+
+Check the [City building reports index](https://www.cityofcaldwell.org/Departments/Community-Development/Building-Safety-Division/Building-Bulletins-Reports) for the December 2026 edition when posted and for earlier City reports. Caldwell is partial manual coverage. Scheduled runs replay accepted editions from the checkout without fetching reports. The November 2026 review retains its original files and nine held revision entries.
+
+For an additional month, review the official PDF offline and create a `data/caldwell-reviewed-editions/YYYY-MM.json` manifest using the October manifest as an example. Record the exact public PDF URL, SHA-256, page count and time reviewed. Transcribe each row in a selected section with the printed permit ID, issue date, status, jobsite, page and reported values. Reconcile the printed totals for rows, units, area, valuation and fees. Give unresolved rows a `withheld_reason`. Use the report wording and stated structure type to support building use and work scope. The intake supports residential new construction and the existing secondary work classes. Additional reviewed edition records appear in Permit Progress and the issued-building readers. Source-reported item quantities for secondary work stay in evidence fields.
+
+Review the proposed IDs against the persisted ledger. Replay with the existing acceptance checks before release. Record which edition was newly obtained, which permits were backfilled, the latest verified official issue date, and any coverage still missing.
