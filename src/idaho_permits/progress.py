@@ -12,8 +12,8 @@ from zoneinfo import ZoneInfo
 
 from .collectors.bonneville import AGENDA_URL as BONNEVILLE_AGENDA_URL
 from .collectors.bonner_planning_reviewed import AGENDA_URL as BONNER_AGENDA_URL
-from .collectors.caldwell_reviewed import (REPORT_URL as CALDWELL_REPORT_URL, reviewed_edition_pdf, reviewed_new_residential_use,
-                                          reviewed_secondary_use_and_work)
+from .collectors.caldwell_reviewed import (REPORT_URL as CALDWELL_REPORT_URL, reviewed_commercial_design_scope,
+                                          reviewed_edition_pdf, reviewed_new_residential_use, reviewed_secondary_use_and_work)
 from .collectors.canyon_work import classify_canyon_work
 from .collectors.rexburg import AGENDA_URL as REXBURG_AGENDA_URL
 from .planning_case_evidence import attach_reviewed_planning_case_evidence
@@ -42,7 +42,8 @@ SOURCE_EVIDENCE_FIELDS = {'BP_ReceivedDate', 'BP_Building_Review_Result', 'BP_Bu
                           'PemitIssued', 'PermitIssuedDate', 'BP_DateClosed', 'pdf_page', 'pdf_sha256', 'permit_type',
                           'application_complete_date', 'site_address', 'BP_SubType', 'BP_Classficiation',
                           'caldwell_report_type', 'caldwell_report_subtype', 'caldwell_reported_units',
-                          'caldwell_reported_square_feet', 'caldwell_original_description'}
+                          'caldwell_reported_square_feet', 'caldwell_original_description',
+                          'caldwell_design_review_case', 'caldwell_design_review_url'}
 DETAIL_FIELDS = ('address', 'units', 'valuation')
 JOBSITE_FIELDS = ('city', 'county', 'jobsite_area', 'geography_source_url')
 FIELD_BASES = {'exact_opportunity_match', 'source_reported'}
@@ -205,9 +206,14 @@ def _work_fields(row):
     ):
         evidence = row['source_evidence']
         if evidence.get('caldwell_report_type'):
-            scope = reviewed_secondary_use_and_work(
-                evidence['caldwell_report_type'], evidence['caldwell_report_subtype'],
-                evidence.get('permit_type'), evidence['caldwell_original_description'])
+            permit_type = (evidence['caldwell_report_type'], evidence['caldwell_report_subtype'])
+            scope = None
+            if version == 'caldwell-reviewed-edition-v1':
+                scope = reviewed_commercial_design_scope(permit_type, evidence.get('caldwell_design_review_case'),
+                                                         evidence.get('caldwell_design_review_url'))
+            if scope is None:
+                scope = reviewed_secondary_use_and_work(*permit_type, evidence.get('permit_type'),
+                                                        evidence['caldwell_original_description'])
             if scope:
                 return {'building_subtype': scope[0], 'work_scope': scope[1]}
         elif use := reviewed_new_residential_use(row['project_name'], evidence.get('permit_type')):

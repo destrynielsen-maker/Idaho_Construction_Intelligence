@@ -43,7 +43,7 @@ def reviewed_new_residential_use(description, structure_type=None):
     return None
 
 
-SECONDARY_SCOPES = {
+NOVEMBER_SECONDARY_SCOPES = {
     ("City Commercial Permit", "Accessory"): "accessory_structure",
     ("City Commercial Permit", "Additions"): "addition",
     ("City Commercial Permit", "New"): "utility_structure",
@@ -53,6 +53,9 @@ SECONDARY_SCOPES = {
     ("Residential Permit", "Alteration"): "remodel_alteration",
     ("Residential Permit", "Repair"): "repair",
 }
+
+
+SECONDARY_SCOPES = {**NOVEMBER_SECONDARY_SCOPES, ("City Commercial Permit", "Repair"): "repair"}
 
 
 def reviewed_secondary_use_and_work(source_type, subtype, structure_type, description):
@@ -82,7 +85,7 @@ def _secondary_rows(review, edition, observed):
             row["printed_square_footage"], Decimal(row["printed_valuation"]))
         for row in review["secondary_printed_sections"]
     }
-    if printed.keys() != SECONDARY_SCOPES.keys() or sum(row[0] for row in printed.values()) != 24:
+    if printed.keys() != NOVEMBER_SECONDARY_SCOPES.keys() or sum(row[0] for row in printed.values()) != 24:
         raise ValueError("Caldwell secondary work sections do not match the reviewed source.")
     totals = {section: [0, 0, 0, Decimal(0)] for section in printed}
     accepted = {}
@@ -258,6 +261,14 @@ def reviewed_edition_pdf(url, *, with_page=False):
             and parts.path.lower().endswith(".pdf") and not parts.query and valid_page)
 
 
+def reviewed_commercial_design_scope(permit_type, design_case, design_url):
+    if (permit_type == ("City Commercial Permit", "New")
+            and isinstance(design_case, str) and re.fullmatch(r"DR[0-9]{2}-[0-9]{6}", design_case)
+            and isinstance(design_url, str) and reviewed_edition_pdf(design_url, with_page=True)):
+        return "commercial", "new_construction"
+    return None
+
+
 def _reviewed_edition(path, generated):
     review = json.loads(path.read_text(encoding="utf-8"))
     observed = datetime.fromisoformat(review["reviewed_at"])
@@ -305,10 +316,20 @@ def _reviewed_edition(path, generated):
             if row.get("withheld_reason"):
                 continue
             structure_type = row["source_structure_type"]
+            design = row.get("matched_design_review")
             if primary:
                 use = reviewed_new_residential_use(description, structure_type)
                 required_units = 2 if use == "multifamily" else 1
-                scope = (use, "new_construction") if use and units == required_units and area > 0 else None
+                scope = (use, "new_construction") if use and units == required_units and area > 0 and not design else None
+            elif design:
+                match_name = " ".join(design["matching_project_name"].casefold().split())
+                same_address = " ".join(address.upper().split()) == " ".join(design["jobsite_address"].upper().split())
+                if (not same_address or len(match_name.split()) < 2 or match_name not in description.casefold()
+                        or match_name not in design["city_project_name"].casefold()
+                        or (design["source_type"], design["work_scope"], design["status"]) != ("Design Review", "New Construction", "Approved")
+                        or area <= 0):
+                    raise ValueError("Caldwell design review does not support the issued building work scope.")
+                scope = reviewed_commercial_design_scope(publisher_scope, design["case_id"], design["source_url"])
             else:
                 scope = reviewed_secondary_use_and_work(*publisher_scope, structure_type, description)
             if not scope or tuple(row["reviewed_classification"]) != scope:
@@ -328,7 +349,7 @@ def _reviewed_edition(path, generated):
                      "source_structure_type": structure_type, "secondary": not primary,
                      "source_type": publisher_scope[0], "source_subtype": publisher_scope[1],
                      "source_units": units, "source_square_feet": area, "source_valuation": valuation,
-                     "source_conflict": None},
+                     "source_conflict": row.get("scope_note"), "matched_design_review": design},
             )
             accepted[permit.key] = (permit, None)
         printed = section["printed_totals"]
@@ -397,6 +418,9 @@ def apply_reviewed_caldwell(root, existing, progress, generated_at):
                         "caldwell_reported_square_feet": str(permit.raw["source_square_feet"]),
                         "caldwell_original_description": permit.project_name,
                     })
+                    if design := permit.raw.get("matched_design_review"):
+                        row["source_evidence"].update(caldwell_design_review_case=design["case_id"],
+                                                      caldwell_design_review_url=design["source_url"])
                     if conflict := permit.raw["source_conflict"]:
                         row["evidence_conflicts"] = [conflict]
                 if permit.contractor:

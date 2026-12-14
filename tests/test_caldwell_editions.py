@@ -30,9 +30,9 @@ class CaldwellEditionTest(TestCase):
             self.assertEqual((len(prior_rows), prior['progress_retained_records']), (90, 90))
             current = apply_reviewed_caldwell(ROOT, opportunities, progress, NOW)
             added = {key: row for key, row in progress.permits.items() if key not in prior_rows}
-            self.assertEqual(len(added), 78)
+            self.assertEqual(len(added), 95)
             self.assertLessEqual(UTILITY.keys(), added.keys())
-            dwelling = [row for key, row in added.items() if key not in UTILITY]
+            dwelling = [row for row in added.values() if 'units' in row]
             self.assertEqual(Counter(row['building_subtype'] for row in dwelling),
                              Counter(single_family=55, multifamily=11, townhome=10))
             self.assertEqual(sum(row['units'] for row in dwelling), 87)
@@ -50,8 +50,8 @@ class CaldwellEditionTest(TestCase):
             self.assertEqual((opportunities, {key: progress.permits[key] for key in prior_rows}), (prior_opps, prior_rows))
             self.assertEqual((current['status'], current['progress_complete'], current['report_period_end'],
                               current['latest_issued_date'], current['progress_retained_records'], current['records_seen']),
-                             ('manual', False, '2026-11-30', '2026-11-30', 168, 192))
-            self.assertIn('2026-10 (78 building issues from 93 reviewed section rows)', current['note'])
+                             ('manual', False, '2026-11-30', '2026-11-30', 185, 208))
+            self.assertIn('2026-10 (95 building issues from 109 reviewed section rows)', current['note'])
             for key, values in UTILITY.items():
                 row = progress.permits[key]
                 self.assertEqual(tuple(row[field] for field in ('issue_date', 'address', 'valuation')), values)
@@ -62,6 +62,17 @@ class CaldwellEditionTest(TestCase):
                 self.assertEqual(row['named_parties'][0]['name'], 'STOR MOR SHEDS')
                 self.assertTrue(row['source_url'].endswith('october-2026-building-report.pdf#page=1'))
                 self.assertEqual(row['changes'], [])
+            commercial = added['ID:CALDWELL:BC25-000210']
+            self.assertEqual((commercial['building_subtype'], commercial['work_scope'], commercial['issue_date']),
+                             ('commercial', 'new_construction', '2026-10-07'))
+            self.assertEqual(commercial['source_evidence']['caldwell_design_review_case'], 'DR25-000023')
+            self.assertTrue(commercial['source_evidence']['caldwell_design_review_url'].endswith('february-2026-city-website.pdf#page=2'))
+            self.assertNotIn('units', commercial)
+            self.assertNotIn('ID:CALDWELL:BC26-000075', progress.permits)
+            self.assertNotIn('ID:CALDWELL:DP26-000022', progress.permits)
+            self.assertEqual(Counter(row['work_scope'] for row in added.values() if 'units' not in row),
+                             Counter(accessory_structure=7, repair=3, tenant_improvement=2, addition=1,
+                                     remodel_alteration=1, trade_work=2, utility_structure=2, new_construction=1))
             before_replay = dict(progress.permits)
             next_day = (datetime.fromisoformat(NOW) + timedelta(days=1)).isoformat()
             self.assertEqual(apply_reviewed_caldwell(ROOT, opportunities, progress, next_day), current)
@@ -86,3 +97,12 @@ class CaldwellEditionTest(TestCase):
                     with self.assertRaises(ValueError):
                         apply_reviewed_caldwell(root, opportunities, progress, NOW)
                     self.assertEqual((progress.permits, progress.sources, opportunities), ({}, {}, {}))
+
+            bad = json.loads((ROOT / OCTOBER).read_text(encoding='utf-8'))
+            case = next(row for row in bad['sections'][0]['rows'] if row['permit_id'] == 'BC25-000210')
+            case['matched_design_review']['jobsite_address'] = '2809 S 11TH AVE'
+            target.write_text(json.dumps(bad), encoding='utf-8')
+            progress, opportunities = PermitProgress(), {}
+            with self.assertRaises(ValueError):
+                apply_reviewed_caldwell(root, opportunities, progress, NOW)
+            self.assertEqual((progress.permits, progress.sources, opportunities), ({}, {}, {}))

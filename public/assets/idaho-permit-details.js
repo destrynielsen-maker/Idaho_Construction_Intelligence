@@ -98,6 +98,12 @@
     const verified = progress?.issued_flag === true ? progress.issue_date : labels.evidenceDate?.(opportunity || {}, 'issued');
     const parties = [...(progress?.named_parties || [])].map(party => ({name: party.name || party.company || party.party_name, role: party.role || party.party_role}));
     const caseEvidence = progress?.record_kind === 'planning' ? progress.matched_case_evidence : null;
+    const designReview = progress?.source_evidence?.caldwell_design_review_case;
+    const designReviewUrl = safe(progress?.source_evidence?.caldwell_design_review_url);
+    const documents = [...(caseEvidence?.documents || [])];
+    if (designReview && designReviewUrl) {
+      documents.push({label: `City design review ${designReview}`, source_url: designReviewUrl});
+    }
     for (const party of caseEvidence?.named_parties || []) {
       parties.push({name: party.name, role: party.source_role});
     }
@@ -116,7 +122,7 @@
       description: raw.description || raw.project_description || opportunity?.building_use || progress?.source_evidence?.description,
       evidenceUrl: link.url, evidenceLabel: link.label, sourceUrl: safe(record.source_url), sourceLabel: 'Open original source',
       linkNote: link.rank < 4 ? 'The agency link is a report, dataset or portal. Use the displayed permit number to locate its entry; a permanent individual permit page was not supplied.' : 'The official agency may change access or availability. Collected details remain available here.',
-      parties, documents: caseEvidence?.documents,
+      parties, documents,
       facts: [['Jobsite city', facts?.city], ['Jobsite county', facts?.county],
         ['Jobsite area', facts?.jobsite_area === 'unincorporated' ? 'Unincorporated'
           : facts?.jobsite_area === 'municipal' ? 'Municipal' : null],
