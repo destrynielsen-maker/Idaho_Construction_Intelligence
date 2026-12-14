@@ -1,10 +1,51 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T01:20:25+00:00",
+  "generated_at": "2026-12-14T02:42:01+00:00",
   "issuer": "Caldwell",
   "issue_date_start": "2026-09-15",
   "issue_date_end": "2026-12-13",
   "permits": [
+    {
+      "key": "ID:CALDWELL:BC25-000210",
+      "state": "ID",
+      "issuer": "Caldwell",
+      "permit_id": "BC25-000210",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-07",
+      "project_name": "Mountain Pine Dermatology",
+      "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=1",
+      "named_parties": [
+        {
+          "name": "McCarter-Moorhouse, LLC",
+          "role": "contractor",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=1",
+          "source_role": "Contractor"
+        }
+      ],
+      "address": "2809 S 10TH AVE",
+      "units": null,
+      "valuation": 2142514.0,
+      "county": "Canyon",
+      "city": "Caldwell",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofcaldwell.org/Departments/Community-Development/Building-Safety-Division/Building-Bulletins-Reports",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=1",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=1",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "commercial",
+      "work_scope": "new_construction"
+    },
     {
       "key": "ID:CALDWELL:BC26-000095",
       "state": "ID",
@@ -129,6 +170,47 @@
       "work_scope": "utility_structure"
     },
     {
+      "key": "ID:CALDWELL:BC26-000135",
+      "state": "ID",
+      "issuer": "Caldwell",
+      "permit_id": "BC26-000135",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-06",
+      "project_name": "Daybreak Church Addition",
+      "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=1",
+      "named_parties": [
+        {
+          "name": "Spruce Custom Homes",
+          "role": "contractor",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=1",
+          "source_role": "Contractor"
+        }
+      ],
+      "address": "521 N 9TH AVE",
+      "units": null,
+      "valuation": 261000.0,
+      "county": "Canyon",
+      "city": "Caldwell",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofcaldwell.org/Departments/Community-Development/Building-Safety-Division/Building-Bulletins-Reports",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=1",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=1",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "commercial",
+      "work_scope": "tenant_improvement"
+    },
+    {
       "key": "ID:CALDWELL:BC26-000136",
       "state": "ID",
       "issuer": "Caldwell",
@@ -168,6 +250,81 @@
       },
       "building_subtype": "accessory_other",
       "work_scope": "utility_structure"
+    },
+    {
+      "key": "ID:CALDWELL:BC26-000140",
+      "state": "ID",
+      "issuer": "Caldwell",
+      "permit_id": "BC26-000140",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-06",
+      "project_name": "Canyon Springs RV Resort Maintenance Shop",
+      "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=1",
+      "named_parties": [
+        {
+          "name": "Shurtleff Brothers LLC",
+          "role": "contractor",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=1",
+          "source_role": "Contractor"
+        }
+      ],
+      "address": "21965 CHICAGO ST",
+      "units": null,
+      "valuation": 155790.0,
+      "county": "Canyon",
+      "city": "Caldwell",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofcaldwell.org/Departments/Community-Development/Building-Safety-Division/Building-Bulletins-Reports",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=1",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=1",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "accessory_other",
+      "work_scope": "accessory_structure"
+    },
+    {
+      "key": "ID:CALDWELL:BC26-000147",
+      "state": "ID",
+      "issuer": "Caldwell",
+      "permit_id": "BC26-000147",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-05",
+      "project_name": "Partition Walls to make offices",
+      "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=1",
+      "named_parties": [],
+      "address": "300 FRONTAGE RD STE 101",
+      "units": null,
+      "valuation": 700.0,
+      "county": "Canyon",
+      "city": "Caldwell",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofcaldwell.org/Departments/Community-Development/Building-Safety-Division/Building-Bulletins-Reports",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=1",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=1",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "commercial",
+      "work_scope": "tenant_improvement"
     },
     {
       "key": "ID:CALDWELL:BC26-000150",
@@ -252,6 +409,47 @@
       "work_scope": "accessory_structure"
     },
     {
+      "key": "ID:CALDWELL:BC26-000154",
+      "state": "ID",
+      "issuer": "Caldwell",
+      "permit_id": "BC26-000154",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-06",
+      "project_name": "StarPointe on Logan Apartments",
+      "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=1",
+      "named_parties": [
+        {
+          "name": "SI Construction LLC",
+          "role": "contractor",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=1",
+          "source_role": "Contractor"
+        }
+      ],
+      "address": "1513 Sky Pointe Lane",
+      "units": null,
+      "valuation": 9075.0,
+      "county": "Canyon",
+      "city": "Caldwell",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofcaldwell.org/Departments/Community-Development/Building-Safety-Division/Building-Bulletins-Reports",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=1",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=1",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "accessory_other",
+      "work_scope": "accessory_structure"
+    },
+    {
       "key": "ID:CALDWELL:BC26-000155",
       "state": "ID",
       "issuer": "Caldwell",
@@ -286,6 +484,47 @@
         "valuation": {
           "source_name": "City of Caldwell manually reviewed issued building reports",
           "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/november-2026-building-report.pdf#page=1",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "accessory_other",
+      "work_scope": "accessory_structure"
+    },
+    {
+      "key": "ID:CALDWELL:BC26-000156",
+      "state": "ID",
+      "issuer": "Caldwell",
+      "permit_id": "BC26-000156",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-06",
+      "project_name": "StarPointe on Logan Apartments",
+      "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=1",
+      "named_parties": [
+        {
+          "name": "SI Construction LLC",
+          "role": "contractor",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=1",
+          "source_role": "Contractor"
+        }
+      ],
+      "address": "1518 Sky Pointe Lane",
+      "units": null,
+      "valuation": 9075.0,
+      "county": "Canyon",
+      "city": "Caldwell",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofcaldwell.org/Departments/Community-Development/Building-Safety-Division/Building-Bulletins-Reports",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=1",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=1",
           "basis": "source_reported"
         }
       },
@@ -332,6 +571,47 @@
       },
       "building_subtype": "accessory_other",
       "work_scope": "accessory_structure"
+    },
+    {
+      "key": "ID:CALDWELL:BC26-000160",
+      "state": "ID",
+      "issuer": "Caldwell",
+      "permit_id": "BC26-000160",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-27",
+      "project_name": "AutoZone 4168 Roof",
+      "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=1",
+      "named_parties": [
+        {
+          "name": "Royatty Roofing USA LLC",
+          "role": "contractor",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=1",
+          "source_role": "Contractor"
+        }
+      ],
+      "address": "5418 CLEVELAND BLVD",
+      "units": null,
+      "valuation": 55982.0,
+      "county": "Canyon",
+      "city": "Caldwell",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofcaldwell.org/Departments/Community-Development/Building-Safety-Division/Building-Bulletins-Reports",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=1",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=1",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "commercial",
+      "work_scope": "repair"
     },
     {
       "key": "ID:CALDWELL:BC26-000161",
@@ -1723,6 +2003,47 @@
       "work_scope": "new_construction"
     },
     {
+      "key": "ID:CALDWELL:BR26-001246",
+      "state": "ID",
+      "issuer": "Caldwell",
+      "permit_id": "BR26-001246",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-08",
+      "project_name": "12'X20' Shed",
+      "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=18",
+      "named_parties": [
+        {
+          "name": "Unlimited Landscape",
+          "role": "contractor",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=18",
+          "source_role": "Contractor"
+        }
+      ],
+      "address": "16887 HATFIELD PL",
+      "units": null,
+      "valuation": 8397.0,
+      "county": "Canyon",
+      "city": "Caldwell",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofcaldwell.org/Departments/Community-Development/Building-Safety-Division/Building-Bulletins-Reports",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=18",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=18",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "accessory_other",
+      "work_scope": "accessory_structure"
+    },
+    {
       "key": "ID:CALDWELL:BR26-001247",
       "state": "ID",
       "issuer": "Caldwell",
@@ -1861,6 +2182,47 @@
       "work_scope": "new_construction"
     },
     {
+      "key": "ID:CALDWELL:BR26-001267",
+      "state": "ID",
+      "issuer": "Caldwell",
+      "permit_id": "BR26-001267",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-01",
+      "project_name": "Roof Mount Solar Array with tesla battery to tie into existing roof mount solar install",
+      "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=18",
+      "named_parties": [
+        {
+          "name": "BIG DOG RENEWABLE ENERGY",
+          "role": "contractor",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=18",
+          "source_role": "Contractor"
+        }
+      ],
+      "address": "10548 COPPER ST",
+      "units": null,
+      "valuation": 15000.0,
+      "county": "Canyon",
+      "city": "Caldwell",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofcaldwell.org/Departments/Community-Development/Building-Safety-Division/Building-Bulletins-Reports",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=18",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=18",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "residential_unspecified",
+      "work_scope": "trade_work"
+    },
+    {
       "key": "ID:CALDWELL:BR26-001275",
       "state": "ID",
       "issuer": "Caldwell",
@@ -1905,6 +2267,47 @@
       },
       "building_subtype": "single_family",
       "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:CALDWELL:BR26-001276",
+      "state": "ID",
+      "issuer": "Caldwell",
+      "permit_id": "BR26-001276",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-14",
+      "project_name": "10 x 16 Insulated Roof Cover - Wall Mount",
+      "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=18",
+      "named_parties": [
+        {
+          "name": "Patio Covers Unlimited of Idaho",
+          "role": "contractor",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=18",
+          "source_role": "Contractor"
+        }
+      ],
+      "address": "2203 COPIOUS CT",
+      "units": null,
+      "valuation": 4600.0,
+      "county": "Canyon",
+      "city": "Caldwell",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofcaldwell.org/Departments/Community-Development/Building-Safety-Division/Building-Bulletins-Reports",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=18",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=18",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "accessory_other",
+      "work_scope": "accessory_structure"
     },
     {
       "key": "ID:CALDWELL:BR26-001278",
@@ -2045,6 +2448,47 @@
       "work_scope": "new_construction"
     },
     {
+      "key": "ID:CALDWELL:BR26-001281",
+      "state": "ID",
+      "issuer": "Caldwell",
+      "permit_id": "BR26-001281",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-06",
+      "project_name": "Opening a wall to between Great Room and Bed 3",
+      "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=18",
+      "named_parties": [
+        {
+          "name": "MAPLE CREEK RENOVATIONS",
+          "role": "contractor",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=18",
+          "source_role": "Contractor"
+        }
+      ],
+      "address": "5520 JULIET ROSE AVE",
+      "units": null,
+      "valuation": 5200.0,
+      "county": "Canyon",
+      "city": "Caldwell",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofcaldwell.org/Departments/Community-Development/Building-Safety-Division/Building-Bulletins-Reports",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=18",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=18",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "residential_unspecified",
+      "work_scope": "remodel_alteration"
+    },
+    {
       "key": "ID:CALDWELL:BR26-001282",
       "state": "ID",
       "issuer": "Caldwell",
@@ -2135,6 +2579,47 @@
       },
       "building_subtype": "single_family",
       "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:CALDWELL:BR26-001288",
+      "state": "ID",
+      "issuer": "Caldwell",
+      "permit_id": "BR26-001288",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-02",
+      "project_name": "Addition to garage with restroom - paper submittal",
+      "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=18",
+      "named_parties": [
+        {
+          "name": "A S C INC",
+          "role": "contractor",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=18",
+          "source_role": "Contractor"
+        }
+      ],
+      "address": "3115 JEFFERSON PKWY",
+      "units": null,
+      "valuation": 50000.0,
+      "county": "Canyon",
+      "city": "Caldwell",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofcaldwell.org/Departments/Community-Development/Building-Safety-Division/Building-Bulletins-Reports",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=18",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=18",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "residential_unspecified",
+      "work_scope": "addition"
     },
     {
       "key": "ID:CALDWELL:BR26-001292",
@@ -2273,6 +2758,47 @@
       },
       "building_subtype": "single_family",
       "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:CALDWELL:BR26-001314",
+      "state": "ID",
+      "issuer": "Caldwell",
+      "permit_id": "BR26-001314",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-12",
+      "project_name": "new inground shotcrete pool",
+      "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=18",
+      "named_parties": [
+        {
+          "name": "Xtreme Aquatic Designs",
+          "role": "contractor",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=18",
+          "source_role": "Contractor"
+        }
+      ],
+      "address": "18822 SMILEY PEAK AVE",
+      "units": null,
+      "valuation": 45000.0,
+      "county": "Canyon",
+      "city": "Caldwell",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofcaldwell.org/Departments/Community-Development/Building-Safety-Division/Building-Bulletins-Reports",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=18",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=18",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "accessory_other",
+      "work_scope": "accessory_structure"
     },
     {
       "key": "ID:CALDWELL:BR26-001320",
@@ -4248,6 +4774,47 @@
       "work_scope": "new_construction"
     },
     {
+      "key": "ID:CALDWELL:BR26-001386",
+      "state": "ID",
+      "issuer": "Caldwell",
+      "permit_id": "BR26-001386",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-01",
+      "project_name": "15.58 KW Roof Mount Solar array install with tesla battery",
+      "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=18",
+      "named_parties": [
+        {
+          "name": "BIG DOG RENEWABLE ENERGY",
+          "role": "contractor",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=18",
+          "source_role": "Contractor"
+        }
+      ],
+      "address": "15369 NIMBUS WAY",
+      "units": null,
+      "valuation": 42000.0,
+      "county": "Canyon",
+      "city": "Caldwell",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofcaldwell.org/Departments/Community-Development/Building-Safety-Division/Building-Bulletins-Reports",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=18",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=18",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "residential_unspecified",
+      "work_scope": "trade_work"
+    },
+    {
       "key": "ID:CALDWELL:BR26-001387",
       "state": "ID",
       "issuer": "Caldwell",
@@ -4793,6 +5360,40 @@
       "work_scope": "new_construction"
     },
     {
+      "key": "ID:CALDWELL:BR26-001403",
+      "state": "ID",
+      "issuer": "Caldwell",
+      "permit_id": "BR26-001403",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-16",
+      "project_name": "Like for Like Window Replacement - PAPER SUBMITTAL",
+      "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=20",
+      "named_parties": [],
+      "address": "610 ANTELOPE WAY",
+      "units": null,
+      "valuation": 0.0,
+      "county": "Canyon",
+      "city": "Caldwell",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofcaldwell.org/Departments/Community-Development/Building-Safety-Division/Building-Bulletins-Reports",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=20",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=20",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "residential_unspecified",
+      "work_scope": "repair"
+    },
+    {
       "key": "ID:CALDWELL:BR26-001404",
       "state": "ID",
       "issuer": "Caldwell",
@@ -4883,6 +5484,47 @@
       },
       "building_subtype": "single_family",
       "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:CALDWELL:BR26-001406",
+      "state": "ID",
+      "issuer": "Caldwell",
+      "permit_id": "BR26-001406",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-14",
+      "project_name": "11 x 17 Insulated Roof Cover - Roof Mount",
+      "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=18",
+      "named_parties": [
+        {
+          "name": "Patio Covers Unlimited of Idaho",
+          "role": "contractor",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=18",
+          "source_role": "Contractor"
+        }
+      ],
+      "address": "11910 COLONIAL DR",
+      "units": null,
+      "valuation": 5200.0,
+      "county": "Canyon",
+      "city": "Caldwell",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofcaldwell.org/Departments/Community-Development/Building-Safety-Division/Building-Bulletins-Reports",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=18",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=18",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "accessory_other",
+      "work_scope": "accessory_structure"
     },
     {
       "key": "ID:CALDWELL:BR26-001407",
@@ -5154,6 +5796,40 @@
       },
       "building_subtype": "single_family",
       "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:CALDWELL:BR26-001414",
+      "state": "ID",
+      "issuer": "Caldwell",
+      "permit_id": "BR26-001414",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-13",
+      "project_name": "New Roof",
+      "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=20",
+      "named_parties": [],
+      "address": "1305 CLEVELAND BLVD",
+      "units": null,
+      "valuation": 8600.0,
+      "county": "Canyon",
+      "city": "Caldwell",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cityofcaldwell.org/Departments/Community-Development/Building-Safety-Division/Building-Bulletins-Reports",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=20",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Caldwell manually reviewed issued building reports",
+          "source_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/october-2026-building-report.pdf#page=20",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "residential_unspecified",
+      "work_scope": "repair"
     },
     {
       "key": "ID:CALDWELL:BR26-001415",
