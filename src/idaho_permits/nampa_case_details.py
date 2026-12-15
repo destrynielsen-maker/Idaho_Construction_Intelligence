@@ -1,4 +1,4 @@
-"""Preserve separately reviewed facts for two matched Nampa permit cases."""
+"""Preserve separately reviewed facts for matched Nampa permit cases."""
 from datetime import datetime
 from decimal import Decimal
 import json
@@ -7,10 +7,13 @@ import re
 from urllib.parse import urlsplit
 
 from .collectors.nampa_commercial import REVIEWED_CONTROLS, REVIEWED_SOURCE, REVIEWED_WINDOW, _issued_progress
+from .collectors.nampa_css import PROGRESS_SOURCE, SEARCH_TYPE, SITE
 from .progress import _evidence, _iso_date, _optional_fields, _parties, _text
 
 
 ARCHIVE = Path('data/nampa-reviewed-commercial-case-details.json')
+RESIDENTIAL_ARCHIVE = Path('data/nampa-reviewed-residential-case-details.json')
+RESIDENTIAL_CASE = ('RES-18865-2026', '2026-12-14', f'{SITE}#/permit/75ff133a-6355-4a63-ba7b-26e47ad7ce77')
 CASE_SOURCE = 'City of Nampa Civic Access permit detail'
 COMPANY_ROLES = {
     'Agency to Notify': 'agency_to_notify',
@@ -97,9 +100,65 @@ def _verified_facts(case, reviewed_at, scope_reviewed_at, generated):
     return f'ID:NAMPA:{number}', issue, url, description, details, parties, evidence
 
 
+def _enrich_reviewed_residential_case(root, progress, generated):
+    path = root / RESIDENTIAL_ARCHIVE
+    if not path.is_file():
+        return
+    archive = json.loads(path.read_text(encoding='utf-8'))
+    reviewed_at = archive['reviewed_at']
+    reviewed = datetime.fromisoformat(reviewed_at)
+    if reviewed.utcoffset() is None:
+        raise ValueError('Nampa residential detail review requires a timezone')
+    if reviewed > generated:
+        return
+
+    case = archive['case']
+    number, issue, url = case['permit_id'], case['issue_date'], case['source_url']
+    if ((number, issue, url) != RESIDENTIAL_CASE or case['permit_type'] != SEARCH_TYPE
+            or case['reported_status'] != 'Issued' or reviewed.date().isoformat() < issue):
+        raise ValueError('Nampa residential detail must match the reviewed City issue')
+
+    address = _text(case['address'], max_length=512)
+    parcel, valuation = case['parcel_number'], case['reported_valuation']
+    if (not address or not isinstance(parcel, str) or not re.fullmatch(r'R[A-Z0-9]{10}', parcel)
+            or not isinstance(valuation, str)
+            or not re.fullmatch(r'\$[0-9]{1,3}(?:,[0-9]{3})*\.[0-9]{2}', valuation)):
+        raise ValueError('Nampa residential detail requires the official jobsite, parcel and displayed valuation')
+
+    companies = case['companies']
+    if len(companies) != 2 or {party['source_role'] for party in companies} != {'Applicant', 'Owner 1'}:
+        raise ValueError('Nampa residential detail can identify the documented applicant and owner')
+    parties = _parties([dict(name=party['name'], role=COMPANY_ROLES[party['source_role']],
+                            source_role=party['source_role'], source_url=url) for party in companies])
+    if len(parties) != len(companies):
+        raise ValueError('Nampa residential detail requires a valid company name for each documented role')
+
+    record = progress.permits.get(f'ID:NAMPA:{number}')
+    if (not record or record['record_kind'] != 'building_permit' or record['source_name'] != PROGRESS_SOURCE
+            or record['issue_date'] != issue or record['issued_flag'] is not True or record['source_url'] != url):
+        return
+    if re.sub(r'[^a-z0-9]', '', (record.get('address') or '').lower()) != re.sub(r'[^a-z0-9]', '', address.lower()):
+        return
+
+    if record.get('valuation') is None:
+        source = dict(source_name=CASE_SOURCE, source_url=url, basis='source_reported')
+        details = _optional_fields(dict(valuation=float(Decimal(valuation[1:].replace(',', ''))),
+                                        field_evidence={'valuation': source}))
+        record['valuation'] = details['valuation']
+        record['field_evidence'] = {**record.get('field_evidence', {}), **details['field_evidence']}
+    evidence = _evidence(dict(site_address=address, parcel_number=parcel,
+                              reported_valuation=valuation, permit_type=SEARCH_TYPE,
+                              case_details_reviewed_at=reviewed_at))
+    record['source_evidence'] = {**evidence, **record['source_evidence']}
+    record['named_parties'] = record['named_parties'] + [
+        party for party in parties if party not in record['named_parties']
+    ]
+
+
 def enrich_reviewed_nampa_cases(root, progress, generated_at):
-    """Fill facts on the two retained case identities without adding observations or events."""
+    """Fill facts on retained case identities without adding observations or events."""
     generated = datetime.fromisoformat(generated_at)
+    _enrich_reviewed_residential_case(root, progress, generated)
     path = root / ARCHIVE
     if not path.is_file():
         return
