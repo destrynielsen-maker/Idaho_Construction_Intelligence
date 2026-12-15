@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-15T17:53:26+00:00",
+  "generated_at": "2026-12-15T18:27:19+00:00",
   "issuer": "Boise",
   "issue_date_start": "2026-09-17",
   "issue_date_end": "2026-12-15",
@@ -4146,6 +4146,52 @@
         "valuation": {
           "source_name": "Boise Accela (issued new buildings, 45-day window)",
           "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00WID&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
+    },
+    {
+      "key": "ID:BOISE:BLD26-03309",
+      "state": "ID",
+      "issuer": "Boise",
+      "permit_id": "BLD26-03309",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-15",
+      "project_name": "14-15 Barnwood #3",
+      "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00X34&agencyCode=BOISE&IsToShowInspection=",
+      "named_parties": [
+        {
+          "name": "COREY BARTON HOMES INC",
+          "role": "licensed_professional",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00X34&agencyCode=BOISE&IsToShowInspection=",
+          "source_role": "Licensed Professional"
+        }
+      ],
+      "address": "7200 W STEADING ST, Boise ID 83709",
+      "units": 1,
+      "valuation": 169490.0,
+      "county": "Ada",
+      "city": "Boise",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00X34&agencyCode=BOISE&IsToShowInspection=",
+      "field_evidence": {
+        "address": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00X34&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00X34&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00X34&agencyCode=BOISE&IsToShowInspection=",
           "basis": "source_reported"
         }
       },

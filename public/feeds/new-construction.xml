@@ -7,7 +7,7 @@
     <atom:link href="https://destrynielsen-maker.github.io/Idaho_Construction_Intelligence/feeds/new-construction.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 15 Dec 2026 18:16:53 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 18:48:29 +0000</lastBuildDate>
     <item>
       <title>[20] Nampa: NEW SFD LT15 BLK14 Franklin Village #5 — 17079 N Yorktown Way Nampa ID 83687</title>
       <link>https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/d63e808c-fc97-446d-add5-e4904af539fb</link>
@@ -28,6 +28,13 @@
       <description>Issued | SINGLE_FAMILY | KB Home Idaho LLC | Valuation not reported | Official issue date: 2026-12-15</description>
       <guid isPermaLink="false">ID:NAMPA:RES-19173-2026</guid>
       <pubDate>Tue, 15 Dec 2026 17:53:26 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Boise: 14-15 Barnwood #3 — 7200 W STEADING ST, Boise ID 83709</title>
+      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00X34&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
+      <description>Issued | SINGLE_FAMILY | COREY BARTON HOMES INC | 169,490 | Official issue date: 2026-12-15</description>
+      <guid isPermaLink="false">ID:BOISE:BLD26-03309</guid>
+      <pubDate>Tue, 15 Dec 2026 18:27:19 +0000</pubDate>
     </item>
     <item>
       <title>[35] Boise: Barber Station Shops — 3140 E BARBER VALLEY DR, Boise ID 83716</title>
@@ -1402,13 +1409,6 @@ NOTE:  Jay Gibbons, Director indicated to have the permit accepted without pavin
       <description>Issued | SINGLE_FAMILY | Hubble Homes LLC | Valuation not reported | Official issue date: 2026-11-23</description>
       <guid isPermaLink="false">ID:NAMPA:RES-19111-2026</guid>
       <pubDate>Sat, 28 Nov 2026 05:06:35 +0000</pubDate>
-    </item>
-    <item>
-      <title>[20] Kootenai County: NEW SFR w/ATTACHED GARAGE | Renko Homes LLC — 26920 [TEMP] N Asulkan</title>
-      <link>https://kcgov.us/Archive/ViewFile/Item/3630</link>
-      <description>Issued | SINGLE_FAMILY | Contractor unknown | 815,094 | Official issue date: 2026-11-23</description>
-      <guid isPermaLink="false">ID:KOOTENAI COUNTY:RES26-1819</guid>
-      <pubDate>Mon, 30 Nov 2026 18:24:38 +0000</pubDate>
     </item>
   </channel>
 </rss>
