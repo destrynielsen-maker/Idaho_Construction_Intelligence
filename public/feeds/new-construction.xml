@@ -7,7 +7,28 @@
     <atom:link href="https://destrynielsen-maker.github.io/Idaho_Construction_Intelligence/feeds/new-construction.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 15 Dec 2026 12:50:14 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 18:16:53 +0000</lastBuildDate>
+    <item>
+      <title>[20] Nampa: NEW SFD LT15 BLK14 Franklin Village #5 — 17079 N Yorktown Way Nampa ID 83687</title>
+      <link>https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/d63e808c-fc97-446d-add5-e4904af539fb</link>
+      <description>Issued | SINGLE_FAMILY | Richmond American Homes of Idaho INC | Valuation not reported | Official issue date: 2026-12-15</description>
+      <guid isPermaLink="false">ID:NAMPA:RES-19122-2026</guid>
+      <pubDate>Tue, 15 Dec 2026 17:53:26 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Nampa: NEW SFD LT13 BLK14 FRANKLIN VILLAGE NORTH #5 — 17103 N Yorktown Way Nampa ID 83687</title>
+      <link>https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/a8704ed2-f353-4923-94be-641737f70363</link>
+      <description>Issued | SINGLE_FAMILY | Richmond American Homes of Idaho INC | Valuation not reported | Official issue date: 2026-12-15</description>
+      <guid isPermaLink="false">ID:NAMPA:RES-19137-2026</guid>
+      <pubDate>Tue, 15 Dec 2026 17:53:26 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Nampa: NEW SFD LT03 BLK 02 REFLECTIONS EDGE #1 — 4515 E Briscoe Dr Nampa ID 83687</title>
+      <link>https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/9a24bf45-3ec5-497f-8d41-84b34d0f5e00</link>
+      <description>Issued | SINGLE_FAMILY | KB Home Idaho LLC | Valuation not reported | Official issue date: 2026-12-15</description>
+      <guid isPermaLink="false">ID:NAMPA:RES-19173-2026</guid>
+      <pubDate>Tue, 15 Dec 2026 17:53:26 +0000</pubDate>
+    </item>
     <item>
       <title>[35] Boise: Barber Station Shops — 3140 E BARBER VALLEY DR, Boise ID 83716</title>
       <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00R3Z&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
@@ -28,13 +49,6 @@
       <description>Issued | SINGLE_FAMILY | Contractor unknown | Valuation not reported | Official issue date: 2026-12-14</description>
       <guid isPermaLink="false">ID:NAMPA:RES-18865-2026</guid>
       <pubDate>Tue, 15 Dec 2026 00:45:03 +0000</pubDate>
-    </item>
-    <item>
-      <title>[20] Canyon County: NEW SECONDARY RES W/ GARAGE — 7654 WILLOW CREEK DR, Middleton   836440000</title>
-      <link>https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1</link>
-      <description>Building review approved, issuance not recorded | SINGLE_FAMILY | NICHOLS TAMMY | 0 | Official building review date: 2026-12-11</description>
-      <guid isPermaLink="false">ID:CANYON COUNTY:BP2026-0928</guid>
-      <pubDate>Mon, 14 Dec 2026 16:27:32 +0000</pubDate>
     </item>
     <item>
       <title>[27] Boise: Clarizio Build — 4691 N ACCIPITER PL, Boise ID 83703</title>
@@ -387,7 +401,7 @@
       <pubDate>Sun, 06 Dec 2026 20:04:00 +0000</pubDate>
     </item>
     <item>
-      <title>[20] Canyon County: NEW SFR W/ ATTACHED GARAGE — 0 PECKHAM RD, Wilder   836760000</title>
+      <title>[20] Canyon County: NEW SFR W/ ATTACHED GARAGE — 30293 PECKHAM RD, Wilder   836760000</title>
       <link>https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1</link>
       <description>Building review approved, issuance not recorded | SINGLE_FAMILY | PATHWAY BUILDERS | 0 | Official building review date: 2026-12-04</description>
       <guid isPermaLink="false">ID:CANYON COUNTY:BP2026-0915</guid>
@@ -1395,20 +1409,6 @@ NOTE:  Jay Gibbons, Director indicated to have the permit accepted without pavin
       <description>Issued | SINGLE_FAMILY | Contractor unknown | 815,094 | Official issue date: 2026-11-23</description>
       <guid isPermaLink="false">ID:KOOTENAI COUNTY:RES26-1819</guid>
       <pubDate>Mon, 30 Nov 2026 18:24:38 +0000</pubDate>
-    </item>
-    <item>
-      <title>[20] Meridian: NEW 2345 SQ FT SINGLE FAMILY DWELLING WITH 464 SQ FT ATTACHED GARAGE — 5523 W LOST RAPIDS ST</title>
-      <link>https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf</link>
-      <description>Issued | SINGLE_FAMILY | HUBBLE HOMES | 241,361 | Official issue date: 2026-11-23</description>
-      <guid isPermaLink="false">ID:MERIDIAN:R-NEW-2026-0964</guid>
-      <pubDate>Sat, 05 Dec 2026 21:25:30 +0000</pubDate>
-    </item>
-    <item>
-      <title>[20] Moscow: New Single Family Residential — 2018 BEN GIFFORD CT</title>
-      <link>https://www.ci.moscow.id.us/ArchiveCenter/ViewFile/Item/559</link>
-      <description>Issued | SINGLE_FAMILY | BLUM CONSTRUCTION LLC | 331,416 | Official issue date: 2026-11-23</description>
-      <guid isPermaLink="false">ID:MOSCOW:BLD2026-0837</guid>
-      <pubDate>Thu, 10 Dec 2026 18:25:46 +0000</pubDate>
     </item>
   </channel>
 </rss>

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-15T12:30:36+00:00",
+  "generated_at": "2026-12-15T17:53:26+00:00",
   "issuer": "Coeur d'Alene",
   "issue_date_start": "2026-09-17",
   "issue_date_end": "2026-12-15",
@@ -339,6 +339,40 @@
       "address": "1019 E LAKESIDE AVE",
       "units": null,
       "valuation": 350000.0,
+      "county": "Kootenai",
+      "city": "Coeur d'Alene",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+      "field_evidence": {
+        "address": {
+          "source_name": "Coeur d'Alene Issued Permits",
+          "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Coeur d'Alene Issued Permits",
+          "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
+    },
+    {
+      "key": "ID:COEUR D'ALENE:152926-B",
+      "state": "ID",
+      "issuer": "Coeur d'Alene",
+      "permit_id": "152926-B",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-15",
+      "project_name": null,
+      "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+      "named_parties": [],
+      "address": "301 E APPLEWAY AVE",
+      "units": null,
+      "valuation": 43277.79,
       "county": "Kootenai",
       "city": "Coeur d'Alene",
       "jobsite_area": "municipal",
@@ -1912,6 +1946,40 @@
       "address": "311 N FOREST DR",
       "units": null,
       "valuation": 20000.0,
+      "county": "Kootenai",
+      "city": "Coeur d'Alene",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+      "field_evidence": {
+        "address": {
+          "source_name": "Coeur d'Alene Issued Permits",
+          "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Coeur d'Alene Issued Permits",
+          "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
+    },
+    {
+      "key": "ID:COEUR D'ALENE:153782-B",
+      "state": "ID",
+      "issuer": "Coeur d'Alene",
+      "permit_id": "153782-B",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-15",
+      "project_name": null,
+      "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+      "named_parties": [],
+      "address": "3715 N BELMONT RD",
+      "units": null,
+      "valuation": 59065.0,
       "county": "Kootenai",
       "city": "Coeur d'Alene",
       "jobsite_area": "municipal",

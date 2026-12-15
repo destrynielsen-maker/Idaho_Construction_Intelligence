@@ -7,7 +7,28 @@
     <atom:link href="https://destrynielsen-maker.github.io/Idaho_Construction_Intelligence/feeds/verified-issued.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 15 Dec 2026 12:50:14 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 18:16:53 +0000</lastBuildDate>
+    <item>
+      <title>[20] Nampa: NEW SFD LT15 BLK14 Franklin Village #5 — 17079 N Yorktown Way Nampa ID 83687</title>
+      <link>https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/d63e808c-fc97-446d-add5-e4904af539fb</link>
+      <description>Issued | SINGLE_FAMILY | Richmond American Homes of Idaho INC | Valuation not reported | Official issue date: 2026-12-15</description>
+      <guid isPermaLink="false">ID:NAMPA:RES-19122-2026</guid>
+      <pubDate>Tue, 15 Dec 2026 17:53:26 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Nampa: NEW SFD LT13 BLK14 FRANKLIN VILLAGE NORTH #5 — 17103 N Yorktown Way Nampa ID 83687</title>
+      <link>https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/a8704ed2-f353-4923-94be-641737f70363</link>
+      <description>Issued | SINGLE_FAMILY | Richmond American Homes of Idaho INC | Valuation not reported | Official issue date: 2026-12-15</description>
+      <guid isPermaLink="false">ID:NAMPA:RES-19137-2026</guid>
+      <pubDate>Tue, 15 Dec 2026 17:53:26 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Nampa: NEW SFD LT03 BLK 02 REFLECTIONS EDGE #1 — 4515 E Briscoe Dr Nampa ID 83687</title>
+      <link>https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/9a24bf45-3ec5-497f-8d41-84b34d0f5e00</link>
+      <description>Issued | SINGLE_FAMILY | KB Home Idaho LLC | Valuation not reported | Official issue date: 2026-12-15</description>
+      <guid isPermaLink="false">ID:NAMPA:RES-19173-2026</guid>
+      <pubDate>Tue, 15 Dec 2026 17:53:26 +0000</pubDate>
+    </item>
     <item>
       <title>[35] Boise: Barber Station Shops — 3140 E BARBER VALLEY DR, Boise ID 83716</title>
       <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00R3Z&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
@@ -21,6 +42,13 @@
       <description>Issued | SINGLE_FAMILY | COMFORT EXPERT BUILDERS INC | 300,000 | Official issue date: 2026-12-14</description>
       <guid isPermaLink="false">ID:BOISE:BLD26-03511</guid>
       <pubDate>Tue, 15 Dec 2026 00:45:03 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Canyon County: NEW SFR W/ ATTACHED GARAGE — 8202 QUAIL HOLLOW DR, Middleton   836440000</title>
+      <link>https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0743%27&amp;outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor%2CBP_SubType%2CBP_Classficiation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | SINGLE_FAMILY | STONE PRECISION CONTRACTORS | 402,319 | Official issue date: 2026-12-14</description>
+      <guid isPermaLink="false">ID:CANYON COUNTY:BP2026-0743</guid>
+      <pubDate>Tue, 15 Dec 2026 17:53:26 +0000</pubDate>
     </item>
     <item>
       <title>[15] Nampa: NEW SFD LT02 BLK01 La Paloma Blanca — 4627 E Patricia Ct Nampa ID 83687</title>
@@ -1378,34 +1406,6 @@
       <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27COM26-00092%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
       <description>Issued | COMMERCIAL | Contractor unknown | 0 | Official issue date: 2026-11-23</description>
       <guid isPermaLink="false">ID:IDAHO FALLS:COM26-00092</guid>
-      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
-    </item>
-    <item>
-      <title>[25] Kootenai County: NEW SFR w/ATTACHED GARAGE | DeLanoy — 32608 [TEMP] N LEONARD</title>
-      <link>https://kcgov.us/Archive/ViewFile/Item/3630</link>
-      <description>Issued | SINGLE_FAMILY | SAFEHAVEN HOMES &amp; DESIGN LLC | 765,563 | Official issue date: 2026-11-23</description>
-      <guid isPermaLink="false">ID:KOOTENAI COUNTY:RES26-1799</guid>
-      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
-    </item>
-    <item>
-      <title>[25] Kootenai County: NEW SFR w/ATTACHED GARAGE | Timbered Ridge — 24270 [TEMP] N CEYLON RD</title>
-      <link>https://kcgov.us/Archive/ViewFile/Item/3630</link>
-      <description>Issued | SINGLE_FAMILY | TIMBERED RIDGE HOMES LLC | 830,910 | Official issue date: 2026-11-23</description>
-      <guid isPermaLink="false">ID:KOOTENAI COUNTY:RES26-1912</guid>
-      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
-    </item>
-    <item>
-      <title>[20] Kootenai County: NEW SFR w/ATTACHED GARAGE | Renko Homes LLC — 26920 [TEMP] N Asulkan</title>
-      <link>https://kcgov.us/Archive/ViewFile/Item/3630</link>
-      <description>Issued | SINGLE_FAMILY | Contractor unknown | 815,094 | Official issue date: 2026-11-23</description>
-      <guid isPermaLink="false">ID:KOOTENAI COUNTY:RES26-1819</guid>
-      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
-    </item>
-    <item>
-      <title>[20] Meridian: NEW 2345 SQ FT SINGLE FAMILY DWELLING WITH 464 SQ FT ATTACHED GARAGE — 5523 W LOST RAPIDS ST</title>
-      <link>https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf</link>
-      <description>Issued | SINGLE_FAMILY | HUBBLE HOMES | 241,361 | Official issue date: 2026-11-23</description>
-      <guid isPermaLink="false">ID:MERIDIAN:R-NEW-2026-0964</guid>
       <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
     </item>
   </channel>
