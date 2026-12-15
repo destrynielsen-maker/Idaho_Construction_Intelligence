@@ -7,7 +7,21 @@
     <atom:link href="https://destrynielsen-maker.github.io/Idaho_Construction_Intelligence/feeds/single-family.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 14 Dec 2026 18:46:32 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 01:05:08 +0000</lastBuildDate>
+    <item>
+      <title>[20] Boise: Water Run Residence — 3018 N WATER RUN LN, Boise ID 83703</title>
+      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00YTI&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
+      <description>Issued | SINGLE_FAMILY | COMFORT EXPERT BUILDERS INC | 300,000 | Official issue date: 2026-12-14</description>
+      <guid isPermaLink="false">ID:BOISE:BLD26-03511</guid>
+      <pubDate>Tue, 15 Dec 2026 00:45:03 +0000</pubDate>
+    </item>
+    <item>
+      <title>[15] Nampa: NEW SFD LT02 BLK01 La Paloma Blanca — 4627 E Patricia Ct Nampa ID 83687</title>
+      <link>https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/75ff133a-6355-4a63-ba7b-26e47ad7ce77</link>
+      <description>Issued | SINGLE_FAMILY | Contractor unknown | Valuation not reported | Official issue date: 2026-12-14</description>
+      <guid isPermaLink="false">ID:NAMPA:RES-18865-2026</guid>
+      <pubDate>Tue, 15 Dec 2026 00:45:03 +0000</pubDate>
+    </item>
     <item>
       <title>[20] Canyon County: NEW SECONDARY RES W/ GARAGE — 7654 WILLOW CREEK DR, Middleton   836440000</title>
       <link>https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1</link>
@@ -1394,20 +1408,6 @@ NOTE:  Jay Gibbons, Director indicated to have the permit accepted without pavin
       <link>https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/november-2026-building-report.pdf#page=17</link>
       <description>Issued | SINGLE_FAMILY | KB Home Idaho LLC | 206,706 | Official issue date: 2026-11-17</description>
       <guid isPermaLink="false">ID:CALDWELL:BR26-001426</guid>
-      <pubDate>Sun, 13 Dec 2026 06:25:57 +0000</pubDate>
-    </item>
-    <item>
-      <title>[20] Caldwell: NEW SFD - CHESTNUT HEIGHTS SOUTH — 13460 Dentata ST</title>
-      <link>https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/november-2026-building-report.pdf#page=17</link>
-      <description>Issued | SINGLE_FAMILY | COREY BARTON HOMES INC | 277,990 | Official issue date: 2026-11-17</description>
-      <guid isPermaLink="false">ID:CALDWELL:BR26-001433</guid>
-      <pubDate>Sun, 13 Dec 2026 06:25:57 +0000</pubDate>
-    </item>
-    <item>
-      <title>[20] Caldwell: NEW SFD - CHESTNUT HEIGHTS SOUTH — 13446 Dentata ST</title>
-      <link>https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/november-2026-building-report.pdf#page=17</link>
-      <description>Issued | SINGLE_FAMILY | COREY BARTON HOMES INC | 322,477 | Official issue date: 2026-11-17</description>
-      <guid isPermaLink="false">ID:CALDWELL:BR26-001434</guid>
       <pubDate>Sun, 13 Dec 2026 06:25:57 +0000</pubDate>
     </item>
   </channel>

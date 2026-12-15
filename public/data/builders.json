@@ -1032,6 +1032,12 @@
     "valuation_total": 80000.0
   },
   {
+    "contractor": "ROVE CONSTRUCTION",
+    "count": 1,
+    "score_total": 35,
+    "valuation_total": 0
+  },
+  {
     "contractor": "MVR HOMES LLC",
     "count": 1,
     "score_total": 27,
@@ -2560,5 +2566,11 @@
     "count": 1,
     "score_total": 20,
     "valuation_total": 0
+  },
+  {
+    "contractor": "COMFORT EXPERT BUILDERS INC",
+    "count": 1,
+    "score_total": 20,
+    "valuation_total": 300000.0
   }
 ]
