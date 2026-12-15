@@ -7,7 +7,35 @@
     <atom:link href="https://destrynielsen-maker.github.io/Idaho_Construction_Intelligence/feeds/new-construction.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 14 Dec 2026 12:50:13 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 12:50:14 +0000</lastBuildDate>
+    <item>
+      <title>[35] Boise: Barber Station Shops — 3140 E BARBER VALLEY DR, Boise ID 83716</title>
+      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00R3Z&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
+      <description>Issued | COMMERCIAL | ROVE CONSTRUCTION | 0 | Official issue date: 2026-12-14</description>
+      <guid isPermaLink="false">ID:BOISE:BLD26-02611</guid>
+      <pubDate>Tue, 15 Dec 2026 00:45:03 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Boise: Water Run Residence — 3018 N WATER RUN LN, Boise ID 83703</title>
+      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00YTI&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
+      <description>Issued | SINGLE_FAMILY | COMFORT EXPERT BUILDERS INC | 300,000 | Official issue date: 2026-12-14</description>
+      <guid isPermaLink="false">ID:BOISE:BLD26-03511</guid>
+      <pubDate>Tue, 15 Dec 2026 00:45:03 +0000</pubDate>
+    </item>
+    <item>
+      <title>[15] Nampa: NEW SFD LT02 BLK01 La Paloma Blanca — 4627 E Patricia Ct Nampa ID 83687</title>
+      <link>https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/75ff133a-6355-4a63-ba7b-26e47ad7ce77</link>
+      <description>Issued | SINGLE_FAMILY | Contractor unknown | Valuation not reported | Official issue date: 2026-12-14</description>
+      <guid isPermaLink="false">ID:NAMPA:RES-18865-2026</guid>
+      <pubDate>Tue, 15 Dec 2026 00:45:03 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Canyon County: NEW SECONDARY RES W/ GARAGE — 7654 WILLOW CREEK DR, Middleton   836440000</title>
+      <link>https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1</link>
+      <description>Building review approved, issuance not recorded | SINGLE_FAMILY | NICHOLS TAMMY | 0 | Official building review date: 2026-12-11</description>
+      <guid isPermaLink="false">ID:CANYON COUNTY:BP2026-0928</guid>
+      <pubDate>Mon, 14 Dec 2026 16:27:32 +0000</pubDate>
+    </item>
     <item>
       <title>[27] Boise: Clarizio Build — 4691 N ACCIPITER PL, Boise ID 83703</title>
       <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00EG3&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
@@ -79,7 +107,7 @@
       <pubDate>Thu, 10 Dec 2026 00:44:26 +0000</pubDate>
     </item>
     <item>
-      <title>[20] Canyon County: NEW SFR W/ ATTACHED GARAGE — 0 SALADO CREEK AVE, Nampa   836510000</title>
+      <title>[20] Canyon County: NEW SFR W/ ATTACHED GARAGE (Parade Home) — 0 SALADO CREEK AVE, Nampa   836510000</title>
       <link>https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1</link>
       <description>Building review approved, issuance not recorded | SINGLE_FAMILY | TREASURE VALLEY INNOVATIONS | 0 | Official building review date: 2026-12-09</description>
       <guid isPermaLink="false">ID:CANYON COUNTY:BP2026-0923</guid>
@@ -1168,12 +1196,12 @@ NOTE:  Jay Gibbons, Director indicated to have the permit accepted without pavin
     <item>
       <title>[20] Canyon County: NEW SFR W/ ATTACHED GARAGE — 3617 E LEWIS LN, Nampa</title>
       <link>https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1</link>
-      <description>Building review approved, issuance not recorded | SINGLE_FAMILY | REINHART GERRY | 0 | Official building review date: 2026-11-30</description>
+      <description>Building review approved, issuance not recorded | SINGLE_FAMILY | REINHART GERRY | 284,885 | Official building review date: 2026-11-30</description>
       <guid isPermaLink="false">ID:CANYON COUNTY:BP2026-0885</guid>
       <pubDate>Wed, 25 Nov 2026 18:21:08 +0000</pubDate>
     </item>
     <item>
-      <title>[20] Canyon County: NEW SFR W/ ATTACHED GARAGE — 0 HWY 20 26, Parma   836600000</title>
+      <title>[20] Canyon County: NEW SFR W/ ATTACHED GARAGE — 23008 HWY 20 26, Parma   836600000</title>
       <link>https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1</link>
       <description>Building review approved, issuance not recorded | SINGLE_FAMILY | MORRISON JOSHUA | 0 | Official building review date: 2026-11-25</description>
       <guid isPermaLink="false">ID:CANYON COUNTY:BP2026-0889</guid>
@@ -1381,34 +1409,6 @@ NOTE:  Jay Gibbons, Director indicated to have the permit accepted without pavin
       <description>Issued | SINGLE_FAMILY | BLUM CONSTRUCTION LLC | 331,416 | Official issue date: 2026-11-23</description>
       <guid isPermaLink="false">ID:MOSCOW:BLD2026-0837</guid>
       <pubDate>Thu, 10 Dec 2026 18:25:46 +0000</pubDate>
-    </item>
-    <item>
-      <title>[20] Post Falls: SFR W/ ATTACHED GARAGE — 4237 N ARROWLEAF LOOP, POST FALLS, ID 83854</title>
-      <link>https://controlpanel.opengov.com/transparency-reporting/postfalls/b15707c3-00f4-4ed1-aa25-5198c2f5cae5/51e825dc-1d13-42e3-babd-2a01b827fa4f?savedViewId=e0c8eb51-72b8-40ed-b552-21e831e8c360</link>
-      <description>Issued | SINGLE_FAMILY | RYN Built Homes LLC | 182,975 | Official issue date: 2026-11-23</description>
-      <guid isPermaLink="false">ID:POST FALLS:BLDR-26-928</guid>
-      <pubDate>Fri, 11 Dec 2026 18:55:13 +0000</pubDate>
-    </item>
-    <item>
-      <title>[20] Caldwell: NEW SFD SOLSTICE — 3518 Midnight Sun Ln.</title>
-      <link>https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/november-2026-building-report.pdf#page=17</link>
-      <description>Issued | SINGLE_FAMILY | (TH Construction LLC) DBA Tresidio Homes | 448,369 | Official issue date: 2026-11-23</description>
-      <guid isPermaLink="false">ID:CALDWELL:BR26-001445</guid>
-      <pubDate>Sun, 13 Dec 2026 06:25:57 +0000</pubDate>
-    </item>
-    <item>
-      <title>[15] Nampa: NEW SFD LT06 BLK01 Stoddard Crossing — 3723 S Anise Ave Nampa ID 83686</title>
-      <link>https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/5aa0cea8-7b01-41b0-81a4-a52075ea4307</link>
-      <description>Issued | SINGLE_FAMILY | Contractor unknown | Valuation not reported | Official issue date: 2026-11-23</description>
-      <guid isPermaLink="false">ID:NAMPA:RES-19090-2026</guid>
-      <pubDate>Sat, 28 Nov 2026 05:06:35 +0000</pubDate>
-    </item>
-    <item>
-      <title>[15] Jerome: Single-family dwelling — 926 23RD AVE E</title>
-      <link>https://ci.jerome.id.us/DocumentCenter/View/1817/November-2026-Issued-permits#page=1</link>
-      <description>Issued | SINGLE_FAMILY | Contractor unknown | 300,000 | Official issue date: 2026-11-23</description>
-      <guid isPermaLink="false">ID:JEROME:BLD-27-00017</guid>
-      <pubDate>Sun, 06 Dec 2026 01:44:57 +0000</pubDate>
     </item>
   </channel>
 </rss>

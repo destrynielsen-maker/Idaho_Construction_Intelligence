@@ -15,7 +15,8 @@ jobs:
       github.event.pull_request.head.repo.full_name == github.repository &&
       (github.head_ref == 'scout/nampa-civic-access-guest-preview' || github.head_ref == 'fix/nampa-guest-pagination' ||
        github.head_ref == 'fix/nampa-commercial-coverage' ||
-       github.head_ref == 'fix/nampa-residential-result-pages')
+       github.head_ref == 'fix/nampa-residential-result-pages' ||
+       github.head_ref == 'fix/nampa-residential-result-reliability')
     runs-on: ubuntu-latest
     timeout-minutes: 9
     steps:
@@ -232,3 +233,34 @@ jobs:
                   retained = {p.key: p.first_seen_at for p in load_permits(permits).values()}
                   assert prior.items() <= retained.items()
                   print('Verified prior IDs, official dates, CSV/JSON parity, and retention after a rejected 25-of-27 page.')
+
+      - name: Verify residential positive and explicit empty City issue-date windows
+        if: github.head_ref == 'fix/nampa-residential-result-reliability'
+        env:
+          PYTHONPATH: src
+        shell: python
+        run: |
+          from datetime import date
+          import json
+          import subprocess
+
+          from idaho_permits.collectors.nampa_css import PROBE, collect_css, parse_batch
+
+          result = collect_css(date(2026, 12, 14))
+          controls = {'RES-19146-2026': '2026-12-08', 'RES-19083-2026': '2026-12-10'}
+          returned = {permit.permit_number: permit.issued_date for permit in result.permits}
+          assert controls.items() <= returned.items()
+          assert result.progress_complete and result.progress_coverage_start == '2026-12-08'
+          assert result.report_period_end == '2026-12-14'
+          print(f'Verified two dated controls across {len(returned)} distinct official cases.')
+
+          empty_day = date(2026, 12, 13)
+          capture = subprocess.run(
+              ['node', str(PROBE), '12/13/2026', '12/13/2026', '--full'],
+              check=True, capture_output=True, timeout=150,
+          )
+          empty = parse_batch(json.loads(capture.stdout), empty_day, empty_day, allow_empty=True)
+          assert empty.progress_complete and empty.permits == [] and empty.progress == []
+          assert empty.latest_issued_date is None
+          assert empty.progress_coverage_start == empty.progress_coverage_end == '2026-12-13'
+          print('Reconciled the City residential empty marker for December 13.')

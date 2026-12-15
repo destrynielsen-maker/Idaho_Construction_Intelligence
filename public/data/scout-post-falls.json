@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T12:30:49+00:00",
+  "generated_at": "2026-12-15T12:30:36+00:00",
   "issuer": "Post Falls",
-  "issue_date_start": "2026-09-16",
-  "issue_date_end": "2026-12-14",
+  "issue_date_start": "2026-09-17",
+  "issue_date_end": "2026-12-15",
   "permits": [
     {
       "key": "ID:POST FALLS:BLDC-23-136",
@@ -766,45 +766,6 @@
         "valuation": {
           "source_name": "City of Post Falls Monthly Issued Building Reports",
           "source_url": "https://controlpanel.opengov.com/transparency-reporting/postfalls/b15707c3-00f4-4ed1-aa25-5198c2f5cae5/4444c4c7-d3a4-43cf-a138-d4fb3278a2a8?savedViewId=bf31103d-9a2d-4d3c-918b-1d17f6e0925a",
-          "basis": "source_reported"
-        }
-      },
-      "building_subtype": null,
-      "work_scope": null
-    },
-    {
-      "key": "ID:POST FALLS:BLDR-26-331",
-      "state": "ID",
-      "issuer": "Post Falls",
-      "permit_id": "BLDR-26-331",
-      "record_kind": "building_permit",
-      "stage": "issued",
-      "issued_flag": true,
-      "issue_date": "2026-09-16",
-      "project_name": null,
-      "source_url": "https://gis.postfalls.gov/server/rest/services/Building_Permits/FeatureServer/17",
-      "named_parties": [],
-      "address": "562 N WYLDER LOOP, POST FALLS ID 83854",
-      "units": 1,
-      "valuation": 96939.92,
-      "county": "Kootenai",
-      "city": "Post Falls",
-      "jobsite_area": null,
-      "geography_source_url": "https://gis.postfalls.gov/server/rest/services/Building_Permits/FeatureServer/17",
-      "field_evidence": {
-        "address": {
-          "source_name": "City of Post Falls Building Permits GIS",
-          "source_url": "https://gis.postfalls.gov/server/rest/services/Building_Permits/FeatureServer/17",
-          "basis": "source_reported"
-        },
-        "units": {
-          "source_name": "City of Post Falls Building Permits GIS",
-          "source_url": "https://gis.postfalls.gov/server/rest/services/Building_Permits/FeatureServer/17",
-          "basis": "source_reported"
-        },
-        "valuation": {
-          "source_name": "City of Post Falls Building Permits GIS",
-          "source_url": "https://gis.postfalls.gov/server/rest/services/Building_Permits/FeatureServer/17",
           "basis": "source_reported"
         }
       },

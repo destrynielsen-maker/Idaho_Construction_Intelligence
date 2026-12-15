@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T12:30:49+00:00",
+  "generated_at": "2026-12-15T12:30:36+00:00",
   "issuer": "Boise",
-  "issue_date_start": "2026-09-16",
-  "issue_date_end": "2026-12-14",
+  "issue_date_start": "2026-09-17",
+  "issue_date_end": "2026-12-15",
   "permits": [
     {
       "key": "ID:BOISE:BLD26-00280",
@@ -1697,6 +1697,42 @@
         "valuation": {
           "source_name": "Boise Accela (issued new buildings, 45-day window)",
           "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00QPP&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
+    },
+    {
+      "key": "ID:BOISE:BLD26-02611",
+      "state": "ID",
+      "issuer": "Boise",
+      "permit_id": "BLD26-02611",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-14",
+      "project_name": "Barber Station Shops",
+      "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00R3Z&agencyCode=BOISE&IsToShowInspection=",
+      "named_parties": [
+        {
+          "name": "ROVE CONSTRUCTION",
+          "role": "licensed_professional",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00R3Z&agencyCode=BOISE&IsToShowInspection=",
+          "source_role": "Licensed Professional"
+        }
+      ],
+      "address": "3140 E BARBER VALLEY DR, Boise ID 83716",
+      "units": null,
+      "valuation": null,
+      "county": "Ada",
+      "city": "Boise",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00R3Z&agencyCode=BOISE&IsToShowInspection=",
+      "field_evidence": {
+        "address": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00R3Z&agencyCode=BOISE&IsToShowInspection=",
           "basis": "source_reported"
         }
       },
@@ -4381,6 +4417,52 @@
         "units": {
           "source_name": "Boise Accela (issued new buildings, 45-day window)",
           "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00Y2D&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
+    },
+    {
+      "key": "ID:BOISE:BLD26-03511",
+      "state": "ID",
+      "issuer": "Boise",
+      "permit_id": "BLD26-03511",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-14",
+      "project_name": "Water Run Residence",
+      "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00YTI&agencyCode=BOISE&IsToShowInspection=",
+      "named_parties": [
+        {
+          "name": "COMFORT EXPERT BUILDERS INC",
+          "role": "licensed_professional",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00YTI&agencyCode=BOISE&IsToShowInspection=",
+          "source_role": "Licensed Professional"
+        }
+      ],
+      "address": "3018 N WATER RUN LN, Boise ID 83703",
+      "units": 1,
+      "valuation": 300000.0,
+      "county": "Ada",
+      "city": "Boise",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00YTI&agencyCode=BOISE&IsToShowInspection=",
+      "field_evidence": {
+        "address": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00YTI&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00YTI&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00YTI&agencyCode=BOISE&IsToShowInspection=",
           "basis": "source_reported"
         }
       },
