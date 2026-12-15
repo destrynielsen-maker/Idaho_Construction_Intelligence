@@ -124,7 +124,11 @@ edition, and scheduled runs replay the reviewed files offline.
 
 ## Caldwell reviewed City building reports
 
-Check the [City building reports index](https://www.cityofcaldwell.org/Departments/Community-Development/Building-Safety-Division/Building-Bulletins-Reports) for the December 2026 edition when posted and for earlier City reports. Caldwell is partial manual coverage. Scheduled runs replay accepted editions from the checkout without fetching reports. The reviewed archive covers partial August through November 2026 editions.
+Check the [City building reports index](https://www.cityofcaldwell.org/Departments/Community-Development/Building-Safety-Division/Building-Bulletins-Reports) for the December 2026 edition when posted and for earlier City reports. Caldwell is partial manual coverage. Scheduled runs replay accepted editions from the checkout without fetching reports. The reviewed archive covers partial July through November 2026 editions.
+The July New Residential section reconciles 136 rows across six panels. It supplies
+126 issued permits and 126 reported dwellings. Ten July rows remain held, including
+the two Approved rows with a date printed in the issue column. Compare that printed
+date with the source status before establishing an issue date.
 The August New Residential section reconciles 155 report rows across six panels. It supplies
 151 issued permits and 151 reported dwelling units, with four held rows. The September section
 reconciles 85 report rows and supplies 75 issued permits and 76 reported dwelling units, with
