@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T12:23:14+00:00",
+  "generated_at": "2026-12-16T16:37:30+00:00",
   "issuer": "Nampa",
   "issue_date_start": "2026-09-18",
   "issue_date_end": "2026-12-16",
@@ -323,10 +323,23 @@
       "issue_date": "2026-12-14",
       "project_name": "NEW SFD LT02 BLK01 La Paloma Blanca",
       "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/75ff133a-6355-4a63-ba7b-26e47ad7ce77",
-      "named_parties": [],
+      "named_parties": [
+        {
+          "name": "Imperial Homes of Idaho",
+          "role": "applicant",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/75ff133a-6355-4a63-ba7b-26e47ad7ce77",
+          "source_role": "Applicant"
+        },
+        {
+          "name": "Imperial Homes of Idaho",
+          "role": "owner",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/75ff133a-6355-4a63-ba7b-26e47ad7ce77",
+          "source_role": "Owner 1"
+        }
+      ],
       "address": "4627 E Patricia Ct Nampa ID 83687",
       "units": null,
-      "valuation": null,
+      "valuation": 150000.0,
       "county": "Canyon",
       "city": "Nampa",
       "jobsite_area": "municipal",
@@ -334,6 +347,11 @@
       "field_evidence": {
         "address": {
           "source_name": "Nampa Civic Access (issued new dwellings only)",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/75ff133a-6355-4a63-ba7b-26e47ad7ce77",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Nampa Civic Access permit detail",
           "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/75ff133a-6355-4a63-ba7b-26e47ad7ce77",
           "basis": "source_reported"
         }
