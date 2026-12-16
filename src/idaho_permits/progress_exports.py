@@ -29,6 +29,7 @@ EVENT_FIELDS = (
 HEALTH_FIELDS = (
     'state', 'issuer', 'source_name', 'source_url', 'record_kind', 'status', 'last_attempt_at', 'last_successful_refresh',
     'latest_official_record_date', 'coverage_start', 'coverage_end', 'limitation',
+    'latest_qualifying_issued_permit_date',
 )
 PARTY_FIELDS = ('name', 'role', 'source_url', 'source_role')
 FORMULA_PREFIXES = ('=', '+', '-', '@', '＝', '＋', '－', '＠')
@@ -263,14 +264,22 @@ def write_progress_exports(public_dir, progress, statuses, reporting, generated_
     source_path = data_dir / 'sources.json'
     sources = json.loads(source_path.read_text(encoding='utf-8'))
     building_rows, planning = [], []
+    latest_issue_by_source = {}
     for key in sorted(progress.permits):
         row = progress.permits[key]
         if row['record_kind'] == 'building_permit':
             building_rows.append(row)
+            issued = _iso_date(row.get('issue_date'))
+            if row.get('issued_flag') is True and issued:
+                source = row['state'], row['issuer'], row['source_name']
+                latest_issue_by_source[source] = max(latest_issue_by_source.get(source, issued), issued)
         elif row['record_kind'] == 'planning':
             planning.append(_record(row))
     events = _public_events(building_rows)
     health = _source_health(progress.sources.values(), statuses, reporting, generated_at)
+    for row in health:
+        source = row['state'], row['issuer'], row['source_name']
+        row['latest_qualifying_issued_permit_date'] = latest_issue_by_source.get(source)
     sources['source_health'] = health
     metadata = dict(schema_version=1, generated_at=generated_at)
     exports = {
