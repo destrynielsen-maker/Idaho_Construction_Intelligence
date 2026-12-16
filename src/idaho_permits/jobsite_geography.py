@@ -105,6 +105,10 @@ SOURCE_SCOPES = {
         "Kootenai", "kcgov.us", r"/Archive/ViewFile/Item/\d+",
         "https://www.kcgov.us/220/Building", unincorporated=True,
     ),
+    ("Kootenai County", "Kootenai County iMS reviewed issued dwellings"): SourceScope(
+        "Kootenai", "ims.kcgov.us", r"/ims/Reports",
+        "https://www.kcgov.us/220/Building", unincorporated=True,
+    ),
     ("Meridian", "City of Meridian New Construction Permit GIS"): SourceScope(
         "Ada", "gis.meridiancity.org", r"/server/rest/services/CD/COMPASS_Tracking/FeatureServer/0(?:/query)?",
         MERIDIAN_BUILDING, city="Meridian",
