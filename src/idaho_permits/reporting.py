@@ -2,6 +2,7 @@
 import json
 from datetime import date
 from pathlib import Path
+from .collectors.caldwell_docket_reviewed import COLLECTOR as CALDWELL_DOCKET, SOURCE as CALDWELL_DOCKET_SOURCE
 from .collectors.caldwell_planning_reviewed import COLLECTOR as CALDWELL_PLANNING, SOURCE as CALDWELL_PLANNING_SOURCE
 from .collectors.caldwell_reviewed import COLLECTOR as CALDWELL_REVIEWED, SOURCE as CALDWELL_REVIEWED_SOURCE
 from .collectors.canyon_progress import LAYER_URL as CANYON_TRACKER, canyon_utc_civil
@@ -34,6 +35,7 @@ SOURCES = {
     'Canyon County': ('canyon-county', 'Canyon County', 'application', {'Canyon County DSD Building Permit Tracker'}),
     'Caldwell': ('caldwell', 'Caldwell', 'planning', {'COMPASS Development Review'}),
     CALDWELL_PLANNING: ('caldwell-reviewed-planning', CALDWELL_PLANNING_SOURCE, 'planning', set()),
+    CALDWELL_DOCKET: ('caldwell-reviewed-hearing-docket', CALDWELL_DOCKET_SOURCE, 'planning', set()),
     CALDWELL_REVIEWED: ('caldwell-reviewed-issues', 'City of Caldwell reviewed building reports', 'issued',
                         {CALDWELL_REVIEWED_SOURCE}),
     FRUITLAND: ('fruitland-reviewed-issues', 'City of Fruitland reviewed reports', 'issued', {FRUITLAND_SOURCE}),
@@ -194,7 +196,7 @@ def reporting_report(statuses, observations, permits, original_ids, previous, no
             continue
         ident,label,kind,source_names=SOURCES[name]
         if name in {CALDWELL_REVIEWED, FRUITLAND, BONNER, POST_FALLS_MAPLEWOOD, NAMPA_COMMERCIAL_REVIEWED,
-                    NAMPA_RESIDENTIAL_REVIEWED, TETONIA_PINNACLE, CALDWELL_PLANNING}:
+                    NAMPA_RESIDENTIAL_REVIEWED, TETONIA_PINNACLE, CALDWELL_PLANNING, CALDWELL_DOCKET}:
             date_field = 'latest_planning_date' if kind == 'planning' else 'latest_issued_date'
             official_date = validated(status[date_field], today)
             reviewed = status['manual_review_at']

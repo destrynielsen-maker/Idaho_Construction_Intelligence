@@ -10,6 +10,7 @@ from .collectors.blackfoot import BlackfootPermitCollector
 from .collectors.bonner_planning_reviewed import apply_reviewed_bonner_planning
 from .collectors.boise import BoiseDevelopmentCollector,BoiseIssuedPermitCollector
 from .collectors.caldwell import CaldwellCompassCollector
+from .collectors.caldwell_docket_reviewed import apply_reviewed_caldwell_docket
 from .collectors.caldwell_planning_reviewed import apply_reviewed_caldwell_planning
 from .collectors.caldwell_reviewed import apply_reviewed_caldwell
 from .collectors.canyon_county import CanyonCountyPermitCollector
@@ -300,6 +301,8 @@ def run(root: Path):
         statuses.append(caldwell_status)
     if caldwell_planning_status := apply_reviewed_caldwell_planning(root, progress, now):
         statuses.append(caldwell_planning_status)
+    if caldwell_docket_status := apply_reviewed_caldwell_docket(root, progress, now):
+        statuses.append(caldwell_docket_status)
     if bonner_status := apply_reviewed_bonner_planning(root, progress, now):
         statuses.append(bonner_status)
     if maplewood_status := apply_reviewed_maplewood_planning(root, progress, now):

@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "reviewed_at": "2026-12-16T16:53:00+00:00",
+  "scheduled_hearing_date": "2026-12-09",
+  "docket_url": "https://www.cityofcaldwell.org/files/assets/city/v/1/commissions-amp-boards/planning-amp-zoning-commission/pz-comm_docket_12.09.26.pdf",
+  "docket_sha256": "661d7d510e908dd2b3c54313a5facb9f479db433d1a09ec0180dd3189679f26c",
+  "projects": [
+    {
+      "name": "Cope Ridge Subdivision",
+      "case_ids": [
+        "ANN26-000019",
+        "SPP26-000017"
+      ],
+      "staff_page": 11,
+      "address": "12373 Moss St, 12359 Moss Ln, 12301 Moss St, 0 Moss St, 0 Moss Ln",
+      "description": "Proposed 80 single-family buildable lots on 18.32 acres. Linked Caldwell planning cases ANN26-000019 and SPP26-000017.",
+      "parties": [
+        {
+          "name": "KB Home",
+          "role": "applicant",
+          "source_role": "Organization represented by the applicant"
+        }
+      ]
+    },
+    {
+      "name": "Montana Ridge Subdivision",
+      "case_ids": [
+        "ANN26-000017",
+        "SPP26-000014"
+      ],
+      "staff_page": 304,
+      "address": "4321 S Montana Ave and 0 S Montana Ave",
+      "description": "Proposed 35 detached and 22 attached townhome lots, 10 common lots and one lot with an existing home. Linked Caldwell cases ANN26-000017 and SPP26-000014.",
+      "parties": [
+        {
+          "name": "KM Engineering, LLP",
+          "role": "applicant",
+          "source_role": "Applicant representative"
+        },
+        {
+          "name": "Open Door Rentals LLC",
+          "role": "owner",
+          "source_role": "Named property owner among parties shown"
+        }
+      ]
+    }
+  ]
+}
