@@ -23,6 +23,12 @@ from ..classify import classify_permit
 SOURCE="City of Eagle weekly building permit report"
 DIRECTORY="https://lf.cityofeagle.org/WebLink/Browse.aspx?id=100694&dbid=0&repo=CityofEagle"
 SCRIPT=Path(__file__).resolve().parents[3]/"scripts"/"eagle_public_report_acquisition.py"
+BOISE_AVIMOR_PARCEL = "RPE26201070590"
+BOISE_AVIMOR_PARCEL_URL = (
+    "https://services1.arcgis.com/CNPdEkvnGl65jCX8/arcgis/rest/services/Public_Idaho_Parcels_/FeatureServer/7/query"
+    "?where=PARCEL_ID%20IN%20%28%27RPE26201070590%27%2C%27RPE%2026201070590%27%29"
+    "&outFields=PARCEL_ID%2CCounty%2CSITE_CITY&returnGeometry=false&f=pjson"
+)
 DISCOVERY_PHASE = re.compile(r"entry|building-permits|report-folder|year-20\d{2}|report-link")
 ACQUISITION_REASONS = (
     "robots policy unavailable: HTTP ",
@@ -46,6 +52,8 @@ ACQUISITION_REASONS = (
 KINDS={
     ("Building Residenti","New Home-","New Home"):"New single-family dwelling",
     ("Building Residentia","New Home-","New Home"):"New single-family dwelling",
+    ("Building Residentia","New Home- Single Family","New Home"):"New single-family dwelling",
+    ("Building Residentia","New Hom e- Single Family","New Home"):"New single-family dwelling",
     ("Building Residential","New Home Single","New Home"):"New single-family dwelling",
     ("Building Residential","New Home- Single","New Home"):"New single-family dwelling",
     ("Building Commercial","New Commerci","New Commercial"):"New commercial construction",
@@ -102,10 +110,11 @@ def parse_batch(payload,today=None):
             contractor=r["contractor"]
             if contractor is not None and (not isinstance(contractor,str) or not contractor.strip()):
                 raise ValueError("invalid source contractor")
+            boise_site = n == '269461' and ''.join((r['apn'] or '').split()) == BOISE_AVIMOR_PARCEL
             p=Permit("ID","Eagle",n,issued.isoformat(),expected,r["address"],SOURCE,url,
                 project_name=r["description"],building_use=expected,valuation=value,
                 contractor=contractor,apn=r["apn"],subdivision=r["subdivision"] or None,
-                status="Issued (weekly report)",city="Eagle",county="Ada",stage="PERMITTED",
+                status="Issued (weekly report)",city="Eagle",county="Boise" if boise_site else "Ada",stage="PERMITTED",
                 raw={"issue_date_verified":True,"contractor_role":"Contractor (city report)" if contractor else None,
                      "report_sha256":hash_,"report_period_start":lo.isoformat(),"report_period_end":hi.isoformat(),
                      "report_printed_total":total,"report_visible_total":visible,
@@ -122,10 +131,13 @@ def parse_batch(payload,today=None):
     ordered=sorted((date.fromisoformat(r["period_start"]),date.fromisoformat(r["period_end"])) for r in payload)
     if ordered[0][1]>=ordered[1][0]: raise ValueError("overlapping report periods")
     latest=max(issue_dates); stale=(today-latest).days>14
+    qualifying_latest=max((permit.issued_date for permit in permits), default=None)
     note=(f"Official Eagle weekly reports: {visible_total} distinct visible records; printed total {source_total} across reports with controls, {missing_controls} report(s) without a control total; "
           f"{len(permits)} explicit new-building candidates. Source-reported contractor, not independent GC verification. "
-          f"Latest verified issue {latest.isoformat()}; report periods end {max(end_dates).isoformat()}. "
+          f"Latest verified issue across report rows {latest.isoformat()}; report periods end {max(end_dates).isoformat()}. "
           "Existing identities preserved; no inferred missing records.")
+    if qualifying_latest:
+        note+=f" Latest qualifying building issue {qualifying_latest}."
     if partial: note+=" Missing or mismatched control total: partial report coverage."
     if stale: note+=" Source older than 14 days."
     progress = []
@@ -134,6 +146,8 @@ def parse_batch(payload,today=None):
                               party_role="contractor", source_role="City report Contractor field")
         row.update(issued_flag=True, source_evidence={"pdf_sha256": permit.raw["report_sha256"],
                                                      "pdf_page": str(permit.raw["source_page"])})
+        if permit.county == "Boise":
+            row.update(city="Eagle", county="Boise", jobsite_area="municipal", geography_source_url=BOISE_AVIMOR_PARCEL_URL)
         progress.append(row)
     return CollectorResult("Eagle", DIRECTORY, permits, note, status="degraded" if partial or stale else "ok",
         latest_issued_date=latest.isoformat(), report_period_end=max(end_dates).isoformat(),

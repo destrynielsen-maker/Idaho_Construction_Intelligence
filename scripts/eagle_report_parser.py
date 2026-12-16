@@ -40,7 +40,8 @@ def parse_report(path):
             raise ValueError('unexpected reporting period')
         clipped_numeric_header = False
         for n, pg in enumerate(doc.pages,1):
-            footer=re.findall(r'Page:\s*(\d+)\s+of\s+(\d+)',pg.extract_text() or '',re.I)
+            page_text = pg.extract_text() or ''
+            footer=re.findall(r'Page:\s*(\d+)\s+of\s+(\d+)',page_text,re.I)
             if len(footer)!=1 or tuple(map(int,footer[0]))!=(n,len(doc.pages)):
                 raise ValueError('missing or inconsistent report page numbering')
             table=pg.extract_table()
@@ -48,7 +49,7 @@ def parse_report(path):
                 raise ValueError('unexpected ruled table layout')
             if n==1:
                 actual=tuple(clean(table[0][i]) for i in COLS)
-                if actual[9] in {'Descriptio n', 'Descripti on'}:
+                if actual[9] in {'Descriptio n', 'Descripti on', 'Descri ption'}:
                     actual = (*actual[:9], 'Description', *actual[10:])
                 if actual not in (HEADER, CLIPPED_NUMERIC_HEADER):
                     raise ValueError('unexpected issue report columns: '+repr(actual))
@@ -67,9 +68,15 @@ def parse_report(path):
                 if re.fullmatch(r'Total Records:\s*\d+',r[0]):
                     totals.append(int(re.search(r'\d+',r[0]).group()))
                     continue
-                if (n == len(doc.pages) and row_number == len(table) - 1 and r[0] == 'Total Records:'
+                if (n == len(doc.pages) and row_number == len(table) - 1 and r[0] in {'Total Records:', 'Total'}
                         and re.fullmatch(r'\d{1,2}/\d{1,2}/\d{4}', r[4]) and not any(r[1:4] + r[5:])):
-                    # The footer gives the report's print date but no record total.
+                    if r[0] == 'Total':
+                        # In this layout the count is printed on the next line, outside the ruled cell.
+                        wrapped = re.findall(rf'(?m)^Total[ \t]+{re.escape(r[4])}[ \t]*\nRecords:[ \t]*(\d+)[ \t]*$', page_text)
+                        if len(wrapped) != 1:
+                            raise ValueError('unverified wrapped report total')
+                        totals.append(int(wrapped[0]))
+                    # The older Total Records: layout can print only the report date.
                     continue
                 if not re.fullmatch(r'\d{4,12}',r[1]):
                     raise ValueError('unrecognized nonempty report row')
@@ -82,6 +89,8 @@ def parse_report(path):
                 if (ptype,use) in {
                     ('Building Residenti','New Home-'),
                     ('Building Residentia','New Home-'),
+                    ('Building Residentia','New Home- Single Family'),
+                    ('Building Residentia','New Hom e- Single Family'),
                     ('Building Residential','New Home Single'),
                     ('Building Residential','New Home- Single'),
                 }:
@@ -89,7 +98,9 @@ def parse_report(path):
                     elif description=='New Townhome' and ptype=='Building Residenti' and use=='New Home-': kind='New townhome'
                 elif (ptype,use) in {('Building Commer','New Commerc'),('Building Commercial','New Commerci')}:
                     if description in ('New Commercial','Core & shell construction'): kind='New commercial construction'
-                records.append(dict(permit_number=permit_id,issued_date=issue,address=r[4],subdivision=r[7],apn=r[0] or None,contractor=r[13] or None,valuation=integer(r[15]),living_area_sqft=integer(r[8]),description=description,report_type=ptype,use_class=use,candidate_type=kind,source_page=n))
+                # The City's PDF clips this company name. A partial label cannot establish contractor identity.
+                contractor = None if r[13] == 'TH CONSTRUCTIO' else r[13] or None
+                records.append(dict(permit_number=permit_id,issued_date=issue,address=r[4],subdivision=r[7],apn=r[0] or None,contractor=contractor,valuation=integer(r[15]),living_area_sqft=integer(r[8]),description=description,report_type=ptype,use_class=use,candidate_type=kind,source_page=n))
         if len(totals)>1 or (totals and totals[0]<len(ids)) or not ids:
             raise ValueError(f'invalid printed record total: controls={totals}, visible={len(ids)}')
         total=totals[0] if totals else None

@@ -40,6 +40,10 @@ class EagleReportAdapterTests(unittest.TestCase):
         self.assertEqual(parse_batch(self.payload,TODAY).permits[0].permit_type,'New single-family dwelling')
         row.update(report_type='Building Residentia',use_class='New Home-')
         self.assertEqual(parse_batch(self.payload,TODAY).permits[0].permit_type,'New single-family dwelling')
+        row.update(use_class='New Home- Single Family')
+        self.assertEqual(parse_batch(self.payload,TODAY).permits[0].permit_type,'New single-family dwelling')
+        row.update(use_class='New Hom e- Single Family')
+        self.assertEqual(parse_batch(self.payload,TODAY).permits[0].permit_type,'New single-family dwelling')
         row.update(description='New Commercial',report_type='Building Commercial',
                    use_class='New Commerci',candidate_type='New commercial construction')
         self.assertEqual(parse_batch(self.payload,TODAY).permits[0].permit_type,'New commercial construction')
@@ -53,6 +57,13 @@ class EagleReportAdapterTests(unittest.TestCase):
         self.assertIsNone(r.permits[0].raw['report_printed_total'])
         self.assertFalse(r.progress_complete)
         self.assertEqual(len(r.progress), 2)
+    def test_verified_boise_county_parcel_preserves_eagle_issuance(self):
+        row = self.payload[0]['records'][0]
+        row.update(permit_number='269461', apn='RPE262010705 90')
+        result = parse_batch(self.payload, TODAY)
+        first = result.progress[0]
+        self.assertEqual((first['issuer'], first['city'], first['county']), ('Eagle', 'Eagle', 'Boise'))
+        self.assertIn('RPE26201070590', first['geography_source_url'])
     def test_total_mismatch_is_partial(self):
         self.payload[0].update(printed_total=2,complete=False)
         self.assertEqual(parse_batch(self.payload,TODAY).status,'degraded')
