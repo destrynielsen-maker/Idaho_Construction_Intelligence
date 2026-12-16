@@ -71,6 +71,40 @@ jobs:
           PYTHONPATH: src
       - name: Verify published counts, details and official evidence links
         run: node --test tests/test_permit_progress_ui.cjs tests/test_dashboard_records.cjs tests/test_dashboard_projection.cjs tests/test_permit_ui.cjs
+      - name: Check the current Coeur d’Alene report without publishing
+        if: >-
+          github.event.pull_request.head.repo.full_name == github.repository &&
+          github.head_ref == 'fix/coeur-public-report-http500-retry'
+        env:
+          PYTHONPATH: src
+        shell: python
+        run: |
+          from datetime import date
+          from unittest.mock import patch
+          import requests
+          from idaho_permits.collectors.coeur_dalene import REPORT_URL, CoeurDAleneCollector
+
+          attempts = []
+          send = requests.post
+
+          def observe(url, **parameters):
+              assert url == REPORT_URL
+              response = send(url, **parameters)
+              attempts.append(response.status_code)
+              return response
+
+          try:
+              with patch.object(requests, 'post', side_effect=observe):
+                  result = CoeurDAleneCollector().collect(today=date(2026, 12, 16))
+          finally:
+              print('Official Coeur d’Alene report HTTP responses:', attempts)
+          assert len(attempts) == 1 or (len(attempts) == 2 and attempts[0] == 500), attempts
+          assert result.progress_complete and result.progress_coverage_start == '2026-11-02'
+          assert result.progress_coverage_end == '2026-12-16'
+          controls = {'152926-B', '153782-B', '153992-B'}
+          actual = {row['permit_id'] for row in result.progress if row['issue_date'] == '2026-12-15'}
+          assert controls <= actual
+          print(f'Verified {len(result.progress)} qualifying primary issue rows in the exact current City report. No publication writes.')
       - name: Verify Idaho dashboard geography and CSV behavior
         if: github.head_ref == 'feat/idaho-county-city-autocomplete'
         run: |
