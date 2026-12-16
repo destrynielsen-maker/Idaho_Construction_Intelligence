@@ -18,7 +18,11 @@ from .collectors.caldwell_reviewed import (
     reviewed_secondary_use_and_work,
 )
 from .collectors.canyon_work import classify_canyon_work
-from .collectors.nampa_css import REVIEWED_VERSION as NAMPA_RESIDENTIAL_REVIEWED_VERSION
+from .collectors.nampa_css import (
+    RESIDENTIAL_VERSION as NAMPA_RESIDENTIAL_VERSION,
+    REVIEWED_VERSION as NAMPA_RESIDENTIAL_REVIEWED_VERSION,
+    residential_work_fields,
+)
 from .collectors.rexburg import AGENDA_URL as REXBURG_AGENDA_URL
 from .planning_case_evidence import attach_reviewed_planning_case_evidence
 
@@ -218,6 +222,8 @@ def _work_fields(row):
     if (issuer, version) == ('Canyon County', 'canyon-tracker-v1'):
         evidence = row['source_evidence']
         return classify_canyon_work(row['project_name'], evidence.get('BP_SubType'), evidence.get('BP_Classficiation'))
+    if (issuer, version) == ('Nampa', NAMPA_RESIDENTIAL_VERSION) and row['issue_date']:
+        return residential_work_fields(row['project_name'])
     if ((issuer, version) == ('Nampa', NAMPA_RESIDENTIAL_REVIEWED_VERSION)
             and row['source_evidence'].get('permit_type') == 'New single-family dwelling'):
         return {'building_subtype': 'single_family', 'work_scope': 'new_construction'}

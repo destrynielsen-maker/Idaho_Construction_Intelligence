@@ -17,12 +17,17 @@ NAME = 'City of Nampa Civic Access'
 PROGRESS_SOURCE = 'Nampa Civic Access (issued new dwellings only)'
 RESIDENTIAL_RESULT_LIMIT = 50
 SEARCH_TYPE = 'Residential (New Single Family Dwelling, Townhouse, and/or Duplex)'
+RESIDENTIAL_VERSION = 'nampa-civic-access-v1'
 PROBE = Path(__file__).resolve().parents[3] / 'scripts/nampa_guest_preview/probe.cjs'
 REVIEWED_ARCHIVE = 'data/nampa-reviewed-residential-2026-11.json'
 REVIEWED_COLLECTOR = 'Nampa reviewed November new detached homes'
 REVIEWED_SOURCE = 'Nampa Civic Access reviewed November new detached homes'
 REVIEWED_PORTAL_INDEX = 'https://www.cityofnampa.us/1508/Online-Permits'
 REVIEWED_VERSION = 'nampa-civic-access-reviewed-detached-v1'
+_DWELLING_FORM = r'SFD|SINGLE[- ]FAMILY|TOWN(?:HOUSE|HOME)|DUPLEX'
+_NEW_DWELLING = re.compile(rf'^\s*NEW\s+({_DWELLING_FORM})\b', re.I)
+_SECOND_DWELLING_FORM = re.compile(rf'\b(?:{_DWELLING_FORM})\b', re.I)
+_NON_NEW_WORK = re.compile(r'\b(?:restor(?:e|ation)|fire damage|remodel|repair)\b', re.I)
 
 _BROWSER_FAILURES = {
     b'access-restricted': 'encountered a public access restriction',
@@ -38,6 +43,17 @@ class CivicAccessError(RuntimeError):
 
 def enabled():
     return os.getenv('NAMPA_CSS_FALLBACK') == '1'
+
+def residential_work_fields(description):
+    """Map explicit Civic Access case descriptions independently of the pooled search type."""
+    match = _NEW_DWELLING.match(description or '')
+    # A mixed title such as "New SFD-Duplex" cannot establish a specific subtype.
+    if not match or _NON_NEW_WORK.search(description) or _SECOND_DWELLING_FORM.search(description, match.end()):
+        return {}
+    form = match[1].upper()
+    subtype = 'multifamily' if form == 'DUPLEX' else 'townhome' if form.startswith('TOWN') else 'single_family'
+    return {'building_subtype': subtype, 'work_scope': 'new_construction'}
+
 
 def parse_batch(payload, lo, hi, *, allow_empty=False, allow_approval_conflicts=False):
     if payload.get('scope') != SEARCH_TYPE or payload.get('period') != {'lo':lo.isoformat(),'hi':hi.isoformat()}:
@@ -88,8 +104,8 @@ def parse_batch(payload, lo, hi, *, allow_empty=False, allow_approval_conflicts=
             or not isinstance(stamp,str) or not re.fullmatch(r'20\d{2}-\d{2}-\d{2}',stamp)
             or not lo <= date.fromisoformat(stamp) <= hi):
             raise ValueError('Civic Access record failed source or issuance validation')
-        match=re.match(r'^\s*NEW\s+(SFD|SINGLE[- ]FAMILY|TOWN(?:HOUSE|HOME)|DUPLEX)\b',scope,re.I)
-        if not match or re.search(r'\b(?:restor(?:e|ation)|fire damage|remodel|repair)\b',scope,re.I):
+        match = _NEW_DWELLING.match(scope)
+        if not match or _NON_NEW_WORK.search(scope):
             raise ValueError('case scope does not establish ground-up housing')
         form=match[1].upper()
         kind=('New single-family dwelling' if form in ('SFD','SINGLE-FAMILY','SINGLE FAMILY')
@@ -115,7 +131,7 @@ def parse_batch(payload, lo, hi, *, allow_empty=False, allow_approval_conflicts=
                  'despite an issue date appearing in search.')
     return CollectorResult('Nampa', SITE+'#/search', permits, note, status='degraded',
         latest_issued_date=max(p.issued_date for p in permits), report_period_end=hi.isoformat(),
-        progress=[issued_progress(permit, evidence_version='nampa-civic-access-v1', party_role='contractor',
+        progress=[issued_progress(permit, evidence_version=RESIDENTIAL_VERSION, party_role='contractor',
                                   source_role=permit.raw.get('contractor_role')) for permit in permits],
         progress_complete=complete, progress_coverage_start=lo.isoformat(),
         progress_source_name=PROGRESS_SOURCE)
