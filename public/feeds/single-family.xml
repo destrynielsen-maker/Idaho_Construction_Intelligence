@@ -7,7 +7,7 @@
     <atom:link href="https://destrynielsen-maker.github.io/Idaho_Construction_Intelligence/feeds/single-family.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 16 Dec 2026 17:54:01 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 18:20:13 +0000</lastBuildDate>
     <item>
       <title>[20] Boise: Samara 7.2 — 9013 W CARMINA ST, Boise ID 83709</title>
       <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00W8X&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
@@ -345,6 +345,13 @@ ONLINE TEMPORARY REFERENCE ID:  202600539 — 22000 TEN DAVIS RD, Parma   836600
       <description>Building review approved, issuance not recorded | SINGLE_FAMILY | LOVE JUSTIN | 0 | Official building review date: 2026-12-07</description>
       <guid isPermaLink="false">ID:CANYON COUNTY:BP2026-0921</guid>
       <pubDate>Tue, 08 Dec 2026 18:23:05 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Eagle: New Home — 6239 W CARNOCK DR</title>
+      <link>https://lf.cityofeagle.org/WebLink/DocView.aspx?id=820819&amp;dbid=0&amp;repo=CityofEagle</link>
+      <description>Issued | SINGLE_FAMILY | Berkeley Building | 463,887 | Official issue date: 2026-12-07</description>
+      <guid isPermaLink="false">ID:EAGLE:269733</guid>
+      <pubDate>Wed, 16 Dec 2026 17:59:19 +0000</pubDate>
     </item>
     <item>
       <title>[15] Nampa: NEW SFD LT 12 BLK 9 SPRING Hollow Ranch #5 — 17660 N Veiled Peak Ave Nampa ID 83687</title>
@@ -1403,13 +1410,6 @@ NOTE:  Jay Gibbons, Director indicated to have the permit accepted without pavin
       <link>https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf</link>
       <description>Issued | SINGLE_FAMILY | BRIGHTON HOMES IDAHO INC | 158,610 | Official issue date: 2026-11-18</description>
       <guid isPermaLink="false">ID:MERIDIAN:R-NEW-2026-0928</guid>
-      <pubDate>Thu, 26 Nov 2026 09:25:03 +0000</pubDate>
-    </item>
-    <item>
-      <title>[20] Meridian: New Single Family Residential/VP12001038 1470 Viera Lane A — 6323 S APEX AVE</title>
-      <link>https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf</link>
-      <description>Issued | SINGLE_FAMILY | BRIGHTON HOMES IDAHO INC | 157,698 | Official issue date: 2026-11-18</description>
-      <guid isPermaLink="false">ID:MERIDIAN:R-NEW-2026-0927</guid>
       <pubDate>Thu, 26 Nov 2026 09:25:03 +0000</pubDate>
     </item>
   </channel>
