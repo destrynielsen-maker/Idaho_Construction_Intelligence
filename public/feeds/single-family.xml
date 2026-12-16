@@ -7,7 +7,30 @@
     <atom:link href="https://destrynielsen-maker.github.io/Idaho_Construction_Intelligence/feeds/single-family.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 16 Dec 2026 12:42:49 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 16:57:58 +0000</lastBuildDate>
+    <item>
+      <title>[20] Boise: Samara 7.2 — 9013 W CARMINA ST, Boise ID 83709</title>
+      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00W8X&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
+      <description>Issued | SINGLE_FAMILY | SI CONSTRUCTION LLC | 220,000 | Official issue date: 2026-12-16</description>
+      <guid isPermaLink="false">ID:BOISE:BLD26-03220</guid>
+      <pubDate>Wed, 16 Dec 2026 16:37:30 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Canyon County: A new residence with an attached carriage house (garage) as part of a multi-permit application for the new residence and its accessory structures. | Purpose: A single family residence for the owner. | Type of Materials: Stud framing with steel support where needed&#13;
+ONLINE TEMPORARY REFERENCE ID:  202600537 — 22000 TEN DAVIS RD, Parma   836600000</title>
+      <link>https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1</link>
+      <description>Application under review | SINGLE_FAMILY | ALLES AND BLUMM ARCHITECTS INC. | 0 | Official received date: 2026-12-16</description>
+      <guid isPermaLink="false">ID:CANYON COUNTY:BP2026-0934</guid>
+      <pubDate>Wed, 16 Dec 2026 16:37:30 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Canyon County: A new carriage house (garage) as part of a multi-permit application for a new residence and its accessory structures. | Purpose: Garage for the new residence | Type of Materials: Wood stud framing&#13;
+ONLINE TEMPORARY REFERENCE ID:  202600539 — 22000 TEN DAVIS RD, Parma   836600000</title>
+      <link>https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1</link>
+      <description>Application under review | SINGLE_FAMILY | ALLES AND BLUMM ARCHITECTS INC. | 0 | Official received date: 2026-12-16</description>
+      <guid isPermaLink="false">ID:CANYON COUNTY:BP2026-0935</guid>
+      <pubDate>Wed, 16 Dec 2026 16:37:30 +0000</pubDate>
+    </item>
     <item>
       <title>[20] Nampa: NEW SFD LT15 BLK14 Franklin Village #5 — 17079 N Yorktown Way Nampa ID 83687</title>
       <link>https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/d63e808c-fc97-446d-add5-e4904af539fb</link>
@@ -63,6 +86,13 @@
       <description>Issued | SINGLE_FAMILY | COMFORT EXPERT BUILDERS INC | 300,000 | Official issue date: 2026-12-14</description>
       <guid isPermaLink="false">ID:BOISE:BLD26-03511</guid>
       <pubDate>Tue, 15 Dec 2026 00:45:03 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Canyon County: NEW SFR W/ ATTACHED GARAGE — 0 RICK LN, Parma   836600000</title>
+      <link>https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1</link>
+      <description>Building review approved, issuance not recorded | SINGLE_FAMILY | BUILDING IDAHO CONSTRUCTION | 0 | Official building review date: 2026-12-15</description>
+      <guid isPermaLink="false">ID:CANYON COUNTY:BP2026-0931</guid>
+      <pubDate>Wed, 16 Dec 2026 16:37:30 +0000</pubDate>
     </item>
     <item>
       <title>[15] Nampa: NEW SFD LT02 BLK01 La Paloma Blanca — 4627 E Patricia Ct Nampa ID 83687</title>
@@ -888,7 +918,7 @@ NOTE:  Jay Gibbons, Director indicated to have the permit accepted without pavin
     <item>
       <title>[20] Canyon County: NEW SFR W/ ATTACHED GARAGE — 3617 E LEWIS LN, Nampa</title>
       <link>https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1</link>
-      <description>Building review approved, issuance not recorded | SINGLE_FAMILY | REINHART GERRY | 284,885 | Official building review date: 2026-11-30</description>
+      <description>Issued | SINGLE_FAMILY | REINHART GERRY | 284,885 | Official issue date: 2026-12-15</description>
       <guid isPermaLink="false">ID:CANYON COUNTY:BP2026-0885</guid>
       <pubDate>Wed, 25 Nov 2026 18:21:08 +0000</pubDate>
     </item>
@@ -1381,34 +1411,6 @@ NOTE:  Jay Gibbons, Director indicated to have the permit accepted without pavin
       <description>Issued | SINGLE_FAMILY | COREY BARTON HOMES INC | 535,060 | Official issue date: 2026-11-17</description>
       <guid isPermaLink="false">ID:CALDWELL:BR26-001435</guid>
       <pubDate>Sun, 13 Dec 2026 06:25:57 +0000</pubDate>
-    </item>
-    <item>
-      <title>[20] Meridian: single family dwelling — 2210 E DEEP PURPLE LN</title>
-      <link>https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf</link>
-      <description>Issued | SINGLE_FAMILY | CLAYTON PROPERTIES GROUP INC | 146,219 | Official issue date: 2026-11-17</description>
-      <guid isPermaLink="false">ID:MERIDIAN:R-NEW-2026-0908</guid>
-      <pubDate>Thu, 26 Nov 2026 09:25:03 +0000</pubDate>
-    </item>
-    <item>
-      <title>[20] Meridian: single family dwelling C ITY OF M ERIDIAN 17 P AGE # BUILDING PERMITS FOR THE WEEK (141) — 2200 E DEEP PURPLE LN</title>
-      <link>https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf</link>
-      <description>Issued | SINGLE_FAMILY | CLAYTON PROPERTIES GROUP INC | 166,010 | Official issue date: 2026-11-17</description>
-      <guid isPermaLink="false">ID:MERIDIAN:R-NEW-2026-0907</guid>
-      <pubDate>Thu, 26 Nov 2026 09:25:03 +0000</pubDate>
-    </item>
-    <item>
-      <title>[20] Kootenai County: NEW SFR | Cox — 6813 [TEMP] E Yellowbank</title>
-      <link>https://kcgov.us/Archive/ViewFile/Item/3625</link>
-      <description>Issued | SINGLE_FAMILY | Contractor unknown | 802,468 | Official issue date: 2026-11-17</description>
-      <guid isPermaLink="false">ID:KOOTENAI COUNTY:RES26-1595</guid>
-      <pubDate>Mon, 23 Nov 2026 18:21:19 +0000</pubDate>
-    </item>
-    <item>
-      <title>[20] Kootenai County: NEW SFR w/  ATTACHED GARAGE|  Indigo Delta — 5759 S Lakeside Dr</title>
-      <link>https://kcgov.us/Archive/ViewFile/Item/3625</link>
-      <description>Issued | SINGLE_FAMILY | Highline Construction Co. LLC | 318,759 | Official issue date: 2026-11-17</description>
-      <guid isPermaLink="false">ID:KOOTENAI COUNTY:RES26-1573</guid>
-      <pubDate>Mon, 23 Nov 2026 18:21:19 +0000</pubDate>
     </item>
   </channel>
 </rss>

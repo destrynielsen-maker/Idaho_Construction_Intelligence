@@ -7,7 +7,14 @@
     <atom:link href="https://destrynielsen-maker.github.io/Idaho_Construction_Intelligence/feeds/verified-issued.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 16 Dec 2026 12:42:49 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 16:57:58 +0000</lastBuildDate>
+    <item>
+      <title>[20] Boise: Samara 7.2 — 9013 W CARMINA ST, Boise ID 83709</title>
+      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00W8X&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
+      <description>Issued | SINGLE_FAMILY | SI CONSTRUCTION LLC | 220,000 | Official issue date: 2026-12-16</description>
+      <guid isPermaLink="false">ID:BOISE:BLD26-03220</guid>
+      <pubDate>Wed, 16 Dec 2026 16:37:30 +0000</pubDate>
+    </item>
     <item>
       <title>[20] Nampa: NEW SFD LT15 BLK14 Franklin Village #5 — 17079 N Yorktown Way Nampa ID 83687</title>
       <link>https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/d63e808c-fc97-446d-add5-e4904af539fb</link>
@@ -56,6 +63,13 @@
       <description>Issued | SINGLE_FAMILY | COREY BARTON HOMES INC | 139,990 | Official issue date: 2026-12-15</description>
       <guid isPermaLink="false">ID:BOISE:BLD26-03642</guid>
       <pubDate>Wed, 16 Dec 2026 00:38:03 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Canyon County: NEW SFR W/ ATTACHED GARAGE — 3617 E LEWIS LN, Nampa</title>
+      <link>https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0885%27&amp;outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor%2CBP_SubType%2CBP_Classficiation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | SINGLE_FAMILY | REINHART GERRY | 284,885 | Official issue date: 2026-12-15</description>
+      <guid isPermaLink="false">ID:CANYON COUNTY:BP2026-0885</guid>
+      <pubDate>Wed, 16 Dec 2026 16:37:30 +0000</pubDate>
     </item>
     <item>
       <title>[35] Boise: Barber Station Shops — 3140 E BARBER VALLEY DR, Boise ID 83716</title>
@@ -1392,20 +1406,6 @@
       <link>https://storage.googleapis.com/juniper-media-library/464/2026/12/November 2026-1.csv</link>
       <description>Issued | SINGLE_FAMILY | Contractor unknown | 750,000 | Official issue date: 2026-11-24</description>
       <guid isPermaLink="false">ID:GARDEN CITY:BLDFY2027-0013</guid>
-      <pubDate>Sat, 12 Dec 2026 06:53:56 +0000</pubDate>
-    </item>
-    <item>
-      <title>[20] Garden City: New single-family building — 441 E LOTUS LN</title>
-      <link>https://storage.googleapis.com/juniper-media-library/464/2026/12/November 2026-1.csv</link>
-      <description>Issued | SINGLE_FAMILY | Contractor unknown | 750,000 | Official issue date: 2026-11-24</description>
-      <guid isPermaLink="false">ID:GARDEN CITY:BLDFY2027-0014</guid>
-      <pubDate>Sat, 12 Dec 2026 06:53:56 +0000</pubDate>
-    </item>
-    <item>
-      <title>[20] Garden City: New single-family building — 445 E LOTUS LN</title>
-      <link>https://storage.googleapis.com/juniper-media-library/464/2026/12/November 2026-1.csv</link>
-      <description>Issued | SINGLE_FAMILY | Contractor unknown | 750,000 | Official issue date: 2026-11-24</description>
-      <guid isPermaLink="false">ID:GARDEN CITY:BLDFY2027-0015</guid>
       <pubDate>Sat, 12 Dec 2026 06:53:56 +0000</pubDate>
     </item>
   </channel>
