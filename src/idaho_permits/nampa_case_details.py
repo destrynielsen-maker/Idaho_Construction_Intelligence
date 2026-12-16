@@ -1,17 +1,25 @@
 """Preserve separately reviewed facts for matched Nampa permit cases."""
-from datetime import datetime
+from datetime import date, datetime
 from decimal import Decimal
 import json
 from pathlib import Path
 import re
 from urllib.parse import urlsplit
 
-from .collectors.nampa_commercial import REVIEWED_CONTROLS, REVIEWED_SOURCE, REVIEWED_WINDOW, _issued_progress
+from .collectors.nampa_commercial import REVIEWED_CONTROLS, REVIEWED_SOURCE, REVIEWED_WINDOW, SOURCE, _issued_progress
 from .collectors.nampa_css import PROGRESS_SOURCE, SEARCH_TYPE, SITE
 from .progress import _evidence, _iso_date, _optional_fields, _parties, _text
 
 
 ARCHIVE = Path('data/nampa-reviewed-commercial-case-details.json')
+DECEMBER_ARCHIVE = Path('data/nampa-reviewed-december-commercial-case-details.json')
+DECEMBER_ISSUANCE = date(2026, 12, 7)
+DECEMBER_CONTROLS = {
+    ('COM-05596-2026', DECEMBER_ISSUANCE.isoformat(), 'Commercial New Complete Building With Tenant',
+     '/permit/87b8c3b1-f308-4d49-8ae0-59d7074516bb', 'Issued'),
+    ('COM-05648-2026', DECEMBER_ISSUANCE.isoformat(), 'Commercial New Complete Building With Tenant',
+     '/permit/38254853-86dc-4374-8181-05a8a6ca2fd0', 'Issued'),
+}
 RESIDENTIAL_ARCHIVE = Path('data/nampa-reviewed-residential-case-details.json')
 RESIDENTIAL_CASE = ('RES-18865-2026', '2026-12-14', f'{SITE}#/permit/75ff133a-6355-4a63-ba7b-26e47ad7ce77')
 CASE_SOURCE = 'City of Nampa Civic Access permit detail'
@@ -65,13 +73,13 @@ def _design_review_evidence(case, generated):
                           related_design_review_attachments=' · '.join(plan['attachment_labels'])))
 
 
-def _verified_facts(case, reviewed_at, scope_reviewed_at, generated):
+def _verified_facts(case, reviewed_at, scope_reviewed_at, generated, controls, window):
     number, url = case['permit_id'], case['source_url']
     issue, kind, status = case['issue_date'], case['permit_type'], case['reported_status']
     _issued_progress({'id': number, 'type': kind, 'issued': issue, 'url': url, 'status': status},
-                     kind, *REVIEWED_WINDOW)
+                     kind, *window)
     identity = (number, issue, kind, urlsplit(url).fragment.lower())
-    if identity not in {control[:4] for control in REVIEWED_CONTROLS} or status != 'Issued':
+    if identity not in {control[:4] for control in controls} or status != 'Issued':
         raise ValueError('Nampa detail case differs from its previously verified issuance')
     applied = _iso_date(case['applied_date'])
     expires = _iso_date(case['expiration_date'])
@@ -155,11 +163,7 @@ def _enrich_reviewed_residential_case(root, progress, generated):
     ]
 
 
-def enrich_reviewed_nampa_cases(root, progress, generated_at):
-    """Fill facts on retained case identities without adding observations or events."""
-    generated = datetime.fromisoformat(generated_at)
-    _enrich_reviewed_residential_case(root, progress, generated)
-    path = root / ARCHIVE
+def _enrich_reviewed_commercial_cases(path, progress, generated, source_name, controls, window):
     if not path.is_file():
         return
     archive = json.loads(path.read_text(encoding='utf-8'))
@@ -178,14 +182,14 @@ def enrich_reviewed_nampa_cases(root, progress, generated_at):
         if scope_review > generated:
             scope_stamp = None
 
-    facts = [_verified_facts(case, reviewed_at, scope_stamp, generated) for case in archive['cases']]
+    facts = [_verified_facts(case, reviewed_at, scope_stamp, generated, controls, window) for case in archive['cases']]
     keys = {case[0] for case in facts}
-    if len(facts) != len(REVIEWED_CONTROLS) or keys != {f'ID:NAMPA:{case[0]}' for case in REVIEWED_CONTROLS}:
-        raise ValueError('Nampa detail review must cover exactly the two reviewed cases')
+    if len(facts) != len(controls) or keys != {f'ID:NAMPA:{case[0]}' for case in controls}:
+        raise ValueError('Nampa detail review must cover exactly the verified cases')
     for key, issue, url, description, details, parties, evidence in facts:
         record = progress.permits.get(key)
-        if (not record or record['record_kind'] != 'building_permit' or record['source_name'] != REVIEWED_SOURCE
-                or record['issue_date'] != issue or record['source_url'] != url):
+        if (not record or record['record_kind'] != 'building_permit' or record['source_name'] != source_name
+                or record['issued_flag'] is not True or record['issue_date'] != issue or record['source_url'] != url):
             continue
         if not record.get('project_name'):
             record['project_name'] = description
@@ -200,3 +204,13 @@ def enrich_reviewed_nampa_cases(root, progress, generated_at):
         record['named_parties'] = record['named_parties'] + [
             party for party in parties if party not in record['named_parties']
         ]
+
+
+def enrich_reviewed_nampa_cases(root, progress, generated_at):
+    """Fill facts on retained case identities without adding observations or events."""
+    generated = datetime.fromisoformat(generated_at)
+    _enrich_reviewed_residential_case(root, progress, generated)
+    _enrich_reviewed_commercial_cases(root / ARCHIVE, progress, generated,
+                                     REVIEWED_SOURCE, REVIEWED_CONTROLS, REVIEWED_WINDOW)
+    _enrich_reviewed_commercial_cases(root / DECEMBER_ARCHIVE, progress, generated,
+                                     SOURCE, DECEMBER_CONTROLS, (DECEMBER_ISSUANCE, DECEMBER_ISSUANCE))

@@ -84,6 +84,11 @@ and parcel. Open the City Plan case's Attachments tab for the April 29 decision 
 and the A1.0 plans and elevations. The A1.0 title block says 2409 Sundance Rd.
 The City Plan Locations tab and the issued permit both list 2450 W Karcher Rd.
 The November 18 building issue date comes from the building permit.
+The December 7 Vintage Rose Event Center and Intermountain Gas Building cases
+include City-reported valuation, jobsite, new building area, and the registered
+contractor organization. Their City case records also identify the documented
+applicant, designer and ownership roles. These details enrich the two previously
+published issues without extending the two-class acquisition scope.
 
 ### Eagle and Nampa collector scope
 - Eagle: ingest new identities only from the official iWorQ listing/detail path and only with an explicitly labeled issue date, never a generic listing or application date. Keep existing Eagle rows in their existing history and publication paths even if a new detail response disagrees. Any correction/removal of historical leads is separate. An unavailable portal is not evidence of zero permits.

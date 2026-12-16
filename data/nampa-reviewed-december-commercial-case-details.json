@@ -1,0 +1,52 @@
+{
+  "reviewed_at": "2026-12-16T17:10:00+00:00",
+  "scope_reviewed_at": "2026-12-16T17:11:00+00:00",
+  "cases": [
+    {
+      "permit_id": "COM-05596-2026",
+      "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/87b8c3b1-f308-4d49-8ae0-59d7074516bb",
+      "issue_date": "2026-12-07",
+      "permit_type": "Commercial New Complete Building With Tenant",
+      "reported_status": "Issued",
+      "description": "Vintage Rose Event Center",
+      "address": "14105 N Nana Ln, Nampa, ID 83651",
+      "parcel_number": "R3146001000",
+      "applied_date": "2026-08-12",
+      "expiration_date": "2027-06-14",
+      "reported_valuation": "$900,000.00",
+      "companies": [
+        {"name": "Studio H Architects", "source_role": "Applicant"},
+        {"name": "Studio H Architects", "source_role": "Architect"},
+        {"name": "Vintage Rose Wedding & Event", "source_role": "Owner 1"},
+        {"name": "Double R Construction", "source_role": "Registered Building Contractor"}
+      ],
+      "scope_of_work": "Ground-up event center with event space, a vendor room, restrooms, storage and a mechanical room.",
+      "new_building_square_feet": "3800"
+    },
+    {
+      "permit_id": "COM-05648-2026",
+      "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/38254853-86dc-4374-8181-05a8a6ca2fd0",
+      "issue_date": "2026-12-07",
+      "permit_type": "Commercial New Complete Building With Tenant",
+      "reported_status": "Issued",
+      "description": "Intermountain Gas Building",
+      "address": "17805 N Gable Ave, Nampa, ID 83687",
+      "parcel_number": "R3086401100",
+      "applied_date": "2026-09-17",
+      "expiration_date": "2027-06-05",
+      "reported_valuation": "$7,050,000.00",
+      "companies": [
+        {"name": "Studio H Architects", "source_role": "Agency to Notify"},
+        {"name": "STUDIO H ARCHITECTS", "source_role": "Applicant"},
+        {"name": "Studio H Architects", "source_role": "Architect"},
+        {"name": "Adler Industrial", "source_role": "Foreman"},
+        {"name": "Adler Industrial", "source_role": "Owner 1"},
+        {"name": "Adler Industrial Construction", "source_role": "Registered Building Contractor"},
+        {"name": "SEC Idaho", "source_role": "Structural Engineer"},
+        {"name": "Intermountain Gas Co.", "source_role": "Tenant"}
+      ],
+      "scope_of_work": "New commercial building with a 15,100-square-foot office, 5,000 square feet of parts storage, an 11,700-square-foot warehouse and a 4,400-square-foot fabrication shop.",
+      "new_building_square_feet": "36200"
+    }
+  ]
+}
