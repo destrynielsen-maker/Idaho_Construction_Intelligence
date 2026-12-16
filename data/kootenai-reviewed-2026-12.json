@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "authority": "Kootenai County",
+  "report_url": "https://ims.kcgov.us/ims/Reports?cat=Permits",
+  "report_name": "Permit Activity",
+  "date_field": "Date Issued",
+  "permit_types": [
+    "RESIDENTIAL BUILDING",
+    "COMMERCIAL BUILDING"
+  ],
+  "reviewed_at": "2026-12-15T18:04:05+00:00",
+  "days": [
+    {
+      "issue_date": "2026-12-02",
+      "workbook_sha256": "15e59844d392b5c63d4c9a5c5946d4e7b3f0804eac523e53298cce0f79a05dea",
+      "printed_total": 4,
+      "rows": [
+        {
+          "row": 10,
+          "permit_id": "RES26-1581",
+          "issue_date": "2026-12-02",
+          "status": "Issued",
+          "permit_type": "RESIDENTIAL BUILDING",
+          "permit_subtype": "ADDITION/ALTERATION",
+          "address": "28807 N HIGHWAY 95, ,  83801",
+          "scope": "CONVERT EXISTING POLE STRUCTURE ( RES22-0404) TO SFR | 3,228 SQ FT | 1 BDRM | 2 BATH | GARAGE 1386 SQ FT  | COVERED PATIOS 753 SQ FT |"
+        },
+        {
+          "row": 14,
+          "permit_id": "RES26-1978",
+          "issue_date": "2026-12-02",
+          "status": "Issued",
+          "permit_type": "RESIDENTIAL BUILDING",
+          "permit_subtype": "BUILDING EXTERIOR",
+          "address": "12525 N Diamond Dr, Hayden, ID 83835",
+          "scope": "TEAR OFF + RE-ROOF"
+        },
+        {
+          "row": 18,
+          "permit_id": "RES26-1759",
+          "issue_date": "2026-12-02",
+          "status": "Issued",
+          "permit_type": "RESIDENTIAL BUILDING",
+          "permit_subtype": "NEW ONE FAMILY DWELLING",
+          "address": "24908 [TEMP] N ELLINGTON CT, ATHOL, ID 83801",
+          "scope": "NEW SFR | 2 STORY | 5,428 SQ FT |5 BDRM | 5.5 BATH | 892 SQ FT GARAGE | 631 SQ FT COVERED DECK | SEPTIC",
+          "case_url": "https://ims.kcgov.us/ims/Base/Details?EncrID=705567650"
+        },
+        {
+          "row": 21,
+          "permit_id": "RES26-1707",
+          "issue_date": "2026-12-02",
+          "status": "Issued",
+          "permit_type": "RESIDENTIAL BUILDING",
+          "permit_subtype": "NEW ONE FAMILY DWELLING",
+          "address": "2512 N CORBIN RD, POST FALLS, ID 83854",
+          "scope": "NEW SFR |1 STORY | 2,559 SQ FT | 2 BDRM | 2 BATH | 1,501 SQ FT ATTACHED GARAGE | 204 SQ FT COVERED PATIO | 220 SQ FT COVERED PORCH  | 100 SQ FT PORCH | SEPTIC",
+          "case_url": "https://ims.kcgov.us/ims/Base/Details?EncrID=705565718"
+        }
+      ]
+    },
+    {
+      "issue_date": "2026-12-14",
+      "workbook_sha256": "721c0d15aa2a95a032787a0a996fafdcb2a4deb8eb2f29888865526a4890ca9e",
+      "printed_total": 4,
+      "rows": [
+        {
+          "row": 10,
+          "permit_id": "RES26-1645",
+          "issue_date": "2026-12-14",
+          "status": "Issued",
+          "permit_type": "RESIDENTIAL BUILDING",
+          "permit_subtype": "NEW ONE FAMILY DWELLING",
+          "address": "5736  W DOUBLE EAGLE CT, COEUR D ALENE                                , ID 83814",
+          "scope": "NEW SFR | 1 STORY | 3023 SQ FT | 3 BDRM | 3.5 BATH |724 SQ FT ATTACHED GARAGE | 793 SQ FT COVERED PATIO | SEWER",
+          "case_url": "https://ims.kcgov.us/ims/Base/Details?EncrID=705562442"
+        },
+        {
+          "row": 13,
+          "permit_id": "RES26-1644",
+          "issue_date": "2026-12-14",
+          "status": "Issued",
+          "permit_type": "RESIDENTIAL BUILDING",
+          "permit_subtype": "NEW ONE FAMILY DWELLING",
+          "address": "5718 W Double Eagle Ct, Coeur D Alene, ID 83814",
+          "scope": "NEW SFR | 1 STORY | 2677 SQ FT | 3 BDRM | 3.5 BATH | 816 SQ FT ATTACHED GARAGE | 793 SQ FT COVERED PATIO | SEWER | SNOW LOAD B/C 50/60 PSF",
+          "case_url": "https://ims.kcgov.us/ims/Base/Details?EncrID=705562449"
+        },
+        {
+          "row": 16,
+          "permit_id": "RES26-1975",
+          "issue_date": "2026-12-14",
+          "status": "Issued",
+          "permit_type": "RESIDENTIAL BUILDING",
+          "permit_subtype": "NEW ONE FAMILY DWELLING",
+          "address": "31028 [TEMP] N LEWELLEN CREEK RD, Athol, ID 83801",
+          "scope": "NEW SFR | 2762 SQ FT | ATTACHED GARAGE 1016 SQ FT | COVERED PATIO/NO DECK 706 SQ FT | 1 STORY | 3 BR | 2.5 BA | SEPTIC | 60PSF SNOW",
+          "case_url": "https://ims.kcgov.us/ims/Base/Details?EncrID=705585122"
+        },
+        {
+          "row": 19,
+          "permit_id": "RES26-1878",
+          "issue_date": "2026-12-14",
+          "status": "Issued",
+          "permit_type": "RESIDENTIAL BUILDING",
+          "permit_subtype": "NEW ONE FAMILY DWELLING",
+          "address": "32766 [TEMP] N LEONARD LOOP, ATHOL, ID 83801",
+          "scope": "NEW SFR |2 STORY | 3,568 SQ FT | 3 BDRM |4 BATH | 1,178 SQ FT GARAGE | 544 SQ FT COVERED PATIO | SEPTIC",
+          "case_url": "https://ims.kcgov.us/ims/Base/Details?EncrID=705579795"
+        }
+      ]
+    }
+  ]
+}

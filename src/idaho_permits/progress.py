@@ -18,7 +18,15 @@ from .collectors.caldwell_reviewed import (
     reviewed_secondary_use_and_work,
 )
 from .collectors.canyon_work import classify_canyon_work
-from .collectors.nampa_css import REVIEWED_VERSION as NAMPA_RESIDENTIAL_REVIEWED_VERSION
+from .collectors.kootenai_reviewed import (
+    ISSUER as KOOTENAI_ISSUER, NEW_DWELLING as KOOTENAI_NEW_DWELLING,
+    PORTAL as KOOTENAI_PORTAL, VERSION as KOOTENAI_REVIEWED_VERSION,
+)
+from .collectors.nampa_css import (
+    RESIDENTIAL_VERSION as NAMPA_RESIDENTIAL_VERSION,
+    REVIEWED_VERSION as NAMPA_RESIDENTIAL_REVIEWED_VERSION,
+    residential_work_fields,
+)
 from .collectors.rexburg import AGENDA_URL as REXBURG_AGENDA_URL
 from .planning_case_evidence import attach_reviewed_planning_case_evidence
 
@@ -47,6 +55,8 @@ PARTY_ROLES = {'owner', 'developer', 'builder', 'general_contractor', 'contracto
 SOURCE_EVIDENCE_FIELDS = {'BP_ReceivedDate', 'BP_Building_Review_Result', 'BP_Building_Review_ResultDate',
                           'PemitIssued', 'PermitIssuedDate', 'BP_DateClosed', 'pdf_page', 'pdf_sha256', 'permit_type',
                           'application_complete_date', 'site_address', 'BP_SubType', 'BP_Classficiation',
+                          'report_date_field', 'reviewed_report_date', 'report_workbook_sha256', 'report_worksheet_row',
+                          'permit_subtype',
                           'caldwell_report_type', 'caldwell_report_subtype', 'caldwell_reported_units',
                           'caldwell_reported_square_feet', 'caldwell_original_description',
                           'caldwell_design_review_case', 'caldwell_design_review_url',
@@ -218,8 +228,14 @@ def _work_fields(row):
     if (issuer, version) == ('Canyon County', 'canyon-tracker-v1'):
         evidence = row['source_evidence']
         return classify_canyon_work(row['project_name'], evidence.get('BP_SubType'), evidence.get('BP_Classficiation'))
+    if (issuer, version) == ('Nampa', NAMPA_RESIDENTIAL_VERSION) and row['issue_date']:
+        return residential_work_fields(row['project_name'])
     if ((issuer, version) == ('Nampa', NAMPA_RESIDENTIAL_REVIEWED_VERSION)
             and row['source_evidence'].get('permit_type') == 'New single-family dwelling'):
+        return {'building_subtype': 'single_family', 'work_scope': 'new_construction'}
+    if ((issuer, version) == (KOOTENAI_ISSUER, KOOTENAI_REVIEWED_VERSION)
+            and row['source_url'] == KOOTENAI_PORTAL
+            and row['source_evidence'].get('permit_subtype') == KOOTENAI_NEW_DWELLING):
         return {'building_subtype': 'single_family', 'work_scope': 'new_construction'}
     if issuer == 'Caldwell' and (
         (version == 'caldwell-reviewed-v1'

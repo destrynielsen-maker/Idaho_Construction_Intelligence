@@ -30,6 +30,12 @@
     "valuation_total": 5906735.54
   },
   {
+    "contractor": "CBH Homes Inc",
+    "count": 30,
+    "score_total": 600,
+    "valuation_total": 0
+  },
+  {
     "contractor": "Toll Bros, Inc",
     "count": 27,
     "score_total": 540,
@@ -57,12 +63,6 @@
     "contractor": "Brownstone Construction Management LLC",
     "count": 9,
     "score_total": 405,
-    "valuation_total": 0
-  },
-  {
-    "contractor": "CBH Homes Inc",
-    "count": 20,
-    "score_total": 400,
     "valuation_total": 0
   },
   {
@@ -972,6 +972,18 @@
     "valuation_total": 454799.47
   },
   {
+    "contractor": "BUILDING IDAHO CONSTRUCTION",
+    "count": 2,
+    "score_total": 40,
+    "valuation_total": 261559.32
+  },
+  {
+    "contractor": "ALLES AND BLUMM ARCHITECTS INC.",
+    "count": 2,
+    "score_total": 40,
+    "valuation_total": 0
+  },
+  {
     "contractor": "PEARMAN CONTRACTING LLC",
     "count": 1,
     "score_total": 40,
@@ -1750,12 +1762,6 @@
     "count": 1,
     "score_total": 20,
     "valuation_total": 407408.88
-  },
-  {
-    "contractor": "BUILDING IDAHO CONSTRUCTION",
-    "count": 1,
-    "score_total": 20,
-    "valuation_total": 261559.32
   },
   {
     "contractor": "ETHAN EELLS LLC",
@@ -2566,5 +2572,11 @@
     "count": 1,
     "score_total": 20,
     "valuation_total": 300000.0
+  },
+  {
+    "contractor": "SI CONSTRUCTION LLC",
+    "count": 1,
+    "score_total": 20,
+    "valuation_total": 220000.0
   }
 ]

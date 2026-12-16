@@ -16,6 +16,7 @@ jobs:
       (github.head_ref == 'scout/nampa-civic-access-guest-preview' || github.head_ref == 'fix/nampa-guest-pagination' ||
        github.head_ref == 'fix/nampa-commercial-coverage' ||
        github.head_ref == 'fix/nampa-residential-result-pages' ||
+       github.head_ref == 'fix/nampa-residential-approval-conflicts' ||
        github.head_ref == 'fix/nampa-residential-result-reliability')
     runs-on: ubuntu-latest
     timeout-minutes: 9
@@ -34,6 +35,11 @@ jobs:
       - run: python -m pip install -r requirements.txt
       - name: Run validation tests
         run: node --test scripts/nampa_guest_preview/probe.test.cjs
+      - name: Test residential batch reconciliation
+        if: github.head_ref == 'fix/nampa-residential-approval-conflicts'
+        env:
+          PYTHONPATH: src
+        run: python -m unittest discover -s tests -p test_nampa_css.py -v
       - name: Select a stock Chrome installation
         run: |
           if command -v google-chrome >/dev/null; then
@@ -264,3 +270,50 @@ jobs:
           assert empty.latest_issued_date is None
           assert empty.progress_coverage_start == empty.progress_coverage_end == '2026-12-13'
           print('Reconciled the City residential empty marker for December 13.')
+
+      - name: Verify the official residential window and replay without publishing
+        if: github.head_ref == 'fix/nampa-residential-approval-conflicts'
+        env:
+          PYTHONPATH: src
+        shell: python
+        run: |
+          from datetime import date, datetime, timezone
+          from pathlib import Path
+
+          from idaho_permits.collectors.nampa_css import PROGRESS_SOURCE, collect_css
+          from idaho_permits.progress import PermitProgress
+
+          result = collect_css(date(2026, 12, 16))
+          returned = {permit.permit_number: permit.issued_date for permit in result.permits}
+          expected = {
+              'RES-19083-2026': '2026-12-10',
+              'RES-18865-2026': '2026-12-14',
+              **{f'RES-{number}-2026': '2026-12-15' for number in (
+                  19122, 19137, 19173, 19190, 19191, 19192, 19193, 19195, 19196, 19198, 19199, 19200, 19202, 19205,
+              )},
+          }
+          assert expected.items() <= returned.items(), returned
+          assert all(row['issued_flag'] is True and row['source_status'] == 'Issued' for row in result.progress)
+          assert result.progress_coverage_start == '2026-12-10' and result.report_period_end == '2026-12-16'
+          if 'RES-19197-2026' not in returned:
+              assert not result.progress_complete and 'Approved - Ready to Issue' in result.note, result.note
+          else:
+              # The official status can advance after review. Positive admission still requires a matching issued detail.
+              assert returned['RES-19197-2026'] == '2026-12-15'
+
+          progress = PermitProgress.load(Path('data/permit-progress.json'))
+          source = ('ID', 'NAMPA', PROGRESS_SOURCE)
+          previous = dict(progress.sources[source])
+          identities = {key: row['first_observed_at'] for key, row in progress.permits.items()}
+          now = datetime.now(timezone.utc).isoformat()
+          progress.observe(PROGRESS_SOURCE, result.source_url, result.progress, now,
+                           complete=result.progress_complete,
+                           coverage_start=result.progress_coverage_start, coverage_end=result.report_period_end,
+                           latest_official_record_date=result.latest_issued_date)
+          if not result.progress_complete:
+              for field in ('coverage_start', 'coverage_end', 'latest_date_covered', 'last_successful_refresh'):
+                  assert progress.sources[source][field] == previous[field], field
+          assert all(progress.permits[key]['first_observed_at'] == first for key, first in identities.items())
+          additions = progress.permits.keys() - identities.keys()
+          print(f'Verified {len(returned)} official issue IDs, {len(additions)} additions against this baseline, '
+                f'complete window: {result.progress_complete}. Public files were untouched.')

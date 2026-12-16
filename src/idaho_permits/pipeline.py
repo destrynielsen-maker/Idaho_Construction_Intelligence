@@ -30,6 +30,7 @@ from .collectors.ketchum import ISSUER as KETCHUM, SOURCE as KETCHUM_SOURCE, Ket
 from .collectors.jefferson_county import JeffersonCountyApplicationCollector
 from .collectors.jerome import JeromePermitCollector
 from .collectors.kootenai_county import KootenaiCountyCollector
+from .collectors.kootenai_reviewed import apply_reviewed_kootenai
 from .collectors.mccall import ISSUER as MCCALL, SOURCE as MCCALL_SOURCE, McCallPlanningCollector
 from .collectors.meridian_gis import COLLECTOR as MERIDIAN_GIS_COLLECTOR, SOURCE as MERIDIAN_GIS_SOURCE, MeridianGISCollector
 from .collectors.moscow import MoscowPermitCollector
@@ -298,6 +299,8 @@ def run(root: Path):
         statuses.append(archive_status)
     if caldwell_status := apply_reviewed_caldwell(root, existing, progress, now):
         statuses.append(caldwell_status)
+    if kootenai_status := apply_reviewed_kootenai(root, progress, now):
+        statuses.append(kootenai_status)
     if caldwell_planning_status := apply_reviewed_caldwell_planning(root, progress, now):
         statuses.append(caldwell_planning_status)
     if bonner_status := apply_reviewed_bonner_planning(root, progress, now):
