@@ -344,6 +344,29 @@ test('permit progress coverage cards use the matching planning or issued report'
   }
 });
 
+test('source health dates use exact issuer and source when two Nampa classes share a URL', () => {
+  const { context } = runtime();
+  const source_url = 'https://example.gov/nampa/search';
+  const snapshot = {
+    collector_status: [{source: 'Nampa Commercial', source_url, status: 'degraded',
+      progress_issuer: 'Nampa', progress_source_name: 'Commercial scope'}],
+    source_health: [
+      {state: 'ID', issuer: 'Nampa', source_url, source_name: 'Residential scope', record_kind: 'building_permit',
+        latest_official_record_date: '2026-12-15', latest_qualifying_issued_permit_date: '2026-12-14'},
+      {state: 'ID', issuer: 'Nampa', source_url, source_name: 'Commercial scope', record_kind: 'building_permit',
+        latest_official_record_date: '2026-12-11', latest_qualifying_issued_permit_date: '2026-12-07'},
+    ],
+  };
+  const [card] = context.sourceCardData(snapshot);
+  const html = context.sourceCard(card, snapshot);
+  assert.match(html, /Latest official source date<\/dt><dd>2026-12-11/);
+  assert.match(html, /Latest qualifying permit issue date<\/dt><dd>2026-12-07/);
+  assert.doesNotMatch(html, /2026-12-1[45]/);
+  delete snapshot.collector_status[0].progress_source_name;
+  const [ambiguous] = context.sourceCardData(snapshot);
+  assert.equal(ambiguous.dates, null);
+});
+
 
 test('jobsite geography uses explicit fields and verified single-county collection scope', () => {
   const location = runtime().context.getJobsiteGeography;

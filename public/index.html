@@ -649,13 +649,19 @@ function safeTimestamp(d){return d&&Number.isFinite(new Date(d).getTime())?mt(d)
 function sourceCount(value){return Number.isInteger(value)&&value>=0?value.toLocaleString('en-US'):'Unknown'}
 function sourceCardData(snapshot){
   const raw=Array.isArray(snapshot.collector_status)?snapshot.collector_status:[];
+  const sourceHealth=Array.isArray(snapshot.source_health)?snapshot.source_health:[];
   const env=snapshot.reporting_v1;
   const same=env?.schema_version===1&&env.generated_at===snapshot.generated_at&&Array.isArray(env.sources);
   const manifest=new Map(same?env.sources.map(s=>[s.id,s]):[]);
   const rows=raw.map(item=>{
     const [id,label,stage,coverage]=sourceProfiles[item.source]||[item.source,item.source,'Stage not verified','Coverage not documented'];
     const row=manifest.get(id);
-    return {id,label:row?.label||label,stage,coverage:row?.coverage||coverage,mode:row?.mode||'automatic',raw:item,row};
+    const matches=sourceHealth.filter(source=>source.state==='ID'&&(item.progress_source_name
+      ? source.issuer===(item.progress_issuer||item.source)&&source.source_name===item.progress_source_name
+      : item.source_url&&source.source_url===item.source_url));
+    const dates=matches.length===1&&matches[0].record_kind==='building_permit'
+      &&Object.hasOwn(matches[0],'latest_qualifying_issued_permit_date')?matches[0]:null;
+    return {id,label:row?.label||label,stage,coverage:row?.coverage||coverage,mode:row?.mode||'automatic',raw:item,row,dates};
   });
   for(const [id,[label,stage,coverage]] of Object.entries(sourceGapProfiles)){
     const row=manifest.get(id);
@@ -703,10 +709,15 @@ function sourceCard(item,snapshot){
   const stale=r?.freshness_status==='stale'||String(status?.status||'').toLowerCase()==='stale';
   if(stale)freshness+=' · source flagged stale';
   const metric=(k,v,accent=false)=>`<div><dt>${esc(k)}</dt><dd${accent?' class="source-stale"':''}>${esc(v)}</dd></div>`;
+  const dateOrUnknown=date=>safeDate(date)?date:'Unknown';
+  const evidenceDates=item.dates
+    ? metric('Latest official source date',dateOrUnknown(item.dates.latest_official_record_date))
+      +metric('Latest qualifying permit issue date',dateOrUnknown(item.dates.latest_qualifying_issued_permit_date))
+    : metric(latestLabel,dateOrUnknown(latest));
   const diagnostics=status?.note? `<details class="source-diagnostic"><summary>Diagnostic details</summary><p>${esc(status.note)}</p></details>`:'';
   return `<article class="health-item" data-source-id="${esc(item.id)}"><div class="compact-health-title"><strong>${esc(item.label)}</strong><span class="badge source-${key==='failed'?'error':key==='ok'?'ok':'neutral'}">${esc(health)}</span></div>
   <div class="meta">${esc(item.coverage)}</div><dl class="source-metrics">${metric('Permit stage',item.stage)}${metric('Freshness',freshness,stale)}
-  ${metric(latestLabel,safeDate(latest)?latest:'Unknown')}${metric(item.mode==='manual'?'Last manual review':'Last successful collection',safeTimestamp(lastSuccess))}
+  ${evidenceDates}${metric(item.mode==='manual'?'Last manual review':'Last successful collection',safeTimestamp(lastSuccess))}
   ${metric(item.mode==='manual'?'Reviewed archive rows':'Observed this attempt',observations+qualifies)}${metric('Retained historical records',sourceCount(r?.retained_records))}</dl>
   ${canyonIssueEvidence(item)}${key==='failed'?'<p class="meta source-evidence-gap">No successful observation in this run. That does not mean zero permits were issued.</p>':''}${diagnostics}</article>`;
 }
