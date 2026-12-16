@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T00:38:03+00:00",
+  "generated_at": "2026-12-16T06:25:48+00:00",
   "issuer": "Coeur d'Alene",
   "issue_date_start": "2026-09-17",
   "issue_date_end": "2026-12-15",
@@ -2490,6 +2490,40 @@
       "address": "7740 N SWEET RIVER DR",
       "units": null,
       "valuation": 4879.87,
+      "county": "Kootenai",
+      "city": "Coeur d'Alene",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+      "field_evidence": {
+        "address": {
+          "source_name": "Coeur d'Alene Issued Permits",
+          "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Coeur d'Alene Issued Permits",
+          "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
+    },
+    {
+      "key": "ID:COEUR D'ALENE:153992-B",
+      "state": "ID",
+      "issuer": "Coeur d'Alene",
+      "permit_id": "153992-B",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-15",
+      "project_name": null,
+      "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+      "named_parties": [],
+      "address": "4408 N MEADOW RANCH AVE",
+      "units": null,
+      "valuation": 8400.0,
       "county": "Kootenai",
       "city": "Coeur d'Alene",
       "jobsite_area": "municipal",
