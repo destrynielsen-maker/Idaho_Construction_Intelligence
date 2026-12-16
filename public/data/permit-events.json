@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T12:23:14+00:00",
+  "generated_at": "2026-12-16T16:37:30+00:00",
   "events": [
     {
       "event_id": "a3ae4f7c59ec5659f7ac66029b0da6190be5a670c6232a105147911adc3b3181",
@@ -533,6 +533,58 @@
         "BP_SubType": "Residential",
         "PemitIssued": "Permit Issued",
         "PermitIssuedDate": "2025-08-19"
+      },
+      "verified": true
+    },
+    {
+      "event_id": "13f4ac78c4a38bc185096eb441a51433f5b2b1995cd4d63adc3ae4eff6805e27",
+      "permit_key": "ID:CANYON COUNTY:BP2026-0030",
+      "state": "ID",
+      "issuer": "Canyon County",
+      "permit_id": "BP2026-0030",
+      "field": "stage",
+      "previous_value": "issued",
+      "new_value": "closed",
+      "observed_at": "2026-12-16T16:53:50+00:00",
+      "event_date": "2026-12-16",
+      "source_name": "Canyon County DSD Building Permit Tracker",
+      "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0030%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor%2CBP_SubType%2CBP_Classficiation&returnGeometry=false&f=pjson",
+      "source_status": "Expired / Not Approved",
+      "source_evidence": {
+        "BP_ReceivedDate": "2026-01-13",
+        "BP_Building_Review_ResultDate": "2026-01-13",
+        "PermitIssuedDate": "2026-01-28",
+        "BP_DateClosed": "2026-12-16",
+        "BP_Building_Review_Result": "Approved",
+        "PemitIssued": "Permit Issued",
+        "BP_SubType": "Residential",
+        "BP_Classficiation": "328 Sheds, Barns, Storage"
+      },
+      "verified": true
+    },
+    {
+      "event_id": "a30f70074df0ae57a459046ec1d816c6232f333187b5f6bc6d9ee3043a074caf",
+      "permit_key": "ID:CANYON COUNTY:BP2026-0016",
+      "state": "ID",
+      "issuer": "Canyon County",
+      "permit_id": "BP2026-0016",
+      "field": "stage",
+      "previous_value": "issued",
+      "new_value": "closed",
+      "observed_at": "2026-12-16T16:53:50+00:00",
+      "event_date": "2026-12-16",
+      "source_name": "Canyon County DSD Building Permit Tracker",
+      "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0016%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor%2CBP_SubType%2CBP_Classficiation&returnGeometry=false&f=pjson",
+      "source_status": "Expired / Not Approved",
+      "source_evidence": {
+        "BP_ReceivedDate": "2026-01-06",
+        "BP_Building_Review_ResultDate": "2026-01-06",
+        "PermitIssuedDate": "2026-01-13",
+        "BP_DateClosed": "2026-12-16",
+        "BP_Building_Review_Result": "Approved",
+        "PemitIssued": "Permit Issued",
+        "BP_SubType": "Manufactured Home",
+        "BP_Classficiation": "106 Manufactured Home - New"
       },
       "verified": true
     }
