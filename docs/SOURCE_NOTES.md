@@ -61,6 +61,9 @@ The weekly residential fallback reports its own freshness and coverage. An expli
 reconciled empty response advances only the searched new-dwelling window. An empty result
 that conflicts with an existing same-class official issue fails the collection. Provider
 errors, access restrictions, and unverifiable results retain the previous successful window.
+The separately reviewed City detail for RES-18865-2026 supplies its valuation,
+parcel and documented applicant and owner. These details apply to its exact
+issued case and jobsite. The registered contractor remains unverified.
 
 The reviewed commercial cases include the permit-reported scope of work and new building
 area. Nova Auto Group's permit links to the same-site City design review by exact address

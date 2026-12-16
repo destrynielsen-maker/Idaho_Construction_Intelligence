@@ -6,6 +6,7 @@ from tempfile import TemporaryDirectory
 import unittest
 
 from idaho_permits.collectors.nampa_commercial import apply_reviewed_nampa_commercial
+from idaho_permits.collectors.nampa_css import PROGRESS_SOURCE
 from idaho_permits.nampa_case_details import enrich_reviewed_nampa_cases
 from idaho_permits.progress import PermitProgress
 
@@ -21,6 +22,39 @@ ORIGINAL_FIELDS = ('issue_date', 'issued_flag', 'stage', 'received_date', 'sourc
 
 
 class NampaCaseDetailsTest(unittest.TestCase):
+    def test_residential_review_enriches_only_the_same_issued_case(self):
+        review = '2026-12-15T18:00:00+00:00'
+        url = 'https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/75ff133a-6355-4a63-ba7b-26e47ad7ce77'
+        issue = '2026-12-14'
+        key = 'ID:NAMPA:RES-18865-2026'
+        progress = PermitProgress()
+        enrich_reviewed_nampa_cases(REPO, progress, review)
+        self.assertEqual(progress.permits, {})
+        progress.observe(PROGRESS_SOURCE, url, [
+            dict(issuer='Nampa', state='ID', permit_id='RES-18865-2026', source_url=url,
+                 record_kind='building_permit', stage='issued', issued_flag=True, issue_date=issue,
+                 address='4627 E Patricia Ct, Nampa, ID 83687'),
+        ], review)
+        before = deepcopy(progress.permits)
+        for field, incompatible in [('issue_date', '2026-12-13'), ('address', 'Different jobsite')]:
+            with self.subTest(field=field):
+                progress.permits[key] = {**before[key], field: incompatible}
+                different = deepcopy(progress.permits)
+                enrich_reviewed_nampa_cases(REPO, progress, review)
+                self.assertEqual(progress.permits, different)
+        progress.permits = deepcopy(before)
+        enrich_reviewed_nampa_cases(REPO, progress, review)
+        row = progress.permits[key]
+        self.assertEqual((row['valuation'], row['source_evidence']['parcel_number']), (150000, 'R24709012A0'))
+        self.assertEqual([(party['name'], party['role']) for party in row['named_parties']],
+                         [('Imperial Homes of Idaho', 'applicant'), ('Imperial Homes of Idaho', 'owner')])
+        self.assertEqual(row['field_evidence']['valuation']['source_url'], url)
+        self.assertEqual({field: row[field] for field in ORIGINAL_FIELDS},
+                         {field: before[key][field] for field in ORIGINAL_FIELDS})
+        enriched = deepcopy(progress.permits)
+        enrich_reviewed_nampa_cases(REPO, progress, review)
+        self.assertEqual(progress.permits, enriched)
+
     def test_accepted_case_facts_preserve_milestones_across_restore(self):
         progress = PermitProgress()
         status = apply_reviewed_nampa_commercial(REPO, progress, REVIEW)
