@@ -1,0 +1,41 @@
+name: Kootenai guest export diagnostic (read only)
+on:
+  pull_request:
+    types: [opened]
+    paths:
+      - '.github/workflows/kootenai-native-guest-diagnostic.yml'
+      - 'scripts/kootenai_native_guest_diagnostic/**'
+
+permissions:
+  contents: read
+
+jobs:
+  dec15-guest-export:
+    if: >-
+      github.event.pull_request.draft &&
+      github.event.pull_request.head.repo.full_name == github.repository &&
+      github.head_ref == 'diagnostic/kootenai-native-guest-report'
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Reuse the existing public browser dependency and verify native runner tools
+        run: |
+          npm install --ignore-scripts --no-audit --no-fund --no-save --package-lock=false playwright@1.62.1
+          command -v google-chrome
+          command -v python3
+          command -v 7z || command -v 7zz
+      - name: Acquire and verify one County edition without retaining native bytes
+        shell: bash
+        run: |
+          set -euo pipefail
+          umask 077
+          scratch=$(mktemp -d "$RUNNER_TEMP/kootenai-native-XXXXXX")
+          trap 'rm -f -- "$scratch/report.xls"; rmdir -- "$scratch"' EXIT
+          node scripts/kootenai_native_guest_diagnostic/acquire.cjs "$scratch/report.xls"
+          python3 scripts/kootenai_native_guest_diagnostic/reconcile.py "$scratch/report.xls"
