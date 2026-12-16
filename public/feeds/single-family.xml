@@ -7,7 +7,7 @@
     <atom:link href="https://destrynielsen-maker.github.io/Idaho_Construction_Intelligence/feeds/single-family.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 16 Dec 2026 18:41:50 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 19:06:05 +0000</lastBuildDate>
     <item>
       <title>[20] Boise: Samara 7.2 — 9013 W CARMINA ST, Boise ID 83709</title>
       <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00W8X&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
@@ -30,6 +30,13 @@ ONLINE TEMPORARY REFERENCE ID:  202600539 — 22000 TEN DAVIS RD, Parma   836600
       <description>Application under review | SINGLE_FAMILY | ALLES AND BLUMM ARCHITECTS INC. | 0 | Official received date: 2026-12-16</description>
       <guid isPermaLink="false">ID:CANYON COUNTY:BP2026-0935</guid>
       <pubDate>Wed, 16 Dec 2026 16:37:30 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Nampa: NEW SFD-GARAGE LT20 BLK10 SPRING HOLLOW RANCH #5 — 17691 N Rendezvous Ave Nampa ID 83687</title>
+      <link>https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/37f1968c-4f1c-4955-b825-896c720dc32b</link>
+      <description>Issued | SINGLE_FAMILY | CBH Homes Inc | Valuation not reported | Official issue date: 2026-12-16</description>
+      <guid isPermaLink="false">ID:NAMPA:RES-19206-2026</guid>
+      <pubDate>Wed, 16 Dec 2026 18:46:21 +0000</pubDate>
     </item>
     <item>
       <title>[20] Nampa: NEW SFD LT15 BLK14 Franklin Village #5 — 17079 N Yorktown Way Nampa ID 83687</title>
@@ -1403,13 +1410,6 @@ NOTE:  Jay Gibbons, Director indicated to have the permit accepted without pavin
       <link>https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf</link>
       <description>Issued | SINGLE_FAMILY | TH CONSTRUCTION LLC | 343,770 | Official issue date: 2026-11-18</description>
       <guid isPermaLink="false">ID:MERIDIAN:R-NEW-2026-1003</guid>
-      <pubDate>Thu, 26 Nov 2026 09:25:03 +0000</pubDate>
-    </item>
-    <item>
-      <title>[20] Meridian: New Single Family Residential/VP12001037 1470 Viera Lane B — 6327 S APEX AVE</title>
-      <link>https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf</link>
-      <description>Issued | SINGLE_FAMILY | BRIGHTON HOMES IDAHO INC | 158,610 | Official issue date: 2026-11-18</description>
-      <guid isPermaLink="false">ID:MERIDIAN:R-NEW-2026-0928</guid>
       <pubDate>Thu, 26 Nov 2026 09:25:03 +0000</pubDate>
     </item>
   </channel>

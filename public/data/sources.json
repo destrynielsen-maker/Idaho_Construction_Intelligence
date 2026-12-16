@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T18:21:27+00:00",
+  "generated_at": "2026-12-16T18:46:21+00:00",
   "collector_status": [
     {
       "source": "Boise",
@@ -127,16 +127,16 @@
       "progress_complete": true,
       "progress_retained_records": 59,
       "latest_issued_date": "2026-12-15",
-      "progress_success_at": "2026-12-16T18:37:56+00:00"
+      "progress_success_at": "2026-12-16T19:01:54+00:00"
     },
     {
       "source": "Nampa",
       "status": "degraded",
-      "records_seen": 16,
-      "qualifying_records": 16,
+      "records_seen": 17,
+      "qualifying_records": 17,
       "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/search",
-      "note": "Civic Access fallback: issued residential new dwellings only; not a complete city permit report. Only explicitly registered contractor companies are reported. Valuation not available. Verified 16 of 17 search results. Excluded 1 case(s) marked Approved - Ready to Issue despite an issue date appearing in search.",
-      "latest_issued_date": "2026-12-15",
+      "note": "Civic Access fallback: issued residential new dwellings only; not a complete city permit report. Only explicitly registered contractor companies are reported. Valuation not available. Verified 17 of 18 search results. Excluded 1 case(s) marked Approved - Ready to Issue despite an issue date appearing in search.",
+      "latest_issued_date": "2026-12-16",
       "report_period_end": "2026-12-16",
       "progress_issuer": "Nampa",
       "progress_source_name": "Nampa Civic Access (issued new dwellings only)",
@@ -155,7 +155,7 @@
       "progress_source_name": "Nampa Civic Access (two commercial building permit types)",
       "progress_complete": true,
       "progress_retained_records": 3,
-      "progress_success_at": "2026-12-16T18:38:40+00:00"
+      "progress_success_at": "2026-12-16T19:02:42+00:00"
     },
     {
       "source": "Garden City",
@@ -237,18 +237,12 @@
     },
     {
       "source": "Ada County",
-      "status": "ok",
-      "records_seen": 330,
+      "status": "error",
+      "records_seen": 0,
       "qualifying_records": 0,
       "source_url": "https://gisprodapi.adacounty.id.gov/arcgis/rest/services/DevelopmentServices/Planning_and_Building/MapServer/0",
-      "note": "Official unincorporated Ada County building applications received or closed within a 90-day window. Reconciled 359 map records into 330 application IDs. Receipt dates, source statuses and confirmed application closure only. The public layer has no issuance date or flag.",
-      "progress_only": true,
-      "progress_issuer": "Ada County",
-      "progress_source_name": "Ada County building application tracker",
-      "progress_complete": true,
-      "progress_retained_records": 389,
-      "progress_success_at": "2026-12-16T18:39:37+00:00",
-      "latest_application_date": "2026-12-14"
+      "note": "ReadTimeout: HTTPSConnectionPool(host='gisprodapi.adacounty.id.gov', port=443): Read timed out. (read timeout=10)",
+      "progress_only": true
     },
     {
       "source": "Twin Falls",
@@ -303,7 +297,7 @@
       "progress_complete": true,
       "progress_retained_records": 38,
       "latest_issued_date": "2026-11-23",
-      "progress_success_at": "2026-12-16T18:40:45+00:00"
+      "progress_success_at": "2026-12-16T19:04:57+00:00"
     },
     {
       "source": "Emmett",
@@ -319,7 +313,7 @@
       "progress_complete": true,
       "progress_retained_records": 24,
       "latest_review_date": "2026-11-16",
-      "progress_success_at": "2026-12-16T18:40:46+00:00"
+      "progress_success_at": "2026-12-16T19:04:58+00:00"
     },
     {
       "source": "Jefferson County",
@@ -348,7 +342,7 @@
       "progress_source_name": "City of Victor land-use and subdivision application tracker",
       "progress_complete": true,
       "progress_retained_records": 34,
-      "progress_success_at": "2026-12-16T18:41:08+00:00"
+      "progress_success_at": "2026-12-16T19:05:20+00:00"
     },
     {
       "source": "Idaho Falls",
@@ -375,7 +369,7 @@
       "progress_source_name": "City of Ketchum Construction Activity Report",
       "progress_complete": true,
       "progress_retained_records": 16,
-      "progress_success_at": "2026-12-16T18:41:33+00:00",
+      "progress_success_at": "2026-12-16T19:05:46+00:00",
       "latest_application_date": "2026-11-30"
     },
     {
@@ -391,7 +385,7 @@
       "progress_complete": true,
       "progress_retained_records": 23,
       "latest_planning_date": "2026-12-10",
-      "progress_success_at": "2026-12-16T18:41:37+00:00"
+      "progress_success_at": "2026-12-16T19:05:48+00:00"
     },
     {
       "source": "Elmore County",
@@ -405,7 +399,7 @@
       "progress_source_name": "Elmore County Planning and Zoning Commission current agenda",
       "progress_complete": true,
       "progress_retained_records": 4,
-      "progress_success_at": "2026-12-16T18:41:37+00:00"
+      "progress_success_at": "2026-12-16T19:05:49+00:00"
     },
     {
       "source": "McCall",
@@ -420,7 +414,7 @@
       "progress_complete": true,
       "progress_retained_records": 20,
       "latest_planning_date": "2026-12-01",
-      "progress_success_at": "2026-12-16T18:41:42+00:00"
+      "progress_success_at": "2026-12-16T19:05:54+00:00"
     },
     {
       "source": "Rexburg",
@@ -435,7 +429,7 @@
       "progress_complete": true,
       "progress_retained_records": 6,
       "latest_planning_date": "2026-12-16",
-      "progress_success_at": "2026-12-16T18:41:47+00:00"
+      "progress_success_at": "2026-12-16T19:06:02+00:00"
     },
     {
       "source": "Bonneville County",
@@ -450,7 +444,7 @@
       "progress_complete": true,
       "progress_retained_records": 3,
       "latest_planning_date": "2026-12-02",
-      "progress_success_at": "2026-12-16T18:41:47+00:00"
+      "progress_success_at": "2026-12-16T19:06:03+00:00"
     },
     {
       "source": "Driggs",
@@ -465,7 +459,7 @@
       "progress_complete": true,
       "progress_retained_records": 25,
       "latest_planning_date": "2026-12-09",
-      "progress_success_at": "2026-12-16T18:41:48+00:00"
+      "progress_success_at": "2026-12-16T19:06:04+00:00"
     },
     {
       "source": "Fruitland",
@@ -954,15 +948,15 @@
   ],
   "reporting_v1": {
     "schema_version": 1,
-    "generated_at": "2026-12-16T18:21:27+00:00",
+    "generated_at": "2026-12-16T18:46:21+00:00",
     "sources": [
       {
         "id": "boise-planning",
         "label": "Boise Development Tracker",
         "mode": "automatic",
         "coverage": "City of Boise · development tracker",
-        "last_attempt_at": "2026-12-16T18:21:27+00:00",
-        "last_success_at": "2026-12-16T18:21:27+00:00",
+        "last_attempt_at": "2026-12-16T18:46:21+00:00",
+        "last_success_at": "2026-12-16T18:46:21+00:00",
         "verified_data_fallback": false,
         "retained_latest_authoritative_date": null,
         "latest_authoritative_date": null,
@@ -983,8 +977,8 @@
         "label": "Boise Issued Building Permits",
         "mode": "automatic",
         "coverage": "City of Boise · building permits",
-        "last_attempt_at": "2026-12-16T18:21:27+00:00",
-        "last_success_at": "2026-12-16T18:21:27+00:00",
+        "last_attempt_at": "2026-12-16T18:46:21+00:00",
+        "last_success_at": "2026-12-16T18:46:21+00:00",
         "verified_data_fallback": false,
         "retained_latest_authoritative_date": null,
         "latest_authoritative_date": "2026-12-16",
@@ -1005,7 +999,7 @@
         "label": "Eagle",
         "mode": "automatic",
         "coverage": "City of Eagle · building permits",
-        "last_attempt_at": "2026-12-16T18:21:27+00:00",
+        "last_attempt_at": "2026-12-16T18:46:21+00:00",
         "last_success_at": null,
         "verified_data_fallback": false,
         "retained_latest_authoritative_date": "2026-12-11",
@@ -1027,8 +1021,8 @@
         "label": "Canyon County",
         "mode": "automatic",
         "coverage": "Unincorporated Canyon County · county permits",
-        "last_attempt_at": "2026-12-16T18:21:27+00:00",
-        "last_success_at": "2026-12-16T18:21:27+00:00",
+        "last_attempt_at": "2026-12-16T18:46:21+00:00",
+        "last_success_at": "2026-12-16T18:46:21+00:00",
         "verified_data_fallback": false,
         "retained_latest_authoritative_date": null,
         "latest_authoritative_date": "2026-12-16",
@@ -1057,8 +1051,8 @@
         "label": "Caldwell",
         "mode": "automatic",
         "coverage": "Caldwell · regional development review",
-        "last_attempt_at": "2026-12-16T18:21:27+00:00",
-        "last_success_at": "2026-12-16T18:21:27+00:00",
+        "last_attempt_at": "2026-12-16T18:46:21+00:00",
+        "last_success_at": "2026-12-16T18:46:21+00:00",
         "verified_data_fallback": false,
         "retained_latest_authoritative_date": null,
         "latest_authoritative_date": null,
@@ -1079,7 +1073,7 @@
         "label": "Coeur d’Alene",
         "mode": "automatic",
         "coverage": "City of Coeur d’Alene · building permits",
-        "last_attempt_at": "2026-12-16T18:21:27+00:00",
+        "last_attempt_at": "2026-12-16T18:46:21+00:00",
         "last_success_at": "2026-12-16T06:25:48+00:00",
         "verified_data_fallback": false,
         "retained_latest_authoritative_date": null,
@@ -1101,8 +1095,8 @@
         "label": "Kootenai County",
         "mode": "automatic",
         "coverage": "Unincorporated Kootenai County · weekly permit reports",
-        "last_attempt_at": "2026-12-16T18:21:27+00:00",
-        "last_success_at": "2026-12-16T18:21:27+00:00",
+        "last_attempt_at": "2026-12-16T18:46:21+00:00",
+        "last_success_at": "2026-12-16T18:46:21+00:00",
         "verified_data_fallback": false,
         "retained_latest_authoritative_date": null,
         "latest_authoritative_date": "2026-11-25",
@@ -1123,8 +1117,8 @@
         "label": "Post Falls",
         "mode": "automatic",
         "coverage": "City of Post Falls · rolling 90-day building permit window",
-        "last_attempt_at": "2026-12-16T18:21:27+00:00",
-        "last_success_at": "2026-12-16T18:21:27+00:00",
+        "last_attempt_at": "2026-12-16T18:46:21+00:00",
+        "last_success_at": "2026-12-16T18:46:21+00:00",
         "verified_data_fallback": false,
         "retained_latest_authoritative_date": "2026-11-02",
         "latest_authoritative_date": "2026-11-03",
@@ -1145,8 +1139,8 @@
         "label": "City of Post Falls monthly reports",
         "mode": "automatic",
         "coverage": "City of Post Falls · completed monthly reports for issued residential, multifamily and commercial primary buildings",
-        "last_attempt_at": "2026-12-16T18:21:27+00:00",
-        "last_success_at": "2026-12-16T18:21:27+00:00",
+        "last_attempt_at": "2026-12-16T18:46:21+00:00",
+        "last_success_at": "2026-12-16T18:46:21+00:00",
         "verified_data_fallback": false,
         "retained_latest_authoritative_date": "2026-11-25",
         "latest_authoritative_date": "2026-11-25",
@@ -1167,8 +1161,8 @@
         "label": "Meridian",
         "mode": "automatic",
         "coverage": "City of Meridian · building permit reports",
-        "last_attempt_at": "2026-12-16T18:21:27+00:00",
-        "last_success_at": "2026-12-16T18:21:27+00:00",
+        "last_attempt_at": "2026-12-16T18:46:21+00:00",
+        "last_success_at": "2026-12-16T18:46:21+00:00",
         "verified_data_fallback": true,
         "retained_latest_authoritative_date": null,
         "latest_authoritative_date": "2026-11-30",
@@ -1189,8 +1183,8 @@
         "label": "City of Meridian new construction GIS",
         "mode": "automatic",
         "coverage": "City of Meridian · verified GIS new-building issuance in Permit Progress",
-        "last_attempt_at": "2026-12-16T18:21:27+00:00",
-        "last_success_at": "2026-12-16T18:37:56+00:00",
+        "last_attempt_at": "2026-12-16T18:46:21+00:00",
+        "last_success_at": "2026-12-16T19:01:54+00:00",
         "verified_data_fallback": false,
         "retained_latest_authoritative_date": null,
         "latest_authoritative_date": "2026-12-15",
@@ -1211,16 +1205,16 @@
         "label": "Nampa",
         "mode": "automatic",
         "coverage": "City of Nampa · weekly building permit reports",
-        "last_attempt_at": "2026-12-16T18:21:27+00:00",
+        "last_attempt_at": "2026-12-16T18:46:21+00:00",
         "last_success_at": null,
         "verified_data_fallback": false,
         "retained_latest_authoritative_date": null,
-        "latest_authoritative_date": "2026-12-15",
+        "latest_authoritative_date": "2026-12-16",
         "latest_date_kind": "issued",
         "date_provenance": "current_report",
         "last_successful_authoritative_date": null,
         "comparable_success_baseline": false,
-        "source_age_days": 1,
+        "source_age_days": 0,
         "freshness_status": null,
         "new_since_previous_success": null,
         "retained_records": 42,
@@ -1233,8 +1227,8 @@
         "label": "City of Nampa commercial permits",
         "mode": "automatic",
         "coverage": "City of Nampa · issued shell and new complete building with tenant permits in Permit Progress",
-        "last_attempt_at": "2026-12-16T18:21:27+00:00",
-        "last_success_at": "2026-12-16T18:38:40+00:00",
+        "last_attempt_at": "2026-12-16T18:46:21+00:00",
+        "last_success_at": "2026-12-16T19:02:42+00:00",
         "verified_data_fallback": false,
         "retained_latest_authoritative_date": null,
         "latest_authoritative_date": "2026-12-07",
@@ -1255,8 +1249,8 @@
         "label": "Garden City",
         "mode": "automatic",
         "coverage": "City of Garden City · issued new commercial and single-family buildings",
-        "last_attempt_at": "2026-12-16T18:21:27+00:00",
-        "last_success_at": "2026-12-16T18:21:27+00:00",
+        "last_attempt_at": "2026-12-16T18:46:21+00:00",
+        "last_success_at": "2026-12-16T18:46:21+00:00",
         "verified_data_fallback": false,
         "retained_latest_authoritative_date": null,
         "latest_authoritative_date": "2026-11-24",
@@ -1277,8 +1271,8 @@
         "label": "Hailey",
         "mode": "automatic",
         "coverage": "City of Hailey · issued new buildings",
-        "last_attempt_at": "2026-12-16T18:21:27+00:00",
-        "last_success_at": "2026-12-16T18:21:27+00:00",
+        "last_attempt_at": "2026-12-16T18:46:21+00:00",
+        "last_success_at": "2026-12-16T18:46:21+00:00",
         "verified_data_fallback": false,
         "retained_latest_authoritative_date": null,
         "latest_authoritative_date": "2026-11-16",
@@ -1299,8 +1293,8 @@
         "label": "Blackfoot",
         "mode": "automatic",
         "coverage": "City of Blackfoot · issued detached new homes",
-        "last_attempt_at": "2026-12-16T18:21:27+00:00",
-        "last_success_at": "2026-12-16T18:21:27+00:00",
+        "last_attempt_at": "2026-12-16T18:46:21+00:00",
+        "last_success_at": "2026-12-16T18:46:21+00:00",
         "verified_data_fallback": false,
         "retained_latest_authoritative_date": null,
         "latest_authoritative_date": "2026-11-30",
@@ -1321,8 +1315,8 @@
         "label": "Moscow",
         "mode": "automatic",
         "coverage": "City of Moscow · issued new single-family and commercial buildings",
-        "last_attempt_at": "2026-12-16T18:21:27+00:00",
-        "last_success_at": "2026-12-16T18:21:27+00:00",
+        "last_attempt_at": "2026-12-16T18:46:21+00:00",
+        "last_success_at": "2026-12-16T18:46:21+00:00",
         "verified_data_fallback": false,
         "retained_latest_authoritative_date": null,
         "latest_authoritative_date": "2026-11-24",
@@ -1343,8 +1337,8 @@
         "label": "Bannock County",
         "mode": "automatic",
         "coverage": "Bannock County · county-issued new single-family dwellings",
-        "last_attempt_at": "2026-12-16T18:21:27+00:00",
-        "last_success_at": "2026-12-16T18:21:27+00:00",
+        "last_attempt_at": "2026-12-16T18:46:21+00:00",
+        "last_success_at": "2026-12-16T18:46:21+00:00",
         "verified_data_fallback": false,
         "retained_latest_authoritative_date": null,
         "latest_authoritative_date": "2026-10-29",
@@ -1365,8 +1359,8 @@
         "label": "Hayden",
         "mode": "automatic",
         "coverage": "City of Hayden · monthly issued new homes, townhomes and commercial buildings",
-        "last_attempt_at": "2026-12-16T18:21:27+00:00",
-        "last_success_at": "2026-12-16T18:21:27+00:00",
+        "last_attempt_at": "2026-12-16T18:46:21+00:00",
+        "last_success_at": "2026-12-16T18:46:21+00:00",
         "verified_data_fallback": false,
         "retained_latest_authoritative_date": null,
         "latest_authoritative_date": "2026-11-30",
@@ -1387,30 +1381,30 @@
         "label": "Ada County Building Applications",
         "mode": "automatic",
         "coverage": "Unincorporated Ada County · building application records",
-        "last_attempt_at": "2026-12-16T18:21:27+00:00",
+        "last_attempt_at": "2026-12-16T18:46:21+00:00",
         "last_success_at": "2026-12-16T18:39:37+00:00",
         "verified_data_fallback": false,
         "retained_latest_authoritative_date": null,
         "latest_authoritative_date": "2026-12-14",
         "latest_date_kind": "application",
-        "date_provenance": "current_report",
+        "date_provenance": "prior_success",
         "last_successful_authoritative_date": "2026-12-14",
         "comparable_success_baseline": false,
         "source_age_days": 2,
         "freshness_status": null,
         "new_since_previous_success": null,
         "retained_records": 389,
-        "observed_records": 330,
-        "availability": "reachable",
-        "collection_outcome": "success"
+        "observed_records": null,
+        "availability": "unavailable",
+        "collection_outcome": "error"
       },
       {
         "id": "twin-falls-city",
         "label": "City of Twin Falls",
         "mode": "automatic",
         "coverage": "City of Twin Falls · monthly issued detached single-family homes",
-        "last_attempt_at": "2026-12-16T18:21:27+00:00",
-        "last_success_at": "2026-12-16T18:21:27+00:00",
+        "last_attempt_at": "2026-12-16T18:46:21+00:00",
+        "last_success_at": "2026-12-16T18:46:21+00:00",
         "verified_data_fallback": false,
         "retained_latest_authoritative_date": null,
         "latest_authoritative_date": "2026-10-30",
@@ -1431,8 +1425,8 @@
         "label": "City of Twin Falls Cityworks",
         "mode": "automatic",
         "coverage": "City of Twin Falls · previous-month primary building permits and current-month open commercial and multifamily permits",
-        "last_attempt_at": "2026-12-16T18:21:27+00:00",
-        "last_success_at": "2026-12-16T18:21:27+00:00",
+        "last_attempt_at": "2026-12-16T18:46:21+00:00",
+        "last_success_at": "2026-12-16T18:46:21+00:00",
         "verified_data_fallback": false,
         "retained_latest_authoritative_date": "2026-12-02",
         "latest_authoritative_date": "2026-12-02",
@@ -1453,8 +1447,8 @@
         "label": "City of Jerome",
         "mode": "automatic",
         "coverage": "City of Jerome · monthly issued new single-family homes and commercial or industrial buildings",
-        "last_attempt_at": "2026-12-16T18:21:27+00:00",
-        "last_success_at": "2026-12-16T18:21:27+00:00",
+        "last_attempt_at": "2026-12-16T18:46:21+00:00",
+        "last_success_at": "2026-12-16T18:46:21+00:00",
         "verified_data_fallback": false,
         "retained_latest_authoritative_date": null,
         "latest_authoritative_date": "2026-11-30",
@@ -1475,8 +1469,8 @@
         "label": "Bingham County",
         "mode": "automatic",
         "coverage": "Bingham County · issued residential and commercial building permits in Permit Progress",
-        "last_attempt_at": "2026-12-16T18:21:27+00:00",
-        "last_success_at": "2026-12-16T18:40:45+00:00",
+        "last_attempt_at": "2026-12-16T18:46:21+00:00",
+        "last_success_at": "2026-12-16T19:04:57+00:00",
         "verified_data_fallback": false,
         "retained_latest_authoritative_date": null,
         "latest_authoritative_date": "2026-11-23",
@@ -1497,8 +1491,8 @@
         "label": "City of Emmett",
         "mode": "automatic",
         "coverage": "City of Emmett · monthly new-home building review approvals in Permit Progress",
-        "last_attempt_at": "2026-12-16T18:21:27+00:00",
-        "last_success_at": "2026-12-16T18:40:46+00:00",
+        "last_attempt_at": "2026-12-16T18:46:21+00:00",
+        "last_success_at": "2026-12-16T19:04:58+00:00",
         "verified_data_fallback": false,
         "retained_latest_authoritative_date": null,
         "latest_authoritative_date": "2026-11-16",
@@ -1519,7 +1513,7 @@
         "label": "Jefferson County",
         "mode": "automatic",
         "coverage": "Jefferson County · county-administered structural building applications in Permit Progress",
-        "last_attempt_at": "2026-12-16T18:21:27+00:00",
+        "last_attempt_at": "2026-12-16T18:46:21+00:00",
         "last_success_at": null,
         "verified_data_fallback": false,
         "retained_latest_authoritative_date": null,
@@ -1541,8 +1535,8 @@
         "label": "City of Victor",
         "mode": "automatic",
         "coverage": "City of Victor · published land-use and subdivision case status in Permit Progress",
-        "last_attempt_at": "2026-12-16T18:21:27+00:00",
-        "last_success_at": "2026-12-16T18:41:08+00:00",
+        "last_attempt_at": "2026-12-16T18:46:21+00:00",
+        "last_success_at": "2026-12-16T19:05:20+00:00",
         "verified_data_fallback": false,
         "retained_latest_authoritative_date": null,
         "latest_authoritative_date": null,
@@ -1563,8 +1557,8 @@
         "label": "City of Idaho Falls",
         "mode": "automatic",
         "coverage": "City of Idaho Falls · 30-day Cityworks issued new buildings",
-        "last_attempt_at": "2026-12-16T18:21:27+00:00",
-        "last_success_at": "2026-12-16T18:21:27+00:00",
+        "last_attempt_at": "2026-12-16T18:46:21+00:00",
+        "last_success_at": "2026-12-16T18:46:21+00:00",
         "verified_data_fallback": false,
         "retained_latest_authoritative_date": "2026-12-08",
         "latest_authoritative_date": "2026-12-08",
@@ -1585,8 +1579,8 @@
         "label": "City of Ketchum",
         "mode": "automatic",
         "coverage": "City of Ketchum · year-to-date application completion dates for primary buildings",
-        "last_attempt_at": "2026-12-16T18:21:27+00:00",
-        "last_success_at": "2026-12-16T18:41:33+00:00",
+        "last_attempt_at": "2026-12-16T18:46:21+00:00",
+        "last_success_at": "2026-12-16T19:05:46+00:00",
         "verified_data_fallback": false,
         "retained_latest_authoritative_date": null,
         "latest_authoritative_date": "2026-11-30",
@@ -1607,8 +1601,8 @@
         "label": "Valley County Planning and Zoning Commission",
         "mode": "automatic",
         "coverage": "Valley County · official county planning agenda listings during the preceding 90 days",
-        "last_attempt_at": "2026-12-16T18:21:27+00:00",
-        "last_success_at": "2026-12-16T18:41:37+00:00",
+        "last_attempt_at": "2026-12-16T18:46:21+00:00",
+        "last_success_at": "2026-12-16T19:05:48+00:00",
         "verified_data_fallback": false,
         "retained_latest_authoritative_date": null,
         "latest_authoritative_date": "2026-12-10",
@@ -1629,8 +1623,8 @@
         "label": "Elmore County Planning and Zoning Commission",
         "mode": "automatic",
         "coverage": "Elmore County · official current County meeting agenda and individually retained prior cases",
-        "last_attempt_at": "2026-12-16T18:21:27+00:00",
-        "last_success_at": "2026-12-16T18:41:37+00:00",
+        "last_attempt_at": "2026-12-16T18:46:21+00:00",
+        "last_success_at": "2026-12-16T19:05:49+00:00",
         "verified_data_fallback": false,
         "retained_latest_authoritative_date": null,
         "latest_authoritative_date": null,
@@ -1651,8 +1645,8 @@
         "label": "City of McCall Planning and Zoning Commission",
         "mode": "automatic",
         "coverage": "City of McCall · Planning and Zoning agenda case listings within city limits",
-        "last_attempt_at": "2026-12-16T18:21:27+00:00",
-        "last_success_at": "2026-12-16T18:41:42+00:00",
+        "last_attempt_at": "2026-12-16T18:46:21+00:00",
+        "last_success_at": "2026-12-16T19:05:54+00:00",
         "verified_data_fallback": false,
         "retained_latest_authoritative_date": "2026-12-01",
         "latest_authoritative_date": "2026-12-01",
@@ -1673,8 +1667,8 @@
         "label": "City of Rexburg Council agenda listings",
         "mode": "automatic",
         "coverage": "City of Rexburg · explicit planning case IDs in linked City Council agendas",
-        "last_attempt_at": "2026-12-16T18:21:27+00:00",
-        "last_success_at": "2026-12-16T18:41:47+00:00",
+        "last_attempt_at": "2026-12-16T18:46:21+00:00",
+        "last_success_at": "2026-12-16T19:06:02+00:00",
         "verified_data_fallback": false,
         "retained_latest_authoritative_date": null,
         "latest_authoritative_date": "2026-12-16",
@@ -1695,8 +1689,8 @@
         "label": "Bonneville County Planning and Zoning hearings",
         "mode": "automatic",
         "coverage": "Bonneville County · current Planning and Zoning preliminary plat and rezone listings",
-        "last_attempt_at": "2026-12-16T18:21:27+00:00",
-        "last_success_at": "2026-12-16T18:41:47+00:00",
+        "last_attempt_at": "2026-12-16T18:46:21+00:00",
+        "last_success_at": "2026-12-16T19:06:03+00:00",
         "verified_data_fallback": false,
         "retained_latest_authoritative_date": null,
         "latest_authoritative_date": "2026-12-02",
@@ -1717,8 +1711,8 @@
         "label": "City of Driggs planning and zoning projects",
         "mode": "automatic",
         "coverage": "City of Driggs · published planning cases and selected official status updates",
-        "last_attempt_at": "2026-12-16T18:21:27+00:00",
-        "last_success_at": "2026-12-16T18:41:48+00:00",
+        "last_attempt_at": "2026-12-16T18:46:21+00:00",
+        "last_success_at": "2026-12-16T19:06:04+00:00",
         "verified_data_fallback": false,
         "retained_latest_authoritative_date": null,
         "latest_authoritative_date": "2026-12-09",
@@ -1918,7 +1912,8 @@
       "latest_official_record_date": null,
       "coverage_start": null,
       "coverage_end": null,
-      "limitation": "Rexburg and Pocatello city-issued permits not collected here"
+      "limitation": "Rexburg and Pocatello city-issued permits not collected here",
+      "latest_qualifying_issued_permit_date": null
     },
     {
       "state": "ID",
@@ -1926,13 +1921,14 @@
       "source_name": "Ada County building application tracker",
       "source_url": "https://gisprodapi.adacounty.id.gov/arcgis/rest/services/DevelopmentServices/Planning_and_Building/MapServer/0",
       "record_kind": "building_permit",
-      "status": "successful",
-      "last_attempt_at": "2026-12-16T18:21:27+00:00",
+      "status": "failed",
+      "last_attempt_at": "2026-12-16T18:46:21+00:00",
       "last_successful_refresh": "2026-12-16T18:39:37+00:00",
       "latest_official_record_date": "2026-12-15",
       "coverage_start": null,
       "coverage_end": null,
-      "limitation": "Official unincorporated Ada County building applications received or closed within a 90-day window. Reconciled 359 map records into 330 application IDs. Receipt dates, source statuses and confirmed application closure only. The public layer has no issuance date or flag."
+      "limitation": "ReadTimeout: HTTPSConnectionPool(host='gisprodapi.adacounty.id.gov', port=443): Read timed out. (read timeout=10)",
+      "latest_qualifying_issued_permit_date": null
     },
     {
       "state": "ID",
@@ -1941,12 +1937,13 @@
       "source_url": "https://www.bannockcounty.gov/planning/",
       "record_kind": "building_permit",
       "status": "successful",
-      "last_attempt_at": "2026-12-16T18:21:27+00:00",
-      "last_successful_refresh": "2026-12-16T18:39:33+00:00",
+      "last_attempt_at": "2026-12-16T18:46:21+00:00",
+      "last_successful_refresh": "2026-12-16T19:03:36+00:00",
       "latest_official_record_date": "2026-10-29",
       "coverage_start": "2026-10-01",
       "coverage_end": "2026-10-31",
-      "limitation": "36 issued permits checked across 2 monthly reports; 12 accepted (Bannock County-issued new detached dwellings, including verified jobsites in Arimo); last issue 2026-10-29. Latest reviewed report ends 2026-10-31. Next monthly edition to check is November 2026."
+      "limitation": "36 issued permits checked across 2 monthly reports; 12 accepted (Bannock County-issued new detached dwellings, including verified jobsites in Arimo); last issue 2026-10-29. Latest reviewed report ends 2026-10-31. Next monthly edition to check is November 2026.",
+      "latest_qualifying_issued_permit_date": "2026-10-22"
     },
     {
       "state": "ID",
@@ -1955,12 +1952,13 @@
       "source_url": "https://www.binghamid.gov/BuildingPermitActivityReports",
       "record_kind": "building_permit",
       "status": "successful",
-      "last_attempt_at": "2026-12-16T18:21:27+00:00",
-      "last_successful_refresh": "2026-12-16T18:40:45+00:00",
+      "last_attempt_at": "2026-12-16T18:46:21+00:00",
+      "last_successful_refresh": "2026-12-16T19:04:57+00:00",
       "latest_official_record_date": "2026-11-23",
       "coverage_start": null,
       "coverage_end": null,
-      "limitation": "66 issued components across 64 distinct record IDs in 2 monthly reports; 22 structural permits verified for Permit Progress."
+      "limitation": "66 issued components across 64 distinct record IDs in 2 monthly reports; 22 structural permits verified for Permit Progress.",
+      "latest_qualifying_issued_permit_date": "2026-11-23"
     },
     {
       "state": "ID",
@@ -1969,12 +1967,13 @@
       "source_url": "https://www.cityofblackfoot.org/461/Monthly-Building-Permit-Reports",
       "record_kind": "building_permit",
       "status": "successful",
-      "last_attempt_at": "2026-12-16T18:21:27+00:00",
-      "last_successful_refresh": "2026-12-16T18:39:12+00:00",
+      "last_attempt_at": "2026-12-16T18:46:21+00:00",
+      "last_successful_refresh": "2026-12-16T19:03:14+00:00",
       "latest_official_record_date": "2026-11-30",
       "coverage_start": null,
       "coverage_end": null,
-      "limitation": "15 issued permits checked across 2 monthly reports; 2 accepted (explicit detached residential buildings only); last issue 2026-11-30."
+      "limitation": "15 issued permits checked across 2 monthly reports; 2 accepted (explicit detached residential buildings only); last issue 2026-11-30.",
+      "latest_qualifying_issued_permit_date": "2026-11-30"
     },
     {
       "state": "ID",
@@ -1983,12 +1982,13 @@
       "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapHome.aspx?module=Building",
       "record_kind": "building_permit",
       "status": "successful",
-      "last_attempt_at": "2026-12-16T18:21:27+00:00",
-      "last_successful_refresh": "2026-12-16T18:36:56+00:00",
+      "last_attempt_at": "2026-12-16T18:46:21+00:00",
+      "last_successful_refresh": "2026-12-16T19:01:05+00:00",
       "latest_official_record_date": "2026-12-16",
       "coverage_start": "2026-11-01",
       "coverage_end": "2026-12-16",
-      "limitation": "Official City of Boise Accela Citizen Access issued Building records; anonymous type/status search with authoritative detail-page issue dates and a rolling 45-day issue-date cutoff"
+      "limitation": "Official City of Boise Accela Citizen Access issued Building records; anonymous type/status search with authoritative detail-page issue dates and a rolling 45-day issue-date cutoff",
+      "latest_qualifying_issued_permit_date": "2026-12-16"
     },
     {
       "state": "ID",
@@ -1997,12 +1997,13 @@
       "source_url": "https://services1.arcgis.com/WHM6qC35aMtyAAlN/ArcGIS/rest/services/Development_Tracker_Open_Data/FeatureServer/0",
       "record_kind": "planning",
       "status": "successful",
-      "last_attempt_at": "2026-12-16T18:21:27+00:00",
-      "last_successful_refresh": "2026-12-16T18:21:28+00:00",
+      "last_attempt_at": "2026-12-16T18:46:21+00:00",
+      "last_successful_refresh": "2026-12-16T18:46:22+00:00",
       "latest_official_record_date": null,
       "coverage_start": null,
       "coverage_end": null,
-      "limitation": "Official City of Boise Development Tracker active planning projects; daily early-lead source"
+      "limitation": "Official City of Boise Development Tracker active planning projects; daily early-lead source",
+      "latest_qualifying_issued_permit_date": null
     },
     {
       "state": "ID",
@@ -2016,7 +2017,8 @@
       "latest_official_record_date": "2026-12-03",
       "coverage_start": null,
       "coverage_end": null,
-      "limitation": "Reviewed planning case S0002-26 only. Official source records an August 27 approval with the September 1 signed letter, a November 17 appeal continuance, and a December 3 Board vote upholding the preliminary plat with conditions. Scheduled runs replay this evidence."
+      "limitation": "Reviewed planning case S0002-26 only. Official source records an August 27 approval with the September 1 signed letter, a November 17 appeal continuance, and a December 3 Board vote upholding the preliminary plat with conditions. Scheduled runs replay this evidence.",
+      "latest_qualifying_issued_permit_date": null
     },
     {
       "state": "ID",
@@ -2025,12 +2027,13 @@
       "source_url": "https://www.bonnevillecountyidaho.gov/public-hearings",
       "record_kind": "planning",
       "status": "successful",
-      "last_attempt_at": "2026-12-16T18:21:27+00:00",
-      "last_successful_refresh": "2026-12-16T18:41:47+00:00",
+      "last_attempt_at": "2026-12-16T18:46:21+00:00",
+      "last_successful_refresh": "2026-12-16T19:06:03+00:00",
       "latest_official_record_date": "2026-12-02",
       "coverage_start": "2026-12-02",
       "coverage_end": "2026-12-09",
-      "limitation": "Reviewed 2 current public agenda tabs from 2026-12-02 through 2026-12-09. The tabs list 3 explicit preliminary plat and rezone case IDs. The public app rotates its visible notices. Dates identify scheduled agendas. Decisions, building issuance and future meetings are outside this scope."
+      "limitation": "Reviewed 2 current public agenda tabs from 2026-12-02 through 2026-12-09. The tabs list 3 explicit preliminary plat and rezone case IDs. The public app rotates its visible notices. Dates identify scheduled agendas. Decisions, building issuance and future meetings are outside this scope.",
+      "latest_qualifying_issued_permit_date": null
     },
     {
       "state": "ID",
@@ -2039,12 +2042,13 @@
       "source_url": "https://compassidaho.org/development-review-checklists-2026/",
       "record_kind": "planning",
       "status": "successful",
-      "last_attempt_at": "2026-12-16T18:21:27+00:00",
-      "last_successful_refresh": "2026-12-16T18:21:27+00:00",
+      "last_attempt_at": "2026-12-16T18:46:21+00:00",
+      "last_successful_refresh": "2026-12-16T18:46:21+00:00",
       "latest_official_record_date": null,
       "coverage_start": null,
       "coverage_end": null,
-      "limitation": "Official COMPASS development-review checklist feed; City of Caldwell early-stage projects for 2026"
+      "limitation": "Official COMPASS development-review checklist feed; City of Caldwell early-stage projects for 2026",
+      "latest_qualifying_issued_permit_date": null
     },
     {
       "state": "ID",
@@ -2058,7 +2062,8 @@
       "latest_official_record_date": "2026-11-30",
       "coverage_start": null,
       "coverage_end": null,
-      "limitation": "Partial reviewed November 2026 edition. All 691 report rows reconciled to printed section counts. The building ledger includes 60 detached homes, six townhomes and 24 separate work permits. The nine townhome revision rows remain outside the issued-building import. Trade, fire, planning and administrative sections remain outside this reviewed building scope. Townhomes and secondary work are available in the building ledger and Scout issued exports. Other partially reviewed City editions: 2026-07 (126 building issues from 136 reviewed section rows); 2026-08 (151 building issues from 155 reviewed section rows); 2026-09 (75 building issues from 85 reviewed section rows); 2026-10 (95 building issues from 109 reviewed section rows). Scheduled runs republish these reviewed rows without connecting to the City source."
+      "limitation": "Partial reviewed November 2026 edition. All 691 report rows reconciled to printed section counts. The building ledger includes 60 detached homes, six townhomes and 24 separate work permits. The nine townhome revision rows remain outside the issued-building import. Trade, fire, planning and administrative sections remain outside this reviewed building scope. Townhomes and secondary work are available in the building ledger and Scout issued exports. Other partially reviewed City editions: 2026-07 (126 building issues from 136 reviewed section rows); 2026-08 (151 building issues from 155 reviewed section rows); 2026-09 (75 building issues from 85 reviewed section rows); 2026-10 (95 building issues from 109 reviewed section rows). Scheduled runs republish these reviewed rows without connecting to the City source.",
+      "latest_qualifying_issued_permit_date": "2026-11-30"
     },
     {
       "state": "ID",
@@ -2072,7 +2077,8 @@
       "latest_official_record_date": "2026-10-27",
       "coverage_start": null,
       "coverage_end": null,
-      "limitation": "Partial October 2026 review of four design reviews and seven plat cases. Latest reported case date Oct. 27. Scheduled runs replay the reviewed file."
+      "limitation": "Partial October 2026 review of four design reviews and seven plat cases. Latest reported case date Oct. 27. Scheduled runs replay the reviewed file.",
+      "latest_qualifying_issued_permit_date": null
     },
     {
       "state": "ID",
@@ -2081,12 +2087,13 @@
       "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
       "record_kind": "building_permit",
       "status": "successful",
-      "last_attempt_at": "2026-12-16T18:21:27+00:00",
-      "last_successful_refresh": "2026-12-16T18:37:25+00:00",
+      "last_attempt_at": "2026-12-16T18:46:21+00:00",
+      "last_successful_refresh": "2026-12-16T19:01:26+00:00",
       "latest_official_record_date": "2026-12-16",
       "coverage_start": null,
       "coverage_end": null,
-      "limitation": "Official Canyon County DSD current building-permit tracker; legacy lead dates use application receipt. Permit progress tracks building review, issuance, and verified closures separately."
+      "limitation": "Official Canyon County DSD current building-permit tracker; legacy lead dates use application receipt. Permit progress tracks building review, issuance, and verified closures separately.",
+      "latest_qualifying_issued_permit_date": "2026-12-15"
     },
     {
       "state": "ID",
@@ -2095,12 +2102,13 @@
       "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
       "record_kind": "building_permit",
       "status": "failed",
-      "last_attempt_at": "2026-12-16T18:21:27+00:00",
+      "last_attempt_at": "2026-12-16T18:46:21+00:00",
       "last_successful_refresh": "2026-12-16T06:41:03+00:00",
       "latest_official_record_date": "2026-12-15",
       "coverage_start": "2026-11-02",
       "coverage_end": "2026-12-16",
-      "limitation": "RuntimeError: Official date-range issued-permit endpoint returned HTTP 500 for 2026-11-02 through 2026-12-16; no report parsed"
+      "limitation": "RuntimeError: Official date-range issued-permit endpoint returned HTTP 500 for 2026-11-02 through 2026-12-16; no report parsed",
+      "latest_qualifying_issued_permit_date": "2026-12-15"
     },
     {
       "state": "ID",
@@ -2109,12 +2117,13 @@
       "source_url": "https://driggsidaho.org/projects/",
       "record_kind": "planning",
       "status": "successful",
-      "last_attempt_at": "2026-12-16T18:21:27+00:00",
-      "last_successful_refresh": "2026-12-16T18:41:48+00:00",
+      "last_attempt_at": "2026-12-16T18:46:21+00:00",
+      "last_successful_refresh": "2026-12-16T19:06:04+00:00",
       "latest_official_record_date": "2026-12-09",
       "coverage_start": null,
       "coverage_end": null,
-      "limitation": "25 listed City planning case IDs across the supported land-use groups. Select cases also show the published current status. The index provides no complete event-date window. City annexation applications may cover land outside city limits."
+      "limitation": "25 listed City planning case IDs across the supported land-use groups. Select cases also show the published current status. The index provides no complete event-date window. City annexation applications may cover land outside city limits.",
+      "latest_qualifying_issued_permit_date": null
     },
     {
       "state": "ID",
@@ -2123,12 +2132,13 @@
       "source_url": "https://lf.cityofeagle.org/WebLink/Browse.aspx?id=100694&dbid=0&repo=CityofEagle",
       "record_kind": "building_permit",
       "status": "partial",
-      "last_attempt_at": "2026-12-16T18:21:27+00:00",
+      "last_attempt_at": "2026-12-16T18:46:21+00:00",
       "last_successful_refresh": null,
       "latest_official_record_date": "2026-12-11",
       "coverage_start": null,
       "coverage_end": null,
-      "limitation": "Official Eagle weekly reports: 41 distinct visible records; printed total 20 across reports with controls, 1 report(s) without a control total; 23 explicit new-building candidates. Source-reported contractor, not independent GC verification. Latest verified issue across report rows 2026-12-11; report periods end 2026-12-11. Existing identities preserved; no inferred missing records. Latest qualifying building issue 2026-12-11. Missing or mismatched control total: partial report coverage."
+      "limitation": "Official Eagle weekly reports: 41 distinct visible records; printed total 20 across reports with controls, 1 report(s) without a control total; 23 explicit new-building candidates. Source-reported contractor, not independent GC verification. Latest verified issue across report rows 2026-12-11; report periods end 2026-12-11. Existing identities preserved; no inferred missing records. Latest qualifying building issue 2026-12-11. Missing or mismatched control total: partial report coverage.",
+      "latest_qualifying_issued_permit_date": "2026-12-11"
     },
     {
       "state": "ID",
@@ -2137,12 +2147,13 @@
       "source_url": "https://elmorecounty.org/land-use-and-building-department/",
       "record_kind": "planning",
       "status": "partial",
-      "last_attempt_at": "2026-12-16T18:21:27+00:00",
-      "last_successful_refresh": "2026-12-16T18:41:37+00:00",
+      "last_attempt_at": "2026-12-16T18:46:21+00:00",
+      "last_successful_refresh": "2026-12-16T19:05:49+00:00",
       "latest_official_record_date": null,
       "coverage_start": null,
       "coverage_end": null,
-      "limitation": "County bulletin documents one agenda for 2026-12-17 with 4 recognized case IDs. Coverage is partial. The bulletin replaces prior agendas and does not provide a continuous case register. Previously observed cases are retained. Agenda dates are meeting schedules."
+      "limitation": "County bulletin documents one agenda for 2026-12-17 with 4 recognized case IDs. Coverage is partial. The bulletin replaces prior agendas and does not provide a continuous case register. Previously observed cases are retained. Agenda dates are meeting schedules.",
+      "latest_qualifying_issued_permit_date": null
     },
     {
       "state": "ID",
@@ -2151,12 +2162,13 @@
       "source_url": "https://www.cityofemmett.org/building-permits-issued",
       "record_kind": "building_permit",
       "status": "successful",
-      "last_attempt_at": "2026-12-16T18:21:27+00:00",
-      "last_successful_refresh": "2026-12-16T18:40:46+00:00",
+      "last_attempt_at": "2026-12-16T18:46:21+00:00",
+      "last_successful_refresh": "2026-12-16T19:04:58+00:00",
       "latest_official_record_date": "2026-11-16",
       "coverage_start": null,
       "coverage_end": null,
-      "limitation": "Official monthly approval dates for 14 explicit NEW HOME records from 24 reviewed rows. Issuance and inspections are not reported."
+      "limitation": "Official monthly approval dates for 14 explicit NEW HOME records from 24 reviewed rows. Issuance and inspections are not reported.",
+      "latest_qualifying_issued_permit_date": null
     },
     {
       "state": "ID",
@@ -2170,7 +2182,8 @@
       "latest_official_record_date": "2026-10-26",
       "coverage_start": "2026-10-01",
       "coverage_end": "2026-11-30",
-      "limitation": "Manual review of the October and November 2026 City reports. The 13 October rows yielded two new primary buildings. The 19 November rows contained no qualifying new primary building. No source request is made by scheduled collection. The report's Name column does not establish a contractor role."
+      "limitation": "Manual review of the October and November 2026 City reports. The 13 October rows yielded two new primary buildings. The 19 November rows contained no qualifying new primary building. No source request is made by scheduled collection. The report's Name column does not establish a contractor role.",
+      "latest_qualifying_issued_permit_date": "2026-10-26"
     },
     {
       "state": "ID",
@@ -2179,12 +2192,13 @@
       "source_url": "https://gardencityidaho.org/departments/development-services/activity-reports/",
       "record_kind": "building_permit",
       "status": "successful",
-      "last_attempt_at": "2026-12-16T18:21:27+00:00",
-      "last_successful_refresh": "2026-12-16T18:38:41+00:00",
+      "last_attempt_at": "2026-12-16T18:46:21+00:00",
+      "last_successful_refresh": "2026-12-16T19:02:43+00:00",
       "latest_official_record_date": "2026-11-24",
       "coverage_start": "2026-11-01",
       "coverage_end": "2026-11-30",
-      "limitation": "35 issued permits checked across 2 monthly reports; 11 accepted (explicit new-building classes only); last issue 2026-11-24. Latest reviewed report ends 2026-11-30. Next monthly edition to check is December 2026."
+      "limitation": "35 issued permits checked across 2 monthly reports; 11 accepted (explicit new-building classes only); last issue 2026-11-24. Latest reviewed report ends 2026-11-30. Next monthly edition to check is December 2026.",
+      "latest_qualifying_issued_permit_date": "2026-11-24"
     },
     {
       "state": "ID",
@@ -2193,12 +2207,13 @@
       "source_url": "https://haileycityhall.org/community-development/building-services/building-inspections-permit-reports/",
       "record_kind": "building_permit",
       "status": "successful",
-      "last_attempt_at": "2026-12-16T18:21:27+00:00",
-      "last_successful_refresh": "2026-12-16T18:38:42+00:00",
+      "last_attempt_at": "2026-12-16T18:46:21+00:00",
+      "last_successful_refresh": "2026-12-16T19:02:43+00:00",
       "latest_official_record_date": "2026-11-16",
       "coverage_start": null,
       "coverage_end": null,
-      "limitation": "12 issued permits checked across 2 monthly reports; 3 accepted (explicit new-building classes only); last issue 2026-11-16."
+      "limitation": "12 issued permits checked across 2 monthly reports; 3 accepted (explicit new-building classes only); last issue 2026-11-16.",
+      "latest_qualifying_issued_permit_date": "2026-11-02"
     },
     {
       "state": "ID",
@@ -2207,12 +2222,13 @@
       "source_url": "https://www.haydenid.gov/departments/building/index.php",
       "record_kind": "building_permit",
       "status": "successful",
-      "last_attempt_at": "2026-12-16T18:21:27+00:00",
-      "last_successful_refresh": "2026-12-16T18:39:34+00:00",
+      "last_attempt_at": "2026-12-16T18:46:21+00:00",
+      "last_successful_refresh": "2026-12-16T19:03:37+00:00",
       "latest_official_record_date": "2026-11-30",
       "coverage_start": null,
       "coverage_end": null,
-      "limitation": "123 issued permits checked across 2 monthly reports; 25 accepted (explicit new commercial buildings, single-family dwellings and townhomes only); last issue 2026-11-30."
+      "limitation": "123 issued permits checked across 2 monthly reports; 25 accepted (explicit new commercial buildings, single-family dwellings and townhomes only); last issue 2026-11-30.",
+      "latest_qualifying_issued_permit_date": "2026-11-13"
     },
     {
       "state": "ID",
@@ -2221,12 +2237,13 @@
       "source_url": "https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52",
       "record_kind": "building_permit",
       "status": "successful",
-      "last_attempt_at": "2026-12-16T18:21:27+00:00",
-      "last_successful_refresh": "2026-12-16T18:41:11+00:00",
+      "last_attempt_at": "2026-12-16T18:46:21+00:00",
+      "last_successful_refresh": "2026-12-16T19:05:23+00:00",
       "latest_official_record_date": "2026-12-08",
       "coverage_start": "2026-11-17",
       "coverage_end": "2026-12-16",
-      "limitation": "City-issued new buildings in the 2026-11-17 through 2026-12-16 issue-date window. Reconciled 280 city cases and verified 42 primary-building permits. The issued feeds use official housing subtype evidence when the permit is residential."
+      "limitation": "City-issued new buildings in the 2026-11-17 through 2026-12-16 issue-date window. Reconciled 280 city cases and verified 42 primary-building permits. The issued feeds use official housing subtype evidence when the permit is residential.",
+      "latest_qualifying_issued_permit_date": "2026-12-08"
     },
     {
       "state": "ID",
@@ -2235,12 +2252,13 @@
       "source_url": "https://www.jcgov.us/571/Monthly-Building-Statistic-Reports",
       "record_kind": "building_permit",
       "status": "partial",
-      "last_attempt_at": "2026-12-16T18:21:27+00:00",
+      "last_attempt_at": "2026-12-16T18:46:21+00:00",
       "last_successful_refresh": null,
       "latest_official_record_date": "2026-11-25",
       "coverage_start": null,
       "coverage_end": null,
-      "limitation": "99 building application rows across 99 distinct case IDs in 2 monthly reports. 0 case IDs repeat across reports. 27 structural application receipts verified. 2 scoped case IDs with competing observations omitted; 0 lacked a matched type or accepted date. Latest accepted date in the building reports: 2026-11-25."
+      "limitation": "99 building application rows across 99 distinct case IDs in 2 monthly reports. 0 case IDs repeat across reports. 27 structural application receipts verified. 2 scoped case IDs with competing observations omitted; 0 lacked a matched type or accepted date. Latest accepted date in the building reports: 2026-11-25.",
+      "latest_qualifying_issued_permit_date": null
     },
     {
       "state": "ID",
@@ -2249,12 +2267,13 @@
       "source_url": "https://ci.jerome.id.us/353/Permit-Reports",
       "record_kind": "building_permit",
       "status": "successful",
-      "last_attempt_at": "2026-12-16T18:21:27+00:00",
-      "last_successful_refresh": "2026-12-16T18:40:43+00:00",
+      "last_attempt_at": "2026-12-16T18:46:21+00:00",
+      "last_successful_refresh": "2026-12-16T19:04:55+00:00",
       "latest_official_record_date": "2026-11-30",
       "coverage_start": null,
       "coverage_end": null,
-      "limitation": "17 issued permits checked across 2 monthly reports; 4 accepted (explicit new single-family, commercial and industrial buildings only); last issue 2026-11-30."
+      "limitation": "17 issued permits checked across 2 monthly reports; 4 accepted (explicit new single-family, commercial and industrial buildings only); last issue 2026-11-30.",
+      "latest_qualifying_issued_permit_date": "2026-11-23"
     },
     {
       "state": "ID",
@@ -2263,12 +2282,13 @@
       "source_url": "https://ketchumidaho.gov/225/Construction-Activity-Report",
       "record_kind": "building_permit",
       "status": "partial",
-      "last_attempt_at": "2026-12-16T18:21:27+00:00",
-      "last_successful_refresh": "2026-12-16T18:41:33+00:00",
+      "last_attempt_at": "2026-12-16T18:46:21+00:00",
+      "last_successful_refresh": "2026-12-16T19:05:46+00:00",
       "latest_official_record_date": "2026-11-30",
       "coverage_start": "2026-01-01",
       "coverage_end": "2026-11-30",
-      "limitation": "159 City report rows reconciled. 16 primary building application-complete records. One date disagrees with its report section and is withheld. Issue dates and current permit stages are unavailable from this report. Latest accepted application completion 2026-10-20."
+      "limitation": "159 City report rows reconciled. 16 primary building application-complete records. One date disagrees with its report section and is withheld. Issue dates and current permit stages are unavailable from this report. Latest accepted application completion 2026-10-20.",
+      "latest_qualifying_issued_permit_date": null
     },
     {
       "state": "ID",
@@ -2282,7 +2302,8 @@
       "latest_official_record_date": "2026-12-14",
       "coverage_start": null,
       "coverage_end": null,
-      "limitation": "Reviewed iMS issue dates 2026-12-02, 2026-12-14 only. 6 issued new detached homes from 8 report rows. Weekly PDF acquisition has separate source health."
+      "limitation": "Reviewed iMS issue dates 2026-12-02, 2026-12-14 only. 6 issued new detached homes from 8 report rows. Weekly PDF acquisition has separate source health.",
+      "latest_qualifying_issued_permit_date": "2026-12-14"
     },
     {
       "state": "ID",
@@ -2291,12 +2312,13 @@
       "source_url": "https://kcgov.us/Archive/ViewFile/Item/3630",
       "record_kind": "building_permit",
       "status": "successful",
-      "last_attempt_at": "2026-12-16T18:21:27+00:00",
-      "last_successful_refresh": "2026-12-16T18:37:35+00:00",
+      "last_attempt_at": "2026-12-16T18:46:21+00:00",
+      "last_successful_refresh": "2026-12-16T19:01:33+00:00",
       "latest_official_record_date": "2026-11-25",
       "coverage_start": null,
       "coverage_end": null,
-      "limitation": "Latest weekly archive reports: Most Recent Item WEEKLY BUILDING PERMIT REPORT NOVEMBER 22, 2026 (7 parsed); WEEKLY BUILDING PERMIT REPORT NOVEMBER 15, 2026 (12 parsed); WEEKLY BUILDING PERMIT REPORT NOVEMBER 8, 2026 (8 parsed). Latest report period 2026-11-22 through 2026-11-28 (18 days old) WARNING: newest published Kootenai weekly report is older than 14 days"
+      "limitation": "Latest weekly archive reports: Most Recent Item WEEKLY BUILDING PERMIT REPORT NOVEMBER 22, 2026 (7 parsed); WEEKLY BUILDING PERMIT REPORT NOVEMBER 15, 2026 (12 parsed); WEEKLY BUILDING PERMIT REPORT NOVEMBER 8, 2026 (8 parsed). Latest report period 2026-11-22 through 2026-11-28 (18 days old) WARNING: newest published Kootenai weekly report is older than 14 days",
+      "latest_qualifying_issued_permit_date": "2026-11-25"
     },
     {
       "state": "ID",
@@ -2305,12 +2327,13 @@
       "source_url": "https://www.mccall.id.us/AgendaCenter/Planning-Zoning-Commission-3/",
       "record_kind": "planning",
       "status": "successful",
-      "last_attempt_at": "2026-12-16T18:21:27+00:00",
-      "last_successful_refresh": "2026-12-16T18:41:42+00:00",
+      "last_attempt_at": "2026-12-16T18:46:21+00:00",
+      "last_successful_refresh": "2026-12-16T19:05:54+00:00",
       "latest_official_record_date": "2026-12-01",
       "coverage_start": "2026-09-01",
       "coverage_end": "2026-12-01",
-      "limitation": "City planning agenda documents from 2026-09-01 through 2026-12-01; 5 agendas, 20 official case IDs with a City of McCall legal description. Area of Impact is separate. Agenda listings report scheduled items; hearing decisions and issuance are unverified."
+      "limitation": "City planning agenda documents from 2026-09-01 through 2026-12-01; 5 agendas, 20 official case IDs with a City of McCall legal description. Area of Impact is separate. Agenda listings report scheduled items; hearing decisions and issuance are unverified.",
+      "latest_qualifying_issued_permit_date": null
     },
     {
       "state": "ID",
@@ -2319,12 +2342,13 @@
       "source_url": "https://gis.meridiancity.org/server/rest/services/CD/COMPASS_Tracking/FeatureServer/0",
       "record_kind": "building_permit",
       "status": "successful",
-      "last_attempt_at": "2026-12-16T18:21:27+00:00",
-      "last_successful_refresh": "2026-12-16T18:37:56+00:00",
+      "last_attempt_at": "2026-12-16T18:46:21+00:00",
+      "last_successful_refresh": "2026-12-16T19:01:54+00:00",
       "latest_official_record_date": "2026-12-15",
       "coverage_start": "2026-11-02",
       "coverage_end": "2026-12-16",
-      "limitation": "City GIS new construction coverage from 2026-11-02 through 2026-12-16. 98 City GIS permit IDs reconciled, 95 verified issued. Records outside the selected building types or with unreconciled issue dates are excluded. Residential structure subtype and inspection activity are unavailable from this source. The official detailed permit reports provide separate coverage."
+      "limitation": "City GIS new construction coverage from 2026-11-02 through 2026-12-16. 98 City GIS permit IDs reconciled, 95 verified issued. Records outside the selected building types or with unreconciled issue dates are excluded. Residential structure subtype and inspection activity are unavailable from this source. The official detailed permit reports provide separate coverage.",
+      "latest_qualifying_issued_permit_date": "2026-12-15"
     },
     {
       "state": "ID",
@@ -2333,12 +2357,13 @@
       "source_url": "https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf",
       "record_kind": "building_permit",
       "status": "stale",
-      "last_attempt_at": "2026-12-16T18:21:27+00:00",
-      "last_successful_refresh": "2026-12-16T18:21:27+00:00",
+      "last_attempt_at": "2026-12-16T18:46:21+00:00",
+      "last_successful_refresh": "2026-12-16T18:46:21+00:00",
       "latest_official_record_date": "2026-11-30",
       "coverage_start": null,
       "coverage_end": null,
-      "limitation": "City index unavailable (403); 5 verified City report(s); 137 unique new-construction candidates. Latest labeled issue date 2026-11-30 (16 days old); report period end 2026-11-30. WARNING: latest verified issue date is older than 14 days."
+      "limitation": "City index unavailable (403); 5 verified City report(s); 137 unique new-construction candidates. Latest labeled issue date 2026-11-30 (16 days old); report period end 2026-11-30. WARNING: latest verified issue date is older than 14 days.",
+      "latest_qualifying_issued_permit_date": "2026-11-25"
     },
     {
       "state": "ID",
@@ -2347,12 +2372,13 @@
       "source_url": "https://www.ci.moscow.id.us/Archive.aspx?AMID=39",
       "record_kind": "building_permit",
       "status": "successful",
-      "last_attempt_at": "2026-12-16T18:21:27+00:00",
-      "last_successful_refresh": "2026-12-16T18:39:32+00:00",
+      "last_attempt_at": "2026-12-16T18:46:21+00:00",
+      "last_successful_refresh": "2026-12-16T19:03:34+00:00",
       "latest_official_record_date": "2026-11-24",
       "coverage_start": null,
       "coverage_end": null,
-      "limitation": "37 issued permits checked across 2 monthly reports; 14 accepted (city-issued new single-family and commercial building permits); last issue 2026-11-24."
+      "limitation": "37 issued permits checked across 2 monthly reports; 14 accepted (city-issued new single-family and commercial building permits); last issue 2026-11-24.",
+      "latest_qualifying_issued_permit_date": "2026-11-24"
     },
     {
       "state": "ID",
@@ -2361,12 +2387,13 @@
       "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/search",
       "record_kind": "building_permit",
       "status": "partial",
-      "last_attempt_at": "2026-12-16T18:21:27+00:00",
+      "last_attempt_at": "2026-12-16T18:46:21+00:00",
       "last_successful_refresh": "2026-12-15T18:44:58+00:00",
-      "latest_official_record_date": "2026-12-15",
+      "latest_official_record_date": "2026-12-16",
       "coverage_start": "2026-12-09",
       "coverage_end": "2026-12-15",
-      "limitation": "Civic Access fallback: issued residential new dwellings only; not a complete city permit report. Only explicitly registered contractor companies are reported. Valuation not available. Verified 16 of 17 search results. Excluded 1 case(s) marked Approved - Ready to Issue despite an issue date appearing in search."
+      "limitation": "Civic Access fallback: issued residential new dwellings only; not a complete city permit report. Only explicitly registered contractor companies are reported. Valuation not available. Verified 17 of 18 search results. Excluded 1 case(s) marked Approved - Ready to Issue despite an issue date appearing in search.",
+      "latest_qualifying_issued_permit_date": "2026-12-16"
     },
     {
       "state": "ID",
@@ -2375,12 +2402,13 @@
       "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/search",
       "record_kind": "building_permit",
       "status": "partial",
-      "last_attempt_at": "2026-12-16T18:21:27+00:00",
-      "last_successful_refresh": "2026-12-16T18:38:40+00:00",
+      "last_attempt_at": "2026-12-16T18:46:21+00:00",
+      "last_successful_refresh": "2026-12-16T19:02:42+00:00",
       "latest_official_record_date": "2026-12-07",
       "coverage_start": "2026-12-10",
       "coverage_end": "2026-12-16",
-      "limitation": "0 official issue records verified across two commercial permit types. Permit Progress covers shell and new complete building with tenant. Other commercial types and construction scope require separate evidence."
+      "limitation": "0 official issue records verified across two commercial permit types. Permit Progress covers shell and new complete building with tenant. Other commercial types and construction scope require separate evidence.",
+      "latest_qualifying_issued_permit_date": "2026-12-07"
     },
     {
       "state": "ID",
@@ -2394,7 +2422,8 @@
       "latest_official_record_date": "2026-11-18",
       "coverage_start": null,
       "coverage_end": null,
-      "limitation": "Two reviewed November Civic Access commercial cases in Permit Progress. The historical snapshot verifies official permit types and issue dates for these cases. The rolling commercial search has its own source status."
+      "limitation": "Two reviewed November Civic Access commercial cases in Permit Progress. The historical snapshot verifies official permit types and issue dates for these cases. The rolling commercial search has its own source status.",
+      "latest_qualifying_issued_permit_date": "2026-11-18"
     },
     {
       "state": "ID",
@@ -2408,7 +2437,8 @@
       "latest_official_record_date": "2026-11-20",
       "coverage_start": null,
       "coverage_end": null,
-      "limitation": "Reviewed November 9–22 Civic Access issue windows. All 32 returned cases were verified as issued new detached homes. The rolling residential collector reports its own coverage and freshness."
+      "limitation": "Reviewed November 9–22 Civic Access issue windows. All 32 returned cases were verified as issued new detached homes. The rolling residential collector reports its own coverage and freshness.",
+      "latest_qualifying_issued_permit_date": "2026-11-20"
     },
     {
       "state": "ID",
@@ -2417,12 +2447,13 @@
       "source_url": "https://gis.postfalls.gov/server/rest/services/Building_Permits/FeatureServer/17",
       "record_kind": "building_permit",
       "status": "stale",
-      "last_attempt_at": "2026-12-16T18:21:27+00:00",
-      "last_successful_refresh": "2026-12-16T18:37:37+00:00",
+      "last_attempt_at": "2026-12-16T18:46:21+00:00",
+      "last_successful_refresh": "2026-12-16T19:01:33+00:00",
       "latest_official_record_date": "2026-11-03",
       "coverage_start": null,
       "coverage_end": null,
-      "limitation": "Official City of Post Falls Building Permits GIS; rolling 90-day issued window; 144 source records inspected; 60 ground-up building permits kept; newest issued permit 2026-11-03 (43 days old); WARNING source is more than 14 days behind current date"
+      "limitation": "Official City of Post Falls Building Permits GIS; rolling 90-day issued window; 144 source records inspected; 60 ground-up building permits kept; newest issued permit 2026-11-03 (43 days old); WARNING source is more than 14 days behind current date",
+      "latest_qualifying_issued_permit_date": "2026-11-02"
     },
     {
       "state": "ID",
@@ -2431,12 +2462,13 @@
       "source_url": "https://stories.opengov.com/postfalls/published/_qUc5c-jb",
       "record_kind": "building_permit",
       "status": "successful",
-      "last_attempt_at": "2026-12-16T18:21:27+00:00",
-      "last_successful_refresh": "2026-12-16T18:37:51+00:00",
+      "last_attempt_at": "2026-12-16T18:46:21+00:00",
+      "last_successful_refresh": "2026-12-16T19:01:48+00:00",
       "latest_official_record_date": "2026-11-25",
       "coverage_start": "2026-10-01",
       "coverage_end": "2026-11-30",
-      "limitation": "Official City monthly building register, 2026-10-01 through 2026-11-30; 62 exported records reconcile to City subtotals; 58 primary buildings. No current-month coverage from this report."
+      "limitation": "Official City monthly building register, 2026-10-01 through 2026-11-30; 62 exported records reconcile to City subtotals; 58 primary buildings. No current-month coverage from this report.",
+      "latest_qualifying_issued_permit_date": "2026-11-25"
     },
     {
       "state": "ID",
@@ -2450,7 +2482,8 @@
       "latest_official_record_date": "2026-11-28",
       "coverage_start": null,
       "coverage_end": null,
-      "limitation": "One reviewed planning proposal under SUBD-26-7 and ANNX-26-14. Latest notice published Nov. 28, 2026. Next evidence to review is the disposition of the Dec. 16 scheduled hearing. Scheduled refreshes replay the reviewed notice."
+      "limitation": "One reviewed planning proposal under SUBD-26-7 and ANNX-26-14. Latest notice published Nov. 28, 2026. Next evidence to review is the disposition of the Dec. 16 scheduled hearing. Scheduled refreshes replay the reviewed notice.",
+      "latest_qualifying_issued_permit_date": null
     },
     {
       "state": "ID",
@@ -2459,12 +2492,13 @@
       "source_url": "https://www.rexburgid.gov/o/cor/page/city-council-agendas",
       "record_kind": "planning",
       "status": "successful",
-      "last_attempt_at": "2026-12-16T18:21:27+00:00",
-      "last_successful_refresh": "2026-12-16T18:41:47+00:00",
+      "last_attempt_at": "2026-12-16T18:46:21+00:00",
+      "last_successful_refresh": "2026-12-16T19:06:02+00:00",
       "latest_official_record_date": "2026-12-16",
       "coverage_start": "2026-08-05",
       "coverage_end": "2026-12-16",
-      "limitation": "10 City Council newsletter agendas from 2026-08-05 through 2026-12-16; 6 explicit agenda planning case IDs. Partial planning scope is limited to linked Council agendas. Listing dates are meeting dates. Madison County cases, decisions and building issuance are outside this source."
+      "limitation": "10 City Council newsletter agendas from 2026-08-05 through 2026-12-16; 6 explicit agenda planning case IDs. Partial planning scope is limited to linked Council agendas. Listing dates are meeting dates. Madison County cases, decisions and building issuance are outside this source.",
+      "latest_qualifying_issued_permit_date": null
     },
     {
       "state": "ID",
@@ -2478,7 +2512,8 @@
       "latest_official_record_date": "2026-11-18",
       "coverage_start": null,
       "coverage_end": null,
-      "limitation": "Reviewed City notice for preliminary plat SUB2025-3 only. Latest notice published Nov. 18, 2026. Next evidence is the written Dec. 7 hearing disposition. Scheduled runs replay the reviewed notice."
+      "limitation": "Reviewed City notice for preliminary plat SUB2025-3 only. Latest notice published Nov. 18, 2026. Next evidence is the written Dec. 7 hearing disposition. Scheduled runs replay the reviewed notice.",
+      "latest_qualifying_issued_permit_date": null
     },
     {
       "state": "ID",
@@ -2487,12 +2522,13 @@
       "source_url": "https://www.tfid.org/214/Building-Permit-Information",
       "record_kind": "building_permit",
       "status": "successful",
-      "last_attempt_at": "2026-12-16T18:21:27+00:00",
-      "last_successful_refresh": "2026-12-16T18:40:02+00:00",
+      "last_attempt_at": "2026-12-16T18:46:21+00:00",
+      "last_successful_refresh": "2026-12-16T19:04:14+00:00",
       "latest_official_record_date": "2026-12-02",
       "coverage_start": "2026-11-01",
       "coverage_end": "2026-11-30",
-      "limitation": "Reconciled 45 distinct city cases from 37 prior-month building permits (2026-11-01 through 2026-11-30) and 29 open commercial permits (2026-11-01 through 2026-12-16). Verified 25 primary-building permits. Current-month coverage includes open commercial and multifamily permits only."
+      "limitation": "Reconciled 45 distinct city cases from 37 prior-month building permits (2026-11-01 through 2026-11-30) and 29 open commercial permits (2026-11-01 through 2026-12-16). Verified 25 primary-building permits. Current-month coverage includes open commercial and multifamily permits only.",
+      "latest_qualifying_issued_permit_date": "2026-12-02"
     },
     {
       "state": "ID",
@@ -2501,12 +2537,13 @@
       "source_url": "https://www.tfid.org/Archive/48",
       "record_kind": "building_permit",
       "status": "successful",
-      "last_attempt_at": "2026-12-16T18:21:27+00:00",
-      "last_successful_refresh": "2026-12-16T18:39:57+00:00",
+      "last_attempt_at": "2026-12-16T18:46:21+00:00",
+      "last_successful_refresh": "2026-12-16T19:04:09+00:00",
       "latest_official_record_date": "2026-10-30",
       "coverage_start": null,
       "coverage_end": null,
-      "limitation": "81 issued permits checked across 2 monthly reports; 30 accepted (explicit detached single-family dwellings only); last issue 2026-10-30."
+      "limitation": "81 issued permits checked across 2 monthly reports; 30 accepted (explicit detached single-family dwellings only); last issue 2026-10-30.",
+      "latest_qualifying_issued_permit_date": "2026-10-28"
     },
     {
       "state": "ID",
@@ -2515,12 +2552,13 @@
       "source_url": "https://www.valleycountyid.gov/departments/planningzoning/calendar/75/",
       "record_kind": "planning",
       "status": "successful",
-      "last_attempt_at": "2026-12-16T18:21:27+00:00",
-      "last_successful_refresh": "2026-12-16T18:41:37+00:00",
+      "last_attempt_at": "2026-12-16T18:46:21+00:00",
+      "last_successful_refresh": "2026-12-16T19:05:48+00:00",
       "latest_official_record_date": "2026-12-10",
       "coverage_start": "2026-09-18",
       "coverage_end": "2026-12-16",
-      "limitation": "County planning calendar searched 2026-09-18 through 2026-12-16; 5 meetings listed and 23 planning case IDs verified in published agendas. Agenda listings are planning observations. Hearing outcomes, application dates and building issuance are outside this source."
+      "limitation": "County planning calendar searched 2026-09-18 through 2026-12-16; 5 meetings listed and 23 planning case IDs verified in published agendas. Agenda listings are planning observations. Hearing outcomes, application dates and building issuance are outside this source.",
+      "latest_qualifying_issued_permit_date": null
     },
     {
       "state": "ID",
@@ -2529,12 +2567,13 @@
       "source_url": "https://victoridaho.gov/departments/planning-building/pending-applications-projects",
       "record_kind": "planning",
       "status": "successful",
-      "last_attempt_at": "2026-12-16T18:21:27+00:00",
-      "last_successful_refresh": "2026-12-16T18:41:08+00:00",
+      "last_attempt_at": "2026-12-16T18:46:21+00:00",
+      "last_successful_refresh": "2026-12-16T19:05:20+00:00",
       "latest_official_record_date": null,
       "coverage_start": null,
       "coverage_end": null,
-      "limitation": "34 unambiguous city planning cases in the 2025 and 2026 cohorts. Case-tracker status as listed, event/coverage dates unavailable. 2 case IDs with combined statuses omitted."
+      "limitation": "34 unambiguous city planning cases in the 2025 and 2026 cohorts. Case-tracker status as listed, event/coverage dates unavailable. 2 case IDs with combined statuses omitted.",
+      "latest_qualifying_issued_permit_date": null
     }
   ]
 }

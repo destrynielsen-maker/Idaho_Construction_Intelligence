@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T18:21:27+00:00",
+  "generated_at": "2026-12-16T18:46:21+00:00",
   "issuer": "Nampa",
   "issue_date_start": "2026-09-18",
   "issue_date_end": "2026-12-16",
@@ -3356,6 +3356,42 @@
         "address": {
           "source_name": "Nampa Civic Access (issued new dwellings only)",
           "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/ec77aa25-42a3-4717-a4eb-38a0b371d400",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:NAMPA:RES-19206-2026",
+      "state": "ID",
+      "issuer": "Nampa",
+      "permit_id": "RES-19206-2026",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-16",
+      "project_name": "NEW SFD-GARAGE LT20 BLK10 SPRING HOLLOW RANCH #5",
+      "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/37f1968c-4f1c-4955-b825-896c720dc32b",
+      "named_parties": [
+        {
+          "name": "CBH Homes Inc",
+          "role": "contractor",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/37f1968c-4f1c-4955-b825-896c720dc32b",
+          "source_role": "Registered Building Contractor"
+        }
+      ],
+      "address": "17691 N Rendezvous Ave Nampa ID 83687",
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": "Nampa",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/37f1968c-4f1c-4955-b825-896c720dc32b",
+      "field_evidence": {
+        "address": {
+          "source_name": "Nampa Civic Access (issued new dwellings only)",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/37f1968c-4f1c-4955-b825-896c720dc32b",
           "basis": "source_reported"
         }
       },

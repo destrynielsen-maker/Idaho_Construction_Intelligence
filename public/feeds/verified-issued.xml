@@ -7,13 +7,20 @@
     <atom:link href="https://destrynielsen-maker.github.io/Idaho_Construction_Intelligence/feeds/verified-issued.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 16 Dec 2026 18:41:50 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 19:06:05 +0000</lastBuildDate>
     <item>
       <title>[20] Boise: Samara 7.2 — 9013 W CARMINA ST, Boise ID 83709</title>
       <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00W8X&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
       <description>Issued | SINGLE_FAMILY | SI CONSTRUCTION LLC | 220,000 | Official issue date: 2026-12-16</description>
       <guid isPermaLink="false">ID:BOISE:BLD26-03220</guid>
       <pubDate>Wed, 16 Dec 2026 16:37:30 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Nampa: NEW SFD-GARAGE LT20 BLK10 SPRING HOLLOW RANCH #5 — 17691 N Rendezvous Ave Nampa ID 83687</title>
+      <link>https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/37f1968c-4f1c-4955-b825-896c720dc32b</link>
+      <description>Issued | SINGLE_FAMILY | CBH Homes Inc | Valuation not reported | Official issue date: 2026-12-16</description>
+      <guid isPermaLink="false">ID:NAMPA:RES-19206-2026</guid>
+      <pubDate>Wed, 16 Dec 2026 18:46:21 +0000</pubDate>
     </item>
     <item>
       <title>[20] Nampa: NEW SFD LT15 BLK14 Franklin Village #5 — 17079 N Yorktown Way Nampa ID 83687</title>
@@ -1399,13 +1406,6 @@
       <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27RES26-00387%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
       <description>Issued | MULTIFAMILY | Contractor unknown | 0 | Official issue date: 2026-11-24</description>
       <guid isPermaLink="false">ID:IDAHO FALLS:RES26-00387</guid>
-      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
-    </item>
-    <item>
-      <title>[40] Idaho Falls: Res New Construction Permit — 1543 Cassiopeia St, #2</title>
-      <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27RES26-00388%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
-      <description>Issued | MULTIFAMILY | Contractor unknown | 0 | Official issue date: 2026-11-24</description>
-      <guid isPermaLink="false">ID:IDAHO FALLS:RES26-00388</guid>
       <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
     </item>
   </channel>
