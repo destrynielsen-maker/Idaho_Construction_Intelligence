@@ -53,8 +53,10 @@ deduplicate by permit key. Recovery is fixture-tested, not live-confirmed.
 
 The County's public guest Permit Activity report verifies six new detached homes
 across two separate Date Issued searches on December 2 and December 14, 2026.
-The reviewed intake records the original issue dates, row numbers, and workbook
-hashes. An existing-structure conversion and a re-roof remain outside the
+The reviewed intake records the original issue dates, row numbers, workbook
+hashes and matched County case links. The workbook supplies the published issue
+date and snapshot status. The linked case may also show a later milestone.
+An existing-structure conversion and a re-roof remain outside the
 primary building scope. The weekly County PDF source keeps its own freshness.
 The six reviewed records appear in Permit Progress and its exports.
 [County jurisdiction](https://www.kcgov.us/220/Building) ·

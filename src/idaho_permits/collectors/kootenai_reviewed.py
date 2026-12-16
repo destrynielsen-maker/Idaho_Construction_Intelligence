@@ -12,6 +12,7 @@ ISSUER = 'Kootenai County'
 SOURCE = 'Kootenai County iMS reviewed issued dwellings'
 COLLECTOR = SOURCE
 PORTAL = 'https://ims.kcgov.us/ims/Reports?cat=Permits'
+CASE_LINK = re.compile(r'https://ims\.kcgov\.us/ims/Base/Details\?EncrID=[0-9]+')
 VERSION = 'kootenai-ims-reviewed-v1'
 ARCHIVE = 'data/kootenai-reviewed-2026-12.json'
 SEARCH_TYPES = ['RESIDENTIAL BUILDING', 'COMMERCIAL BUILDING']
@@ -25,7 +26,7 @@ def _verified_reports(archive, reviewed):
             1, ISSUER, PORTAL, 'Permit Activity', 'Date Issued', SEARCH_TYPES):
         raise ValueError('Reviewed Kootenai report scope or issuing authority is invalid')
     reviewed_day = reviewed.date()
-    days, ids, records = [], set(), []
+    days, ids, links, records = [], set(), set(), []
     for report in archive['days']:
         issued = date.fromisoformat(report['issue_date'])
         digest, total, rows = report['workbook_sha256'], report['printed_total'], report['rows']
@@ -47,16 +48,19 @@ def _verified_reports(archive, reviewed):
             worksheet_rows.add(row_number)
             if item['permit_subtype'] in EXCLUDED_TYPES:
                 continue
-            address, scope = item['address'], item['scope']
+            address, scope, link = item['address'], item['scope'], item['case_url']
             if (item['permit_subtype'] != NEW_DWELLING
+                    or not CASE_LINK.fullmatch(link) or link in links
                     or not isinstance(address, str) or not 1 <= len(address.strip()) <= 220
                     or not isinstance(scope, str) or not 1 <= len(scope.strip()) <= 240
                     or not re.match(r'NEW SFR\b', scope, re.IGNORECASE)
                     or re.search(r'\b(?:convert|conversion|remodel|repair|replace|re-roof)\b', scope, re.IGNORECASE)):
                 raise ValueError('Reviewed Kootenai work does not establish a new single-family dwelling')
+            links.add(link)
             permit = Permit('ID', ISSUER, permit_id, issued.isoformat(), NEW_DWELLING, address,
                             SOURCE, PORTAL, project_name=scope, status='Issued')
             row = issued_progress(permit, evidence_version=VERSION)
+            row['source_status_url'] = link
             row['source_evidence'] = dict(
                 report_date_field='Date Issued', reviewed_report_date=issued.isoformat(),
                 report_workbook_sha256=digest, report_worksheet_row=str(row_number),

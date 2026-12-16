@@ -75,6 +75,7 @@ class KootenaiReviewedTests(unittest.TestCase):
                 self.assertEqual(row['jobsite_area'], 'unincorporated')
                 if key != CONTROL:
                     self.assertEqual(row['source_url'], PORTAL)
+                    self.assertEqual(row['source_status_url'], source_row['case_url'])
                     self.assertEqual(row['building_subtype'], 'single_family')
                     self.assertEqual(row['work_scope'], 'new_construction')
                     self.assertEqual(json.loads(row['source_evidence'])['report_worksheet_row'], str(source_row['row']))
