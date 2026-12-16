@@ -52,6 +52,34 @@ class ProgressExportsTests(unittest.TestCase):
         ledger = SimpleNamespace(permits={entry['key']: entry for entry in permits}, sources=dict(enumerate(sources)))
         write_progress_exports(self.public, ledger, statuses, {'sources': reports}, NOW)
 
+    def test_source_health_separates_retained_issuance_from_other_official_dates(self):
+        eagle = 'City of Eagle weekly building permit report'
+        alternate = 'Eagle historical archive'
+        ada = 'Ada County building application tracker'
+        sources = [
+            dict(state='ID', issuer=issuer, source_name=source, source_url=URL,
+                 latest_official_record_date='2026-11-29', last_successful_refresh=PRIOR_REFRESH)
+            for issuer, source in [('Eagle', eagle), ('Eagle', alternate), ('Ada County', ada)]
+        ]
+        permits = [
+            {**record('Eagle', 'ISSUED', issue_date='2026-11-22', issued_flag=True), 'source_name': eagle},
+            {**record('Eagle', 'APPROVED', review_date='2026-11-29', issued_flag=False), 'source_name': eagle},
+            {**record('Eagle', 'ARCHIVED', issue_date='2026-11-26', issued_flag=True), 'source_name': alternate},
+            {**record('Ada County', 'APPLICATION', received_date='2026-11-29'), 'source_name': ada},
+        ]
+        self.export(permits, sources, [
+            dict(source='Eagle', source_url=URL, status='error', progress_issuer='Eagle',
+                 progress_source_name=eagle, note='Could not read the current report.')
+        ])
+        fields = ('latest_official_record_date', 'latest_qualifying_issued_permit_date')
+        by_source = {row['source_name']: row for row in self.read_json('sources.json')['source_health']}
+        csv_rows = {row['source_name']: row for row in self.read_csv('source-health.csv')}
+        for name, issue in [(eagle, '2026-11-22'), (alternate, '2026-11-26'), (ada, None)]:
+            self.assertEqual(tuple(by_source[name][field] for field in fields), ('2026-11-29', issue))
+            self.assertEqual(tuple(csv_rows[name][field] for field in fields), ('2026-11-29', issue or ''))
+        self.assertEqual(by_source[eagle]['status'], 'failed')
+        self.assertEqual(by_source[eagle]['last_successful_refresh'], PRIOR_REFRESH)
+
     def test_exports_preserve_compatibility_and_split_planning_by_stable_key(self):
         issued = record('Canyon County', 'SAME-ID', issued_flag=True, issue_date='2026-11-12',
                         evidence_conflicts=['Source status is generic.'], project_name='  =2+2',
