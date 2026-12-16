@@ -36,6 +36,41 @@ jobs:
           command -v google-chrome
       - name: Acquire official PDF through normal public archive controls
         run: python scripts/eagle_public_report_acquisition.py --output "$RUNNER_TEMP/eagle-reports.json"
+      - name: Reconcile the December 7 report and its previous edition
+        if: github.head_ref == 'fix/eagle-public-report-december-layout'
+        env:
+          PYTHONPATH: src
+        shell: python
+        run: |
+          import json
+          import os
+          from pathlib import Path
+          from idaho_permits.collectors.eagle_reports import parse_batch
+
+          reports = json.loads((Path(os.environ['RUNNER_TEMP']) / 'eagle-reports.json').read_bytes())
+          older, current = sorted(reports, key=lambda row: row['period_start'])
+          assert (older['period_start'], older['period_end'], older['printed_total'], older['visible_total'], older['complete']) == (
+              '2026-11-30', '2026-12-04', None, 21, False,
+          )
+          assert (current['period_start'], current['period_end'], current['printed_total'], current['visible_total'], current['complete']) == (
+              '2026-12-07', '2026-12-11', 20, 20, True,
+          )
+          assert {'269733': '2026-12-07', '269461': '2026-12-08', '269144': '2026-12-09',
+                  '269382': '2026-12-10', '268526': '2026-12-10', '269327': '2026-12-11',
+                  '269166': '2026-12-11', '269160': '2026-12-11', '269156': '2026-12-11',
+                  '268693': '2026-12-11'} == {
+              row['permit_number']: row['issued_date'] for row in current['records']
+              if row['candidate_type'] == 'New single-family dwelling'
+          }
+          assert not ({row['permit_number'] for row in older['records']}
+                      & {row['permit_number'] for row in current['records']})
+          clipped, = (row for row in current['records'] if row['permit_number'] == '269144')
+          assert clipped['contractor'] is None
+          parsed = parse_batch(reports)
+          avimor, = (row for row in parsed.progress if row['permit_id'] == '269461')
+          assert (avimor['issuer'], avimor['county'], avimor['city']) == ('Eagle', 'Boise', 'Eagle')
+          assert parsed.latest_issued_date == '2026-12-11' and not parsed.progress_complete
+          print('Reconciled 20 of 20 December 7–11 rows and 10 exact new-home controls. The earlier edition remains partial.')
       - name: Run unchanged production classifier and history-safe replay
         env:
           PYTHONPATH: src
