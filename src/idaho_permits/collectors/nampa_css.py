@@ -17,12 +17,17 @@ NAME = 'City of Nampa Civic Access'
 PROGRESS_SOURCE = 'Nampa Civic Access (issued new dwellings only)'
 RESIDENTIAL_RESULT_LIMIT = 50
 SEARCH_TYPE = 'Residential (New Single Family Dwelling, Townhouse, and/or Duplex)'
+RESIDENTIAL_VERSION = 'nampa-civic-access-v1'
 PROBE = Path(__file__).resolve().parents[3] / 'scripts/nampa_guest_preview/probe.cjs'
 REVIEWED_ARCHIVE = 'data/nampa-reviewed-residential-2026-11.json'
 REVIEWED_COLLECTOR = 'Nampa reviewed November new detached homes'
 REVIEWED_SOURCE = 'Nampa Civic Access reviewed November new detached homes'
 REVIEWED_PORTAL_INDEX = 'https://www.cityofnampa.us/1508/Online-Permits'
 REVIEWED_VERSION = 'nampa-civic-access-reviewed-detached-v1'
+_DWELLING_FORM = r'SFD|SINGLE[- ]FAMILY|TOWN(?:HOUSE|HOME)|DUPLEX'
+_NEW_DWELLING = re.compile(rf'^\s*NEW\s+({_DWELLING_FORM})\b', re.I)
+_SECOND_DWELLING_FORM = re.compile(rf'\b(?:{_DWELLING_FORM})\b', re.I)
+_NON_NEW_WORK = re.compile(r'\b(?:restor(?:e|ation)|fire damage|remodel|repair)\b', re.I)
 
 _BROWSER_FAILURES = {
     b'access-restricted': 'encountered a public access restriction',
@@ -39,10 +44,28 @@ class CivicAccessError(RuntimeError):
 def enabled():
     return os.getenv('NAMPA_CSS_FALLBACK') == '1'
 
-def parse_batch(payload, lo, hi, *, allow_empty=False):
+def residential_work_fields(description):
+    """Map explicit Civic Access case descriptions independently of the pooled search type."""
+    match = _NEW_DWELLING.match(description or '')
+    # A mixed title such as "New SFD-Duplex" cannot establish a specific subtype.
+    if not match or _NON_NEW_WORK.search(description) or _SECOND_DWELLING_FORM.search(description, match.end()):
+        return {}
+    form = match[1].upper()
+    subtype = 'multifamily' if form == 'DUPLEX' else 'townhome' if form.startswith('TOWN') else 'single_family'
+    return {'building_subtype': subtype, 'work_scope': 'new_construction'}
+
+
+def parse_batch(payload, lo, hi, *, allow_empty=False, allow_approval_conflicts=False):
     if payload.get('scope') != SEARCH_TYPE or payload.get('period') != {'lo':lo.isoformat(),'hi':hi.isoformat()}:
         raise ValueError('unverified Civic Access window')
     rows = payload.get('rows')
+    approval_conflicts = payload.get('approvalConflicts', [])
+    if (not isinstance(approval_conflicts, list)
+            or any(not isinstance(number, str) or not re.fullmatch(r'RES-\d+-20\d{2}', number)
+                   for number in approval_conflicts)
+            or len(set(approval_conflicts)) != len(approval_conflicts)
+            or approval_conflicts and (not allow_approval_conflicts or 'emptyResult' in payload)):
+        raise ValueError('Invalid Civic Access approval-conflict exclusions')
     if 'emptyResult' in payload:
         counts = (payload.get('count'), payload.get('observedCount'), payload.get('detailUnavailable'))
         if (not allow_empty or payload['emptyResult'] is not True or rows != []
@@ -59,9 +82,9 @@ def parse_batch(payload, lo, hi, *, allow_empty=False):
     observed = payload.get('observedCount', len(rows))
     unavailable = payload.get('detailUnavailable', 0)
     if (type(observed) is not int or type(unavailable) is not int or not 0 <= unavailable < RESIDENTIAL_RESULT_LIMIT
-            or observed > RESIDENTIAL_RESULT_LIMIT or observed != len(rows) + unavailable):
+            or observed > RESIDENTIAL_RESULT_LIMIT or observed != len(rows) + unavailable + len(approval_conflicts)):
         raise ValueError('unreconciled Civic Access case detail coverage')
-    permits, seen, urls = [], set(), set()
+    permits, seen, urls = [], set(approval_conflicts), set()
     for r in rows:
         if not isinstance(r, dict):
             raise ValueError('invalid Civic Access record')
@@ -81,8 +104,8 @@ def parse_batch(payload, lo, hi, *, allow_empty=False):
             or not isinstance(stamp,str) or not re.fullmatch(r'20\d{2}-\d{2}-\d{2}',stamp)
             or not lo <= date.fromisoformat(stamp) <= hi):
             raise ValueError('Civic Access record failed source or issuance validation')
-        match=re.match(r'^\s*NEW\s+(SFD|SINGLE[- ]FAMILY|TOWN(?:HOUSE|HOME)|DUPLEX)\b',scope,re.I)
-        if not match or re.search(r'\b(?:restor(?:e|ation)|fire damage|remodel|repair)\b',scope,re.I):
+        match = _NEW_DWELLING.match(scope)
+        if not match or _NON_NEW_WORK.search(scope):
             raise ValueError('case scope does not establish ground-up housing')
         form=match[1].upper()
         kind=('New single-family dwelling' if form in ('SFD','SINGLE-FAMILY','SINGLE FAMILY')
@@ -98,13 +121,19 @@ def parse_batch(payload, lo, hi, *, allow_empty=False):
                 'coverage':'Residential new dwelling search only','period_start':lo.isoformat(),'period_end':hi.isoformat()}))
     note = ('Civic Access fallback: issued residential new dwellings only; not a complete city permit report. '
             'Only explicitly registered contractor companies are reported. Valuation not available.')
+    complete = unavailable == 0 and not approval_conflicts
+    if not complete:
+        note += f' Verified {len(permits)} of {observed} search results.'
     if unavailable:
-        note += f' Verified {len(permits)} of {observed} search results; {unavailable} case detail page(s) unavailable.'
+        note += f' {unavailable} case detail page(s) unavailable.'
+    if approval_conflicts:
+        note += (f' Excluded {len(approval_conflicts)} case(s) marked Approved - Ready to Issue '
+                 'despite an issue date appearing in search.')
     return CollectorResult('Nampa', SITE+'#/search', permits, note, status='degraded',
         latest_issued_date=max(p.issued_date for p in permits), report_period_end=hi.isoformat(),
-        progress=[issued_progress(permit, evidence_version='nampa-civic-access-v1', party_role='contractor',
+        progress=[issued_progress(permit, evidence_version=RESIDENTIAL_VERSION, party_role='contractor',
                                   source_role=permit.raw.get('contractor_role')) for permit in permits],
-        progress_complete=unavailable == 0, progress_coverage_start=lo.isoformat(),
+        progress_complete=complete, progress_coverage_start=lo.isoformat(),
         progress_source_name=PROGRESS_SOURCE)
 
 def _reviewed_residential_records(root, generated_at):
@@ -199,7 +228,7 @@ def collect_css(today=None):
                                 timeout=150,capture_output=True,check=True)
         if not 1 <= len(result.stdout) <= 150000:
             raise ValueError('Civic Access output exceeded preview bounds')
-        return parse_batch(json.loads(result.stdout),lo,hi,allow_empty=True)
+        return parse_batch(json.loads(result.stdout),lo,hi,allow_empty=True,allow_approval_conflicts=True)
     except subprocess.CalledProcessError as exc:
         reason = _BROWSER_FAILURES.get((exc.stderr or b'').strip(), 'failed without a recognized browser result')
         raise CivicAccessError(f'Civic Access fallback {reason}') from exc

@@ -9,6 +9,7 @@ from unittest.mock import patch
 from xml.etree import ElementTree
 
 from idaho_permits.collectors.fruitland_reviewed import ARCHIVE_FILE, SOURCE, apply_reviewed_archive
+from idaho_permits.collectors.nampa_css import PROGRESS_SOURCE, RESIDENTIAL_VERSION, residential_work_fields
 from idaho_permits.progress import PermitProgress
 
 
@@ -114,6 +115,15 @@ class FruitlandReviewedTest(TestCase):
                                 row['issuer'], row.get('progress_evidence_version')) in {
                                     ('Canyon County', 'canyon-tracker-v1'), ('Caldwell', 'caldwell-reviewed-v1')}:
                             permitted_additions.update({'building_subtype', 'work_scope'})
+                        if (
+                            row['state'] == 'ID' and row['issuer'] == 'Nampa' and row['record_kind'] == 'building_permit'
+                            and row.get('progress_evidence_version') == RESIDENTIAL_VERSION
+                            and row['source_name'] == PROGRESS_SOURCE and row['stage'] == 'issued'
+                            and row['issued_flag'] is True and row['issue_date']
+                        ):
+                            work_fields = residential_work_fields(row.get('project_name'))
+                            self.assertEqual({field: current[field] for field in work_fields}, work_fields)
+                            permitted_additions.update(work_fields)
                         if key == 'ID:VALLEY COUNTY:PUD 26-001' and row['record_kind'] == 'planning':
                             permitted_additions.add('matched_case_evidence')
                         self.assertLessEqual(current.keys() - row.keys(), permitted_additions)

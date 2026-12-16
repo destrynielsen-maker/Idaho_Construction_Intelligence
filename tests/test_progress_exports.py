@@ -6,6 +6,7 @@ from tempfile import TemporaryDirectory
 from types import SimpleNamespace
 import unittest
 
+from idaho_permits.collectors.nampa_css import PROGRESS_SOURCE, RESIDENTIAL_VERSION, SEARCH_TYPE, SITE
 from idaho_permits.models import Permit
 from idaho_permits.permit_facts import enrich_building_fields
 from idaho_permits.progress import PermitProgress
@@ -165,6 +166,40 @@ class ProgressExportsTests(unittest.TestCase):
                              {field: str(value) for field, value in expected.items()})
             self.assertEqual(json.loads(row['field_evidence']), saved['field_evidence'])
         self.assertNotIn('units', self.read_json('planning.json')['planning'][0])
+
+    def test_nampa_case_description_classifies_a_pooled_search_result(self):
+        descriptions = {
+            'RES-18865-2026': ('NEW SFD LT02 BLK01 La Paloma Blanca', 'single_family'),
+            'RES-10001-2026': ('New townhouse Lot 2', 'townhome'),
+            'RES-10002-2026': ('New Duplex Lot 3', 'multifamily'),
+            'RES-15758-2024': ('New SFD-Duplex LT48 BLK44 Nampa Original', None),
+        }
+        history = self.public / 'history.json'
+        public = self.data / 'permit-progress.json'
+        cases = [
+            record('Nampa', permit_id, project_name=description, issued_flag=True, issue_date='2026-11-12',
+                   source_evidence={'permit_type': SEARCH_TYPE}, progress_evidence_version=RESIDENTIAL_VERSION)
+            for permit_id, (description, _) in descriptions.items()
+        ]
+        # Replay history written before the canonical use and work fields existed.
+        history.write_text(json.dumps({'permits': cases, 'sources': []}), encoding='utf-8')
+        restored = PermitProgress.load(history)
+        restored.observe(PROGRESS_SOURCE, SITE + '#/search', cases, NOW, complete=False)
+        restored.save(history, public)
+        self.export(PermitProgress.load(history).permits.values())
+        for name, rows in (
+            ('permit-progress.json', self.read_json('permit-progress.json')['permits']),
+            ('scout-nampa.json', self.read_json('scout-nampa.json')['permits']),
+            ('permit-progress.csv', self.read_csv('permit-progress.csv')),
+            ('scout-nampa.csv', self.read_csv('scout-nampa.csv')),
+        ):
+            with self.subTest(export=name):
+                self.assertEqual({row['permit_id'] for row in rows}, set(descriptions))
+                self.assertEqual({row['permit_id']: (row.get('building_subtype') or None, row.get('work_scope') or None)
+                                  for row in rows},
+                                 {permit_id: (subtype, 'new_construction' if subtype else None)
+                                  for permit_id, (_, subtype) in descriptions.items()})
+                self.assertTrue(all(row['issue_date'] == '2026-11-12' for row in rows))
 
     def test_red_ridge_reviewed_evidence_matches_only_one_case_and_survives_export(self):
         source_name = 'Valley County Planning and Zoning Commission agendas'

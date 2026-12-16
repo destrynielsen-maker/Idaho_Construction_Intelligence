@@ -11,6 +11,7 @@ const COMMERCIAL_TYPE = {
 const RESIDENTIAL_RESULT_LIMIT = 50;
 const COMMERCIAL_RESULT_LIMIT = 25;
 const COMMERCIAL_ID = /^COM-\d+-20\d{2}$/;
+const APPROVED_BEFORE_ISSUANCE = 'Approved - Ready to Issue';
 function iso(s) {
   const m=/^(\d{2})\/(\d{2})\/(20\d{2})$/.exec(s);
   if (!m) throw Error('not an explicit issue date');
@@ -24,16 +25,17 @@ function windowOf(a,b) {
   if(span<0||span>6||hi>today) throw Error('only a bounded past or current municipal week is allowed');
   return {lo,hi};
 }
-function validate(rows, count, {lo,hi}, type = TYPE) {
+function validate(rows, count, {lo,hi}, type = TYPE, allowApprovalConflicts = false) {
   const permitId = type === TYPE ? ID : COMMERCIAL_ID;
   const limit = type === TYPE ? RESIDENTIAL_RESULT_LIMIT : COMMERCIAL_RESULT_LIMIT;
   if(!Number.isInteger(count)||count<1||count>limit||rows.length!==count) throw Error('partial, empty or oversized search result: review manually');
   const seen=new Set();
   for(const r of rows) {
     const u=new URL(r.url);
+    const approvalConflict = allowApprovalConflicts && type === TYPE && r.status === APPROVED_BEFORE_ISSUANCE;
     if(!permitId.test(r.id)||seen.has(r.id)||u.origin!==HOST||!/^\/apps\/selfservice(?:\/NampaIDProd)?\/?$/i.test(u.pathname)||
        !/^#\/permit\/[0-9a-f-]{36}$/i.test(u.hash)||u.search||
-       r.type!==type||!['Issued','Finaled','Finalized'].includes(r.status)||
+       r.type!==type||(!approvalConflict && !['Issued','Finaled','Finalized'].includes(r.status))||
        iso(r.issued)<lo||iso(r.issued)>hi||!r.address) throw Error('identity, status, or issue-date evidence failed');
     seen.add(r.id);
   }
@@ -164,8 +166,11 @@ async function run(from,to,type=TYPE) {
       }
       return {id:a.textContent.trim(),url:a.href};
     }), permitId.source);
-    validate(rows,count,period,type);
-    const reviewed=await collectVerified(rows,async r=>{
+    validate(rows,count,period,type,type===TYPE);
+    const approvalConflicts = type===TYPE
+      ? rows.filter(row=>row.status===APPROVED_BEFORE_ISSUANCE).map(row=>row.id) : [];
+    const nonIssued = new Set(approvalConflicts);
+    const reviewed=await collectVerified(rows.filter(row=>!nonIssued.has(row.id)),async r=>{
       const issue=page.locator('#label-PermitDetail-IssuedDate').getByText(/^\d{2}\/\d{2}\/20\d{2}$/);
       const scope=page.locator('#label-PermitDetail-Description').filter({hasText:/\S/});
       try {
@@ -174,6 +179,8 @@ async function run(from,to,type=TYPE) {
         await page.getByRole('heading',{name:'Permit Number: '+r.id,exact:true}).waitFor();
         await issue.waitFor();
         await scope.waitFor();
+        if (type === TYPE)
+          await page.locator('#label-PermitDetail-Status').getByText(r.status,{exact:true}).waitFor();
       } catch (error) {
         if (error.name!=='TimeoutError') throw error;
         await guard(page);
@@ -194,7 +201,8 @@ async function run(from,to,type=TYPE) {
       }
       return {...summary,contractors};
     },()=>restricted,type===TYPE ? mergeDetail : mergeCommercialDetail);
-    return {scope:type,period,count:reviewed.rows.length,observedCount:count,...reviewed};
+    return {scope:type,period,count:reviewed.rows.length,observedCount:count,...reviewed,
+            ...(approvalConflicts.length ? {approvalConflicts} : {})};
   } catch (error) {
     if (restricted) throw Error('portal access restricted');
     if (providerError && error.name === 'TimeoutError') error.publicProviderError = true;
