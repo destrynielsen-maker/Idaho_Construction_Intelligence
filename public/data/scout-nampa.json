@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T17:03:59+00:00",
+  "generated_at": "2026-12-16T17:33:28+00:00",
   "issuer": "Nampa",
   "issue_date_start": "2026-09-18",
   "issue_date_end": "2026-12-16",
@@ -309,8 +309,8 @@
           "basis": "exact_opportunity_match"
         }
       },
-      "building_subtype": null,
-      "work_scope": null
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:NAMPA:RES-18865-2026",
@@ -356,8 +356,8 @@
           "basis": "source_reported"
         }
       },
-      "building_subtype": null,
-      "work_scope": null
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:NAMPA:RES-18964-2026",
@@ -464,8 +464,8 @@
           "basis": "exact_opportunity_match"
         }
       },
-      "building_subtype": null,
-      "work_scope": null
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:NAMPA:RES-18986-2026",
@@ -500,8 +500,8 @@
           "basis": "exact_opportunity_match"
         }
       },
-      "building_subtype": null,
-      "work_scope": null
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:NAMPA:RES-19011-2026",
@@ -1112,8 +1112,8 @@
           "basis": "exact_opportunity_match"
         }
       },
-      "building_subtype": null,
-      "work_scope": null
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:NAMPA:RES-19073-2026",
@@ -1184,8 +1184,8 @@
           "basis": "exact_opportunity_match"
         }
       },
-      "building_subtype": null,
-      "work_scope": null
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:NAMPA:RES-19081-2026",
@@ -1256,8 +1256,8 @@
           "basis": "source_reported"
         }
       },
-      "building_subtype": null,
-      "work_scope": null
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:NAMPA:RES-19086-2026",
@@ -1328,8 +1328,8 @@
           "basis": "exact_opportunity_match"
         }
       },
-      "building_subtype": null,
-      "work_scope": null
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:NAMPA:RES-19090-2026",
@@ -1357,8 +1357,8 @@
           "basis": "exact_opportunity_match"
         }
       },
-      "building_subtype": null,
-      "work_scope": null
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:NAMPA:RES-19092-2026",
@@ -1681,8 +1681,8 @@
           "basis": "exact_opportunity_match"
         }
       },
-      "building_subtype": null,
-      "work_scope": null
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:NAMPA:RES-19107-2026",
@@ -1789,8 +1789,8 @@
           "basis": "exact_opportunity_match"
         }
       },
-      "building_subtype": null,
-      "work_scope": null
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:NAMPA:RES-19113-2026",
@@ -1825,8 +1825,8 @@
           "basis": "exact_opportunity_match"
         }
       },
-      "building_subtype": null,
-      "work_scope": null
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:NAMPA:RES-19120-2026",
@@ -1897,8 +1897,8 @@
           "basis": "source_reported"
         }
       },
-      "building_subtype": null,
-      "work_scope": null
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:NAMPA:RES-19123-2026",
@@ -1933,8 +1933,8 @@
           "basis": "exact_opportunity_match"
         }
       },
-      "building_subtype": null,
-      "work_scope": null
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:NAMPA:RES-19128-2026",
@@ -1969,8 +1969,8 @@
           "basis": "source_reported"
         }
       },
-      "building_subtype": null,
-      "work_scope": null
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:NAMPA:RES-19136-2026",
@@ -2005,8 +2005,8 @@
           "basis": "exact_opportunity_match"
         }
       },
-      "building_subtype": null,
-      "work_scope": null
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:NAMPA:RES-19137-2026",
@@ -2041,8 +2041,8 @@
           "basis": "source_reported"
         }
       },
-      "building_subtype": null,
-      "work_scope": null
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:NAMPA:RES-19139-2026",
@@ -2077,8 +2077,8 @@
           "basis": "exact_opportunity_match"
         }
       },
-      "building_subtype": null,
-      "work_scope": null
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:NAMPA:RES-19145-2026",
@@ -2113,8 +2113,8 @@
           "basis": "exact_opportunity_match"
         }
       },
-      "building_subtype": null,
-      "work_scope": null
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:NAMPA:RES-19146-2026",
@@ -2149,8 +2149,8 @@
           "basis": "source_reported"
         }
       },
-      "building_subtype": null,
-      "work_scope": null
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:NAMPA:RES-19147-2026",
@@ -2185,8 +2185,8 @@
           "basis": "exact_opportunity_match"
         }
       },
-      "building_subtype": null,
-      "work_scope": null
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:NAMPA:RES-19149-2026",
@@ -2221,8 +2221,8 @@
           "basis": "exact_opportunity_match"
         }
       },
-      "building_subtype": null,
-      "work_scope": null
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:NAMPA:RES-19150-2026",
@@ -2257,8 +2257,8 @@
           "basis": "exact_opportunity_match"
         }
       },
-      "building_subtype": null,
-      "work_scope": null
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:NAMPA:RES-19151-2026",
@@ -2293,8 +2293,8 @@
           "basis": "exact_opportunity_match"
         }
       },
-      "building_subtype": null,
-      "work_scope": null
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:NAMPA:RES-19152-2026",
@@ -2329,8 +2329,8 @@
           "basis": "source_reported"
         }
       },
-      "building_subtype": null,
-      "work_scope": null
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:NAMPA:RES-19153-2026",
@@ -2365,8 +2365,8 @@
           "basis": "exact_opportunity_match"
         }
       },
-      "building_subtype": null,
-      "work_scope": null
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:NAMPA:RES-19154-2026",
@@ -2401,8 +2401,8 @@
           "basis": "exact_opportunity_match"
         }
       },
-      "building_subtype": null,
-      "work_scope": null
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:NAMPA:RES-19155-2026",
@@ -2437,8 +2437,8 @@
           "basis": "source_reported"
         }
       },
-      "building_subtype": null,
-      "work_scope": null
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:NAMPA:RES-19156-2026",
@@ -2473,8 +2473,8 @@
           "basis": "exact_opportunity_match"
         }
       },
-      "building_subtype": null,
-      "work_scope": null
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:NAMPA:RES-19157-2026",
@@ -2509,8 +2509,8 @@
           "basis": "source_reported"
         }
       },
-      "building_subtype": null,
-      "work_scope": null
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:NAMPA:RES-19159-2026",
@@ -2545,8 +2545,8 @@
           "basis": "exact_opportunity_match"
         }
       },
-      "building_subtype": null,
-      "work_scope": null
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:NAMPA:RES-19163-2026",
@@ -2581,8 +2581,8 @@
           "basis": "exact_opportunity_match"
         }
       },
-      "building_subtype": null,
-      "work_scope": null
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:NAMPA:RES-19164-2026",
@@ -2617,8 +2617,8 @@
           "basis": "exact_opportunity_match"
         }
       },
-      "building_subtype": null,
-      "work_scope": null
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:NAMPA:RES-19172-2026",
@@ -2653,8 +2653,8 @@
           "basis": "source_reported"
         }
       },
-      "building_subtype": null,
-      "work_scope": null
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:NAMPA:RES-19173-2026",
@@ -2689,8 +2689,8 @@
           "basis": "source_reported"
         }
       },
-      "building_subtype": null,
-      "work_scope": null
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:NAMPA:RES-19175-2026",
@@ -2725,8 +2725,8 @@
           "basis": "source_reported"
         }
       },
-      "building_subtype": null,
-      "work_scope": null
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:NAMPA:RES-19177-2026",
@@ -2761,8 +2761,8 @@
           "basis": "source_reported"
         }
       },
-      "building_subtype": null,
-      "work_scope": null
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:NAMPA:RES-19179-2026",
@@ -2790,8 +2790,8 @@
           "basis": "source_reported"
         }
       },
-      "building_subtype": null,
-      "work_scope": null
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:NAMPA:RES-19182-2026",
@@ -2826,8 +2826,8 @@
           "basis": "source_reported"
         }
       },
-      "building_subtype": null,
-      "work_scope": null
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:NAMPA:RES-19186-2026",
@@ -2862,8 +2862,8 @@
           "basis": "source_reported"
         }
       },
-      "building_subtype": null,
-      "work_scope": null
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:NAMPA:RES-19187-2026",
@@ -2898,8 +2898,8 @@
           "basis": "source_reported"
         }
       },
-      "building_subtype": null,
-      "work_scope": null
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:NAMPA:RES-19188-2026",
@@ -2934,8 +2934,8 @@
           "basis": "source_reported"
         }
       },
-      "building_subtype": null,
-      "work_scope": null
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:NAMPA:RES-19189-2026",
@@ -2970,8 +2970,397 @@
           "basis": "source_reported"
         }
       },
-      "building_subtype": null,
-      "work_scope": null
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:NAMPA:RES-19190-2026",
+      "state": "ID",
+      "issuer": "Nampa",
+      "permit_id": "RES-19190-2026",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-15",
+      "project_name": "NEW SFD LT18 BLK18 SPRING HOLLOW RANCH #5",
+      "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/9d96dace-aeff-43d4-8450-168eedd369fc",
+      "named_parties": [
+        {
+          "name": "CBH Homes Inc",
+          "role": "contractor",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/9d96dace-aeff-43d4-8450-168eedd369fc",
+          "source_role": "Registered Building Contractor"
+        }
+      ],
+      "address": "17718 N Rendezvous Ave Nampa ID 83687",
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": "Nampa",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/9d96dace-aeff-43d4-8450-168eedd369fc",
+      "field_evidence": {
+        "address": {
+          "source_name": "Nampa Civic Access (issued new dwellings only)",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/9d96dace-aeff-43d4-8450-168eedd369fc",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:NAMPA:RES-19191-2026",
+      "state": "ID",
+      "issuer": "Nampa",
+      "permit_id": "RES-19191-2026",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-15",
+      "project_name": "NEW SFD LT19 BLK18 SPRING HOLLOW RANCH #5",
+      "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/f9a0288c-64b9-458e-a468-4a9ca737f3e9",
+      "named_parties": [
+        {
+          "name": "CBH Homes Inc",
+          "role": "contractor",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/f9a0288c-64b9-458e-a468-4a9ca737f3e9",
+          "source_role": "Registered Building Contractor"
+        }
+      ],
+      "address": "17704 N Rendezvous Ave Nampa ID 83687",
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": "Nampa",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/f9a0288c-64b9-458e-a468-4a9ca737f3e9",
+      "field_evidence": {
+        "address": {
+          "source_name": "Nampa Civic Access (issued new dwellings only)",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/f9a0288c-64b9-458e-a468-4a9ca737f3e9",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:NAMPA:RES-19192-2026",
+      "state": "ID",
+      "issuer": "Nampa",
+      "permit_id": "RES-19192-2026",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-15",
+      "project_name": "NEW SFD LT20 BLK18 SPRING HOLLOW RANCH #5",
+      "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/d0f763f2-22b8-4321-b482-064b305d4e5e",
+      "named_parties": [
+        {
+          "name": "CBH Homes Inc",
+          "role": "contractor",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/d0f763f2-22b8-4321-b482-064b305d4e5e",
+          "source_role": "Registered Building Contractor"
+        }
+      ],
+      "address": "17690 N Rendezvous Ave Nampa ID 83687",
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": "Nampa",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/d0f763f2-22b8-4321-b482-064b305d4e5e",
+      "field_evidence": {
+        "address": {
+          "source_name": "Nampa Civic Access (issued new dwellings only)",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/d0f763f2-22b8-4321-b482-064b305d4e5e",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:NAMPA:RES-19193-2026",
+      "state": "ID",
+      "issuer": "Nampa",
+      "permit_id": "RES-19193-2026",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-15",
+      "project_name": "NEW SFD LT15 BLK10 SPRING HOLLOW RANCH #5",
+      "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/cab30966-2a13-4d9b-8f87-f83bea1fd8d2",
+      "named_parties": [
+        {
+          "name": "CBH Homes Inc",
+          "role": "contractor",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/cab30966-2a13-4d9b-8f87-f83bea1fd8d2",
+          "source_role": "Registered Building Contractor"
+        }
+      ],
+      "address": "17635 N Rendezvous Ave Nampa ID 83687",
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": "Nampa",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/cab30966-2a13-4d9b-8f87-f83bea1fd8d2",
+      "field_evidence": {
+        "address": {
+          "source_name": "Nampa Civic Access (issued new dwellings only)",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/cab30966-2a13-4d9b-8f87-f83bea1fd8d2",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:NAMPA:RES-19195-2026",
+      "state": "ID",
+      "issuer": "Nampa",
+      "permit_id": "RES-19195-2026",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-15",
+      "project_name": "NEW SFD LT16 BLK10 SPRING HOLLOW RANCH #5",
+      "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/2c9afd53-98a9-42df-b394-380bc6c97636",
+      "named_parties": [
+        {
+          "name": "CBH Homes Inc",
+          "role": "contractor",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/2c9afd53-98a9-42df-b394-380bc6c97636",
+          "source_role": "Registered Building Contractor"
+        }
+      ],
+      "address": "17649 N Rendezvous Ave Nampa ID 83687",
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": "Nampa",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/2c9afd53-98a9-42df-b394-380bc6c97636",
+      "field_evidence": {
+        "address": {
+          "source_name": "Nampa Civic Access (issued new dwellings only)",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/2c9afd53-98a9-42df-b394-380bc6c97636",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:NAMPA:RES-19196-2026",
+      "state": "ID",
+      "issuer": "Nampa",
+      "permit_id": "RES-19196-2026",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-15",
+      "project_name": "NEW SFD LT25 BLK18 SPRING HOLLOW RANCH #5",
+      "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/bec2c0e3-4a6c-4cb0-bd9b-b5e4a9318a7e",
+      "named_parties": [
+        {
+          "name": "CBH Homes Inc",
+          "role": "contractor",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/bec2c0e3-4a6c-4cb0-bd9b-b5e4a9318a7e",
+          "source_role": "Registered Building Contractor"
+        }
+      ],
+      "address": "17633 N Veiled Peak Ave Nampa ID 83687",
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": "Nampa",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/bec2c0e3-4a6c-4cb0-bd9b-b5e4a9318a7e",
+      "field_evidence": {
+        "address": {
+          "source_name": "Nampa Civic Access (issued new dwellings only)",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/bec2c0e3-4a6c-4cb0-bd9b-b5e4a9318a7e",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:NAMPA:RES-19198-2026",
+      "state": "ID",
+      "issuer": "Nampa",
+      "permit_id": "RES-19198-2026",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-15",
+      "project_name": "NEW SFD LT27 BLK18 SPRING HOLLOW RANCH #5",
+      "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/d936c4d4-c4e6-4073-958c-fe3954665a82",
+      "named_parties": [
+        {
+          "name": "CBH Homes Inc",
+          "role": "contractor",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/d936c4d4-c4e6-4073-958c-fe3954665a82",
+          "source_role": "Registered Building Contractor"
+        }
+      ],
+      "address": "17675 N Veiled Peak Ave Nampa ID 83687",
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": "Nampa",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/d936c4d4-c4e6-4073-958c-fe3954665a82",
+      "field_evidence": {
+        "address": {
+          "source_name": "Nampa Civic Access (issued new dwellings only)",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/d936c4d4-c4e6-4073-958c-fe3954665a82",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:NAMPA:RES-19199-2026",
+      "state": "ID",
+      "issuer": "Nampa",
+      "permit_id": "RES-19199-2026",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-15",
+      "project_name": "NEW SFD LT29 BLK18 SPRING HOLLOW RANCH #5",
+      "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/88d546c8-462c-4a10-a306-7fd8dfb3f3b2",
+      "named_parties": [
+        {
+          "name": "CBH Homes Inc",
+          "role": "contractor",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/88d546c8-462c-4a10-a306-7fd8dfb3f3b2",
+          "source_role": "Registered Building Contractor"
+        }
+      ],
+      "address": "17703 N Veiled Peak Ave Nampa ID 83687",
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": "Nampa",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/88d546c8-462c-4a10-a306-7fd8dfb3f3b2",
+      "field_evidence": {
+        "address": {
+          "source_name": "Nampa Civic Access (issued new dwellings only)",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/88d546c8-462c-4a10-a306-7fd8dfb3f3b2",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:NAMPA:RES-19200-2026",
+      "state": "ID",
+      "issuer": "Nampa",
+      "permit_id": "RES-19200-2026",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-15",
+      "project_name": "NEW SFD LT30 BLK18 SPRING HOLLOW RANCH #5",
+      "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/6624758b-8129-4916-ab86-ff3dd4d0b7ab",
+      "named_parties": [
+        {
+          "name": "CBH Homes Inc",
+          "role": "contractor",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/6624758b-8129-4916-ab86-ff3dd4d0b7ab",
+          "source_role": "Registered Building Contractor"
+        }
+      ],
+      "address": "5450 E Hunt Divide St Nampa ID 83687",
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": "Nampa",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/6624758b-8129-4916-ab86-ff3dd4d0b7ab",
+      "field_evidence": {
+        "address": {
+          "source_name": "Nampa Civic Access (issued new dwellings only)",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/6624758b-8129-4916-ab86-ff3dd4d0b7ab",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:NAMPA:RES-19202-2026",
+      "state": "ID",
+      "issuer": "Nampa",
+      "permit_id": "RES-19202-2026",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-15",
+      "project_name": "NEW SFD LT32 BLK18 SPRING HOLLOW RANCH #5",
+      "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/6a50c493-162f-46af-9cb0-cec638f0c355",
+      "named_parties": [],
+      "address": "5422 E Hunt Divide St Nampa ID 83687",
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": "Nampa",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/6a50c493-162f-46af-9cb0-cec638f0c355",
+      "field_evidence": {
+        "address": {
+          "source_name": "Nampa Civic Access (issued new dwellings only)",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/6a50c493-162f-46af-9cb0-cec638f0c355",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:NAMPA:RES-19205-2026",
+      "state": "ID",
+      "issuer": "Nampa",
+      "permit_id": "RES-19205-2026",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-15",
+      "project_name": "NEW SFD LT19 BLK10 SPRING HOLLOW RANCH #5",
+      "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/ec77aa25-42a3-4717-a4eb-38a0b371d400",
+      "named_parties": [
+        {
+          "name": "CBH Homes Inc",
+          "role": "contractor",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/ec77aa25-42a3-4717-a4eb-38a0b371d400",
+          "source_role": "Registered Building Contractor"
+        }
+      ],
+      "address": "17677 N Rendezvous Ave Nampa ID 83687",
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": "Nampa",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/ec77aa25-42a3-4717-a4eb-38a0b371d400",
+      "field_evidence": {
+        "address": {
+          "source_name": "Nampa Civic Access (issued new dwellings only)",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/ec77aa25-42a3-4717-a4eb-38a0b371d400",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
     }
   ]
 }
