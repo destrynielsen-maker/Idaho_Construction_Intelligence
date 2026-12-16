@@ -25,7 +25,7 @@ class KootenaiReviewedTests(unittest.TestCase):
         archive = json.loads((ROOT / ARCHIVE).read_text(encoding='utf-8'))
         expected = {f"ID:KOOTENAI COUNTY:{row['permit_id']}": row
                     for report in archive['days'] for row in report['rows'] if row['permit_subtype'] == NEW_DWELLING}
-        self.assertEqual(len(expected), 6)
+        self.assertEqual(len(expected), 7)
         progress = PermitProgress()
         control = expected[CONTROL]
         progress.observe(COUNTY_REPORT, COUNTY_REPORT_URL, [
@@ -38,10 +38,10 @@ class KootenaiReviewedTests(unittest.TestCase):
         prior_source = progress.sources[source_key].copy()
         self.assertIsNone(apply_reviewed_kootenai(ROOT, progress, '2026-12-14T19:00:00+00:00'))
         status = apply_reviewed_kootenai(ROOT, progress, NOW)
-        self.assertEqual(status['records_seen'], 8)
-        self.assertEqual(status['progress_retained_records'], 5)
+        self.assertEqual(status['records_seen'], 10)
+        self.assertEqual(status['progress_retained_records'], 6)
         self.assertEqual(status['status'], 'manual')
-        self.assertIn('2026-12-02, 2026-12-14 only', status['note'])
+        self.assertIn('2026-12-02, 2026-12-14, 2026-12-15 only', status['note'])
         self.assertEqual(set(progress.permits), set(expected))
         self.assertEqual(progress.permits[CONTROL], prior)
         self.assertEqual(progress.sources[source_key], prior_source)
