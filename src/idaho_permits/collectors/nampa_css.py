@@ -39,10 +39,17 @@ class CivicAccessError(RuntimeError):
 def enabled():
     return os.getenv('NAMPA_CSS_FALLBACK') == '1'
 
-def parse_batch(payload, lo, hi, *, allow_empty=False):
+def parse_batch(payload, lo, hi, *, allow_empty=False, allow_approval_conflicts=False):
     if payload.get('scope') != SEARCH_TYPE or payload.get('period') != {'lo':lo.isoformat(),'hi':hi.isoformat()}:
         raise ValueError('unverified Civic Access window')
     rows = payload.get('rows')
+    approval_conflicts = payload.get('approvalConflicts', [])
+    if (not isinstance(approval_conflicts, list)
+            or any(not isinstance(number, str) or not re.fullmatch(r'RES-\d+-20\d{2}', number)
+                   for number in approval_conflicts)
+            or len(set(approval_conflicts)) != len(approval_conflicts)
+            or approval_conflicts and (not allow_approval_conflicts or 'emptyResult' in payload)):
+        raise ValueError('Invalid Civic Access approval-conflict exclusions')
     if 'emptyResult' in payload:
         counts = (payload.get('count'), payload.get('observedCount'), payload.get('detailUnavailable'))
         if (not allow_empty or payload['emptyResult'] is not True or rows != []
@@ -59,9 +66,9 @@ def parse_batch(payload, lo, hi, *, allow_empty=False):
     observed = payload.get('observedCount', len(rows))
     unavailable = payload.get('detailUnavailable', 0)
     if (type(observed) is not int or type(unavailable) is not int or not 0 <= unavailable < RESIDENTIAL_RESULT_LIMIT
-            or observed > RESIDENTIAL_RESULT_LIMIT or observed != len(rows) + unavailable):
+            or observed > RESIDENTIAL_RESULT_LIMIT or observed != len(rows) + unavailable + len(approval_conflicts)):
         raise ValueError('unreconciled Civic Access case detail coverage')
-    permits, seen, urls = [], set(), set()
+    permits, seen, urls = [], set(approval_conflicts), set()
     for r in rows:
         if not isinstance(r, dict):
             raise ValueError('invalid Civic Access record')
@@ -98,13 +105,19 @@ def parse_batch(payload, lo, hi, *, allow_empty=False):
                 'coverage':'Residential new dwelling search only','period_start':lo.isoformat(),'period_end':hi.isoformat()}))
     note = ('Civic Access fallback: issued residential new dwellings only; not a complete city permit report. '
             'Only explicitly registered contractor companies are reported. Valuation not available.')
+    complete = unavailable == 0 and not approval_conflicts
+    if not complete:
+        note += f' Verified {len(permits)} of {observed} search results.'
     if unavailable:
-        note += f' Verified {len(permits)} of {observed} search results; {unavailable} case detail page(s) unavailable.'
+        note += f' {unavailable} case detail page(s) unavailable.'
+    if approval_conflicts:
+        note += (f' Excluded {len(approval_conflicts)} case(s) marked Approved - Ready to Issue '
+                 'despite an issue date appearing in search.')
     return CollectorResult('Nampa', SITE+'#/search', permits, note, status='degraded',
         latest_issued_date=max(p.issued_date for p in permits), report_period_end=hi.isoformat(),
         progress=[issued_progress(permit, evidence_version='nampa-civic-access-v1', party_role='contractor',
                                   source_role=permit.raw.get('contractor_role')) for permit in permits],
-        progress_complete=unavailable == 0, progress_coverage_start=lo.isoformat(),
+        progress_complete=complete, progress_coverage_start=lo.isoformat(),
         progress_source_name=PROGRESS_SOURCE)
 
 def _reviewed_residential_records(root, generated_at):
@@ -199,7 +212,7 @@ def collect_css(today=None):
                                 timeout=150,capture_output=True,check=True)
         if not 1 <= len(result.stdout) <= 150000:
             raise ValueError('Civic Access output exceeded preview bounds')
-        return parse_batch(json.loads(result.stdout),lo,hi,allow_empty=True)
+        return parse_batch(json.loads(result.stdout),lo,hi,allow_empty=True,allow_approval_conflicts=True)
     except subprocess.CalledProcessError as exc:
         reason = _BROWSER_FAILURES.get((exc.stderr or b'').strip(), 'failed without a recognized browser result')
         raise CivicAccessError(f'Civic Access fallback {reason}') from exc

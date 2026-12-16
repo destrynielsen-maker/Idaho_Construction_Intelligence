@@ -60,6 +60,22 @@ class NampaCSSTest(unittest.TestCase):
         with self.assertRaises(ValueError):
             parse_batch(batch, LO, HI)
 
+    def test_dated_approval_conflict_keeps_verified_issues_without_marking_the_batch_complete(self):
+        batch = fixture()
+        batch.update(observedCount=2, detailUnavailable=0, approvalConflicts=['RES-99999-2026'])
+        result = parse_batch(batch, LO, HI, allow_approval_conflicts=True)
+        self.assertFalse(result.progress_complete)
+        self.assertEqual([permit.permit_number for permit in result.permits], ['RES-12345-2026'])
+        self.assertIn('Approved - Ready to Issue', result.note)
+        with self.assertRaises(ValueError):
+            parse_batch(batch, LO, HI)
+        for wrong in (['RES-12345-2026'], ['RES-99999-2026'] * 2, ['COM-99999-2026'], [False]):
+            with self.subTest(wrong=wrong), self.assertRaises(ValueError):
+                parse_batch(dict(batch, approvalConflicts=wrong), LO, HI, allow_approval_conflicts=True)
+        empty = dict(batch, emptyResult=True, count=0, observedCount=0, rows=[])
+        with self.assertRaises(ValueError):
+            parse_batch(empty, LO, HI, allow_empty=True, allow_approval_conflicts=True)
+
     def test_larger_official_page_requires_all_27_unique_results(self):
         batch = fixture()
         row = batch['rows'][0]
