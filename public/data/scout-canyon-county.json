@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-15T12:30:36+00:00",
+  "generated_at": "2026-12-16T12:23:14+00:00",
   "issuer": "Canyon County",
-  "issue_date_start": "2026-09-17",
-  "issue_date_end": "2026-12-15",
+  "issue_date_start": "2026-09-18",
+  "issue_date_end": "2026-12-16",
   "permits": [
     {
       "key": "ID:CANYON COUNTY:BP2025-0580",
@@ -75,6 +75,36 @@
       },
       "building_subtype": "single_family",
       "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:CANYON COUNTY:BP2026-0328",
+      "state": "ID",
+      "issuer": "Canyon County",
+      "permit_id": "BP2026-0328",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-14",
+      "project_name": "25X35 CARPORT",
+      "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0328%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor%2CBP_SubType%2CBP_Classficiation&returnGeometry=false&f=pjson",
+      "named_parties": [
+        {
+          "name": "KETTERLING NICK LYNN",
+          "role": "contractor",
+          "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0328%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor%2CBP_SubType%2CBP_Classficiation&returnGeometry=false&f=pjson",
+          "source_role": "BP_Contractor"
+        }
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null,
+      "building_subtype": "residential_unspecified",
+      "work_scope": "unspecified"
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0453",
@@ -3287,6 +3317,36 @@
       "work_scope": "unspecified"
     },
     {
+      "key": "ID:CANYON COUNTY:BP2026-0734",
+      "state": "ID",
+      "issuer": "Canyon County",
+      "permit_id": "BP2026-0734",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-14",
+      "project_name": "COMMERCIAL - GROUND MOUNTED SOLAR (4 ARRAYS, 72 PANELS EACH)",
+      "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0734%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor%2CBP_SubType%2CBP_Classficiation&returnGeometry=false&f=pjson",
+      "named_parties": [
+        {
+          "name": "AGRIPOWER SOLAR",
+          "role": "contractor",
+          "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0734%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor%2CBP_SubType%2CBP_Classficiation&returnGeometry=false&f=pjson",
+          "source_role": "BP_Contractor"
+        }
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null,
+      "building_subtype": "commercial",
+      "work_scope": "unspecified"
+    },
+    {
       "key": "ID:CANYON COUNTY:BP2026-0737",
       "state": "ID",
       "issuer": "Canyon County",
@@ -3446,6 +3506,77 @@
       "field_evidence": null,
       "building_subtype": "residential_unspecified",
       "work_scope": "unspecified"
+    },
+    {
+      "key": "ID:CANYON COUNTY:BP2026-0742",
+      "state": "ID",
+      "issuer": "Canyon County",
+      "permit_id": "BP2026-0742",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-14",
+      "project_name": "COMMERCIAL - GROUND MOUNTED SOLAR (3 ARRAYS, 72 PANELS EACH)",
+      "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0742%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor%2CBP_SubType%2CBP_Classficiation&returnGeometry=false&f=pjson",
+      "named_parties": [
+        {
+          "name": "AGRIPOWER SOLAR",
+          "role": "contractor",
+          "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0742%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor%2CBP_SubType%2CBP_Classficiation&returnGeometry=false&f=pjson",
+          "source_role": "BP_Contractor"
+        }
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null,
+      "building_subtype": "commercial",
+      "work_scope": "unspecified"
+    },
+    {
+      "key": "ID:CANYON COUNTY:BP2026-0743",
+      "state": "ID",
+      "issuer": "Canyon County",
+      "permit_id": "BP2026-0743",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-14",
+      "project_name": "NEW SFR W/ ATTACHED GARAGE",
+      "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0743%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor%2CBP_SubType%2CBP_Classficiation&returnGeometry=false&f=pjson",
+      "named_parties": [
+        {
+          "name": "STONE PRECISION CONTRACTORS",
+          "role": "contractor",
+          "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0743%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor%2CBP_SubType%2CBP_Classficiation&returnGeometry=false&f=pjson",
+          "source_role": "BP_Contractor"
+        }
+      ],
+      "address": "8202 QUAIL HOLLOW DR, Middleton   836440000",
+      "units": null,
+      "valuation": 402318.72,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+      "field_evidence": {
+        "address": {
+          "source_name": "Canyon County DSD Building Permit Tracker",
+          "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+          "basis": "exact_opportunity_match"
+        },
+        "valuation": {
+          "source_name": "Canyon County DSD Building Permit Tracker",
+          "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+          "basis": "exact_opportunity_match"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0744",
@@ -3786,6 +3917,36 @@
       "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
       "field_evidence": null,
       "building_subtype": "residential_unspecified",
+      "work_scope": "unspecified"
+    },
+    {
+      "key": "ID:CANYON COUNTY:BP2026-0760",
+      "state": "ID",
+      "issuer": "Canyon County",
+      "permit_id": "BP2026-0760",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-14",
+      "project_name": "COMMERCIAL - GROUND MOUNTED SOLAR (5 ARRAYS, 72 PANELS EACH)",
+      "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0760%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor%2CBP_SubType%2CBP_Classficiation&returnGeometry=false&f=pjson",
+      "named_parties": [
+        {
+          "name": "AGRIPOWER SOLAR",
+          "role": "contractor",
+          "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0760%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor%2CBP_SubType%2CBP_Classficiation&returnGeometry=false&f=pjson",
+          "source_role": "BP_Contractor"
+        }
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null,
+      "building_subtype": "commercial",
       "work_scope": "unspecified"
     },
     {
@@ -5134,7 +5295,7 @@
       "stage": "issued",
       "issued_flag": true,
       "issue_date": "2026-11-30",
-      "project_name": "RESIDENTIAL ALTERATION - Complete Deck & Patio Cover Rebuild //Revision - Moving posts closer together, footing sizes changed. Drawings in onbase dmh",
+      "project_name": "RESIDENTIAL ALTERATION - Complete Deck & Patio Cover Rebuild",
       "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0825%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor%2CBP_SubType%2CBP_Classficiation&returnGeometry=false&f=pjson",
       "named_parties": [
         {
@@ -5939,6 +6100,36 @@
       "work_scope": "unspecified"
     },
     {
+      "key": "ID:CANYON COUNTY:BP2026-0866",
+      "state": "ID",
+      "issuer": "Canyon County",
+      "permit_id": "BP2026-0866",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-14",
+      "project_name": "SHOP ADDITION - 40X22 DECK",
+      "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0866%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor%2CBP_SubType%2CBP_Classficiation&returnGeometry=false&f=pjson",
+      "named_parties": [
+        {
+          "name": "VIRTUS CONSTRUCTION",
+          "role": "contractor",
+          "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0866%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor%2CBP_SubType%2CBP_Classficiation&returnGeometry=false&f=pjson",
+          "source_role": "BP_Contractor"
+        }
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null,
+      "building_subtype": "residential_unspecified",
+      "work_scope": "unspecified"
+    },
+    {
       "key": "ID:CANYON COUNTY:BP2026-0868",
       "state": "ID",
       "issuer": "Canyon County",
@@ -6130,6 +6321,36 @@
       "work_scope": "unspecified"
     },
     {
+      "key": "ID:CANYON COUNTY:BP2026-0882",
+      "state": "ID",
+      "issuer": "Canyon County",
+      "permit_id": "BP2026-0882",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-14",
+      "project_name": "RESIDENTIAL 2 STORY ADDITION - Adding 2 more bedrooms, media room, laundry room, and deck + Remodeling kitchen, living, and dining room",
+      "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0882%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor%2CBP_SubType%2CBP_Classficiation&returnGeometry=false&f=pjson",
+      "named_parties": [
+        {
+          "name": "PINTOS  CONSTRUCTION LLC",
+          "role": "contractor",
+          "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0882%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor%2CBP_SubType%2CBP_Classficiation&returnGeometry=false&f=pjson",
+          "source_role": "BP_Contractor"
+        }
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null,
+      "building_subtype": "residential_unspecified",
+      "work_scope": "unspecified"
+    },
+    {
       "key": "ID:CANYON COUNTY:BP2026-0887",
       "state": "ID",
       "issuer": "Canyon County",
@@ -6145,6 +6366,66 @@
           "name": "BOISE BUILDING MAINTENANCE",
           "role": "contractor",
           "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0887%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor%2CBP_SubType%2CBP_Classficiation&returnGeometry=false&f=pjson",
+          "source_role": "BP_Contractor"
+        }
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null,
+      "building_subtype": "residential_unspecified",
+      "work_scope": "unspecified"
+    },
+    {
+      "key": "ID:CANYON COUNTY:BP2026-0888",
+      "state": "ID",
+      "issuer": "Canyon County",
+      "permit_id": "BP2026-0888",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-14",
+      "project_name": "SECONDARY RESIDENCE / 2026 SW MFH",
+      "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0888%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor%2CBP_SubType%2CBP_Classficiation&returnGeometry=false&f=pjson",
+      "named_parties": [
+        {
+          "name": "UNITED FAMILY HOMES LLC",
+          "role": "contractor",
+          "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0888%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor%2CBP_SubType%2CBP_Classficiation&returnGeometry=false&f=pjson",
+          "source_role": "BP_Contractor"
+        }
+      ],
+      "address": null,
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://www.canyoncounty.id.gov/development-services/dsd-gis/",
+      "field_evidence": null,
+      "building_subtype": "accessory_other",
+      "work_scope": "unspecified"
+    },
+    {
+      "key": "ID:CANYON COUNTY:BP2026-0891",
+      "state": "ID",
+      "issuer": "Canyon County",
+      "permit_id": "BP2026-0891",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-14",
+      "project_name": "24X32 GARAGE ADDITION TO RESIDENCE - Converting 2 car garage to living room + adding new 3 car garage",
+      "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0891%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor%2CBP_SubType%2CBP_Classficiation&returnGeometry=false&f=pjson",
+      "named_parties": [
+        {
+          "name": "HAZELTON LARRY",
+          "role": "contractor",
+          "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0891%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor%2CBP_SubType%2CBP_Classficiation&returnGeometry=false&f=pjson",
           "source_role": "BP_Contractor"
         }
       ],

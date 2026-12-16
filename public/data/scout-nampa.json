@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-15T12:30:36+00:00",
+  "generated_at": "2026-12-16T12:23:14+00:00",
   "issuer": "Nampa",
-  "issue_date_start": "2026-09-17",
-  "issue_date_end": "2026-12-15",
+  "issue_date_start": "2026-09-18",
+  "issue_date_end": "2026-12-16",
   "permits": [
     {
       "key": "ID:NAMPA:COM-05001-2025",
@@ -1847,6 +1847,42 @@
       "work_scope": "new_construction"
     },
     {
+      "key": "ID:NAMPA:RES-19122-2026",
+      "state": "ID",
+      "issuer": "Nampa",
+      "permit_id": "RES-19122-2026",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-15",
+      "project_name": "NEW SFD LT15 BLK14 Franklin Village #5",
+      "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/d63e808c-fc97-446d-add5-e4904af539fb",
+      "named_parties": [
+        {
+          "name": "Richmond American Homes of Idaho INC",
+          "role": "contractor",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/d63e808c-fc97-446d-add5-e4904af539fb",
+          "source_role": "Registered Building Contractor"
+        }
+      ],
+      "address": "17079 N Yorktown Way Nampa ID 83687",
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": "Nampa",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/d63e808c-fc97-446d-add5-e4904af539fb",
+      "field_evidence": {
+        "address": {
+          "source_name": "Nampa Civic Access (issued new dwellings only)",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/d63e808c-fc97-446d-add5-e4904af539fb",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
+    },
+    {
       "key": "ID:NAMPA:RES-19123-2026",
       "state": "ID",
       "issuer": "Nampa",
@@ -1949,6 +1985,42 @@
           "source_name": "City of Nampa Civic Access",
           "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/eebe7c08-68e6-4e96-b781-fd0239b39179",
           "basis": "exact_opportunity_match"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
+    },
+    {
+      "key": "ID:NAMPA:RES-19137-2026",
+      "state": "ID",
+      "issuer": "Nampa",
+      "permit_id": "RES-19137-2026",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-15",
+      "project_name": "NEW SFD LT13 BLK14 FRANKLIN VILLAGE NORTH #5",
+      "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/a8704ed2-f353-4923-94be-641737f70363",
+      "named_parties": [
+        {
+          "name": "Richmond American Homes of Idaho INC",
+          "role": "contractor",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/a8704ed2-f353-4923-94be-641737f70363",
+          "source_role": "Registered Building Contractor"
+        }
+      ],
+      "address": "17103 N Yorktown Way Nampa ID 83687",
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": "Nampa",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/a8704ed2-f353-4923-94be-641737f70363",
+      "field_evidence": {
+        "address": {
+          "source_name": "Nampa Civic Access (issued new dwellings only)",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/a8704ed2-f353-4923-94be-641737f70363",
+          "basis": "source_reported"
         }
       },
       "building_subtype": null,
@@ -2560,6 +2632,42 @@
         "address": {
           "source_name": "Nampa Civic Access (issued new dwellings only)",
           "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/6bc24cab-5534-46f1-a1d4-b85c87a97021",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
+    },
+    {
+      "key": "ID:NAMPA:RES-19173-2026",
+      "state": "ID",
+      "issuer": "Nampa",
+      "permit_id": "RES-19173-2026",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-15",
+      "project_name": "NEW SFD LT03 BLK 02 REFLECTIONS EDGE #1",
+      "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/9a24bf45-3ec5-497f-8d41-84b34d0f5e00",
+      "named_parties": [
+        {
+          "name": "KB Home Idaho LLC",
+          "role": "contractor",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/9a24bf45-3ec5-497f-8d41-84b34d0f5e00",
+          "source_role": "Registered Building Contractor"
+        }
+      ],
+      "address": "4515 E Briscoe Dr Nampa ID 83687",
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": "Nampa",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/9a24bf45-3ec5-497f-8d41-84b34d0f5e00",
+      "field_evidence": {
+        "address": {
+          "source_name": "Nampa Civic Access (issued new dwellings only)",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/9a24bf45-3ec5-497f-8d41-84b34d0f5e00",
           "basis": "source_reported"
         }
       },
