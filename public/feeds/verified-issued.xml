@@ -7,7 +7,7 @@
     <atom:link href="https://destrynielsen-maker.github.io/Idaho_Construction_Intelligence/feeds/verified-issued.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 15 Dec 2026 18:48:29 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 00:59:11 +0000</lastBuildDate>
     <item>
       <title>[20] Nampa: NEW SFD LT15 BLK14 Franklin Village #5 — 17079 N Yorktown Way Nampa ID 83687</title>
       <link>https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/d63e808c-fc97-446d-add5-e4904af539fb</link>
@@ -35,6 +35,27 @@
       <description>Issued | SINGLE_FAMILY | COREY BARTON HOMES INC | 169,490 | Official issue date: 2026-12-15</description>
       <guid isPermaLink="false">ID:BOISE:BLD26-03309</guid>
       <pubDate>Tue, 15 Dec 2026 18:27:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Boise: 11-15 Barnwood #3 — 7216 S SUNFISH WAY, Boise ID 83709</title>
+      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00Y9T&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
+      <description>Issued | SINGLE_FAMILY | COREY BARTON HOMES INC | 162,990 | Official issue date: 2026-12-15</description>
+      <guid isPermaLink="false">ID:BOISE:BLD26-03439</guid>
+      <pubDate>Wed, 16 Dec 2026 00:38:03 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Boise: 1-16 Barnwood #3 — 7131 W STEADING ST, Boise ID 83709</title>
+      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00ZLJ&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
+      <description>Issued | SINGLE_FAMILY | COREY BARTON HOMES INC | 168,990 | Official issue date: 2026-12-15</description>
+      <guid isPermaLink="false">ID:BOISE:BLD26-03600</guid>
+      <pubDate>Wed, 16 Dec 2026 00:38:03 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Boise: 21-5 Barnwood #3 — 7280 W SANDGROUSE ST, Boise ID 83709</title>
+      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00ZX8&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
+      <description>Issued | SINGLE_FAMILY | COREY BARTON HOMES INC | 139,990 | Official issue date: 2026-12-15</description>
+      <guid isPermaLink="false">ID:BOISE:BLD26-03642</guid>
+      <pubDate>Wed, 16 Dec 2026 00:38:03 +0000</pubDate>
     </item>
     <item>
       <title>[35] Boise: Barber Station Shops — 3140 E BARBER VALLEY DR, Boise ID 83716</title>
@@ -1386,27 +1407,6 @@
       <description>Issued | SINGLE_FAMILY | Contractor unknown | 750,000 | Official issue date: 2026-11-24</description>
       <guid isPermaLink="false">ID:GARDEN CITY:BLDFY2027-0015</guid>
       <pubDate>Sat, 12 Dec 2026 06:53:56 +0000</pubDate>
-    </item>
-    <item>
-      <title>[20] Garden City: New single-family building — 451 E LOTUS LN</title>
-      <link>https://storage.googleapis.com/juniper-media-library/464/2026/12/November 2026-1.csv</link>
-      <description>Issued | SINGLE_FAMILY | Contractor unknown | 750,000 | Official issue date: 2026-11-24</description>
-      <guid isPermaLink="false">ID:GARDEN CITY:BLDFY2027-0016</guid>
-      <pubDate>Sat, 12 Dec 2026 06:53:56 +0000</pubDate>
-    </item>
-    <item>
-      <title>[20] Caldwell: NEW SFD - MAPLE HILL #4 — 11290 ROCK FACE LOOP</title>
-      <link>https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/november-2026-building-report.pdf#page=17</link>
-      <description>Issued | SINGLE_FAMILY | KB Home Idaho LLC | 318,333 | Official issue date: 2026-11-24</description>
-      <guid isPermaLink="false">ID:CALDWELL:BR26-001479</guid>
-      <pubDate>Sun, 13 Dec 2026 06:25:57 +0000</pubDate>
-    </item>
-    <item>
-      <title>[45] Post Falls: Office and maintenance facility for the City of Post Falls Water, Operations and Maintenance departments. — 3663 W HARGRAVE AVE, POST FALLS, ID 83854</title>
-      <link>https://controlpanel.opengov.com/transparency-reporting/postfalls/b15707c3-00f4-4ed1-aa25-5198c2f5cae5/4444c4c7-d3a4-43cf-a138-d4fb3278a2a8?savedViewId=bf31103d-9a2d-4d3c-918b-1d17f6e0925a</link>
-      <description>Issued | COMMERCIAL | Contractor unknown | 15,825,000 | Official issue date: 2026-11-23</description>
-      <guid isPermaLink="false">ID:POST FALLS:BLDC-26-91</guid>
-      <pubDate>Fri, 11 Dec 2026 18:55:13 +0000</pubDate>
     </item>
   </channel>
 </rss>
