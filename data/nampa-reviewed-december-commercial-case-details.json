@@ -46,7 +46,14 @@
         {"name": "Intermountain Gas Co.", "source_role": "Tenant"}
       ],
       "scope_of_work": "New commercial building with a 15,100-square-foot office, 5,000 square feet of parts storage, an 11,700-square-foot warehouse and a 4,400-square-foot fabrication shop.",
-      "new_building_square_feet": "36200"
+      "new_building_square_feet": "36200",
+      "related_foundation": {
+        "permit_id": "COM-05642-2026",
+        "issue_date": "2026-11-05",
+        "permit_type": "Commercial - BLD (C) Foundation Only",
+        "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/ae77c56d-9668-4b38-ac88-9827265ab503",
+        "reported_status": "Issued"
+      }
     }
   ]
 }

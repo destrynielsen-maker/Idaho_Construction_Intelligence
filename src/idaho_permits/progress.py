@@ -70,7 +70,8 @@ SOURCE_EVIDENCE_FIELDS = {'BP_ReceivedDate', 'BP_Building_Review_Result', 'BP_Bu
                           'reported_scope_of_work', 'new_building_square_feet', 'total_building_square_feet',
                           'scope_reviewed_at', 'related_design_review_case', 'related_design_review_url',
                           'related_design_review_status', 'related_design_review_attachments',
-                          'related_design_review_decision_date', 'related_design_review_drawing_address'}
+                          'related_design_review_decision_date', 'related_design_review_drawing_address',
+                          'related_foundation_permit', 'related_foundation_issue_date', 'related_foundation_url'}
 DETAIL_FIELDS = ('address', 'units', 'valuation')
 JOBSITE_FIELDS = ('city', 'county', 'jobsite_area', 'geography_source_url')
 FIELD_BASES = {'exact_opportunity_match', 'source_reported'}

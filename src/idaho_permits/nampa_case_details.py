@@ -20,6 +20,8 @@ DECEMBER_CONTROLS = {
     ('COM-05648-2026', DECEMBER_ISSUANCE.isoformat(), 'Commercial New Complete Building With Tenant',
      '/permit/38254853-86dc-4374-8181-05a8a6ca2fd0', 'Issued'),
 }
+INTERMOUNTAIN_FOUNDATION = ('COM-05642-2026', '2026-11-05', 'Commercial - BLD (C) Foundation Only',
+                            f'{SITE}#/permit/ae77c56d-9668-4b38-ac88-9827265ab503', 'Issued')
 RESIDENTIAL_ARCHIVE = Path('data/nampa-reviewed-residential-case-details.json')
 RESIDENTIAL_CASE = ('RES-18865-2026', '2026-12-14', f'{SITE}#/permit/75ff133a-6355-4a63-ba7b-26e47ad7ce77')
 CASE_SOURCE = 'City of Nampa Civic Access permit detail'
@@ -73,6 +75,19 @@ def _design_review_evidence(case, generated):
                           related_design_review_attachments=' · '.join(plan['attachment_labels'])))
 
 
+def _foundation_evidence(case):
+    foundation = case.get('related_foundation')
+    if foundation is None:
+        return {}
+    identity = tuple(foundation[field] for field in
+                     ('permit_id', 'issue_date', 'permit_type', 'source_url', 'reported_status'))
+    if case['permit_id'] != 'COM-05648-2026' or identity != INTERMOUNTAIN_FOUNDATION:
+        raise ValueError('Nampa foundation detail must match the official Intermountain Gas sub-record')
+    return _evidence(dict(related_foundation_permit=foundation['permit_id'],
+                          related_foundation_issue_date=foundation['issue_date'],
+                          related_foundation_url=foundation['source_url']))
+
+
 def _verified_facts(case, reviewed_at, scope_reviewed_at, generated, controls, window):
     number, url = case['permit_id'], case['source_url']
     issue, kind, status = case['issue_date'], case['permit_type'], case['reported_status']
@@ -105,6 +120,7 @@ def _verified_facts(case, reviewed_at, scope_reviewed_at, generated, controls, w
     if scope_reviewed_at is not None:
         evidence.update(_scope_evidence(case, scope_reviewed_at))
     evidence.update(_design_review_evidence(case, generated))
+    evidence.update(_foundation_evidence(case))
     return f'ID:NAMPA:{number}', issue, url, description, details, parties, evidence
 
 

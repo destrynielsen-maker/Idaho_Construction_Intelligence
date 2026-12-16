@@ -57,6 +57,10 @@ class NampaCaseDetailsTest(unittest.TestCase):
         enriched = deepcopy(progress.permits)
         enrich_reviewed_nampa_cases(REPO, progress, reviewed)
         self.assertEqual(progress.permits, enriched)
+        gas = progress.permits['ID:NAMPA:COM-05648-2026']
+        self.assertEqual(gas['source_evidence']['related_foundation_permit'], 'COM-05642-2026')
+        self.assertEqual(gas['source_evidence']['related_foundation_issue_date'], '2026-11-05')
+        self.assertNotIn('ID:NAMPA:COM-05642-2026', progress.permits)
 
     def test_residential_review_enriches_only_the_same_issued_case(self):
         review = '2026-12-15T18:00:00+00:00'

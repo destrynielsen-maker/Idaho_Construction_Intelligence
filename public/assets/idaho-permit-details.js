@@ -116,6 +116,10 @@
     if (relatedReviewUrl && caseFacts.related_design_review_case) {
       documents.push({label: `City design review ${caseFacts.related_design_review_case} · Attachments`, source_url: relatedReviewUrl});
     }
+    const foundationUrl = safe(caseFacts?.related_foundation_url);
+    if (foundationUrl && caseFacts.related_foundation_permit) {
+      documents.push({label: `Foundation-only permit ${caseFacts.related_foundation_permit}`, source_url: foundationUrl});
+    }
     const issuePanel = safe(progress?.source_evidence?.caldwell_report_issue_url);
     if (issuePanel) {
       const contractorPanel = safe(progress.source_evidence.caldwell_report_contractor_units_url);
@@ -176,6 +180,7 @@
           ['Parcel number', caseFacts.parcel_number],
           ['New building area (sq ft)', caseFacts.new_building_square_feet],
           ['Total building area (sq ft)', caseFacts.total_building_square_feet],
+          ['Foundation permit issue date', caseFacts.related_foundation_issue_date],
           ['Design review status', caseFacts.related_design_review_status],
           ['Design review decision date', caseFacts.related_design_review_decision_date],
           ['Opened design review attachments', caseFacts.related_design_review_attachments],
