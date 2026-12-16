@@ -130,6 +130,53 @@ test('Caldwell building details retain the issued report and label the separate 
   assert.equal(links[1].textContent, 'City design review DR25-000023');
 });
 
+test('Eagle weekly issue evidence keeps the report and earlier listing distinct', () => {
+  const key = 'ID:EAGLE:269144', permitNumber = '269144';
+  const b = browser('#permit/' + encodeURIComponent(key));
+  vm.runInNewContext(fs.readFileSync(path.join(__dirname, '../public/assets/idaho-permit-details.js'), 'utf8'),
+    {window: b.window, URL, URLSearchParams});
+  vm.runInNewContext(fs.readFileSync(path.join(__dirname, '../public/assets/idaho-dashboard-records.js'), 'utf8'),
+    {window: b.window, URL, URLSearchParams});
+  const issue = 'https://lf.cityofeagle.org/WebLink/DocView.aspx?id=820819&dbid=0&repo=CityofEagle';
+  const earlier = 'https://portal.iworq.net/EAGLE/permit/600/29911980';
+  const progress = {
+    key, state:'ID', issuer:'Eagle', permit_id:permitNumber, record_kind:'building_permit', stage:'issued',
+    issued_flag:true, issue_date:'2026-12-09', source_url:issue, source_name:'City of Eagle weekly building permit report',
+    progress_evidence_version:'eagle-weekly-report-v1',
+    source_evidence:{pdf_sha256:'1'.repeat(64), permit_subtype:'New Home- Single Family'}, named_parties:[],
+  };
+  const opportunity = {key, state:'ID', jurisdiction:'Eagle', permit_number:permitNumber, source_url:earlier,
+    raw:{listing:{permit_number:permitNumber, detail_url:earlier}}, contractor:'Earlier portal firm'};
+  const details = b.window.IdahoPermitDetails;
+  details.register('opportunity', [opportunity]);
+  details.register('progress', [progress]);
+  const dialog = descendants(b.document.body, 'dialog')[0];
+  const links = descendants(dialog, 'a');
+  assert.deepEqual(links.map(link => [link.textContent, link.href]),
+    [['Open official weekly issuance report', issue], ['Open earlier listing evidence', earlier]]);
+  const clipped = details.details(key);
+  assert.deepEqual(Array.from(clipped.parties), []);
+  assert.ok(clipped.facts.some(([label, value]) => label === 'Contractor in weekly report' && value === null));
+  assert.equal(clipped.collectedRecord.construction_opportunity, opportunity);
+  const data = b.window.IdahoDashboardRecords.datasets({permits:[progress]}, {permits:[opportunity]});
+  assert.equal(data.building[0].contractor, '');
+  assert.equal(data.opportunities[0].contractor, 'Earlier portal firm');
+
+  const contractor = {name:'Report firm', role:'contractor', source_role:'City report Contractor field', source_url:issue};
+  details.register('progress', [{...progress, named_parties:[contractor]}]);
+  const known = details.details(key);
+  assert.deepEqual(Array.from(known.parties, party => [party.name, party.role]), [['Report firm','City report Contractor field']]);
+  details.register('progress', [{...progress, progress_evidence_version:'other-source-v1'}]);
+  assert.equal(details.details(key).evidenceUrl, earlier);
+  const ordinary = b.window.IdahoDashboardRecords.projectLedgerRecord(
+    {...progress, progress_evidence_version:'other-source-v1'}, opportunity);
+  assert.equal(ordinary.contractor, 'Earlier portal firm');
+  const historical = {...progress, source_evidence:{pdf_sha256:'1'.repeat(64)}};
+  details.register('progress', [historical]);
+  assert.equal(details.details(key).evidenceUrl, earlier);
+  assert.equal(b.window.IdahoDashboardRecords.projectLedgerRecord(historical, opportunity).contractor, 'Earlier portal firm');
+});
+
 test('Escape closes details, clears only the permit hash, and restores focus', () => {
   const b = browser('#permit/exact-id');
   b.ui.installDetails(() => ({id: 'exact-id', title: 'Permit', collectedRecord: {id: 'exact-id'}}));

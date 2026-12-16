@@ -47,6 +47,21 @@
     }
   }
 
+  function eagleWeeklyReportUrl(progress) {
+    if (progress?.state !== 'ID' || progress.issuer !== 'Eagle' || progress.record_kind !== 'building_permit'
+      || progress.progress_evidence_version !== 'eagle-weekly-report-v1' || progress.issued_flag !== true
+      || !officialDay(progress.issue_date) || !/^[0-9a-f]{64}$/.test(progress.source_evidence?.pdf_sha256 || '')
+      || !['New Home- Single Family','New Hom e- Single Family'].includes(progress.source_evidence?.permit_subtype)) return null;
+    const href = officialLink(progress.source_url);
+    if (!href) return null;
+    const url = new URL(href);
+    if (url.origin !== 'https://lf.cityofeagle.org' || url.pathname.toLowerCase() !== '/weblink/docview.aspx'
+      || !/^[0-9]+$/.test(url.searchParams.getAll('id').join())
+      || url.searchParams.getAll('dbid').join() !== '0'
+      || url.searchParams.getAll('repo').join() !== 'CityofEagle') return null;
+    return href;
+  }
+
   function knownClassification(value) {
     return classifications.includes(value) && value !== 'UNKNOWN' ? value : '';
   }
@@ -112,7 +127,11 @@
     const useClassification = Object.hasOwn(useClassifications, record.building_subtype)
       ? useClassifications[record.building_subtype] : '';
     const permitType = ledgerType || match?.permit_type || '';
-    const namedParty = contractorFromLedger(record.named_parties);
+    const eagleReport = eagleWeeklyReportUrl(record);
+    const contractorListing = eagleReport ? null : match;
+    const parties = eagleReport ? (record.named_parties || []).filter(party => officialLink(party.source_url) === eagleReport)
+      : record.named_parties;
+    const namedParty = contractorFromLedger(parties);
     const ledgerValue = isBuilding ? reportedValue(record.valuation) : null;
     const opportunityValue = isBuilding ? reportedValue(match?.valuation) : null;
     const valuation = ledgerValue ?? opportunityValue;
@@ -132,11 +151,11 @@
         ? useClassification || knownClassification(record.classification) || classificationFromType(ledgerType)
           || knownClassification(match?.classification) || 'UNKNOWN'
         : 'UNKNOWN',
-      contractor: namedParty?.name || match?.contractor || '',
+      contractor: namedParty?.name || contractorListing?.contractor || '',
       contractor_evidence: namedParty
         ? namedParty.source_role || namedParty.role.replaceAll('_', ' ')
-        : match?.contractor ? options.contractorEvidence?.(match) || '' : '',
-      contractor_source_url: officialLink(namedParty?.source_url || match?.source_url),
+        : contractorListing?.contractor ? options.contractorEvidence?.(contractorListing) || '' : '',
+      contractor_source_url: officialLink(namedParty?.source_url || contractorListing?.source_url),
       units: isBuilding ? reportedUnits(record.units) ?? reportedUnits(match?.units) : null,
       units_origin: isBuilding ? record.field_evidence?.units?.source_name
         || (reportedUnits(record.units) !== null ? record.source_name
@@ -228,7 +247,7 @@
     };
   }
 
-  const model = {datasets, projectLedgerRecord, summarize, buildingUseLabels, workScopeLabels};
+  const model = {datasets, projectLedgerRecord, summarize, buildingUseLabels, workScopeLabels, eagleWeeklyReportUrl};
   if (typeof module === 'object' && module.exports) module.exports = model;
   else root.IdahoDashboardRecords = model;
 })(typeof window === 'object' ? window : globalThis);

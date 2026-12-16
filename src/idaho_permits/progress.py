@@ -28,6 +28,7 @@ from .collectors.nampa_css import (
     residential_work_fields,
 )
 from .collectors.rexburg import AGENDA_URL as REXBURG_AGENDA_URL
+from .collectors.eagle_reports import EXPLICIT_SINGLE_FAMILY_USES, source_link as eagle_report_link
 from .planning_case_evidence import attach_reviewed_planning_case_evidence
 
 DATE_FIELDS = ('received_date', 'review_date', 'issue_date', 'closed_date')
@@ -237,6 +238,12 @@ def _work_fields(row):
             and row['source_url'] == KOOTENAI_PORTAL
             and row['source_evidence'].get('permit_subtype') == KOOTENAI_NEW_DWELLING):
         return {'building_subtype': 'single_family', 'work_scope': 'new_construction'}
+    if (issuer, version) == ('Eagle', 'eagle-weekly-report-v1') and eagle_report_link(row['source_url']):
+        evidence = row['source_evidence']
+        if (row['project_name'] == 'New Home'
+                and evidence.get('permit_type') == 'New single-family dwelling'
+                and evidence.get('permit_subtype') in EXPLICIT_SINGLE_FAMILY_USES):
+            return {'building_subtype': 'single_family', 'work_scope': 'new_construction'}
     if issuer == 'Caldwell' and (
         (version == 'caldwell-reviewed-v1'
          and row['source_url'] in {f'{CALDWELL_REPORT_URL}#page={page}' for page in (1, 16, 17, 18)})

@@ -49,6 +49,7 @@ ACQUISITION_REASONS = (
     "document period does not match directory label",
     "two distinct reports required",
 )
+EXPLICIT_SINGLE_FAMILY_USES = {'New Home- Single Family', 'New Hom e- Single Family'}
 KINDS={
     ("Building Residenti","New Home-","New Home"):"New single-family dwelling",
     ("Building Residentia","New Home-","New Home"):"New single-family dwelling",
@@ -146,6 +147,9 @@ def parse_batch(payload,today=None):
                               party_role="contractor", source_role="City report Contractor field")
         row.update(issued_flag=True, source_evidence={"pdf_sha256": permit.raw["report_sha256"],
                                                      "pdf_page": str(permit.raw["source_page"])})
+        if permit.raw["source_use_class"] in EXPLICIT_SINGLE_FAMILY_USES:
+            row["source_evidence"].update(permit_type=permit.permit_type,
+                                           permit_subtype=permit.raw["source_use_class"])
         if permit.county == "Boise":
             row.update(city="Eagle", county="Boise", jobsite_area="municipal", geography_source_url=BOISE_AVIMOR_PARCEL_URL)
         progress.append(row)

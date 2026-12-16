@@ -64,6 +64,26 @@ class EagleReportAdapterTests(unittest.TestCase):
         first = result.progress[0]
         self.assertEqual((first['issuer'], first['city'], first['county']), ('Eagle', 'Eagle', 'Boise'))
         self.assertIn('RPE26201070590', first['geography_source_url'])
+    def test_explicit_residential_report_adds_scope_without_reclassifying_legacy_rows(self):
+        from idaho_permits.progress import PermitProgress
+
+        new_row = self.payload[0]['records'][0]
+        new_row.update(report_type='Building Residentia', use_class='New Home- Single Family')
+        replay = parse_batch(self.payload, TODAY)
+        ledger = PermitProgress()
+        ledger.observe(replay.progress_source_name, replay.source_url, replay.progress,
+                       '2026-12-16T18:00:00+00:00', complete=replay.progress_complete,
+                       latest_official_record_date=replay.latest_issued_date)
+        for source in replay.progress:
+            row = ledger.permits[f"ID:EAGLE:{source['permit_id']}"]
+            if source['permit_id'] == new_row['permit_number']:
+                self.assertEqual((row['building_subtype'], row['work_scope']),
+                                 ('single_family', 'new_construction'))
+                self.assertEqual(row['source_evidence']['permit_subtype'], 'New Home- Single Family')
+            else:
+                self.assertNotIn('building_subtype', row)
+                self.assertNotIn('work_scope', row)
+
     def test_total_mismatch_is_partial(self):
         self.payload[0].update(printed_total=2,complete=False)
         self.assertEqual(parse_batch(self.payload,TODAY).status,'degraded')
