@@ -7,7 +7,7 @@
     <atom:link href="https://destrynielsen-maker.github.io/Idaho_Construction_Intelligence/feeds/single-family.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 16 Dec 2026 19:31:48 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 19:57:20 +0000</lastBuildDate>
     <item>
       <title>[20] Boise: Samara 7.2 — 9013 W CARMINA ST, Boise ID 83709</title>
       <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00W8X&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
@@ -163,6 +163,13 @@ ONLINE TEMPORARY REFERENCE ID:  202600539 — 22000 TEN DAVIS RD, Parma   836600
       <description>Issued | SINGLE_FAMILY | CBH Homes Inc | Valuation not reported | Official issue date: 2026-12-15</description>
       <guid isPermaLink="false">ID:NAMPA:RES-19205-2026</guid>
       <pubDate>Wed, 16 Dec 2026 17:33:28 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Nampa: NEW SFD LT26 BLK18 SPRING HOLLOW RANCH #5 — 17647 N Veiled Peak Ave Nampa ID 83687</title>
+      <link>https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/d223ee47-6c4a-4a11-beb3-679e489e1780</link>
+      <description>Issued | SINGLE_FAMILY | CBH Homes Inc | Valuation not reported | Official issue date: 2026-12-15</description>
+      <guid isPermaLink="false">ID:NAMPA:RES-19197-2026</guid>
+      <pubDate>Wed, 16 Dec 2026 19:36:30 +0000</pubDate>
     </item>
     <item>
       <title>[15] Nampa: NEW SFD LT32 BLK18 SPRING HOLLOW RANCH #5 — 5422 E Hunt Divide St Nampa ID 83687</title>
@@ -1404,13 +1411,6 @@ NOTE:  Jay Gibbons, Director indicated to have the permit accepted without pavin
       <description>Issued | SINGLE_FAMILY | COREY BARTON HOMES INC | 402,922 | Official issue date: 2026-11-19</description>
       <guid isPermaLink="false">ID:CALDWELL:BR26-001455</guid>
       <pubDate>Sun, 13 Dec 2026 06:25:57 +0000</pubDate>
-    </item>
-    <item>
-      <title>[15] Twin Falls: New single-family building — 546 Full Moon Way</title>
-      <link>https://cityworks.tfid.org/Cityworks/gis/2/1/rest/services/qe/FeatureServer/57/query?where=CaseNumber%20%3D%20%2726-3190%27&amp;outFields=CaObjectId%2CCaseNumber%2CDateIssued%2CIsIssued%2CCaseStatus%2CLocation%2CCaseTypeDesc%2CSubTypeDesc%2CBusCaseDesc%2CCaseName%2CProjectDesc&amp;returnGeometry=false&amp;f=pjson</link>
-      <description>Issued | SINGLE_FAMILY | Contractor unknown | 0 | Official issue date: 2026-11-19</description>
-      <guid isPermaLink="false">ID:TWIN FALLS:26-3190</guid>
-      <pubDate>Thu, 10 Dec 2026 21:19:40 +0000</pubDate>
     </item>
   </channel>
 </rss>
