@@ -3,6 +3,7 @@ from .collectors.bonner_planning_reviewed import LANDING as BONNER_CASE
 from .collectors.elmore_county import LANDING as ELMORE_PLANNING
 from .collectors.idaho_falls import LAYER_URL as IDAHO_FALLS_LAYER
 from .collectors.ketchum import LANDING as KETCHUM_REPORTS
+from .collectors.kootenai_reviewed import PORTAL as KOOTENAI_IMS
 from .collectors.rexburg import LANDING as REXBURG_AGENDAS
 from .collectors.caldwell_reviewed import ARCHIVE_URL as CALDWELL_BUILDING_REPORTS
 from .collectors.fruitland_reviewed import ARCHIVE_URL as FRUITLAND_ARCHIVE
@@ -22,6 +23,7 @@ SOURCES = [
  {'market':'Nampa','grade':'A+','mode':'automated-report','url':'https://www.cityofnampa.us/427/Permit-Reports','use':'Weekly permit activity and commercial review status'},
  {'market':"Coeur d'Alene",'grade':'A+','mode':'automated-pdf','url':'https://building.cdaid.org/Reports/IssuedPermits','use':'City 45-day issued permit report; form submission returns a PDF'},
  {'market':'Kootenai County','grade':'A+','mode':'automated-pdf','url':'https://kcgov.us/Archive/44','use':'Weekly county building permit archive'},
+ {'market':'Kootenai County iMS','grade':'A reviewed issue dates','mode':'manual-review','url':KOOTENAI_IMS,'use':'Six reviewed County-issued new detached homes on December 2 and 14, 2026. Weekly PDF collection is reported separately.'},
  {'market':'Hayden','grade':'A','mode':'automated-pdf','url':'https://www.haydenid.gov/departments/building/index.php','use':'City monthly issued permit reports for explicit new single-family dwellings, townhomes and commercial buildings'},
  {'market':'Boise','grade':'A+ early lead','mode':'automated-gis','url':'https://services1.arcgis.com/WHM6qC35aMtyAAlN/ArcGIS/rest/services/Development_Tracker_Open_Data/FeatureServer/0','use':'Daily active planning/development tracker; early project leads before building permit issuance'},
  {'market':'Boise Issued Building Permits','grade':'A+','mode':'automated-portal','url':'https://permits.cityofboise.org/CitizenAccess/Cap/CapHome.aspx?module=Building','use':'Anonymous City of Boise Accela search for issued 402-404 residential, 502 commercial and 506 multifamily building permits; detail pages provide authoritative issue date, valuation, contractor, units and building area'},
