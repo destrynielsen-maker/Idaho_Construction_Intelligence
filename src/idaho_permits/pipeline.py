@@ -31,7 +31,8 @@ from .collectors.ketchum import ISSUER as KETCHUM, SOURCE as KETCHUM_SOURCE, Ket
 from .collectors.jefferson_county import JeffersonCountyApplicationCollector
 from .collectors.jerome import JeromePermitCollector
 from .collectors.kootenai_county import KootenaiCountyCollector
-from .collectors.kootenai_reviewed import apply_reviewed_kootenai
+from .collectors.kootenai_daily import SOURCE as KOOTENAI_DAILY, KootenaiDailyCollector
+from .collectors.kootenai_reviewed import ISSUER as KOOTENAI, SOURCE as KOOTENAI_REVIEWED, apply_reviewed_kootenai
 from .collectors.mccall import ISSUER as MCCALL, SOURCE as MCCALL_SOURCE, McCallPlanningCollector
 from .collectors.meridian_gis import COLLECTOR as MERIDIAN_GIS_COLLECTOR, SOURCE as MERIDIAN_GIS_SOURCE, MeridianGISCollector
 from .collectors.moscow import MoscowPermitCollector
@@ -104,6 +105,7 @@ SCOPED_PROGRESS_SOURCES = {
     TWIN_FALLS_GIS: (TWIN_FALLS_ISSUER, TWIN_FALLS_GIS_SOURCE),
     POST_FALLS_MONTHLY: (POST_FALLS, POST_FALLS_MONTHLY_SOURCE),
     KETCHUM: (KETCHUM, KETCHUM_SOURCE),
+    KOOTENAI_DAILY: (KOOTENAI, KOOTENAI_DAILY),
     VALLEY_COUNTY: (VALLEY_COUNTY, VALLEY_COUNTY_SOURCE),
     ELMORE_COUNTY: (ELMORE_COUNTY, ELMORE_COUNTY_SOURCE),
     MCCALL: (MCCALL, MCCALL_SOURCE),
@@ -156,6 +158,7 @@ def _verify_progress_only(issuer, result, kind):
 
 COLLECTORS=[BoiseDevelopmentCollector(),BoiseIssuedPermitCollector(),EaglePermitCollector(),CanyonCountyPermitCollector(),CaldwellCompassCollector(),CoeurDAleneCollector(),KootenaiCountyCollector(),PostFallsPermitCollector(),PostFallsMonthlyReportCollector(),MeridianCollector(),MeridianGISCollector(),NampaPermitCollector(),NampaCommercialCollector(),GardenCityPermitCollector(),HaileyPermitCollector(),BlackfootPermitCollector(),MoscowPermitCollector(),BannockCountyPermitCollector(),HaydenPermitCollector(),AdaCountyApplicationCollector(),TwinFallsCityPermitCollector(),TwinFallsCityGISCollector(),JeromePermitCollector(),BinghamCountyPermitCollector(),EmmettApprovalCollector(),JeffersonCountyApplicationCollector(),VictorPlanningCollector(),IdahoFallsPermitCollector(),KetchumApplicationCollector(),ValleyCountyPlanningCollector(),ElmoreCountyPlanningCollector(),McCallPlanningCollector(),RexburgCouncilPlanningCollector(),BonnevillePlanningCollector()]
 COLLECTORS.append(DriggsPlanningCollector())
+COLLECTORS.append(KootenaiDailyCollector())
 COLLECTORS.append(CoeurCaseCollector())
 
 def _site_base_url():
@@ -242,6 +245,14 @@ def run(root: Path):
                     coverage_end = coverage_end or r.latest_issued_date  # legacy latest-date display only
                 try:
                     progress_rows = r.progress
+                    if c.name == KOOTENAI_DAILY:
+                        observed_ids = {row['permit_id'] for row in r.progress}
+                        for previous_row in progress.permits.values():
+                            if (previous_row['source_name'] in {KOOTENAI_DAILY, KOOTENAI_REVIEWED}
+                                    and r.progress_coverage_start <= previous_row['issue_date'] <= r.progress_coverage_end
+                                    and previous_row['permit_id'] not in observed_ids):
+                                raise ValueError('County report omitted a previously verified issue within its date window')
+                        status['latest_official_record_date'] = r.progress_latest_record_date
                     if c.name == KETCHUM:
                         for row in progress_rows:
                             key = f"ID:{issuer.upper()}:{row['permit_id']}"
@@ -250,12 +261,14 @@ def run(root: Path):
                             if (old and old.get('source_name') != progress_source
                                     or prior and prior != row['source_evidence']['application_complete_date']):
                                 raise ValueError('Conflicting Ketchum milestone evidence requires review')
-                    if c.name in {NAMPA_COMMERCIAL_COLLECTOR, MERIDIAN_GIS_COLLECTOR, TWIN_FALLS_GIS,
+                    if c.name in {NAMPA_COMMERCIAL_COLLECTOR, MERIDIAN_GIS_COLLECTOR, TWIN_FALLS_GIS, KOOTENAI_DAILY, KOOTENAI,
                                   POST_FALLS, POST_FALLS_MONTHLY, CDA}:
                         # A narrower issue-date check cannot replace an existing verified source.
                         progress_rows = []
                         for row in r.progress:
                             current = progress.permits.get(f"ID:{issuer.upper()}:{row['permit_id']}", {})
+                            if c.name == KOOTENAI_DAILY and current.get('issue_date') and current['issue_date'] != row['issue_date']:
+                                raise ValueError('County report conflicts with retained issuance evidence')
                             if current.get('source_name') != progress_source and current.get('issue_date'):
                                 if current['issue_date'] != row['issue_date']:
                                     raise ValueError(f'{c.name} case conflicts with retained issue evidence')
