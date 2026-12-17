@@ -96,6 +96,13 @@ jobs:
           PYTHONPATH: src
       - name: Verify published counts, details and official evidence links
         run: node --test tests/test_permit_progress_ui.cjs tests/test_dashboard_records.cjs tests/test_dashboard_projection.cjs tests/test_permit_ui.cjs
+      - name: Verify independent Coeur d’Alene cases and ledger retention
+        if: >-
+          github.event.pull_request.head.repo.full_name == github.repository &&
+          github.head_ref == 'fix/coeur-public-report-http500-retry'
+        env:
+          PYTHONPATH: src
+        run: python tests/test_coeur_cases.py --official
       - name: Verify Idaho dashboard geography and CSV behavior
         if: github.head_ref == 'feat/idaho-county-city-autocomplete'
         run: |
