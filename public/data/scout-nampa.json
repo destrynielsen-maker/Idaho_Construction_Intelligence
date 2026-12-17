@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T18:19:26+00:00",
+  "generated_at": "2026-12-17T20:36:59+00:00",
   "issuer": "Nampa",
   "issue_date_start": "2026-09-19",
   "issue_date_end": "2026-12-17",
@@ -2639,6 +2639,42 @@
           "source_name": "City of Nampa Civic Access",
           "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/1103ae98-9a3b-4a71-afdb-aa272fa2aa3c",
           "basis": "exact_opportunity_match"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:NAMPA:RES-19160-2026",
+      "state": "ID",
+      "issuer": "Nampa",
+      "permit_id": "RES-19160-2026",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-17",
+      "project_name": "NEW SFD LT75 BLK26 YALE PARK ADD",
+      "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/d3588824-07a2-44a4-9f38-4f5028d7a17b",
+      "named_parties": [
+        {
+          "name": "IDAC LLC",
+          "role": "contractor",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/d3588824-07a2-44a4-9f38-4f5028d7a17b",
+          "source_role": "Registered Building Contractor"
+        }
+      ],
+      "address": "78 N Canyon St Nampa ID 83651",
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": "Nampa",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/d3588824-07a2-44a4-9f38-4f5028d7a17b",
+      "field_evidence": {
+        "address": {
+          "source_name": "Nampa Civic Access (issued new dwellings only)",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/d3588824-07a2-44a4-9f38-4f5028d7a17b",
+          "basis": "source_reported"
         }
       },
       "building_subtype": "single_family",

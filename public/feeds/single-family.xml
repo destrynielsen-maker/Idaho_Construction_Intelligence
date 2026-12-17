@@ -7,7 +7,14 @@
     <atom:link href="https://destrynielsen-maker.github.io/Idaho_Construction_Intelligence/feeds/single-family.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 17 Dec 2026 18:41:55 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 20:56:38 +0000</lastBuildDate>
+    <item>
+      <title>[20] Nampa: NEW SFD LT75 BLK26 YALE PARK ADD — 78 N Canyon St Nampa ID 83651</title>
+      <link>https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/d3588824-07a2-44a4-9f38-4f5028d7a17b</link>
+      <description>Issued | SINGLE_FAMILY | IDAC LLC | Valuation not reported | Official issue date: 2026-12-17</description>
+      <guid isPermaLink="false">ID:NAMPA:RES-19160-2026</guid>
+      <pubDate>Thu, 17 Dec 2026 20:36:59 +0000</pubDate>
+    </item>
     <item>
       <title>[20] Boise: Samara 7.2 — 9013 W CARMINA ST, Boise ID 83709</title>
       <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00W8X&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
@@ -1402,13 +1409,6 @@ NOTE:  Jay Gibbons, Director indicated to have the permit accepted without pavin
       <description>Issued | SINGLE_FAMILY | Contractor unknown | 0 | Official issue date: 2026-11-19</description>
       <guid isPermaLink="false">ID:TWIN FALLS:26-3190</guid>
       <pubDate>Thu, 10 Dec 2026 21:19:40 +0000</pubDate>
-    </item>
-    <item>
-      <title>[20] Eagle: New Home — 31026 N Swire Green Way</title>
-      <link>https://portal.iworq.net/EAGLE/permit/600/29959277</link>
-      <description>Issued | SINGLE_FAMILY | AVIMOR DEVELOPMENT LLC | 0 | Official issue date: 2026-12-08</description>
-      <guid isPermaLink="false">ID:EAGLE:269461</guid>
-      <pubDate>Wed, 18 Nov 2026 18:20:11 +0000</pubDate>
     </item>
   </channel>
 </rss>
