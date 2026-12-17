@@ -124,6 +124,7 @@
     if (issuePanel) {
       const contractorPanel = safe(progress.source_evidence.caldwell_report_contractor_units_url);
       const panels = [
+        ['City report · permit type', progress.source_evidence.caldwell_report_type_url],
         ['City report · jobsite address', progress.source_evidence.caldwell_report_address_url],
         ['City report · scope', progress.source_evidence.caldwell_report_description_url],
         [contractorPanel ? 'City report · status and structure' : 'City report · status and contractor', progress.source_status_url],
