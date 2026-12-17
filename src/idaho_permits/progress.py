@@ -18,6 +18,7 @@ from .collectors.caldwell_reviewed import (
     reviewed_secondary_use_and_work,
 )
 from .collectors.canyon_work import classify_canyon_work
+from .collectors.city_issued_roles import VERSION as CITY_ROLE_VERSION, reported_use as city_reported_use
 from .collectors.coeur_history import VERSION as CDA_REVIEWED, reviewed_use as coeur_reviewed_use
 from .collectors.coeur_cases import CASE as CDA_CASE, ISSUER as CDA, PROJECT as CDA_PROJECT, VERSION as CDA_VERSION
 from .collectors.kootenai_daily import VERSION as KOOTENAI_DAILY_VERSION, new_building_use
@@ -241,6 +242,9 @@ def _work_fields(row):
             and CDA_PROJECT.fullmatch(row['project_name'] or '')
             and row['source_evidence'].get('permit_subtype') == 'Single-Family'):
         return {'building_subtype': 'single_family', 'work_scope': 'new_construction'}
+    if version == CITY_ROLE_VERSION and row['issued_flag'] is True and row['issue_date']:
+        if use := city_reported_use(issuer, row['source_url'], row['source_evidence'].get('permit_type')):
+            return {'building_subtype': use, 'work_scope': 'new_construction'}
     if ((issuer, version) == ('Moscow', MOSCOW_VERSION) and row['issued_flag'] is True and row['issue_date']
             and MOSCOW_REPORT.fullmatch(row['source_url'])):
         if use := MOSCOW_WORK.get(row['source_evidence'].get('permit_type')):

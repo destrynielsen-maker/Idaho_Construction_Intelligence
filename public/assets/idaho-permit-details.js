@@ -144,7 +144,7 @@
     for (const party of caseEvidence?.named_parties || []) {
       parties.push({name: party.name, role: party.source_role});
     }
-    const reviewedCityCase = progress?.progress_evidence_version === 'coeur-reviewed-cases-v1';
+    const reviewedCityCase = ['coeur-reviewed-cases-v1', 'city-issued-contractor-v1'].includes(progress?.progress_evidence_version);
     for (const role of eagleReport || reviewedCityCase ? [] : ['contractor', 'owner', 'developer', 'architect']) {
       if (opportunity?.[role] && !parties.some(p => p.name === opportunity[role])) parties.push({name: opportunity[role], role: role === 'contractor' ? labels.contractorEvidence?.(opportunity) || 'Reported contractor' : 'Source-reported ' + role});
     }

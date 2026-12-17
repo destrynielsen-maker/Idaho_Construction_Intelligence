@@ -85,3 +85,25 @@ class HaydenTests(TestCase):
         self.assertEqual(result.progress[0]['stage'], 'issued')
         self.assertEqual(result.progress[0]['issue_date'], '2026-10-09')
         self.assertEqual(result.progress[0]['inspection_status'], 'unknown')
+
+    def test_city_role_requires_unambiguous_company_column_and_source_page(self):
+        from idaho_permits.collectors.city_issued_roles import city_issued_record, reported_use
+        header = ['October 2026 Permits Issued', HEADER, 'Com New Construction']
+        with patch('idaho_permits.collectors.hayden.pdf_layout', return_value=['\n'.join(header+[SHELL])]):
+            permits, _ = self.collector.parse_report(b'%PDF-1.7', MONTH, NOW, REPORT)
+        permit, = permits
+        permit.raw['contractor_role'] = 'City-reported contractor'
+        permit.contractor = 'Example LLC'
+        evidence = city_issued_record(permit)
+        self.assertEqual(evidence['named_parties'], [dict(role='contractor', source_role='Contractor',
+                                                          name='Example LLC', source_url=REPORT+'#page=1')])
+        self.assertEqual(evidence['source_evidence']['pdf_page'], '1')
+        self.assertNotIn('owner', evidence)
+        for name in ('Example LLC Person Name', 'Owner Builder', 'Example LLC / Second LLC',
+                     'Name Only', '555-555-1111 Homes', 'Unknown', 'Owner Construction', None):
+            permit.contractor = name
+            self.assertEqual(city_issued_record(permit)['named_parties'], [])
+        self.assertIsNone(reported_use('Twin Falls County', 'https://www.tfid.org/Archive/ViewFile/Item/1#page=2',
+                                       'Single-family Residential (detached)'))
+        self.assertIsNone(reported_use('Hayden', REPORT+'#page=1', 'Residential Addition'))
+        self.assertIsNone(reported_use('Hayden', REPORT.replace('revize.com', 'example.com')+'#page=1', 'Res Townhome'))

@@ -358,3 +358,14 @@ test('finds the same Maplewood planning record and notice date by both official 
     assert.match(element('rows').innerHTML, /Planning notice date/);
   }
 });
+
+test('monthly City reports do not backfill a withheld contractor with a mixed contact cell', () => {
+  const p = {record_kind:'building_permit', key:'ID:HAYDEN:PB99-0001', issuer:'Hayden', stage:'issued',
+    progress_evidence_version:'city-issued-contractor-v1', named_parties:[]};
+  const candidate = {key:p.key, stage:'PERMITTED', contractor:'Unverified contact'};
+  assert.equal(model.projectLedgerRecord(p,candidate).contractor, '');
+  p.named_parties = [{name:'Example LLC',role:'contractor',source_role:'Contractor'}];
+  assert.equal(model.projectLedgerRecord(p,candidate).contractor, 'Example LLC');
+  assert.equal(model.projectLedgerRecord({...p,progress_evidence_version:null,named_parties:[]},candidate).contractor,
+    'Unverified contact');
+});

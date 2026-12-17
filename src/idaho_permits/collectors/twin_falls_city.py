@@ -2,10 +2,11 @@
 
 from calendar import monthrange
 from datetime import datetime, timedelta
+from hashlib import sha256
 import re
 from urllib.parse import urlsplit
 
-from .issued_progress import issued_progress
+from .city_issued_roles import city_issued_record
 from .monthly_reports import MonthlyReportCollector, month_from_label, pdf_layout, report_date, valuation
 
 
@@ -61,7 +62,7 @@ class TwinFallsCityPermitCollector(MonthlyReportCollector):
 
     def collect(self, today=None):
         result = super().collect(today)
-        result.progress = [issued_progress(permit) for permit in result.permits]
+        result.progress = [city_issued_record(permit) for permit in result.permits]
         result.progress_complete = True
         result.progress_source_name = 'Twin Falls monthly issued detached-dwelling reports'
         return result
@@ -122,4 +123,7 @@ class TwinFallsCityPermitCollector(MonthlyReportCollector):
 
         if remaining_count or not observed:
             raise ValueError('Twin Falls city report is incomplete or has no observed permits')
+        digest = sha256(data).hexdigest()
+        for permit in permits:
+            permit.raw['source_pdf_sha256'] = digest
         return permits, observed
