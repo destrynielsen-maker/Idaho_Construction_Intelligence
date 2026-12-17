@@ -51,8 +51,8 @@ deduplicate by permit key. Recovery is fixture-tested, not live-confirmed.
 
 ### Kootenai County reviewed iMS issue dates
 
-The County's public guest Permit Activity report verifies six new detached homes
-across two separate Date Issued searches on December 2 and December 14, 2026.
+The County's public guest Permit Activity report verifies seven new detached homes
+across three reviewed Date Issued searches on December 2, 14 and 15, 2026.
 The reviewed intake records the original issue dates, row numbers, workbook
 hashes and matched County case links. The workbook supplies the published issue
 date and snapshot status. The linked case may also show a later milestone.
@@ -61,6 +61,22 @@ primary building scope. The weekly County PDF source keeps its own freshness.
 The six reviewed records appear in Permit Progress and its exports.
 [County jurisdiction](https://www.kcgov.us/220/Building) ·
 [Public iMS reports](https://ims.kcgov.us/ims/Reports?cat=Permits)
+
+### Kootenai County daily iMS register
+
+Each normal refresh searches the County's current Pacific date and two prior
+calendar days. The guest Permit Activity export uses Date Issued, Residential
+Building and Commercial Building. Both dependent filters must finish loading
+with Any selected. The native Excel report supplies issue dates, work, jobsite,
+the printed total and type and subtype counts. Individual day searches supply
+the case links only. A missing link for a qualifying row, a restricted response
+or an unreconciled report fails the batch and keeps prior records available.
+
+Permit Progress includes explicitly new detached houses and selected new
+commercial structures with documented office, warehouse or retail scope.
+This window can miss corrections outside three days. The weekly PDF and
+reviewed editions retain their own history and separate source-health rows.
+This collector adds no opportunity or RSS entries.
 
 ### Nampa reviewed residential history
 

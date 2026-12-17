@@ -15,6 +15,7 @@ from .collectors.tetonia_pinnacle_reviewed import COLLECTOR as TETONIA_PINNACLE,
 from .collectors.rexburg import ISSUER as REXBURG
 from .collectors.idaho_falls import SOURCE as IDAHO_FALLS_SOURCE
 from .collectors.ketchum import ISSUER as KETCHUM
+from .collectors.kootenai_daily import SOURCE as KOOTENAI_DAILY
 from .collectors.kootenai_reviewed import COLLECTOR as KOOTENAI_REVIEWED, SOURCE as KOOTENAI_REVIEWED_SOURCE
 from .collectors.mccall import ISSUER as MCCALL
 from .collectors.meridian_gis import COLLECTOR as MERIDIAN_GIS_COLLECTOR
@@ -41,6 +42,7 @@ SOURCES = {
     "Coeur d'Alene": ('coeur-dalene', "Coeur d’Alene", 'issued', {"Coeur d'Alene Issued Permits"}),
     'Kootenai County': ('kootenai-county', 'Kootenai County', 'issued', {'Kootenai County weekly building permit report'}),
     KOOTENAI_REVIEWED: ('kootenai-reviewed-issued', KOOTENAI_REVIEWED_SOURCE, 'issued', set()),
+    KOOTENAI_DAILY: ('kootenai-daily-issued', KOOTENAI_DAILY, 'issued', set()),
     'Hayden': ('hayden', 'Hayden', 'issued', {'City of Hayden issued building permit report'}),
     'Twin Falls': ('twin-falls-city', 'City of Twin Falls', 'issued', {'City of Twin Falls monthly issued building permit report'}),
     TWIN_FALLS_GIS: ('twin-falls-city-gis', 'City of Twin Falls Cityworks', 'issued', {TWIN_FALLS_GIS_SOURCE}),
@@ -87,6 +89,7 @@ COVERAGE = {
     'Caldwell': 'Caldwell · regional development review',
     "Coeur d'Alene": 'City of Coeur d’Alene · building permits',
     'Kootenai County': 'Unincorporated Kootenai County · weekly permit reports',
+    KOOTENAI_DAILY: 'Kootenai County · rolling three-day iMS report for new detached and selected commercial buildings',
     'Hayden': 'City of Hayden · monthly issued new homes, townhomes and commercial buildings',
     'Twin Falls': 'City of Twin Falls · monthly issued detached single-family homes',
     TWIN_FALLS_GIS: 'City of Twin Falls · previous-month primary building permits and current-month open commercial and multifamily permits',
@@ -229,7 +232,9 @@ def reporting_report(statuses, observations, permits, original_ids, previous, no
         partial=state in {'degraded','stale'} and (has_evidence or verified_nampa_empty)
         succeeded=state=='ok' and has_evidence
         if progress_only:
-            if kind == 'application':
+            if name == KOOTENAI_DAILY:
+                report_date = validated(status.get('latest_official_record_date'), today)
+            elif kind == 'application':
                 report_date = validated(status.get('latest_application_date'), today)
             elif kind == 'approval':
                 report_date = validated(status.get('latest_review_date'), today)
