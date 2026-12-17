@@ -17,6 +17,32 @@ CONTROL = 'AX25-1'
 
 
 class DriggsPlanningTest(unittest.TestCase):
+    def test_shared_tributary_detail_needs_both_index_identities(self):
+        annexation = '<p>AX26-2 <a href="/projects/sub26-2">Tributary Master Plan - Phase XV</a></p>'
+        subdivision = '<p>SUB26-2 <a href="/projects/sub26-2">Tributary - North Highland Ph XV</a></p>'
+        groups = {
+            'Annexations': annexation,
+            'Subdivisions': subdivision,
+            'Conditional Use Permits': '<p>CUP25-1-B <a href="/projects/cup25-1-b">Hotel Driggs</a></p>',
+        }
+        catalogue = '<h5>Quasi-Judicial Projects</h5>' + ''.join(
+            f'<h5>{group}</h5>{groups.get(group, "")}' for group in sorted(GROUPS)
+        )
+        cases = read_cases(catalogue)
+        self.assertEqual(cases['AX26-2'], ('Tributary Master Plan - Phase XV', 'Annexations', INDEX))
+        self.assertEqual(cases['SUB26-2'][2], INDEX + 'sub26-2/')
+        self.assertEqual(cases['CUP25-1-B'][2], INDEX + 'cup25-1-b/')
+        for invalid in (
+            catalogue.replace(subdivision, ''),
+            catalogue.replace('North Highland', 'Other'),
+            catalogue.replace('sub26-2', 'sub26-3', 1),
+            catalogue.replace('AX26-2', 'AX26-5'),
+            catalogue.replace(annexation, annexation * 2),
+            catalogue.replace('/projects/sub26-2', 'https://example.org/projects/sub26-2', 1),
+        ):
+            with self.subTest(invalid=invalid), self.assertRaises(ValueError):
+                read_cases(invalid)
+
     def test_index_checks_case_links_and_excludes_county_references(self):
         rows = """<p><strong>SUB22-1</strong> <a href="/projects/sub221">Flats at Teton Peaks</a><br>
         <strong>SUB24-8</strong> <a href="/projects/sub24-8">Quiet Side Park</a> (Teton County)</p>"""
@@ -47,7 +73,11 @@ def hosted():
     first, second = collector.collect(TODAY), collector.collect(TODAY)
     assert first == second
     cases = {row['permit_id']: row for row in first.progress}
-    assert len(cases) == len(first.progress) == 25 and first.progress_complete and not first.permits
+    assert len(cases) == len(first.progress) == 29 and first.progress_complete and not first.permits
+    assert cases['AX26-2']['source_url'] == INDEX
+    assert cases['SUB26-2']['source_url'] == INDEX + 'sub26-2/'
+    assert cases['CUP25-1-B']['source_url'] == INDEX + 'cup25-1-b/'
+    assert {'DR26-4', 'DR26-5'} <= cases.keys()
     assert first.progress_latest_record_date == '2026-12-09' and first.progress_coverage_end is None
     assert 'recommending denial' in cases[CONTROL]['source_status']
     assert 'City Council' in cases[CONTROL]['source_status']
@@ -73,7 +103,7 @@ def hosted():
         assert (data / 'permit-progress.json').read_bytes() == progress
         for feed in (destination / 'public' / 'feeds').glob('*.xml'):
             assert not ElementTree.parse(feed).findall('./channel/item/guid')
-    print('Driggs: 25 official case IDs, selected source status, preserved failure state and no RSS issue entries')
+    print(f'Driggs: {len(cases)} official case IDs, selected source status, preserved failure state and no RSS issue entries')
 
 
 if __name__ == '__main__' and sys.argv[1:] == ['--official']:
