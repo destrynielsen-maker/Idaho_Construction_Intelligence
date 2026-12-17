@@ -100,7 +100,7 @@ COVERAGE = {
     'Kootenai County': 'Unincorporated Kootenai County · weekly permit reports',
     KOOTENAI_DAILY: 'Kootenai County · rolling three-day iMS report for new detached and selected commercial buildings',
     'Hayden': 'City of Hayden · monthly issued new homes, townhomes and commercial buildings',
-    'Twin Falls': 'City of Twin Falls · monthly issued detached single-family homes',
+    'Twin Falls': 'City of Twin Falls · monthly issued detached homes, fourplexes, duplexes and individual townhomes',
     TWIN_FALLS_GIS: 'City of Twin Falls · previous-month primary building permits and current-month open commercial and multifamily permits',
     'Jerome': 'City of Jerome · monthly issued new single-family homes and commercial or industrial buildings',
     'Post Falls': 'City of Post Falls · rolling 90-day building permit window',

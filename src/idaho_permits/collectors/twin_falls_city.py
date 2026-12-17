@@ -1,4 +1,4 @@
-"""Detached dwellings from the City of Twin Falls' issued-permit archive."""
+"""Issued residential permits from the City of Twin Falls' monthly archive."""
 
 from calendar import monthrange
 from datetime import datetime, timedelta
@@ -6,7 +6,10 @@ from hashlib import sha256
 import re
 from urllib.parse import urlsplit
 
-from .city_issued_roles import city_issued_record
+from .city_issued_roles import (
+    TWIN_FALLS_DETACHED as DETACHED, TWIN_FALLS_DUPLEX as DUPLEX, TWIN_FALLS_MONTHLY,
+    TWIN_FALLS_TOWNHOUSE as TOWNHOUSE, city_issued_record, reported_company,
+)
 from .monthly_reports import MonthlyReportCollector, month_from_label, pdf_layout, report_date, valuation
 
 
@@ -19,10 +22,36 @@ SUBTOTAL = re.compile(r'Total # of Permits:\s*(\d+)')
 SITE_VALUE = re.compile(r'^[ \t]*Permit Address:[ \t]*(.+?)[ \t]*Valuation:[ \t]*\$([\d,]+\.\d{2})[ \t]*Fees Paid:', re.M)
 DESCRIPTION = re.compile(r'Description of Work:[ \t]*([^\r\n]+)')
 CONTRACTOR = re.compile(r'Contractor:[ \t]*([^\r\n]*)')
-DETACHED = 'Single-family Residential (detached)'
 DWELLING = re.compile(r'^(?:new\s+)?single[ -]+(?:family[ -]+(?:dwelling|house|residence)|house)\b', re.I)
 EXCLUDED = re.compile(r'\b(?:remodel|addition|repair|replace|alteration|mobile home|manufactured home|ADU|accessory|foundation only)\b', re.I)
 NO_CONTRACTOR = {'owner/builder', 'owner-builder', 'tbd', 'unknown', 'none', 'n/a'}
+FOURPLEX = re.compile(r'new (?:4[ -]?plex|fourplex)', re.I)
+DUPLEX_WORK = re.compile(r'(?:[A-Za-z][A-Za-z0-9 &.-]*[ -])?duplex(?:[ -]phase \d+)?', re.I)
+TOWNHOME_WORK = re.compile(r'([A-Za-z][A-Za-z0-9 &.-]*) \((?:[3-9]|\d{2,}) townhomes\)', re.I)
+NON_BUILDING = re.compile(r'\b(?:parent|master|child|revision|addition|repair|conversion|demolition|'
+                          r'demo|foundation|shell|alteration|permit update|garage|site work|renovation|'
+                          r'trade|electrical|mechanical|plumbing|roof|existing|remodel|reissue|grading)\b', re.I)
+
+
+def _residential_scope(kind, work, block, description):
+    if EXCLUDED.search(work):
+        return None
+    if kind == DETACHED:
+        return ('New single-family building', None, None) if DWELLING.search(work) else None
+    # The right column can continue below the work text, including a standalone Parent marker.
+    column = description.start() - block.rfind('\n', 0, description.start()) - 1
+    if (NON_BUILDING.search(work) or re.search(r'\bParent\b', block, re.I) or
+            any(line[column:].strip() for line in block[description.end():].splitlines()[1:]
+                if not re.fullmatch(r'\s*Page \d+ of \d+\s*', line))):
+        return None
+    if kind == 'Multi-Family' and FOURPLEX.fullmatch(work):
+        return 'New fourplex', 4, work
+    if kind == DUPLEX and DUPLEX_WORK.fullmatch(work):
+        return 'New duplex', 2, work
+    if kind == TOWNHOUSE and (project := TOWNHOME_WORK.fullmatch(work)):
+        # The same project-wide total is printed on every separately addressed permit.
+        return 'New townhome', None, project[1]
+    return None
 
 
 def _source_date(value):
@@ -47,7 +76,7 @@ class TwinFallsCityPermitCollector(MonthlyReportCollector):
     county = 'Twin Falls'
     source_name = 'City of Twin Falls monthly issued building permit report'
     landing_url = 'https://www.tfid.org/Archive/48'
-    scope = 'explicit detached single-family dwellings only'
+    scope = 'detached dwellings, explicit fourplexes, duplexes and individually addressed townhomes'
     crawl_delay = 10
 
     def report_month(self, label, url):
@@ -64,7 +93,7 @@ class TwinFallsCityPermitCollector(MonthlyReportCollector):
         result = super().collect(today)
         result.progress = [city_issued_record(permit) for permit in result.permits]
         result.progress_complete = True
-        result.progress_source_name = 'Twin Falls monthly issued detached-dwelling reports'
+        result.progress_source_name = TWIN_FALLS_MONTHLY
         return result
 
     def parse_report(self, data, period, today, url):
@@ -99,27 +128,37 @@ class TwinFallsCityPermitCollector(MonthlyReportCollector):
                 category = kind
                 remaining_count += 1
                 observed[number] = issued
-                if kind != DETACHED:
+                if kind not in (DETACHED, 'Multi-Family', DUPLEX, TOWNHOUSE):
                     continue
                 following = entries[index + 1].start() if index + 1 < len(entries) else len(page)
                 block = page[entry.end():following]
                 description_field = DESCRIPTION.search(block)
                 if not description_field:
-                    raise ValueError('Detached permit is missing its work description')
+                    raise ValueError('Residential permit is missing its work description')
                 description = ' '.join(description_field[1].split())
-                if not DWELLING.search(description) or EXCLUDED.search(description):
+                scope = _residential_scope(kind, description, block, description_field)
+                if not scope:
                     continue
+                permit_type, units, project = scope
                 site_value = SITE_VALUE.search(block)
                 if not site_value:
-                    raise ValueError('Detached permit is missing its site address or reported valuation')
+                    raise ValueError('Residential permit is missing its site address or reported valuation')
                 address = ' '.join(site_value[1].split())
+                if kind != DETACHED and not re.fullmatch(r'\d+[A-Za-z]? .*[A-Za-z].*', address):
+                    raise ValueError('Residential permit lacks a numbered jobsite')
+                if kind == DUPLEX and not re.match(r'\d+ & \d+ ', address):
+                    continue
+                if kind == TOWNHOUSE and not re.search(r' #[1-9]\d*$', address):
+                    continue
                 contractor = _contractor(block, description_field.start())
+                if kind != DETACHED and not reported_company(contractor):
+                    contractor = None
                 raw = {'application_date': applied.isoformat(), 'work_description': description}
                 if contractor:
                     raw['contractor_role'] = 'City-reported contractor'
-                permits.append(self.make_permit(number, issued, 'New single-family building', address,
+                permits.append(self.make_permit(number, issued, permit_type, address,
                     f'{url}#page={page_number}', kind, city=self.name, contractor=contractor,
-                    valuation=valuation(site_value[2]), raw=raw))
+                    project_name=project, units=units, valuation=valuation(site_value[2]), raw=raw))
 
         if remaining_count or not observed:
             raise ValueError('Twin Falls city report is incomplete or has no observed permits')

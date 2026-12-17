@@ -18,7 +18,9 @@ from .collectors.caldwell_reviewed import (
     reviewed_secondary_use_and_work,
 )
 from .collectors.canyon_work import classify_canyon_work
-from .collectors.city_issued_roles import VERSION as CITY_ROLE_VERSION, reported_use as city_reported_use
+from .collectors.city_issued_roles import (
+    TWIN_FALLS_MONTHLY, VERSION as CITY_ROLE_VERSION, reported_use as city_reported_use,
+)
 from .collectors.coeur_history import VERSION as CDA_REVIEWED, reviewed_use as coeur_reviewed_use
 from .collectors.coeur_cases import CASE as CDA_CASE, ISSUER as CDA, PROJECT as CDA_PROJECT, VERSION as CDA_VERSION
 from .collectors.kootenai_daily import VERSION as KOOTENAI_DAILY_VERSION, new_building_use
@@ -467,6 +469,13 @@ def _refresh_row(old, row, now, *, complete):
     return stored
 
 
+def _stored_source_name(state, issuer, name):
+    # One unchanged City archive. Keep a single refresh history when its label expands.
+    if (state, issuer, name) == ('ID', 'Twin Falls', 'Twin Falls monthly issued detached-dwelling reports'):
+        return TWIN_FALLS_MONTHLY
+    return name
+
+
 class PermitProgress:
     def __init__(self):
         self.permits = {}
@@ -489,7 +498,7 @@ class PermitProgress:
             key = row['key']
             if key != record.get('key') or key in ledger.permits or not isinstance(record.get('changes'), list):
                 raise ValueError('Invalid or duplicate permit progress ledger identity')
-            name = record.get('source_name')
+            name = _stored_source_name(row['state'], row['issuer'], record.get('source_name'))
             first = record.get('first_observed_at')
             if first and _timestamp(first) > stamp:
                 raise ValueError('Permit was first observed after its last observation')
@@ -500,7 +509,7 @@ class PermitProgress:
             if not isinstance(record, dict):
                 raise ValueError('Invalid permit progress ledger source')
             state, issuer = _identity(record.get('state'), record.get('issuer'))
-            name = _text(record.get('source_name'))
+            name = _stored_source_name(state, issuer, _text(record.get('source_name')))
             key = state, issuer.upper(), name
             success = record.get('last_successful_refresh')
             if key in ledger.sources:
