@@ -37,8 +37,7 @@ class TestCdaRecovery(unittest.TestCase):
         valid=response(200,b'%PDF-1.4 fixture','application/pdf')
         with TemporaryDirectory() as tmp, patch.object(pipeline,'COLLECTORS',[c]), \
                 patch(MODULE+'.date',FixedDate), \
-                patch(MODULE+'.sleep'), \
-                patch(MODULE+'.requests.post',side_effect=[response(500,b'error'),response(500,b'error'),valid,valid,valid]), \
+                patch(MODULE+'.requests.post',side_effect=[response(500,b'error'),valid,valid,valid]), \
                 patch(MODULE+'.pdf_text',side_effect=['Unexpected format',good,good]):
             store=Path(tmp)/'data'/'permits.json'; save_permits(store,[prior],'2026-08-22')
             cwd=os.getcwd()

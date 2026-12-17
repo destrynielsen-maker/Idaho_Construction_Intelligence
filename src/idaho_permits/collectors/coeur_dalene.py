@@ -2,7 +2,6 @@ from __future__ import annotations
 
 from datetime import date, datetime, timedelta
 import re
-from time import sleep
 
 import requests
 
@@ -24,7 +23,8 @@ class CoeurDAleneCollector:
     def collect(self, *, today: date | None = None):
         end = today or date.today()
         start = end - timedelta(days=self.window_days - 1)
-        request = dict(
+        response = requests.post(
+            REPORT_URL,
             data={
                 'StartDate': start.strftime('%m/%d/%Y'),
                 'EndDate': end.strftime('%m/%d/%Y'),
@@ -33,22 +33,13 @@ class CoeurDAleneCollector:
             headers=BROWSER_HEADERS,
             allow_redirects=True,
         )
-        response = requests.post(REPORT_URL, **request)
-        retried = response.status_code == 500 and response.url == REPORT_URL
-        if retried:
-            # The public POST generates a report. Allow one identical retry for the observed intermittent HTTP 500.
-            sleep(1)
-            response = requests.post(REPORT_URL, **request)
         window = f'{start.isoformat()} through {end.isoformat()}'
         if 500 <= response.status_code < 600:
-            attempt = ' after one retry' if retried else ''
             raise RuntimeError(
                 f'Official date-range issued-permit endpoint returned HTTP {response.status_code} '
-                f'for {window}{attempt}; no report parsed'
+                f'for {window}; no report parsed'
             )
         response.raise_for_status()
-        if retried and response.url != REPORT_URL:
-            raise RuntimeError(f'City report retry returned an unexpected URL for {window}; no report parsed')
         if not response.content.startswith(b'%PDF-'):
             raise RuntimeError(
                 f'Official date-range issued-permit endpoint did not return a PDF '
@@ -56,11 +47,6 @@ class CoeurDAleneCollector:
             )
 
         text = pdf_text(response.content)
-        headings = {' '.join(line.split()) for line in text.splitlines()}
-        exact_report = ({'Issued Building Permits', 'Issued: Valuation: Type:'} <= headings
-                        and matches_report_period(headings, start, end))
-        if retried and not exact_report:
-            raise RuntimeError(f'City report retry did not verify the requested issue-report period {window}')
         permits = parse(text, REPORT_URL)
         if not permits:
             # No published empty-report marker has been verified. Layout drift and
@@ -78,10 +64,10 @@ class CoeurDAleneCollector:
         )
         if newest:
             note += f'; newest primary building permit issued {newest}'
-        if retried:
-            note += '; verified after one retry of the official HTTP 500 response'
         result = CollectorResult(self.name, REPORT_URL, permits, note)
-        if exact_report:
+        headings = {' '.join(line.split()) for line in text.splitlines()}
+        if ({'Issued Building Permits', 'Issued: Valuation: Type:'} <= headings
+                and matches_report_period(headings, start, end)):
             result.progress = [dict(issued_progress(permit), issued_flag=True, source_status='Issued')
                                for permit in permits]
             result.latest_issued_date = newest

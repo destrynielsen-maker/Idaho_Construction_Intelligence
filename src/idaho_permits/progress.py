@@ -18,6 +18,7 @@ from .collectors.caldwell_reviewed import (
     reviewed_secondary_use_and_work,
 )
 from .collectors.canyon_work import classify_canyon_work
+from .collectors.coeur_cases import CASE as CDA_CASE, ISSUER as CDA, PROJECT as CDA_PROJECT, VERSION as CDA_VERSION
 from .collectors.kootenai_reviewed import (
     ISSUER as KOOTENAI_ISSUER, NEW_DWELLING as KOOTENAI_NEW_DWELLING,
     PORTAL as KOOTENAI_PORTAL, VERSION as KOOTENAI_REVIEWED_VERSION,
@@ -58,6 +59,7 @@ SOURCE_EVIDENCE_FIELDS = {'BP_ReceivedDate', 'BP_Building_Review_Result', 'BP_Bu
                           'application_complete_date', 'site_address', 'BP_SubType', 'BP_Classficiation',
                           'report_date_field', 'reviewed_report_date', 'report_workbook_sha256', 'report_worksheet_row',
                           'permit_subtype',
+                          'assessor_filing_date', 'assessor_index_url',
                           'caldwell_report_type', 'caldwell_report_subtype', 'caldwell_reported_units',
                           'caldwell_reported_square_feet', 'caldwell_original_description',
                           'caldwell_design_review_case', 'caldwell_design_review_url',
@@ -227,6 +229,11 @@ def _work_fields(row):
     if row['state'] != 'ID' or row['record_kind'] != 'building_permit':
         return {}
     issuer, version = row['issuer'], row['progress_evidence_version']
+    if ((issuer, version) == (CDA, CDA_VERSION) and row['issued_flag'] is True and row['issue_date']
+            and row['source_url'] == CDA_CASE + row['permit_id']
+            and CDA_PROJECT.fullmatch(row['project_name'] or '')
+            and row['source_evidence'].get('permit_subtype') == 'Single-Family'):
+        return {'building_subtype': 'single_family', 'work_scope': 'new_construction'}
     if (issuer, version) == ('Canyon County', 'canyon-tracker-v1'):
         evidence = row['source_evidence']
         return classify_canyon_work(row['project_name'], evidence.get('BP_SubType'), evidence.get('BP_Classficiation'))

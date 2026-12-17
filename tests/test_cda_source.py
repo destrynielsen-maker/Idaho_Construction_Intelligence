@@ -4,7 +4,7 @@ from tempfile import TemporaryDirectory
 import unittest
 from unittest.mock import patch
 
-from requests import HTTPError, Response
+from requests import Response
 
 from idaho_permits import pipeline
 from idaho_permits.collectors.coeur_dalene import CoeurDAleneCollector, REPORT_URL
@@ -33,44 +33,11 @@ class FixedDate(date):
 
 class TestCdaPublicSource(unittest.TestCase):
     def test_city_500_is_not_parsed(self):
-        with patch(MODULE + '.requests.post', return_value=response(500, b'<html>Error</html>')) as post, \
-                patch(MODULE + '.sleep') as delay, \
+        with patch(MODULE + '.requests.post', return_value=response(500, b'<html>Error</html>')), \
                 patch(MODULE + '.pdf_text') as pdf:
             with self.assertRaisesRegex(RuntimeError, r'HTTP 500 .*no report parsed'):
                 CoeurDAleneCollector().collect()
-            self.assertEqual(post.call_count, 2)
-            self.assertEqual(post.call_args_list[0], post.call_args_list[1])
-            delay.assert_called_once()
             pdf.assert_not_called()
-
-    def test_single_same_request_recovers_a_verified_report_after_500(self):
-        text = ('Issued Building Permits\nFrom 7/25/2026 to 9/7/2026\n'
-                'Address: 412 W LINDEN AVE Project: DUPLEX W/GARAGE\nIssued: Valuation: Type:\n'
-                '152695-B\nDuplex08/17/2026Example Owner LLC $450,000.00\n')
-        valid = response(200, b'%PDF-1.4 fixture', 'application/pdf')
-        with patch(MODULE + '.requests.post', side_effect=[response(500, b'error'), valid]) as post, \
-                patch(MODULE + '.sleep'), patch(MODULE + '.pdf_text', return_value=text) as pdf:
-            result = CoeurDAleneCollector().collect(today=date(2026, 9, 7))
-        self.assertEqual(post.call_args_list[0], post.call_args_list[1])
-        pdf.assert_called_once_with(valid.content)
-        self.assertTrue(result.progress_complete)
-        self.assertIn('verified after one retry', result.note)
-        self.assertEqual((result.latest_issued_date, result.progress_coverage_end), ('2026-08-17', '2026-09-07'))
-
-    def test_other_errors_and_unverified_retry_responses_leave_the_source_failed(self):
-        for status in (401, 403, 429, 503):
-            with self.subTest(status=status), patch(MODULE + '.requests.post',
-                    return_value=response(status, b'error')) as post, patch(MODULE + '.sleep') as delay:
-                with self.assertRaises((HTTPError, RuntimeError)):
-                    CoeurDAleneCollector().collect()
-                post.assert_called_once()
-                delay.assert_not_called()
-        valid_magic = response(200, b'%PDF-1.4 fixture', 'application/pdf')
-        with patch(MODULE + '.requests.post', side_effect=[response(500, b'error'), valid_magic]) as post, \
-                patch(MODULE + '.sleep'), patch(MODULE + '.pdf_text', return_value='Wrong issue-report date'):
-            with self.assertRaisesRegex(RuntimeError, 'did not verify the requested issue-report period'):
-                CoeurDAleneCollector().collect(today=date(2026, 9, 7))
-            self.assertEqual(post.call_count, 2)
 
     def test_html_200_even_with_pdf_mime_is_not_empty_success(self):
         with patch(MODULE + '.requests.post', return_value=response(200, b'<html>Error</html>', 'application/pdf')), \
@@ -87,7 +54,6 @@ class TestCdaPublicSource(unittest.TestCase):
                             last_seen_at='2026-08-22')
         with TemporaryDirectory() as root, \
                 patch.object(pipeline, 'COLLECTORS', [collector]), \
-                patch(MODULE + '.sleep'), \
                 patch(MODULE + '.requests.post', return_value=response(500, b'<html>Error</html>')):
             root = Path(root)
             store = root / 'data' / 'permits.json'
