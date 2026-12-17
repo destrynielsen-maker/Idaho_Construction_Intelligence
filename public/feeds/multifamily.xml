@@ -7,7 +7,7 @@
     <atom:link href="https://destrynielsen-maker.github.io/Idaho_Construction_Intelligence/feeds/multifamily.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 17 Dec 2026 20:56:38 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 21:20:13 +0000</lastBuildDate>
     <item>
       <title>[45] Boise: 1119 Leadville SFD — 1119 S LEADVILLE AVE, Boise ID 83706</title>
       <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00UL1&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
@@ -667,6 +667,20 @@
       <pubDate>Thu, 26 Nov 2026 09:25:03 +0000</pubDate>
     </item>
     <item>
+      <title>[45] Twin Falls: Federation Point LLC-Duplex-Phase 2 — 145 &amp; 143 Ibex Loop</title>
+      <link>https://www.tfid.org/Archive/ViewFile/Item/3493#page=7</link>
+      <description>Issued | MULTIFAMILY | Elevated Homes LLC | 378,582 | Official issue date: 2026-10-30</description>
+      <guid isPermaLink="false">ID:TWIN FALLS:26-2945</guid>
+      <pubDate>Thu, 17 Dec 2026 20:59:29 +0000</pubDate>
+    </item>
+    <item>
+      <title>[45] Twin Falls: Federation Point LLC-Duplex-Phase 2 — 139 &amp; 137 Ibex Loop</title>
+      <link>https://www.tfid.org/Archive/ViewFile/Item/3493#page=7</link>
+      <description>Issued | MULTIFAMILY | Elevated Homes LLC | 378,582 | Official issue date: 2026-10-30</description>
+      <guid isPermaLink="false">ID:TWIN FALLS:26-2947</guid>
+      <pubDate>Thu, 17 Dec 2026 20:59:29 +0000</pubDate>
+    </item>
+    <item>
       <title>[50] Coeur d'Alene: 5 UNIT TOWNHOUSE — 954 W GROVE WY</title>
       <link>https://building.cdaid.org/Reports/IssuedPermits</link>
       <description>Issued | MULTIFAMILY | BRADY ERIC OAKLAND | 941,059 | Official issue date: 2026-10-23</description>
@@ -961,6 +975,41 @@
       <pubDate>Wed, 23 Sep 2026 04:43:19 +0000</pubDate>
     </item>
     <item>
+      <title>[45] Twin Falls: Artemis — 730 3rd Ave W #2</title>
+      <link>https://www.tfid.org/Archive/ViewFile/Item/3492#page=5</link>
+      <description>Issued | MULTIFAMILY | Grace Construction | 104,530 | Official issue date: 2026-09-22</description>
+      <guid isPermaLink="false">ID:TWIN FALLS:26-1890</guid>
+      <pubDate>Thu, 17 Dec 2026 20:59:29 +0000</pubDate>
+    </item>
+    <item>
+      <title>[45] Twin Falls: Artemis — 730 3rd Ave W #3</title>
+      <link>https://www.tfid.org/Archive/ViewFile/Item/3492#page=5</link>
+      <description>Issued | MULTIFAMILY | Grace Construction | 104,530 | Official issue date: 2026-09-22</description>
+      <guid isPermaLink="false">ID:TWIN FALLS:26-1891</guid>
+      <pubDate>Thu, 17 Dec 2026 20:59:29 +0000</pubDate>
+    </item>
+    <item>
+      <title>[45] Twin Falls: Artemis — 730 3rd Ave W #4</title>
+      <link>https://www.tfid.org/Archive/ViewFile/Item/3492#page=5</link>
+      <description>Issued | MULTIFAMILY | Grace Construction | 104,530 | Official issue date: 2026-09-22</description>
+      <guid isPermaLink="false">ID:TWIN FALLS:26-1892</guid>
+      <pubDate>Thu, 17 Dec 2026 20:59:29 +0000</pubDate>
+    </item>
+    <item>
+      <title>[45] Twin Falls: Artemis — 730 3rd Ave W #5</title>
+      <link>https://www.tfid.org/Archive/ViewFile/Item/3492#page=5</link>
+      <description>Issued | MULTIFAMILY | Grace Construction | 104,530 | Official issue date: 2026-09-22</description>
+      <guid isPermaLink="false">ID:TWIN FALLS:26-1893</guid>
+      <pubDate>Thu, 17 Dec 2026 20:59:29 +0000</pubDate>
+    </item>
+    <item>
+      <title>[45] Twin Falls: Artemis — 730 3rd Ave W #1</title>
+      <link>https://www.tfid.org/Archive/ViewFile/Item/3492#page=5</link>
+      <description>Issued | MULTIFAMILY | Grace Construction | 108,629 | Official issue date: 2026-09-17</description>
+      <guid isPermaLink="false">ID:TWIN FALLS:26-1552</guid>
+      <pubDate>Thu, 17 Dec 2026 20:59:29 +0000</pubDate>
+    </item>
+    <item>
       <title>[52] Boise: MAPLE GROVE APARTMENTS:  CLUBHOUSE — 1770 S MAPLE GROVE RD, Boise ID 83709</title>
       <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=007XA&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
       <description>Issued | MULTIFAMILY | PERRYMAN CONSTRUCTION MANAGEMENT INC | 3,283,462</description>
@@ -1010,6 +1059,76 @@
       <pubDate>Sat, 28 Nov 2026 08:02:55 +0000</pubDate>
     </item>
     <item>
+      <title>[50] Twin Falls: New 4 plex — 185 Ibex Loop</title>
+      <link>https://www.tfid.org/Archive/ViewFile/Item/3492#page=1</link>
+      <description>Issued | MULTIFAMILY | Elevated Homes LLC | 721,633 | Official issue date: 2026-09-09</description>
+      <guid isPermaLink="false">ID:TWIN FALLS:25-2080</guid>
+      <pubDate>Thu, 17 Dec 2026 20:59:29 +0000</pubDate>
+    </item>
+    <item>
+      <title>[50] Twin Falls: New 4 plex — 182 Ibex Loop</title>
+      <link>https://www.tfid.org/Archive/ViewFile/Item/3492#page=1</link>
+      <description>Issued | MULTIFAMILY | Elevated Homes LLC | 721,633 | Official issue date: 2026-09-09</description>
+      <guid isPermaLink="false">ID:TWIN FALLS:25-2178</guid>
+      <pubDate>Thu, 17 Dec 2026 20:59:29 +0000</pubDate>
+    </item>
+    <item>
+      <title>[50] Twin Falls: New 4 plex — 179 Ibex Loop</title>
+      <link>https://www.tfid.org/Archive/ViewFile/Item/3492#page=2</link>
+      <description>Issued | MULTIFAMILY | Elevated Homes LLC | 721,633 | Official issue date: 2026-09-09</description>
+      <guid isPermaLink="false">ID:TWIN FALLS:25-2179</guid>
+      <pubDate>Thu, 17 Dec 2026 20:59:29 +0000</pubDate>
+    </item>
+    <item>
+      <title>[50] Twin Falls: New 4 plex — 174 Ibex Loop</title>
+      <link>https://www.tfid.org/Archive/ViewFile/Item/3492#page=1</link>
+      <description>Issued | MULTIFAMILY | Elevated Homes LLC | 721,633 | Official issue date: 2026-09-09</description>
+      <guid isPermaLink="false">ID:TWIN FALLS:25-2180</guid>
+      <pubDate>Thu, 17 Dec 2026 20:59:29 +0000</pubDate>
+    </item>
+    <item>
+      <title>[50] Twin Falls: New 4 plex — 173 Ibex Loop</title>
+      <link>https://www.tfid.org/Archive/ViewFile/Item/3492#page=1</link>
+      <description>Issued | MULTIFAMILY | Elevated Homes LLC | 721,633 | Official issue date: 2026-09-09</description>
+      <guid isPermaLink="false">ID:TWIN FALLS:25-2181</guid>
+      <pubDate>Thu, 17 Dec 2026 20:59:29 +0000</pubDate>
+    </item>
+    <item>
+      <title>[50] Twin Falls: New 4 plex — 167 Ibex Loop</title>
+      <link>https://www.tfid.org/Archive/ViewFile/Item/3492#page=1</link>
+      <description>Issued | MULTIFAMILY | Elevated Homes LLC | 721,633 | Official issue date: 2026-09-09</description>
+      <guid isPermaLink="false">ID:TWIN FALLS:25-2182</guid>
+      <pubDate>Thu, 17 Dec 2026 20:59:29 +0000</pubDate>
+    </item>
+    <item>
+      <title>[50] Twin Falls: New 4 plex — 166 Ibex Loop</title>
+      <link>https://www.tfid.org/Archive/ViewFile/Item/3492#page=2</link>
+      <description>Issued | MULTIFAMILY | Elevated Homes LLC | 721,633 | Official issue date: 2026-09-09</description>
+      <guid isPermaLink="false">ID:TWIN FALLS:25-2183</guid>
+      <pubDate>Thu, 17 Dec 2026 20:59:29 +0000</pubDate>
+    </item>
+    <item>
+      <title>[50] Twin Falls: New 4 plex — 161 Ibex Loop</title>
+      <link>https://www.tfid.org/Archive/ViewFile/Item/3492#page=2</link>
+      <description>Issued | MULTIFAMILY | Elevated Homes LLC | 721,633 | Official issue date: 2026-09-09</description>
+      <guid isPermaLink="false">ID:TWIN FALLS:25-2184</guid>
+      <pubDate>Thu, 17 Dec 2026 20:59:29 +0000</pubDate>
+    </item>
+    <item>
+      <title>[50] Twin Falls: New 4 plex — 158 Ibex Loop</title>
+      <link>https://www.tfid.org/Archive/ViewFile/Item/3492#page=2</link>
+      <description>Issued | MULTIFAMILY | Elevated Homes LLC | 721,633 | Official issue date: 2026-09-09</description>
+      <guid isPermaLink="false">ID:TWIN FALLS:25-2185</guid>
+      <pubDate>Thu, 17 Dec 2026 20:59:29 +0000</pubDate>
+    </item>
+    <item>
+      <title>[50] Twin Falls: New 4 plex — 150 Ibex Loop</title>
+      <link>https://www.tfid.org/Archive/ViewFile/Item/3492#page=2</link>
+      <description>Issued | MULTIFAMILY | Elevated Homes LLC | 721,633 | Official issue date: 2026-09-09</description>
+      <guid isPermaLink="false">ID:TWIN FALLS:25-2186</guid>
+      <pubDate>Thu, 17 Dec 2026 20:59:29 +0000</pubDate>
+    </item>
+    <item>
       <title>[45] Boise: Jackie Lane - 5-Unit Residential PUD - Unit 101 &amp; 102 — 3528 N JACKIE LN, UNIT 101, BOISE ID 83704</title>
       <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00IW7&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
       <description>Issued | MULTIFAMILY | CR HOMES INC | 453,600</description>
@@ -1022,6 +1141,20 @@
       <description>Issued | MULTIFAMILY | CR HOMES INC | 453,600</description>
       <guid isPermaLink="false">ID:BOISE:BLD26-01788</guid>
       <pubDate>Wed, 09 Sep 2026 20:54:55 +0000</pubDate>
+    </item>
+    <item>
+      <title>[45] Twin Falls: Federation Point Duplex — 155 &amp; 157 Ibex Loop</title>
+      <link>https://www.tfid.org/Archive/ViewFile/Item/3492#page=4</link>
+      <description>Issued | MULTIFAMILY | Elevated Homes LLC | 370,925 | Official issue date: 2026-09-09</description>
+      <guid isPermaLink="false">ID:TWIN FALLS:26-2360</guid>
+      <pubDate>Thu, 17 Dec 2026 20:59:29 +0000</pubDate>
+    </item>
+    <item>
+      <title>[50] Twin Falls: Duplex — 3043 &amp; 3045 4th Ave E</title>
+      <link>https://www.tfid.org/Archive/ViewFile/Item/3492#page=4</link>
+      <description>Issued | MULTIFAMILY | TENSCO INC | 607,340 | Official issue date: 2026-09-08</description>
+      <guid isPermaLink="false">ID:TWIN FALLS:26-1393</guid>
+      <pubDate>Thu, 17 Dec 2026 20:59:29 +0000</pubDate>
     </item>
     <item>
       <title>[45] Nampa: NEW SF TOWNHOUSE LT24 BLK07 MIDDLEBURY NORTH #2 — 15581 N Exeter Way Nampa, Id 83651</title>
@@ -1274,140 +1407,6 @@
       <description>Issued | MULTIFAMILY | DAUM CONSTRUCTION | 667,646 | Official issue date: 2026-08-07</description>
       <guid isPermaLink="false">ID:COEUR D'ALENE:152274-B</guid>
       <pubDate>Fri, 11 Sep 2026 20:22:56 +0000</pubDate>
-    </item>
-    <item>
-      <title>[50] Coeur d'Alene: Townhouse Building B — 2715 N 14TH PL</title>
-      <link>https://building.cdaid.org/Reports/IssuedPermits</link>
-      <description>Issued | MULTIFAMILY | DAUM CONSTRUCTION | 667,646 | Official issue date: 2026-08-07</description>
-      <guid isPermaLink="false">ID:COEUR D'ALENE:152272-B</guid>
-      <pubDate>Fri, 11 Sep 2026 20:22:56 +0000</pubDate>
-    </item>
-    <item>
-      <title>[50] Coeur d'Alene: Townhouse Building A — 2709 N 14TH PL</title>
-      <link>https://building.cdaid.org/Reports/IssuedPermits</link>
-      <description>Issued | MULTIFAMILY | DAUM CONSTRUCTION | 667,646 | Official issue date: 2026-08-07</description>
-      <guid isPermaLink="false">ID:COEUR D'ALENE:152271-B</guid>
-      <pubDate>Fri, 11 Sep 2026 20:22:56 +0000</pubDate>
-    </item>
-    <item>
-      <title>[40] Boise: Rivergate Townhomes Subdivision — 3099 W MOORE ST</title>
-      <link>https://permits.cityofboise.org/CitizenAccess/Cap/GlobalSearchResults.aspx?QueryText=SUB26-00039</link>
-      <description>Planning case | MULTIFAMILY | Contractor unknown | 0</description>
-      <guid isPermaLink="false">ID:BOISE:SUB26-00039</guid>
-      <pubDate>Mon, 24 Aug 2026 21:55:56 +0000</pubDate>
-    </item>
-    <item>
-      <title>[45] Coeur d'Alene: DUPLEX W/GARAGE — 4539 W BRESLIN CIR</title>
-      <link>https://building.cdaid.org/Reports/IssuedPermits</link>
-      <description>Issued | MULTIFAMILY | ARCHITERRA HOMES LLC | 391,600 | Official issue date: 2026-08-04</description>
-      <guid isPermaLink="false">ID:COEUR D'ALENE:151561-B</guid>
-      <pubDate>Fri, 11 Sep 2026 20:22:56 +0000</pubDate>
-    </item>
-    <item>
-      <title>[45] Coeur d'Alene: DUPLEX W/GARAGE — 4490 W SHEDHORN AVE</title>
-      <link>https://building.cdaid.org/Reports/IssuedPermits</link>
-      <description>Issued | MULTIFAMILY | ARCHITERRA HOMES LLC | 372,660 | Official issue date: 2026-08-04</description>
-      <guid isPermaLink="false">ID:COEUR D'ALENE:151560-B</guid>
-      <pubDate>Fri, 11 Sep 2026 20:22:56 +0000</pubDate>
-    </item>
-    <item>
-      <title>[45] Coeur d'Alene: DUPLEX W/GARAGE — 4521 W BRESLIN CIR</title>
-      <link>https://building.cdaid.org/Reports/IssuedPermits</link>
-      <description>Issued | MULTIFAMILY | HVAC DESIGN SERVICES | 372,660 | Official issue date: 2026-08-04</description>
-      <guid isPermaLink="false">ID:COEUR D'ALENE:151559-B</guid>
-      <pubDate>Fri, 11 Sep 2026 20:22:56 +0000</pubDate>
-    </item>
-    <item>
-      <title>[45] Coeur d'Alene: DUPLEX W/GARAGE — 7679 N MOCHA LP</title>
-      <link>https://building.cdaid.org/Reports/IssuedPermits</link>
-      <description>Issued | MULTIFAMILY | HALLMARK HOMES II LLC | 360,000 | Official issue date: 2026-08-04</description>
-      <guid isPermaLink="false">ID:COEUR D'ALENE:151488-B</guid>
-      <pubDate>Fri, 11 Sep 2026 20:22:56 +0000</pubDate>
-    </item>
-    <item>
-      <title>[40] Boise: 608 W FRANKLIN ST - Duplex — 608 W FRANKLIN ST</title>
-      <link>https://permits.cityofboise.org/CitizenAccess/Cap/GlobalSearchResults.aspx?QueryText=PLN26-00548</link>
-      <description>Planning case | MULTIFAMILY | Contractor unknown | 0</description>
-      <guid isPermaLink="false">ID:BOISE:PLN26-00548</guid>
-      <pubDate>Mon, 24 Aug 2026 21:55:56 +0000</pubDate>
-    </item>
-    <item>
-      <title>[40] Boise: 10132 W CLAUDIA RD — 10132 W CLAUDIA RD</title>
-      <link>https://permits.cityofboise.org/CitizenAccess/Cap/GlobalSearchResults.aspx?QueryText=PLN26-00628</link>
-      <description>Planning case | MULTIFAMILY | Contractor unknown | 0</description>
-      <guid isPermaLink="false">ID:BOISE:PLN26-00628</guid>
-      <pubDate>Mon, 24 Aug 2026 21:55:56 +0000</pubDate>
-    </item>
-    <item>
-      <title>[45] Boise: Samantha Sub 6-7 — 3432 W HILL RD, Boise ID 83703</title>
-      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=006P7&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
-      <description>Issued | MULTIFAMILY | COOK BROTHERS CONSTRUCTION INC | 250,000</description>
-      <guid isPermaLink="false">ID:BOISE:BLD26-00598</guid>
-      <pubDate>Wed, 26 Aug 2026 04:55:02 +0000</pubDate>
-    </item>
-    <item>
-      <title>[45] Boise: Samantha Sub 6-7 — 3438 W HILL RD, Boise ID 83703</title>
-      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=006P5&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
-      <description>Issued | MULTIFAMILY | COOK BROTHERS CONSTRUCTION INC | 250,000</description>
-      <guid isPermaLink="false">ID:BOISE:BLD26-00597</guid>
-      <pubDate>Wed, 26 Aug 2026 04:55:02 +0000</pubDate>
-    </item>
-    <item>
-      <title>[50] Boise: 1206 S Leadville Ave - Unit B Townhouse — 1206 S LEADVILLE AVE, Boise ID 83706</title>
-      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00EXK&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
-      <description>Issued | MULTIFAMILY | CHAMNESS CONSTRUCTION AND DESIGN, LLC | 750,000</description>
-      <guid isPermaLink="false">ID:BOISE:BLD26-01427</guid>
-      <pubDate>Wed, 26 Aug 2026 04:55:02 +0000</pubDate>
-    </item>
-    <item>
-      <title>[50] Boise: 1204 S Leadville Ave -Unit A Townhouse — 1204 S LEADVILLE AVE, Boise ID 83706</title>
-      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00EXI&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
-      <description>Issued | MULTIFAMILY | CHAMNESS CONSTRUCTION AND DESIGN, LLC | 750,000</description>
-      <guid isPermaLink="false">ID:BOISE:BLD26-01426</guid>
-      <pubDate>Wed, 26 Aug 2026 04:55:02 +0000</pubDate>
-    </item>
-    <item>
-      <title>[50] Boise: 1202 S Leadville Ave - Unit B Townhome — 1202 S LEADVILLE AVE, Boise ID 83706</title>
-      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00EXE&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
-      <description>Issued | MULTIFAMILY | CHAMNESS CONSTRUCTION AND DESIGN, LLC | 750,000</description>
-      <guid isPermaLink="false">ID:BOISE:BLD26-01425</guid>
-      <pubDate>Wed, 26 Aug 2026 04:55:02 +0000</pubDate>
-    </item>
-    <item>
-      <title>[50] Boise: 725 W Beacon St - Unit A Townhome — 725 W BEACON ST, BOISE ID 83706</title>
-      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00EXC&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
-      <description>Issued | MULTIFAMILY | CHAMNESS CONSTRUCTION AND DESIGN, LLC | 750,000</description>
-      <guid isPermaLink="false">ID:BOISE:BLD26-01424</guid>
-      <pubDate>Wed, 26 Aug 2026 04:55:02 +0000</pubDate>
-    </item>
-    <item>
-      <title>[40] Boise: 3031 N Mountain View Dr — 3031 N MOUNTAIN VIEW DR</title>
-      <link>https://permits.cityofboise.org/CitizenAccess/Cap/GlobalSearchResults.aspx?QueryText=PLN26-00612</link>
-      <description>Planning case | MULTIFAMILY | Contractor unknown | 0</description>
-      <guid isPermaLink="false">ID:BOISE:PLN26-00612</guid>
-      <pubDate>Mon, 24 Aug 2026 21:55:56 +0000</pubDate>
-    </item>
-    <item>
-      <title>[45] Canyon County: NEW SFR W/ ATTACHED GARAGE&#13;
-Charged for multi-family ($825) instead of single family ($1,984) fire impact fee. BO notified builder 10/19/26 that the difference ($1,159) must be paid prior to C of O. See non-standard condition 01. LO — 26598 STEPHEN LN, Parma   836600000</title>
-      <link>https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1</link>
-      <description>Issued | MULTIFAMILY | BIG COUNTRY FENCING | 273,904 | Official issue date: 2026-08-07</description>
-      <guid isPermaLink="false">ID:CANYON COUNTY:BP2026-0532</guid>
-      <pubDate>Mon, 24 Aug 2026 23:58:20 +0000</pubDate>
-    </item>
-    <item>
-      <title>[40] Boise: 1106 S LONGMONT AVE — 1106 S LONGMONT AVE</title>
-      <link>https://permits.cityofboise.org/CitizenAccess/Cap/GlobalSearchResults.aspx?QueryText=PLN26-00557</link>
-      <description>Planning case | MULTIFAMILY | Contractor unknown | 0</description>
-      <guid isPermaLink="false">ID:BOISE:PLN26-00557</guid>
-      <pubDate>Mon, 24 Aug 2026 21:55:56 +0000</pubDate>
-    </item>
-    <item>
-      <title>[40] Boise: HIP Townhomes — 1229 S LINCOLN AVE</title>
-      <link>https://permits.cityofboise.org/CitizenAccess/Cap/GlobalSearchResults.aspx?QueryText=SUB26-00012</link>
-      <description>Planning case | MULTIFAMILY | Contractor unknown | 0</description>
-      <guid isPermaLink="false">ID:BOISE:SUB26-00012</guid>
-      <pubDate>Mon, 24 Aug 2026 21:55:56 +0000</pubDate>
     </item>
   </channel>
 </rss>

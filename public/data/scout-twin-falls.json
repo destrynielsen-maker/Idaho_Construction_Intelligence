@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T20:36:59+00:00",
+  "generated_at": "2026-12-17T20:59:29+00:00",
   "issuer": "Twin Falls",
   "issue_date_start": "2026-09-19",
   "issue_date_end": "2026-12-17",
@@ -93,6 +93,170 @@
       "work_scope": null
     },
     {
+      "key": "ID:TWIN FALLS:26-1890",
+      "state": "ID",
+      "issuer": "Twin Falls",
+      "permit_id": "26-1890",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-09-22",
+      "project_name": "Artemis",
+      "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3492#page=5",
+      "named_parties": [
+        {
+          "name": "Grace Construction",
+          "role": "contractor",
+          "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3492#page=5",
+          "source_role": "Contractor"
+        }
+      ],
+      "address": "730 3rd Ave W #2",
+      "units": null,
+      "valuation": 104529.6,
+      "county": "Twin Falls",
+      "city": "Twin Falls",
+      "jobsite_area": null,
+      "geography_source_url": "https://www.tfid.org/Archive/ViewFile/Item/3492#page=5",
+      "field_evidence": {
+        "address": {
+          "source_name": "Twin Falls monthly issued residential reports",
+          "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3492#page=5",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Twin Falls monthly issued residential reports",
+          "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3492#page=5",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "townhome",
+      "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:TWIN FALLS:26-1891",
+      "state": "ID",
+      "issuer": "Twin Falls",
+      "permit_id": "26-1891",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-09-22",
+      "project_name": "Artemis",
+      "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3492#page=5",
+      "named_parties": [
+        {
+          "name": "Grace Construction",
+          "role": "contractor",
+          "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3492#page=5",
+          "source_role": "Contractor"
+        }
+      ],
+      "address": "730 3rd Ave W #3",
+      "units": null,
+      "valuation": 104529.6,
+      "county": "Twin Falls",
+      "city": "Twin Falls",
+      "jobsite_area": null,
+      "geography_source_url": "https://www.tfid.org/Archive/ViewFile/Item/3492#page=5",
+      "field_evidence": {
+        "address": {
+          "source_name": "Twin Falls monthly issued residential reports",
+          "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3492#page=5",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Twin Falls monthly issued residential reports",
+          "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3492#page=5",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "townhome",
+      "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:TWIN FALLS:26-1892",
+      "state": "ID",
+      "issuer": "Twin Falls",
+      "permit_id": "26-1892",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-09-22",
+      "project_name": "Artemis",
+      "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3492#page=5",
+      "named_parties": [
+        {
+          "name": "Grace Construction",
+          "role": "contractor",
+          "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3492#page=5",
+          "source_role": "Contractor"
+        }
+      ],
+      "address": "730 3rd Ave W #4",
+      "units": null,
+      "valuation": 104529.6,
+      "county": "Twin Falls",
+      "city": "Twin Falls",
+      "jobsite_area": null,
+      "geography_source_url": "https://www.tfid.org/Archive/ViewFile/Item/3492#page=5",
+      "field_evidence": {
+        "address": {
+          "source_name": "Twin Falls monthly issued residential reports",
+          "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3492#page=5",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Twin Falls monthly issued residential reports",
+          "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3492#page=5",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "townhome",
+      "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:TWIN FALLS:26-1893",
+      "state": "ID",
+      "issuer": "Twin Falls",
+      "permit_id": "26-1893",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-09-22",
+      "project_name": "Artemis",
+      "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3492#page=5",
+      "named_parties": [
+        {
+          "name": "Grace Construction",
+          "role": "contractor",
+          "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3492#page=5",
+          "source_role": "Contractor"
+        }
+      ],
+      "address": "730 3rd Ave W #5",
+      "units": null,
+      "valuation": 104529.6,
+      "county": "Twin Falls",
+      "city": "Twin Falls",
+      "jobsite_area": null,
+      "geography_source_url": "https://www.tfid.org/Archive/ViewFile/Item/3492#page=5",
+      "field_evidence": {
+        "address": {
+          "source_name": "Twin Falls monthly issued residential reports",
+          "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3492#page=5",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Twin Falls monthly issued residential reports",
+          "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3492#page=5",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "townhome",
+      "work_scope": "new_construction"
+    },
+    {
       "key": "ID:TWIN FALLS:26-2214",
       "state": "ID",
       "issuer": "Twin Falls",
@@ -149,12 +313,12 @@
       "geography_source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=3",
       "field_evidence": {
         "address": {
-          "source_name": "Twin Falls monthly issued detached-dwelling reports",
+          "source_name": "Twin Falls monthly issued residential reports",
           "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=3",
           "basis": "source_reported"
         },
         "valuation": {
-          "source_name": "Twin Falls monthly issued detached-dwelling reports",
+          "source_name": "Twin Falls monthly issued residential reports",
           "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=3",
           "basis": "source_reported"
         }
@@ -277,12 +441,12 @@
       "geography_source_url": "https://www.tfid.org/Archive/ViewFile/Item/3492#page=7",
       "field_evidence": {
         "address": {
-          "source_name": "Twin Falls monthly issued detached-dwelling reports",
+          "source_name": "Twin Falls monthly issued residential reports",
           "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3492#page=7",
           "basis": "source_reported"
         },
         "valuation": {
-          "source_name": "Twin Falls monthly issued detached-dwelling reports",
+          "source_name": "Twin Falls monthly issued residential reports",
           "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3492#page=7",
           "basis": "source_reported"
         }
@@ -318,12 +482,12 @@
       "geography_source_url": "https://www.tfid.org/Archive/ViewFile/Item/3492#page=7",
       "field_evidence": {
         "address": {
-          "source_name": "Twin Falls monthly issued detached-dwelling reports",
+          "source_name": "Twin Falls monthly issued residential reports",
           "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3492#page=7",
           "basis": "source_reported"
         },
         "valuation": {
-          "source_name": "Twin Falls monthly issued detached-dwelling reports",
+          "source_name": "Twin Falls monthly issued residential reports",
           "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3492#page=7",
           "basis": "source_reported"
         }
@@ -359,12 +523,12 @@
       "geography_source_url": "https://www.tfid.org/Archive/ViewFile/Item/3492#page=7",
       "field_evidence": {
         "address": {
-          "source_name": "Twin Falls monthly issued detached-dwelling reports",
+          "source_name": "Twin Falls monthly issued residential reports",
           "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3492#page=7",
           "basis": "source_reported"
         },
         "valuation": {
-          "source_name": "Twin Falls monthly issued detached-dwelling reports",
+          "source_name": "Twin Falls monthly issued residential reports",
           "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3492#page=7",
           "basis": "source_reported"
         }
@@ -400,12 +564,12 @@
       "geography_source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=3",
       "field_evidence": {
         "address": {
-          "source_name": "Twin Falls monthly issued detached-dwelling reports",
+          "source_name": "Twin Falls monthly issued residential reports",
           "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=3",
           "basis": "source_reported"
         },
         "valuation": {
-          "source_name": "Twin Falls monthly issued detached-dwelling reports",
+          "source_name": "Twin Falls monthly issued residential reports",
           "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=3",
           "basis": "source_reported"
         }
@@ -441,12 +605,12 @@
       "geography_source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=3",
       "field_evidence": {
         "address": {
-          "source_name": "Twin Falls monthly issued detached-dwelling reports",
+          "source_name": "Twin Falls monthly issued residential reports",
           "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=3",
           "basis": "source_reported"
         },
         "valuation": {
-          "source_name": "Twin Falls monthly issued detached-dwelling reports",
+          "source_name": "Twin Falls monthly issued residential reports",
           "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=3",
           "basis": "source_reported"
         }
@@ -482,12 +646,12 @@
       "geography_source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=3",
       "field_evidence": {
         "address": {
-          "source_name": "Twin Falls monthly issued detached-dwelling reports",
+          "source_name": "Twin Falls monthly issued residential reports",
           "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=3",
           "basis": "source_reported"
         },
         "valuation": {
-          "source_name": "Twin Falls monthly issued detached-dwelling reports",
+          "source_name": "Twin Falls monthly issued residential reports",
           "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=3",
           "basis": "source_reported"
         }
@@ -523,12 +687,12 @@
       "geography_source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=3",
       "field_evidence": {
         "address": {
-          "source_name": "Twin Falls monthly issued detached-dwelling reports",
+          "source_name": "Twin Falls monthly issued residential reports",
           "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=3",
           "basis": "source_reported"
         },
         "valuation": {
-          "source_name": "Twin Falls monthly issued detached-dwelling reports",
+          "source_name": "Twin Falls monthly issued residential reports",
           "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=3",
           "basis": "source_reported"
         }
@@ -564,12 +728,12 @@
       "geography_source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=4",
       "field_evidence": {
         "address": {
-          "source_name": "Twin Falls monthly issued detached-dwelling reports",
+          "source_name": "Twin Falls monthly issued residential reports",
           "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=4",
           "basis": "source_reported"
         },
         "valuation": {
-          "source_name": "Twin Falls monthly issued detached-dwelling reports",
+          "source_name": "Twin Falls monthly issued residential reports",
           "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=4",
           "basis": "source_reported"
         }
@@ -605,12 +769,12 @@
       "geography_source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=4",
       "field_evidence": {
         "address": {
-          "source_name": "Twin Falls monthly issued detached-dwelling reports",
+          "source_name": "Twin Falls monthly issued residential reports",
           "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=4",
           "basis": "source_reported"
         },
         "valuation": {
-          "source_name": "Twin Falls monthly issued detached-dwelling reports",
+          "source_name": "Twin Falls monthly issued residential reports",
           "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=4",
           "basis": "source_reported"
         }
@@ -646,12 +810,12 @@
       "geography_source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=4",
       "field_evidence": {
         "address": {
-          "source_name": "Twin Falls monthly issued detached-dwelling reports",
+          "source_name": "Twin Falls monthly issued residential reports",
           "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=4",
           "basis": "source_reported"
         },
         "valuation": {
-          "source_name": "Twin Falls monthly issued detached-dwelling reports",
+          "source_name": "Twin Falls monthly issued residential reports",
           "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=4",
           "basis": "source_reported"
         }
@@ -687,12 +851,12 @@
       "geography_source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=4",
       "field_evidence": {
         "address": {
-          "source_name": "Twin Falls monthly issued detached-dwelling reports",
+          "source_name": "Twin Falls monthly issued residential reports",
           "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=4",
           "basis": "source_reported"
         },
         "valuation": {
-          "source_name": "Twin Falls monthly issued detached-dwelling reports",
+          "source_name": "Twin Falls monthly issued residential reports",
           "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=4",
           "basis": "source_reported"
         }
@@ -728,12 +892,12 @@
       "geography_source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=4",
       "field_evidence": {
         "address": {
-          "source_name": "Twin Falls monthly issued detached-dwelling reports",
+          "source_name": "Twin Falls monthly issued residential reports",
           "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=4",
           "basis": "source_reported"
         },
         "valuation": {
-          "source_name": "Twin Falls monthly issued detached-dwelling reports",
+          "source_name": "Twin Falls monthly issued residential reports",
           "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=4",
           "basis": "source_reported"
         }
@@ -769,12 +933,12 @@
       "geography_source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=4",
       "field_evidence": {
         "address": {
-          "source_name": "Twin Falls monthly issued detached-dwelling reports",
+          "source_name": "Twin Falls monthly issued residential reports",
           "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=4",
           "basis": "source_reported"
         },
         "valuation": {
-          "source_name": "Twin Falls monthly issued detached-dwelling reports",
+          "source_name": "Twin Falls monthly issued residential reports",
           "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=4",
           "basis": "source_reported"
         }
@@ -810,12 +974,12 @@
       "geography_source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=5",
       "field_evidence": {
         "address": {
-          "source_name": "Twin Falls monthly issued detached-dwelling reports",
+          "source_name": "Twin Falls monthly issued residential reports",
           "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=5",
           "basis": "source_reported"
         },
         "valuation": {
-          "source_name": "Twin Falls monthly issued detached-dwelling reports",
+          "source_name": "Twin Falls monthly issued residential reports",
           "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=5",
           "basis": "source_reported"
         }
@@ -851,12 +1015,12 @@
       "geography_source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=5",
       "field_evidence": {
         "address": {
-          "source_name": "Twin Falls monthly issued detached-dwelling reports",
+          "source_name": "Twin Falls monthly issued residential reports",
           "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=5",
           "basis": "source_reported"
         },
         "valuation": {
-          "source_name": "Twin Falls monthly issued detached-dwelling reports",
+          "source_name": "Twin Falls monthly issued residential reports",
           "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=5",
           "basis": "source_reported"
         }
@@ -892,12 +1056,12 @@
       "geography_source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=5",
       "field_evidence": {
         "address": {
-          "source_name": "Twin Falls monthly issued detached-dwelling reports",
+          "source_name": "Twin Falls monthly issued residential reports",
           "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=5",
           "basis": "source_reported"
         },
         "valuation": {
-          "source_name": "Twin Falls monthly issued detached-dwelling reports",
+          "source_name": "Twin Falls monthly issued residential reports",
           "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=5",
           "basis": "source_reported"
         }
@@ -933,12 +1097,12 @@
       "geography_source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=5",
       "field_evidence": {
         "address": {
-          "source_name": "Twin Falls monthly issued detached-dwelling reports",
+          "source_name": "Twin Falls monthly issued residential reports",
           "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=5",
           "basis": "source_reported"
         },
         "valuation": {
-          "source_name": "Twin Falls monthly issued detached-dwelling reports",
+          "source_name": "Twin Falls monthly issued residential reports",
           "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=5",
           "basis": "source_reported"
         }
@@ -974,12 +1138,12 @@
       "geography_source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=5",
       "field_evidence": {
         "address": {
-          "source_name": "Twin Falls monthly issued detached-dwelling reports",
+          "source_name": "Twin Falls monthly issued residential reports",
           "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=5",
           "basis": "source_reported"
         },
         "valuation": {
-          "source_name": "Twin Falls monthly issued detached-dwelling reports",
+          "source_name": "Twin Falls monthly issued residential reports",
           "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=5",
           "basis": "source_reported"
         }
@@ -1044,12 +1208,12 @@
       "geography_source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=6",
       "field_evidence": {
         "address": {
-          "source_name": "Twin Falls monthly issued detached-dwelling reports",
+          "source_name": "Twin Falls monthly issued residential reports",
           "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=6",
           "basis": "source_reported"
         },
         "valuation": {
-          "source_name": "Twin Falls monthly issued detached-dwelling reports",
+          "source_name": "Twin Falls monthly issued residential reports",
           "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=6",
           "basis": "source_reported"
         }
@@ -1085,12 +1249,12 @@
       "geography_source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=6",
       "field_evidence": {
         "address": {
-          "source_name": "Twin Falls monthly issued detached-dwelling reports",
+          "source_name": "Twin Falls monthly issued residential reports",
           "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=6",
           "basis": "source_reported"
         },
         "valuation": {
-          "source_name": "Twin Falls monthly issued detached-dwelling reports",
+          "source_name": "Twin Falls monthly issued residential reports",
           "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=6",
           "basis": "source_reported"
         }
@@ -1126,12 +1290,12 @@
       "geography_source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=6",
       "field_evidence": {
         "address": {
-          "source_name": "Twin Falls monthly issued detached-dwelling reports",
+          "source_name": "Twin Falls monthly issued residential reports",
           "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=6",
           "basis": "source_reported"
         },
         "valuation": {
-          "source_name": "Twin Falls monthly issued detached-dwelling reports",
+          "source_name": "Twin Falls monthly issued residential reports",
           "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=6",
           "basis": "source_reported"
         }
@@ -1167,17 +1331,109 @@
       "geography_source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=6",
       "field_evidence": {
         "address": {
-          "source_name": "Twin Falls monthly issued detached-dwelling reports",
+          "source_name": "Twin Falls monthly issued residential reports",
           "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=6",
           "basis": "source_reported"
         },
         "valuation": {
-          "source_name": "Twin Falls monthly issued detached-dwelling reports",
+          "source_name": "Twin Falls monthly issued residential reports",
           "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=6",
           "basis": "source_reported"
         }
       },
       "building_subtype": "single_family",
+      "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:TWIN FALLS:26-2945",
+      "state": "ID",
+      "issuer": "Twin Falls",
+      "permit_id": "26-2945",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-30",
+      "project_name": "Federation Point LLC-Duplex-Phase 2",
+      "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=7",
+      "named_parties": [
+        {
+          "name": "Elevated Homes LLC",
+          "role": "contractor",
+          "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=7",
+          "source_role": "Contractor"
+        }
+      ],
+      "address": "145 & 143 Ibex Loop",
+      "units": 2,
+      "valuation": 378582.24,
+      "county": "Twin Falls",
+      "city": "Twin Falls",
+      "jobsite_area": null,
+      "geography_source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=7",
+      "field_evidence": {
+        "address": {
+          "source_name": "Twin Falls monthly issued residential reports",
+          "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=7",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "Twin Falls monthly issued residential reports",
+          "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=7",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Twin Falls monthly issued residential reports",
+          "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=7",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "multifamily",
+      "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:TWIN FALLS:26-2947",
+      "state": "ID",
+      "issuer": "Twin Falls",
+      "permit_id": "26-2947",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-30",
+      "project_name": "Federation Point LLC-Duplex-Phase 2",
+      "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=7",
+      "named_parties": [
+        {
+          "name": "Elevated Homes LLC",
+          "role": "contractor",
+          "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=7",
+          "source_role": "Contractor"
+        }
+      ],
+      "address": "139 & 137 Ibex Loop",
+      "units": 2,
+      "valuation": 378582.24,
+      "county": "Twin Falls",
+      "city": "Twin Falls",
+      "jobsite_area": null,
+      "geography_source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=7",
+      "field_evidence": {
+        "address": {
+          "source_name": "Twin Falls monthly issued residential reports",
+          "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=7",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "Twin Falls monthly issued residential reports",
+          "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=7",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Twin Falls monthly issued residential reports",
+          "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=7",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "multifamily",
       "work_scope": "new_construction"
     },
     {
@@ -1527,12 +1783,12 @@
       "geography_source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=6",
       "field_evidence": {
         "address": {
-          "source_name": "Twin Falls monthly issued detached-dwelling reports",
+          "source_name": "Twin Falls monthly issued residential reports",
           "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=6",
           "basis": "source_reported"
         },
         "valuation": {
-          "source_name": "Twin Falls monthly issued detached-dwelling reports",
+          "source_name": "Twin Falls monthly issued residential reports",
           "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=6",
           "basis": "source_reported"
         }
@@ -1561,12 +1817,12 @@
       "geography_source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=6",
       "field_evidence": {
         "address": {
-          "source_name": "Twin Falls monthly issued detached-dwelling reports",
+          "source_name": "Twin Falls monthly issued residential reports",
           "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=6",
           "basis": "source_reported"
         },
         "valuation": {
-          "source_name": "Twin Falls monthly issued detached-dwelling reports",
+          "source_name": "Twin Falls monthly issued residential reports",
           "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=6",
           "basis": "source_reported"
         }
