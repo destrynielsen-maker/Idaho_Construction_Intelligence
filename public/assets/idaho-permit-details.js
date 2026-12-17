@@ -55,6 +55,8 @@
           once('Module') && url.searchParams.get('Module') === 'Building' &&
           ['capID1','capID2','capID3'].every(key => once(key) && /^[a-z0-9]+$/i.test(url.searchParams.get(key) || '') &&
             (!raw[key] || text(raw[key]) === url.searchParams.get(key))))
+        || (issuer === "Coeur d'Alene" && url.hostname === 'building.cdaid.org' && !url.hash &&
+          route === '/permits' && /^\d{5,6}-B$/.test(id) && url.search === '?permitNum=' + id)
         || (issuer === 'Nampa' && url.hostname === 'nampaid-energovpub.tylerhost.net' && !url.search &&
           /^\/apps\/selfservice(?:\/nampaidprod)?\/?$/.test(route) && nativeCase &&
           (!suppliedCase || suppliedCase.toLowerCase() === nativeCase[1].toLowerCase()))
@@ -142,7 +144,8 @@
     for (const party of caseEvidence?.named_parties || []) {
       parties.push({name: party.name, role: party.source_role});
     }
-    for (const role of eagleReport ? [] : ['contractor', 'owner', 'developer', 'architect']) {
+    const reviewedCityCase = progress?.progress_evidence_version === 'coeur-reviewed-cases-v1';
+    for (const role of eagleReport || reviewedCityCase ? [] : ['contractor', 'owner', 'developer', 'architect']) {
       if (opportunity?.[role] && !parties.some(p => p.name === opportunity[role])) parties.push({name: opportunity[role], role: role === 'contractor' ? labels.contractorEvidence?.(opportunity) || 'Reported contractor' : 'Source-reported ' + role});
     }
     return {

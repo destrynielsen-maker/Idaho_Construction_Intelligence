@@ -8,6 +8,7 @@ from .collectors.canyon_progress import LAYER_URL as CANYON_TRACKER, canyon_utc_
 from .collectors.driggs import ISSUER as DRIGGS
 from .collectors.fruitland_reviewed import ISSUER as FRUITLAND, SOURCE as FRUITLAND_SOURCE
 from .collectors.coeur_cases import SOURCE as CDA_CASES
+from .collectors.coeur_history import SOURCE as CDA_HISTORY
 from .collectors.elmore_county import ISSUER as ELMORE_COUNTY
 from .collectors.bonneville import ISSUER as BONNEVILLE
 from .collectors.bonner_planning_reviewed import ISSUER as BONNER
@@ -43,6 +44,7 @@ SOURCES = {
     FRUITLAND: ('fruitland-reviewed-issues', 'City of Fruitland reviewed reports', 'issued', {FRUITLAND_SOURCE}),
     "Coeur d'Alene": ('coeur-dalene', "Coeur d’Alene", 'issued', {"Coeur d'Alene Issued Permits"}),
     CDA_CASES: ('coeur-dalene-issued-cases', CDA_CASES, 'issued', set()),
+    CDA_HISTORY: ('coeur-dalene-reviewed-cases', CDA_HISTORY, 'issued', set()),
     'Kootenai County': ('kootenai-county', 'Kootenai County', 'issued', {'Kootenai County weekly building permit report'}),
     KOOTENAI_REVIEWED: ('kootenai-reviewed-issued', KOOTENAI_REVIEWED_SOURCE, 'issued', set()),
     KOOTENAI_DAILY: ('kootenai-daily-issued', KOOTENAI_DAILY, 'issued', set()),
@@ -203,7 +205,7 @@ def reporting_report(statuses, observations, permits, original_ids, previous, no
         if name not in SOURCES:
             continue
         ident,label,kind,source_names=SOURCES[name]
-        if name in {CALDWELL_REVIEWED, FRUITLAND, BONNER, POST_FALLS_MAPLEWOOD, NAMPA_COMMERCIAL_REVIEWED,
+        if name in {CDA_HISTORY, CALDWELL_REVIEWED, FRUITLAND, BONNER, POST_FALLS_MAPLEWOOD, NAMPA_COMMERCIAL_REVIEWED,
                     NAMPA_RESIDENTIAL_REVIEWED, TETONIA_PINNACLE, CALDWELL_PLANNING, KOOTENAI_REVIEWED,
                     KOOTENAI_HISTORY}:
             date_field = 'latest_planning_date' if kind == 'planning' else 'latest_issued_date'

@@ -103,6 +103,13 @@ jobs:
         env:
           PYTHONPATH: src
         run: python tests/test_coeur_cases.py --official
+      - name: Check all reviewed Coeur d’Alene case IDs, dates and contractor roles
+        if: >-
+          github.event.pull_request.head.repo.full_name == github.repository &&
+          github.head_ref == 'feat/coeur-issued-history'
+        env:
+          PYTHONPATH: src
+        run: python tests/test_coeur_history.py --official
       - name: Verify Idaho dashboard geography and CSV behavior
         if: github.head_ref == 'feat/idaho-county-city-autocomplete'
         run: |

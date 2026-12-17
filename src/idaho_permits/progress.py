@@ -18,6 +18,7 @@ from .collectors.caldwell_reviewed import (
     reviewed_secondary_use_and_work,
 )
 from .collectors.canyon_work import classify_canyon_work
+from .collectors.coeur_history import VERSION as CDA_REVIEWED, reviewed_use as coeur_reviewed_use
 from .collectors.coeur_cases import CASE as CDA_CASE, ISSUER as CDA, PROJECT as CDA_PROJECT, VERSION as CDA_VERSION
 from .collectors.kootenai_daily import VERSION as KOOTENAI_DAILY_VERSION, new_building_use
 from .collectors.kootenai_reviewed import (
@@ -230,6 +231,10 @@ def _work_fields(row):
     if row['state'] != 'ID' or row['record_kind'] != 'building_permit':
         return {}
     issuer, version = row['issuer'], row['progress_evidence_version']
+    if ((issuer, version) == (CDA, CDA_REVIEWED) and row['issued_flag'] is True and row['issue_date']
+            and row['source_url'] == CDA_CASE + row['permit_id']):
+        if use := coeur_reviewed_use(row['source_evidence'].get('permit_subtype'), row['project_name']):
+            return {'building_subtype': use, 'work_scope': 'new_construction'}
     if ((issuer, version) == (CDA, CDA_VERSION) and row['issued_flag'] is True and row['issue_date']
             and row['source_url'] == CDA_CASE + row['permit_id']
             and CDA_PROJECT.fullmatch(row['project_name'] or '')
