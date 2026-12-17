@@ -1,6 +1,7 @@
 """Find City cases in the County Assessor index and verify issuance on City detail pages."""
 
-from datetime import date, datetime, timedelta, timezone
+from collections import Counter
+from datetime import datetime, timedelta, timezone
 import re
 from time import sleep
 from zoneinfo import ZoneInfo
@@ -90,14 +91,22 @@ def _case(number, address, filed, end, prior):
         if field in fields:
             raise ValueError(f'Ambiguous City case field for {number}')
         fields[field] = label.find_next_sibling('div').get_text(strip=True)
-    if (header.get_text(strip=True) != f'Building Permit: {number} (Issued)'
-            or fields['Type'] != 'Building' or fields['Status'] != 'Issued' or fields['Closed Date']
-            or fields['Address'].casefold() != address.casefold() or not PROJECT.fullmatch(fields['Project'])
-            or not re.fullmatch(r'\$[0-9]+\.[0-9]{2}', fields['Valuation'])):
+    status = fields['Status']
+    if (not status or header.get_text(strip=True) != f'Building Permit: {number} ({status})'
+            or fields['Type'] != 'Building' or fields['Address'].casefold() != address.casefold()
+            or not PROJECT.fullmatch(fields['Project'])):
         raise ValueError(f'Unconfirmed City building identity, status or scope for {number}')
+    if prior and prior.address.casefold() != address.casefold():
+        raise ValueError(f'City jobsite conflicts with prior report for {number}')
+    if not fields['Issued Date']:
+        return None, 'unverified issue date'
     issue = datetime.strptime(fields['Issued Date'], '%m/%d/%Y').date()
-    if issue > end:
-        raise ValueError(f'Future City issue for {number}')
+    if issue > end or prior and prior.issued_date != issue.isoformat():
+        raise ValueError(f'Conflicting City issue date for {number}')
+    if status != 'Issued':
+        return None, status if status in {'Closed', 'Void', 'Processing', 'Approved'} else 'unverified status'
+    if fields['Closed Date'] or not re.fullmatch(r'\$[0-9]+\.[0-9]{2}', fields['Valuation']):
+        raise ValueError(f'Conflicting City status or valuation for {number}')
     permit = Permit('ID', ISSUER, number, issue.isoformat(), 'Single-Family', fields['Address'],
                     SOURCE, link, project_name=fields['Project'], status='Issued',
                     valuation=float(fields['Valuation'][1:]))
@@ -106,14 +115,13 @@ def _case(number, address, filed, end, prior):
                                   assessor_filing_date=filed.isoformat(), assessor_index_url=INDEX,
                                   reported_valuation=fields['Valuation'])
     if prior:
-        if (prior.issued_date != permit.issued_date or prior.address.casefold() != address.casefold()
-                or prior.valuation is not None and prior.valuation != permit.valuation):
+        if prior.valuation is not None and prior.valuation != permit.valuation:
             raise ValueError(f'City details conflict with prior report for {number}')
         if (prior.source_url == REPORT_URL and prior.source_name == "Coeur d'Alene Issued Permits"
                 and prior.contractor and PROJECT.fullmatch(prior.project_name or '')):
             row['named_parties'] = [dict(name=prior.contractor, role='contractor',
                                          source_role='Contractor', source_url=REPORT_URL)]
-    return row
+    return row, None
 
 
 class CoeurCaseCollector:
@@ -126,23 +134,30 @@ class CoeurCaseCollector:
         end = today or datetime.now(ZoneInfo('America/Los_Angeles')).date()
         start = end - timedelta(days=119)
         candidates, total, newest = _discover(start, end)
-        rows = []
-        missing = 0
-        for number, (address, filed) in candidates.items():
+        missing = [number for number in candidates if f'ID:{ISSUER.upper()}:{number}' not in retained]
+        # When held cases outnumber the request budget, move to another page each day.
+        pages = (len(missing) + MAX_CASES - 1) // MAX_CASES
+        offset = (end.toordinal() % pages) * MAX_CASES if pages else 0
+        selected = missing[offset:offset + MAX_CASES]
+        rows, held = [], Counter()
+        for position, number in enumerate(selected):
+            address, filed = candidates[number]
             key = f'ID:{ISSUER.upper()}:{number}'
-            if key in retained:
-                continue
-            missing += 1
-            if len(rows) >= MAX_CASES:
-                continue
-            if rows:
+            if position:
                 sleep(1)
-            rows.append(_case(number, address, filed, end, reports.get(key)))
+            row, reason = _case(number, address, filed, end, reports.get(key))
+            if reason:
+                held[reason] += 1
+            else:
+                rows.append(row)
+        remaining = len(missing) - len(selected)
+        excluded = ', '.join(f'{n} {reason}' for reason, n in sorted(held.items())) or 'none'
         note = (f'Partial City coverage. Assessor filings {start} through {end}, {total} primary references, '
                 f'latest filing {newest or "unavailable"}. {len(candidates)} explicit SFD with garage candidates, '
-                f'{len(rows)} newly verified by City Issued Date, {missing - len(rows)} awaiting lookup. '
+                f'{len(rows)} newly verified by City Issued Date, {remaining} awaiting lookup. '
+                f'Held cases: {excluded}. '
                 'Assessor filing dates are discovery only. The City bulk report has separate health.')
         return CollectorResult(self.name, INDEX, [], note, status='degraded', progress=rows,
-                               progress_complete=missing == len(rows), progress_source_name=SOURCE,
+                               progress_complete=remaining == 0, progress_source_name=SOURCE,
                                latest_issued_date=max((row['issue_date'] for row in rows), default=None),
                                progress_latest_record_date=newest.isoformat() if newest else None)

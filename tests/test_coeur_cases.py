@@ -1,7 +1,7 @@
 """CDA Assessor index controls. Use --official only in the isolated acceptance job."""
 
 import csv
-from datetime import date
+from datetime import date, datetime, timezone
 import json
 from pathlib import Path
 import shutil
@@ -64,11 +64,42 @@ class TestCoeurCases(unittest.TestCase):
             with patch.object(cases, '_query', side_effect=pages), self.assertRaises(ValueError):
                 cases._discover(date(2026, 8, 19), TODAY)
         for mismatch in (DETAIL.replace(NUMBER, '153388-B'), DETAIL.replace('Issued', 'Approved'),
-                         DETAIL.replace('10/9/2026', ''), DETAIL.replace(ADDRESS, 'OTHER JOBSITE'),
+                         DETAIL.replace('10/9/2026', 'invalid'), DETAIL.replace(ADDRESS, 'OTHER JOBSITE'),
                          DETAIL.replace('SFD W/GARAGE', 'REMODEL SFD W/GARAGE')):
             with patch.object(cases, '_get', return_value=SimpleNamespace(content=mismatch.encode())), \
                     self.assertRaises(ValueError):
                 cases._case(NUMBER, ADDRESS, TODAY, TODAY, None)
+
+    def test_verified_exclusions_do_not_block_newer_issued_cases(self):
+        later = datetime(2026, 12, 17, tzinfo=timezone.utc)
+        recent = candidate('154000-B', row_id=11)
+        recent['attributes']['filing_date'] = int(later.timestamp()*1000)
+        pages = [{'count': 2}, {'features': [candidate(), recent]}, {'count': 2}]
+        valid = DETAIL.replace(NUMBER, '154000-B').replace('10/9/2026', '12/16/2026')
+        closed = DETAIL.replace('(Issued)', '(Closed)').replace('>Issued<', '>Closed<')
+        pending = DETAIL.replace('(Issued)', '(Processing)').replace('>Issued<', '>Processing<')
+        for excluded in (closed, pending, DETAIL.replace('10/9/2026', '')):
+            replies = [SimpleNamespace(content=page.encode()) for page in (excluded, valid)]
+            with patch.object(cases, '_query', side_effect=pages) as query, \
+                    patch.object(cases, '_get', side_effect=replies), patch.object(cases, 'sleep'):
+                result = cases.CoeurCaseCollector().collect(retained={}, reports={}, today=later.date())
+            self.assertIn("filing_date < DATE '2026-12-18'", query.call_args.args[0])
+            self.assertEqual(result.progress_latest_record_date, '2026-12-17')
+            self.assertEqual(result.latest_issued_date, '2026-12-16')
+            self.assertIn('Held cases: 1', result.note)
+            self.assertEqual([row['permit_id'] for row in result.progress], ['154000-B'])
+
+    def test_held_cases_cannot_starve_the_next_page(self):
+        observed = set()
+        candidates = {number:(ADDRESS,TODAY) for number in ('154000-B','154001-B')}
+        with patch.object(cases, 'MAX_CASES', 1), \
+                patch.object(cases, '_discover', return_value=(candidates,2,TODAY)), \
+                patch.object(cases, '_case', return_value=(None,'Closed')) as lookup:
+            for day in (TODAY,date(2026,12,17)):
+                result = cases.CoeurCaseCollector().collect(retained={}, reports={}, today=day)
+                observed.add(lookup.call_args.args[0])
+                self.assertFalse(result.progress_complete)
+        self.assertEqual(observed, candidates.keys())
 
     def test_no_further_requests_after_access_error(self):
         for status in (302, 403, 429, 500):
@@ -119,9 +150,19 @@ def official():
             assert exported == expected
         replay, = pipeline.run(root)['sources']
         assert replay['status'] == 'degraded' and replay['records_seen'] == 0 and read() == rows
+        health = json.loads((root / 'public/data/sources.json').read_bytes())['source_health']
+        case_health, = [item for item in health if item['source_name'] == cases.SOURCE]
+        assert case_health['status'] == 'partial' and case_health['last_successful_refresh']
+        assert case_health['latest_qualifying_issued_permit_date'] == '2026-10-09'
+        assert case_health['latest_official_record_date'] >= '2026-11-30'
         with patch.object(cases, '_get', side_effect=RuntimeError('HTTP 500')):
             failure, = pipeline.run(root)['sources']
         assert failure['status'] == 'error' and read() == rows
+        health = json.loads((root / 'public/data/sources.json').read_bytes())['source_health']
+        failed, = [item for item in health if item['source_name'] == cases.SOURCE]
+        assert failed['status'] == 'failed'
+        for field in ('last_successful_refresh','latest_official_record_date','latest_qualifying_issued_permit_date'):
+            assert failed[field] == case_health[field]
         print('Verified', len(additions), 'historical City issues. Repeated lookup and failed refresh preserved',
               len(rows), 'ledger records.')
 
