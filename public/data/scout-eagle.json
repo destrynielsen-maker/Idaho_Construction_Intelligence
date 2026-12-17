@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T12:23:14+00:00",
+  "generated_at": "2026-12-17T00:34:45+00:00",
   "issuer": "Eagle",
   "issue_date_start": "2026-09-18",
   "issue_date_end": "2026-12-16",
@@ -831,6 +831,47 @@
       "work_scope": null
     },
     {
+      "key": "ID:EAGLE:268526",
+      "state": "ID",
+      "issuer": "Eagle",
+      "permit_id": "268526",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-10",
+      "project_name": "New Home",
+      "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=820819&dbid=0&repo=CityofEagle",
+      "named_parties": [
+        {
+          "name": "KW Homes Inc",
+          "role": "contractor",
+          "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=820819&dbid=0&repo=CityofEagle",
+          "source_role": "City report Contractor field"
+        }
+      ],
+      "address": "7237 W BUCKLAND DR",
+      "units": null,
+      "valuation": 795559,
+      "county": "Ada",
+      "city": "Eagle",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://portal.iworq.net/EAGLE/permit/600/29824031",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Eagle weekly building permit report",
+          "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=820819&dbid=0&repo=CityofEagle",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Eagle weekly building permit report",
+          "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=820819&dbid=0&repo=CityofEagle",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
+    },
+    {
       "key": "ID:EAGLE:268583",
       "state": "ID",
       "issuer": "Eagle",
@@ -942,6 +983,47 @@
       },
       "building_subtype": null,
       "work_scope": null
+    },
+    {
+      "key": "ID:EAGLE:268693",
+      "state": "ID",
+      "issuer": "Eagle",
+      "permit_id": "268693",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-11",
+      "project_name": "New Home",
+      "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=820819&dbid=0&repo=CityofEagle",
+      "named_parties": [
+        {
+          "name": "TOLL BROTHERS",
+          "role": "contractor",
+          "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=820819&dbid=0&repo=CityofEagle",
+          "source_role": "City report Contractor field"
+        }
+      ],
+      "address": "7008 W CRISTOBAL DR",
+      "units": null,
+      "valuation": 585073,
+      "county": "Ada",
+      "city": "Eagle",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://portal.iworq.net/EAGLE/permit/600/29842729",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Eagle weekly building permit report",
+          "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=820819&dbid=0&repo=CityofEagle",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Eagle weekly building permit report",
+          "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=820819&dbid=0&repo=CityofEagle",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:EAGLE:268697",
@@ -1493,6 +1575,163 @@
       "work_scope": null
     },
     {
+      "key": "ID:EAGLE:269144",
+      "state": "ID",
+      "issuer": "Eagle",
+      "permit_id": "269144",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-09",
+      "project_name": "New Home",
+      "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=820819&dbid=0&repo=CityofEagle",
+      "named_parties": [],
+      "address": "6588 W SOLLAS DR",
+      "units": null,
+      "valuation": 450281,
+      "county": "Ada",
+      "city": "Eagle",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://portal.iworq.net/EAGLE/permit/600/29911980",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Eagle weekly building permit report",
+          "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=820819&dbid=0&repo=CityofEagle",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Eagle weekly building permit report",
+          "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=820819&dbid=0&repo=CityofEagle",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:EAGLE:269156",
+      "state": "ID",
+      "issuer": "Eagle",
+      "permit_id": "269156",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-11",
+      "project_name": "New Home",
+      "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=820819&dbid=0&repo=CityofEagle",
+      "named_parties": [
+        {
+          "name": "Core Building Company",
+          "role": "contractor",
+          "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=820819&dbid=0&repo=CityofEagle",
+          "source_role": "City report Contractor field"
+        }
+      ],
+      "address": "1610 W DEADWOOD ST",
+      "units": null,
+      "valuation": 571710,
+      "county": "Ada",
+      "city": "Eagle",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://portal.iworq.net/EAGLE/permit/600/29913053",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Eagle weekly building permit report",
+          "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=820819&dbid=0&repo=CityofEagle",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Eagle weekly building permit report",
+          "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=820819&dbid=0&repo=CityofEagle",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:EAGLE:269160",
+      "state": "ID",
+      "issuer": "Eagle",
+      "permit_id": "269160",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-11",
+      "project_name": "New Home",
+      "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=820819&dbid=0&repo=CityofEagle",
+      "named_parties": [
+        {
+          "name": "TOLL BROTHERS",
+          "role": "contractor",
+          "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=820819&dbid=0&repo=CityofEagle",
+          "source_role": "City report Contractor field"
+        }
+      ],
+      "address": "6678 W VELINO CT",
+      "units": null,
+      "valuation": 664769,
+      "county": "Ada",
+      "city": "Eagle",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://portal.iworq.net/EAGLE/permit/600/29913174",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Eagle weekly building permit report",
+          "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=820819&dbid=0&repo=CityofEagle",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Eagle weekly building permit report",
+          "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=820819&dbid=0&repo=CityofEagle",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:EAGLE:269166",
+      "state": "ID",
+      "issuer": "Eagle",
+      "permit_id": "269166",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-11",
+      "project_name": "New Home",
+      "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=820819&dbid=0&repo=CityofEagle",
+      "named_parties": [
+        {
+          "name": "TOLL BROTHERS",
+          "role": "contractor",
+          "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=820819&dbid=0&repo=CityofEagle",
+          "source_role": "City report Contractor field"
+        }
+      ],
+      "address": "7030 W CRISTOBAL DR",
+      "units": null,
+      "valuation": 420327,
+      "county": "Ada",
+      "city": "Eagle",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://portal.iworq.net/EAGLE/permit/600/29913756",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Eagle weekly building permit report",
+          "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=820819&dbid=0&repo=CityofEagle",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Eagle weekly building permit report",
+          "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=820819&dbid=0&repo=CityofEagle",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
+    },
+    {
       "key": "ID:EAGLE:269287",
       "state": "ID",
       "issuer": "Eagle",
@@ -1534,6 +1773,129 @@
       "work_scope": null
     },
     {
+      "key": "ID:EAGLE:269327",
+      "state": "ID",
+      "issuer": "Eagle",
+      "permit_id": "269327",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-11",
+      "project_name": "New Home",
+      "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=820819&dbid=0&repo=CityofEagle",
+      "named_parties": [
+        {
+          "name": "TOLL BROTHERS",
+          "role": "contractor",
+          "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=820819&dbid=0&repo=CityofEagle",
+          "source_role": "City report Contractor field"
+        }
+      ],
+      "address": "1864 N CAWOOD WAY",
+      "units": null,
+      "valuation": 599303,
+      "county": "Ada",
+      "city": "Eagle",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://portal.iworq.net/EAGLE/permit/600/29948871",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Eagle weekly building permit report",
+          "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=820819&dbid=0&repo=CityofEagle",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Eagle weekly building permit report",
+          "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=820819&dbid=0&repo=CityofEagle",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:EAGLE:269382",
+      "state": "ID",
+      "issuer": "Eagle",
+      "permit_id": "269382",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-10",
+      "project_name": "New Home",
+      "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=820819&dbid=0&repo=CityofEagle",
+      "named_parties": [
+        {
+          "name": "Asbury Homes",
+          "role": "contractor",
+          "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=820819&dbid=0&repo=CityofEagle",
+          "source_role": "City report Contractor field"
+        }
+      ],
+      "address": "2156 N BUHRSTONE AVE",
+      "units": null,
+      "valuation": 579306,
+      "county": "Ada",
+      "city": "Eagle",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://portal.iworq.net/EAGLE/permit/600/29952433",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Eagle weekly building permit report",
+          "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=820819&dbid=0&repo=CityofEagle",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Eagle weekly building permit report",
+          "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=820819&dbid=0&repo=CityofEagle",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:EAGLE:269461",
+      "state": "ID",
+      "issuer": "Eagle",
+      "permit_id": "269461",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-08",
+      "project_name": "New Home",
+      "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=820819&dbid=0&repo=CityofEagle",
+      "named_parties": [
+        {
+          "name": "Avimor Development",
+          "role": "contractor",
+          "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=820819&dbid=0&repo=CityofEagle",
+          "source_role": "City report Contractor field"
+        }
+      ],
+      "address": "31026 N Swire Green Way",
+      "units": null,
+      "valuation": 589197,
+      "county": "Boise",
+      "city": "Eagle",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://services1.arcgis.com/CNPdEkvnGl65jCX8/arcgis/rest/services/Public_Idaho_Parcels_/FeatureServer/7/query?where=PARCEL_ID%20IN%20%28%27RPE26201070590%27%2C%27RPE%2026201070590%27%29&outFields=PARCEL_ID%2CCounty%2CSITE_CITY&returnGeometry=false&f=pjson",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Eagle weekly building permit report",
+          "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=820819&dbid=0&repo=CityofEagle",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Eagle weekly building permit report",
+          "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=820819&dbid=0&repo=CityofEagle",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
+    },
+    {
       "key": "ID:EAGLE:269468",
       "state": "ID",
       "issuer": "Eagle",
@@ -1573,6 +1935,47 @@
       },
       "building_subtype": null,
       "work_scope": null
+    },
+    {
+      "key": "ID:EAGLE:269733",
+      "state": "ID",
+      "issuer": "Eagle",
+      "permit_id": "269733",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-07",
+      "project_name": "New Home",
+      "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=820819&dbid=0&repo=CityofEagle",
+      "named_parties": [
+        {
+          "name": "Berkeley Building",
+          "role": "contractor",
+          "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=820819&dbid=0&repo=CityofEagle",
+          "source_role": "City report Contractor field"
+        }
+      ],
+      "address": "6239 W CARNOCK DR",
+      "units": null,
+      "valuation": 463887,
+      "county": "Ada",
+      "city": "Eagle",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=820819&dbid=0&repo=CityofEagle",
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Eagle weekly building permit report",
+          "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=820819&dbid=0&repo=CityofEagle",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Eagle weekly building permit report",
+          "source_url": "https://lf.cityofeagle.org/WebLink/DocView.aspx?id=820819&dbid=0&repo=CityofEagle",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
     }
   ]
 }

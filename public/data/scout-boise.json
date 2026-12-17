@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T12:23:14+00:00",
+  "generated_at": "2026-12-17T00:34:45+00:00",
   "issuer": "Boise",
   "issue_date_start": "2026-09-18",
   "issue_date_end": "2026-12-16",
@@ -3962,6 +3962,52 @@
         "valuation": {
           "source_name": "Boise Accela (issued new buildings, 45-day window)",
           "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00W8U&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
+    },
+    {
+      "key": "ID:BOISE:BLD26-03220",
+      "state": "ID",
+      "issuer": "Boise",
+      "permit_id": "BLD26-03220",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-16",
+      "project_name": "Samara 7.2",
+      "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00W8X&agencyCode=BOISE&IsToShowInspection=",
+      "named_parties": [
+        {
+          "name": "SI CONSTRUCTION LLC",
+          "role": "licensed_professional",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00W8X&agencyCode=BOISE&IsToShowInspection=",
+          "source_role": "Licensed Professional"
+        }
+      ],
+      "address": "9013 W CARMINA ST, Boise ID 83709",
+      "units": 1,
+      "valuation": 220000.0,
+      "county": "Ada",
+      "city": "Boise",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00W8X&agencyCode=BOISE&IsToShowInspection=",
+      "field_evidence": {
+        "address": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00W8X&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "units": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00W8X&agencyCode=BOISE&IsToShowInspection=",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Boise Accela (issued new buildings, 45-day window)",
+          "source_url": "https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26CAP&capID2=00000&capID3=00W8X&agencyCode=BOISE&IsToShowInspection=",
           "basis": "source_reported"
         }
       },

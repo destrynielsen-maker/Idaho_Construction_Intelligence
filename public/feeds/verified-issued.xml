@@ -7,7 +7,28 @@
     <atom:link href="https://destrynielsen-maker.github.io/Idaho_Construction_Intelligence/feeds/verified-issued.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 16 Dec 2026 12:42:49 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 00:55:15 +0000</lastBuildDate>
+    <item>
+      <title>[20] Boise: Samara 7.2 — 9013 W CARMINA ST, Boise ID 83709</title>
+      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00W8X&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
+      <description>Issued | SINGLE_FAMILY | SI CONSTRUCTION LLC | 220,000 | Official issue date: 2026-12-16</description>
+      <guid isPermaLink="false">ID:BOISE:BLD26-03220</guid>
+      <pubDate>Wed, 16 Dec 2026 16:37:30 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Nampa: NEW SFD-GARAGE LT20 BLK10 SPRING HOLLOW RANCH #5 — 17691 N Rendezvous Ave Nampa ID 83687</title>
+      <link>https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/37f1968c-4f1c-4955-b825-896c720dc32b</link>
+      <description>Issued | SINGLE_FAMILY | CBH Homes Inc | Valuation not reported | Official issue date: 2026-12-16</description>
+      <guid isPermaLink="false">ID:NAMPA:RES-19206-2026</guid>
+      <pubDate>Wed, 16 Dec 2026 18:46:21 +0000</pubDate>
+    </item>
+    <item>
+      <title>[15] Nampa: NEW SFD LT21 BLK10 SPRING HOLLOW RANCH #5 — 17705 N Rendezvous Ave Nampa ID 83687</title>
+      <link>https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/95d1c89f-bd07-4e06-9f46-42c57694302c</link>
+      <description>Issued | SINGLE_FAMILY | Contractor unknown | Valuation not reported | Official issue date: 2026-12-16</description>
+      <guid isPermaLink="false">ID:NAMPA:RES-19207-2026</guid>
+      <pubDate>Wed, 16 Dec 2026 19:11:14 +0000</pubDate>
+    </item>
     <item>
       <title>[20] Nampa: NEW SFD LT15 BLK14 Franklin Village #5 — 17079 N Yorktown Way Nampa ID 83687</title>
       <link>https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/d63e808c-fc97-446d-add5-e4904af539fb</link>
@@ -58,6 +79,97 @@
       <pubDate>Wed, 16 Dec 2026 00:38:03 +0000</pubDate>
     </item>
     <item>
+      <title>[20] Canyon County: NEW SFR W/ ATTACHED GARAGE — 3617 E LEWIS LN, Nampa</title>
+      <link>https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0885%27&amp;outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor%2CBP_SubType%2CBP_Classficiation&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | SINGLE_FAMILY | REINHART GERRY | 284,885 | Official issue date: 2026-12-15</description>
+      <guid isPermaLink="false">ID:CANYON COUNTY:BP2026-0885</guid>
+      <pubDate>Wed, 16 Dec 2026 16:37:30 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Nampa: NEW SFD LT18 BLK18 SPRING HOLLOW RANCH #5 — 17718 N Rendezvous Ave Nampa ID 83687</title>
+      <link>https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/9d96dace-aeff-43d4-8450-168eedd369fc</link>
+      <description>Issued | SINGLE_FAMILY | CBH Homes Inc | Valuation not reported | Official issue date: 2026-12-15</description>
+      <guid isPermaLink="false">ID:NAMPA:RES-19190-2026</guid>
+      <pubDate>Wed, 16 Dec 2026 17:33:28 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Nampa: NEW SFD LT19 BLK18 SPRING HOLLOW RANCH #5 — 17704 N Rendezvous Ave Nampa ID 83687</title>
+      <link>https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/f9a0288c-64b9-458e-a468-4a9ca737f3e9</link>
+      <description>Issued | SINGLE_FAMILY | CBH Homes Inc | Valuation not reported | Official issue date: 2026-12-15</description>
+      <guid isPermaLink="false">ID:NAMPA:RES-19191-2026</guid>
+      <pubDate>Wed, 16 Dec 2026 17:33:28 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Nampa: NEW SFD LT20 BLK18 SPRING HOLLOW RANCH #5 — 17690 N Rendezvous Ave Nampa ID 83687</title>
+      <link>https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/d0f763f2-22b8-4321-b482-064b305d4e5e</link>
+      <description>Issued | SINGLE_FAMILY | CBH Homes Inc | Valuation not reported | Official issue date: 2026-12-15</description>
+      <guid isPermaLink="false">ID:NAMPA:RES-19192-2026</guid>
+      <pubDate>Wed, 16 Dec 2026 17:33:28 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Nampa: NEW SFD LT15 BLK10 SPRING HOLLOW RANCH #5 — 17635 N Rendezvous Ave Nampa ID 83687</title>
+      <link>https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/cab30966-2a13-4d9b-8f87-f83bea1fd8d2</link>
+      <description>Issued | SINGLE_FAMILY | CBH Homes Inc | Valuation not reported | Official issue date: 2026-12-15</description>
+      <guid isPermaLink="false">ID:NAMPA:RES-19193-2026</guid>
+      <pubDate>Wed, 16 Dec 2026 17:33:28 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Nampa: NEW SFD LT16 BLK10 SPRING HOLLOW RANCH #5 — 17649 N Rendezvous Ave Nampa ID 83687</title>
+      <link>https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/2c9afd53-98a9-42df-b394-380bc6c97636</link>
+      <description>Issued | SINGLE_FAMILY | CBH Homes Inc | Valuation not reported | Official issue date: 2026-12-15</description>
+      <guid isPermaLink="false">ID:NAMPA:RES-19195-2026</guid>
+      <pubDate>Wed, 16 Dec 2026 17:33:28 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Nampa: NEW SFD LT25 BLK18 SPRING HOLLOW RANCH #5 — 17633 N Veiled Peak Ave Nampa ID 83687</title>
+      <link>https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/bec2c0e3-4a6c-4cb0-bd9b-b5e4a9318a7e</link>
+      <description>Issued | SINGLE_FAMILY | CBH Homes Inc | Valuation not reported | Official issue date: 2026-12-15</description>
+      <guid isPermaLink="false">ID:NAMPA:RES-19196-2026</guid>
+      <pubDate>Wed, 16 Dec 2026 17:33:28 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Nampa: NEW SFD LT27 BLK18 SPRING HOLLOW RANCH #5 — 17675 N Veiled Peak Ave Nampa ID 83687</title>
+      <link>https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/d936c4d4-c4e6-4073-958c-fe3954665a82</link>
+      <description>Issued | SINGLE_FAMILY | CBH Homes Inc | Valuation not reported | Official issue date: 2026-12-15</description>
+      <guid isPermaLink="false">ID:NAMPA:RES-19198-2026</guid>
+      <pubDate>Wed, 16 Dec 2026 17:33:28 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Nampa: NEW SFD LT29 BLK18 SPRING HOLLOW RANCH #5 — 17703 N Veiled Peak Ave Nampa ID 83687</title>
+      <link>https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/88d546c8-462c-4a10-a306-7fd8dfb3f3b2</link>
+      <description>Issued | SINGLE_FAMILY | CBH Homes Inc | Valuation not reported | Official issue date: 2026-12-15</description>
+      <guid isPermaLink="false">ID:NAMPA:RES-19199-2026</guid>
+      <pubDate>Wed, 16 Dec 2026 17:33:28 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Nampa: NEW SFD LT30 BLK18 SPRING HOLLOW RANCH #5 — 5450 E Hunt Divide St Nampa ID 83687</title>
+      <link>https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/6624758b-8129-4916-ab86-ff3dd4d0b7ab</link>
+      <description>Issued | SINGLE_FAMILY | CBH Homes Inc | Valuation not reported | Official issue date: 2026-12-15</description>
+      <guid isPermaLink="false">ID:NAMPA:RES-19200-2026</guid>
+      <pubDate>Wed, 16 Dec 2026 17:33:28 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Nampa: NEW SFD LT19 BLK10 SPRING HOLLOW RANCH #5 — 17677 N Rendezvous Ave Nampa ID 83687</title>
+      <link>https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/ec77aa25-42a3-4717-a4eb-38a0b371d400</link>
+      <description>Issued | SINGLE_FAMILY | CBH Homes Inc | Valuation not reported | Official issue date: 2026-12-15</description>
+      <guid isPermaLink="false">ID:NAMPA:RES-19205-2026</guid>
+      <pubDate>Wed, 16 Dec 2026 17:33:28 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Nampa: NEW SFD LT26 BLK18 SPRING HOLLOW RANCH #5 — 17647 N Veiled Peak Ave Nampa ID 83687</title>
+      <link>https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/d223ee47-6c4a-4a11-beb3-679e489e1780</link>
+      <description>Issued | SINGLE_FAMILY | CBH Homes Inc | Valuation not reported | Official issue date: 2026-12-15</description>
+      <guid isPermaLink="false">ID:NAMPA:RES-19197-2026</guid>
+      <pubDate>Wed, 16 Dec 2026 19:36:30 +0000</pubDate>
+    </item>
+    <item>
+      <title>[15] Nampa: NEW SFD LT32 BLK18 SPRING HOLLOW RANCH #5 — 5422 E Hunt Divide St Nampa ID 83687</title>
+      <link>https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/6a50c493-162f-46af-9cb0-cec638f0c355</link>
+      <description>Issued | SINGLE_FAMILY | Contractor unknown | Valuation not reported | Official issue date: 2026-12-15</description>
+      <guid isPermaLink="false">ID:NAMPA:RES-19202-2026</guid>
+      <pubDate>Wed, 16 Dec 2026 17:33:28 +0000</pubDate>
+    </item>
+    <item>
       <title>[35] Boise: Barber Station Shops — 3140 E BARBER VALLEY DR, Boise ID 83716</title>
       <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00R3Z&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
       <description>Issued | COMMERCIAL | ROVE CONSTRUCTION | 0 | Official issue date: 2026-12-14</description>
@@ -84,6 +196,41 @@
       <description>Issued | SINGLE_FAMILY | Contractor unknown | Valuation not reported | Official issue date: 2026-12-14</description>
       <guid isPermaLink="false">ID:NAMPA:RES-18865-2026</guid>
       <pubDate>Tue, 15 Dec 2026 00:45:03 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Eagle: New Home — 7008 W CRISTOBAL DR</title>
+      <link>https://lf.cityofeagle.org/WebLink/DocView.aspx?id=820819&amp;dbid=0&amp;repo=CityofEagle</link>
+      <description>Issued | SINGLE_FAMILY | Toll Bros, Inc | 0 | Official issue date: 2026-12-11</description>
+      <guid isPermaLink="false">ID:EAGLE:268693</guid>
+      <pubDate>Wed, 16 Dec 2026 17:59:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Eagle: New Home — 1610 W DEADWOOD ST</title>
+      <link>https://lf.cityofeagle.org/WebLink/DocView.aspx?id=820819&amp;dbid=0&amp;repo=CityofEagle</link>
+      <description>Issued | SINGLE_FAMILY | Core Building Co | 0 | Official issue date: 2026-12-11</description>
+      <guid isPermaLink="false">ID:EAGLE:269156</guid>
+      <pubDate>Wed, 16 Dec 2026 17:59:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Eagle: New Home — 6678 W VELINO CT</title>
+      <link>https://lf.cityofeagle.org/WebLink/DocView.aspx?id=820819&amp;dbid=0&amp;repo=CityofEagle</link>
+      <description>Issued | SINGLE_FAMILY | Toll Bros, Inc | 0 | Official issue date: 2026-12-11</description>
+      <guid isPermaLink="false">ID:EAGLE:269160</guid>
+      <pubDate>Wed, 16 Dec 2026 17:59:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Eagle: New Home — 7030 W CRISTOBAL DR</title>
+      <link>https://lf.cityofeagle.org/WebLink/DocView.aspx?id=820819&amp;dbid=0&amp;repo=CityofEagle</link>
+      <description>Issued | SINGLE_FAMILY | Toll Bros, Inc | 0 | Official issue date: 2026-12-11</description>
+      <guid isPermaLink="false">ID:EAGLE:269166</guid>
+      <pubDate>Wed, 16 Dec 2026 17:59:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Eagle: New Home — 1864 N CAWOOD WAY</title>
+      <link>https://lf.cityofeagle.org/WebLink/DocView.aspx?id=820819&amp;dbid=0&amp;repo=CityofEagle</link>
+      <description>Issued | SINGLE_FAMILY | Toll Bros, Inc | 0 | Official issue date: 2026-12-11</description>
+      <guid isPermaLink="false">ID:EAGLE:269327</guid>
+      <pubDate>Wed, 16 Dec 2026 17:59:19 +0000</pubDate>
     </item>
     <item>
       <title>[27] Boise: Clarizio Build — 4691 N ACCIPITER PL, Boise ID 83703</title>
@@ -119,6 +266,20 @@
       <description>Issued | SINGLE_FAMILY | COREY BARTON HOMES INC | 133,990 | Official issue date: 2026-12-10</description>
       <guid isPermaLink="false">ID:BOISE:BLD26-03134</guid>
       <pubDate>Thu, 10 Dec 2026 21:19:40 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Eagle: New Home — 7237 W BUCKLAND DR</title>
+      <link>https://lf.cityofeagle.org/WebLink/DocView.aspx?id=820819&amp;dbid=0&amp;repo=CityofEagle</link>
+      <description>Issued | SINGLE_FAMILY | KW HOMES INC | 0 | Official issue date: 2026-12-10</description>
+      <guid isPermaLink="false">ID:EAGLE:268526</guid>
+      <pubDate>Wed, 16 Dec 2026 17:59:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Eagle: New Home — 2156 N BUHRSTONE AVE</title>
+      <link>https://lf.cityofeagle.org/WebLink/DocView.aspx?id=820819&amp;dbid=0&amp;repo=CityofEagle</link>
+      <description>Issued | SINGLE_FAMILY | Asbury Homes LLC | 0 | Official issue date: 2026-12-10</description>
+      <guid isPermaLink="false">ID:EAGLE:269382</guid>
+      <pubDate>Wed, 16 Dec 2026 17:59:19 +0000</pubDate>
     </item>
     <item>
       <title>[45] Boise: 1119 Leadville SFD — 1119 S LEADVILLE AVE, Boise ID 83706</title>
@@ -163,6 +324,13 @@
       <pubDate>Thu, 10 Dec 2026 21:19:40 +0000</pubDate>
     </item>
     <item>
+      <title>[20] Eagle: New Home — 6588 W SOLLAS DR</title>
+      <link>https://lf.cityofeagle.org/WebLink/DocView.aspx?id=820819&amp;dbid=0&amp;repo=CityofEagle</link>
+      <description>Issued | SINGLE_FAMILY | TRESIDIO HOMES | 0 | Official issue date: 2026-12-09</description>
+      <guid isPermaLink="false">ID:EAGLE:269144</guid>
+      <pubDate>Wed, 16 Dec 2026 17:59:19 +0000</pubDate>
+    </item>
+    <item>
       <title>[40] Idaho Falls: Com New Construction Permit — 1895 Woodruff Cir</title>
       <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27COM26-00002%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
       <description>Issued | MULTIFAMILY | Contractor unknown | 0 | Official issue date: 2026-12-08</description>
@@ -182,6 +350,13 @@
       <description>Issued | SINGLE_FAMILY | KB Home Idaho LLC | Valuation not reported | Official issue date: 2026-12-08</description>
       <guid isPermaLink="false">ID:NAMPA:RES-19146-2026</guid>
       <pubDate>Tue, 08 Dec 2026 18:23:05 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Eagle: New Home — 31026 N Swire Green Way</title>
+      <link>https://lf.cityofeagle.org/WebLink/DocView.aspx?id=820819&amp;dbid=0&amp;repo=CityofEagle</link>
+      <description>Issued | SINGLE_FAMILY | AVIMOR DEVELOPMENT LLC | 0 | Official issue date: 2026-12-08</description>
+      <guid isPermaLink="false">ID:EAGLE:269461</guid>
+      <pubDate>Wed, 16 Dec 2026 17:59:19 +0000</pubDate>
     </item>
     <item>
       <title>[35] Boise: MICRON ID1 - B172 Wellhouse #11 — 3851 E COLUMBIA RD, Boise ID 83716</title>
@@ -280,6 +455,13 @@
       <description>Issued | SINGLE_FAMILY | PATHWAY BUILDERS | 298,605 | Official issue date: 2026-12-07</description>
       <guid isPermaLink="false">ID:CANYON COUNTY:BP2026-0776</guid>
       <pubDate>Tue, 08 Dec 2026 18:23:05 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Eagle: New Home — 6239 W CARNOCK DR</title>
+      <link>https://lf.cityofeagle.org/WebLink/DocView.aspx?id=820819&amp;dbid=0&amp;repo=CityofEagle</link>
+      <description>Issued | SINGLE_FAMILY | Berkeley Building | 463,887 | Official issue date: 2026-12-07</description>
+      <guid isPermaLink="false">ID:EAGLE:269733</guid>
+      <pubDate>Wed, 16 Dec 2026 17:59:19 +0000</pubDate>
     </item>
     <item>
       <title>[15] Nampa: NEW SFD LT 12 BLK 9 SPRING Hollow Ranch #5 — 17660 N Veiled Peak Ave Nampa ID 83687</title>
@@ -1225,188 +1407,6 @@
       <description>Issued | MULTIFAMILY | Contractor unknown | 0 | Official issue date: 2026-11-24</description>
       <guid isPermaLink="false">ID:IDAHO FALLS:RES26-00385</guid>
       <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
-    </item>
-    <item>
-      <title>[40] Idaho Falls: Res New Construction Permit — 1539 Cassiopeia St, #6</title>
-      <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27RES26-00386%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
-      <description>Issued | MULTIFAMILY | Contractor unknown | 0 | Official issue date: 2026-11-24</description>
-      <guid isPermaLink="false">ID:IDAHO FALLS:RES26-00386</guid>
-      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
-    </item>
-    <item>
-      <title>[40] Idaho Falls: Res New Construction Permit — 1543 Cassiopeia St, #1</title>
-      <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27RES26-00387%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
-      <description>Issued | MULTIFAMILY | Contractor unknown | 0 | Official issue date: 2026-11-24</description>
-      <guid isPermaLink="false">ID:IDAHO FALLS:RES26-00387</guid>
-      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
-    </item>
-    <item>
-      <title>[40] Idaho Falls: Res New Construction Permit — 1543 Cassiopeia St, #2</title>
-      <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27RES26-00388%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
-      <description>Issued | MULTIFAMILY | Contractor unknown | 0 | Official issue date: 2026-11-24</description>
-      <guid isPermaLink="false">ID:IDAHO FALLS:RES26-00388</guid>
-      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
-    </item>
-    <item>
-      <title>[40] Idaho Falls: Res New Construction Permit — 1543 Cassiopeia St, #3</title>
-      <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27RES26-00389%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
-      <description>Issued | MULTIFAMILY | Contractor unknown | 0 | Official issue date: 2026-11-24</description>
-      <guid isPermaLink="false">ID:IDAHO FALLS:RES26-00389</guid>
-      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
-    </item>
-    <item>
-      <title>[25] Kootenai County: NEW SFR w/ATTACHED GARAGE | Clagstone Country — 34070 (TEMP) N WANDERING</title>
-      <link>https://kcgov.us/Archive/ViewFile/Item/3630</link>
-      <description>Issued | SINGLE_FAMILY | MOUNTAIN HIGH HOME BUILDERS | 854,312 | Official issue date: 2026-11-24</description>
-      <guid isPermaLink="false">ID:KOOTENAI COUNTY:RES26-1665</guid>
-      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
-    </item>
-    <item>
-      <title>[20] Boise: BV.L35.B01 — 3529 E ETERNAL LN, Boise ID 83716</title>
-      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00RI2&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
-      <description>Issued | SINGLE_FAMILY | BILTMORE CO LLC | 154,500 | Official issue date: 2026-11-24</description>
-      <guid isPermaLink="false">ID:BOISE:BLD26-02659</guid>
-      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
-    </item>
-    <item>
-      <title>[20] Boise: BV.L36.B01 — 3523 E ETERNAL LN, Boise ID 83716</title>
-      <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00RIE&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
-      <description>Issued | SINGLE_FAMILY | BILTMORE CO LLC | 150,900 | Official issue date: 2026-11-24</description>
-      <guid isPermaLink="false">ID:BOISE:BLD26-02662</guid>
-      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
-    </item>
-    <item>
-      <title>[20] Eagle: New Home — 5552 W SATINWOOD LN</title>
-      <link>https://lf.cityofeagle.org/WebLink/DocView.aspx?id=817286&amp;dbid=0&amp;repo=CityofEagle</link>
-      <description>Issued | SINGLE_FAMILY | Alturas Construction, LLC | 0 | Official issue date: 2026-11-24</description>
-      <guid isPermaLink="false">ID:EAGLE:268341</guid>
-      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
-    </item>
-    <item>
-      <title>[20] Eagle: New Home — 7571 W STARWOOD CT</title>
-      <link>https://lf.cityofeagle.org/WebLink/DocView.aspx?id=817286&amp;dbid=0&amp;repo=CityofEagle</link>
-      <description>Issued | SINGLE_FAMILY | COPPER CANYON HOMES LLC | 0 | Official issue date: 2026-11-24</description>
-      <guid isPermaLink="false">ID:EAGLE:268352</guid>
-      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
-    </item>
-    <item>
-      <title>[20] Eagle: New Home — 2137 N HONALEE AVE</title>
-      <link>https://lf.cityofeagle.org/WebLink/DocView.aspx?id=817286&amp;dbid=0&amp;repo=CityofEagle</link>
-      <description>Issued | SINGLE_FAMILY | Toll Bros, Inc | 0 | Official issue date: 2026-11-24</description>
-      <guid isPermaLink="false">ID:EAGLE:268697</guid>
-      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
-    </item>
-    <item>
-      <title>[20] Eagle: New Home — 3830 N TEMPLETON PL</title>
-      <link>https://lf.cityofeagle.org/WebLink/DocView.aspx?id=817286&amp;dbid=0&amp;repo=CityofEagle</link>
-      <description>Issued | SINGLE_FAMILY | COPPER CANYON HOMES LLC | 0 | Official issue date: 2026-11-24</description>
-      <guid isPermaLink="false">ID:EAGLE:268949</guid>
-      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
-    </item>
-    <item>
-      <title>[20] Meridian: New Single Family Home — 3735 S INTERNATIONAL WAY</title>
-      <link>https://about.meridiancity.org/media/3felue53/building-monthlypermits.pdf</link>
-      <description>Issued | SINGLE_FAMILY | TH CONSTRUCTION LLC | 261,713 | Official issue date: 2026-11-24</description>
-      <guid isPermaLink="false">ID:MERIDIAN:R-NEW-2026-0990</guid>
-      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
-    </item>
-    <item>
-      <title>[20] Nampa: NEW SFD LT76 BLK07 HARVEST CREEK PH #5 — 3940 S Harvest Creek Way Nampa ID 83686</title>
-      <link>https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/70b13c7c-1197-4113-950a-130607ab3e48</link>
-      <description>Issued | SINGLE_FAMILY | Hayden Homes Idaho LLC | Valuation not reported | Official issue date: 2026-11-24</description>
-      <guid isPermaLink="false">ID:NAMPA:RES-18985-2026</guid>
-      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
-    </item>
-    <item>
-      <title>[20] Nampa: NEW SFD LT28 BLK03 HARVEST CREEK PH #5 — 3941 S Harvest Creek Way Nampa ID 83686</title>
-      <link>https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/7a973f22-2a10-4117-8604-1d101f9ff860</link>
-      <description>Issued | SINGLE_FAMILY | Hayden Homes Idaho LLC | Valuation not reported | Official issue date: 2026-11-24</description>
-      <guid isPermaLink="false">ID:NAMPA:RES-18986-2026</guid>
-      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
-    </item>
-    <item>
-      <title>[20] Nampa: NEW SFD LT21 BLK14 FRANKLIN VILLAGE NORTH #5 — 7387 E Fritz St Nampa ID 83687</title>
-      <link>https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/97e0b2b2-5812-403c-be6d-1f6ef037dabb</link>
-      <description>Issued | SINGLE_FAMILY | Richmond American Homes of Idaho INC | Valuation not reported | Official issue date: 2026-11-24</description>
-      <guid isPermaLink="false">ID:NAMPA:RES-19089-2026</guid>
-      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
-    </item>
-    <item>
-      <title>[20] Nampa: NEW SFD LT14 BLK01 STODDARD CROSSING — 3527 S Anise Ave Nampa ID 83686</title>
-      <link>https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/67c45e8c-0403-4a93-b806-7c66d943b526</link>
-      <description>Issued | SINGLE_FAMILY | Richmond American Homes of Idaho INC | Valuation not reported | Official issue date: 2026-11-24</description>
-      <guid isPermaLink="false">ID:NAMPA:RES-19147-2026</guid>
-      <pubDate>Sun, 06 Dec 2026 19:44:19 +0000</pubDate>
-    </item>
-    <item>
-      <title>[20] Moscow: New Single Family Residential — 2520 CHESTERTON DR</title>
-      <link>https://www.ci.moscow.id.us/ArchiveCenter/ViewFile/Item/559</link>
-      <description>Issued | SINGLE_FAMILY | FORGED CONSTRUCTION | 323,590 | Official issue date: 2026-11-24</description>
-      <guid isPermaLink="false">ID:MOSCOW:BLD2026-1051</guid>
-      <pubDate>Thu, 10 Dec 2026 18:25:46 +0000</pubDate>
-    </item>
-    <item>
-      <title>[20] Post Falls: SFR W/ATTACHED GARAGE — 2894 E RAVINE DR, POST FALLS, ID 83854</title>
-      <link>https://controlpanel.opengov.com/transparency-reporting/postfalls/b15707c3-00f4-4ed1-aa25-5198c2f5cae5/51e825dc-1d13-42e3-babd-2a01b827fa4f?savedViewId=e0c8eb51-72b8-40ed-b552-21e831e8c360</link>
-      <description>Issued | SINGLE_FAMILY | ISOLINE CONSTRUCTION LLC | 400,794 | Official issue date: 2026-11-24</description>
-      <guid isPermaLink="false">ID:POST FALLS:BLDR-26-919</guid>
-      <pubDate>Fri, 11 Dec 2026 18:55:13 +0000</pubDate>
-    </item>
-    <item>
-      <title>[20] Garden City: New single-family building — 411 E LOTUS LN</title>
-      <link>https://storage.googleapis.com/juniper-media-library/464/2026/12/November 2026-1.csv</link>
-      <description>Issued | SINGLE_FAMILY | Contractor unknown | 750,000 | Official issue date: 2026-11-24</description>
-      <guid isPermaLink="false">ID:GARDEN CITY:BLDFY2026-0148</guid>
-      <pubDate>Sat, 12 Dec 2026 06:53:56 +0000</pubDate>
-    </item>
-    <item>
-      <title>[20] Garden City: New single-family building — 417 E LOTUS LN</title>
-      <link>https://storage.googleapis.com/juniper-media-library/464/2026/12/November 2026-1.csv</link>
-      <description>Issued | SINGLE_FAMILY | Contractor unknown | 750,000 | Official issue date: 2026-11-24</description>
-      <guid isPermaLink="false">ID:GARDEN CITY:BLDFY2027-0009</guid>
-      <pubDate>Sat, 12 Dec 2026 06:53:56 +0000</pubDate>
-    </item>
-    <item>
-      <title>[20] Garden City: New single-family building — 421 E LOTUS LN</title>
-      <link>https://storage.googleapis.com/juniper-media-library/464/2026/12/November 2026-1.csv</link>
-      <description>Issued | SINGLE_FAMILY | Contractor unknown | 750,000 | Official issue date: 2026-11-24</description>
-      <guid isPermaLink="false">ID:GARDEN CITY:BLDFY2027-0010</guid>
-      <pubDate>Sat, 12 Dec 2026 06:53:56 +0000</pubDate>
-    </item>
-    <item>
-      <title>[20] Garden City: New single-family building — 425 E LOTUS LN</title>
-      <link>https://storage.googleapis.com/juniper-media-library/464/2026/12/November 2026-1.csv</link>
-      <description>Issued | SINGLE_FAMILY | Contractor unknown | 750,000 | Official issue date: 2026-11-24</description>
-      <guid isPermaLink="false">ID:GARDEN CITY:BLDFY2027-0011</guid>
-      <pubDate>Sat, 12 Dec 2026 06:53:56 +0000</pubDate>
-    </item>
-    <item>
-      <title>[20] Garden City: New single-family building — 429 E LOTUS LN</title>
-      <link>https://storage.googleapis.com/juniper-media-library/464/2026/12/November 2026-1.csv</link>
-      <description>Issued | SINGLE_FAMILY | Contractor unknown | 750,000 | Official issue date: 2026-11-24</description>
-      <guid isPermaLink="false">ID:GARDEN CITY:BLDFY2027-0012</guid>
-      <pubDate>Sat, 12 Dec 2026 06:53:56 +0000</pubDate>
-    </item>
-    <item>
-      <title>[20] Garden City: New single-family building — 433 E LOTUS LN</title>
-      <link>https://storage.googleapis.com/juniper-media-library/464/2026/12/November 2026-1.csv</link>
-      <description>Issued | SINGLE_FAMILY | Contractor unknown | 750,000 | Official issue date: 2026-11-24</description>
-      <guid isPermaLink="false">ID:GARDEN CITY:BLDFY2027-0013</guid>
-      <pubDate>Sat, 12 Dec 2026 06:53:56 +0000</pubDate>
-    </item>
-    <item>
-      <title>[20] Garden City: New single-family building — 441 E LOTUS LN</title>
-      <link>https://storage.googleapis.com/juniper-media-library/464/2026/12/November 2026-1.csv</link>
-      <description>Issued | SINGLE_FAMILY | Contractor unknown | 750,000 | Official issue date: 2026-11-24</description>
-      <guid isPermaLink="false">ID:GARDEN CITY:BLDFY2027-0014</guid>
-      <pubDate>Sat, 12 Dec 2026 06:53:56 +0000</pubDate>
-    </item>
-    <item>
-      <title>[20] Garden City: New single-family building — 445 E LOTUS LN</title>
-      <link>https://storage.googleapis.com/juniper-media-library/464/2026/12/November 2026-1.csv</link>
-      <description>Issued | SINGLE_FAMILY | Contractor unknown | 750,000 | Official issue date: 2026-11-24</description>
-      <guid isPermaLink="false">ID:GARDEN CITY:BLDFY2027-0015</guid>
-      <pubDate>Sat, 12 Dec 2026 06:53:56 +0000</pubDate>
     </item>
   </channel>
 </rss>

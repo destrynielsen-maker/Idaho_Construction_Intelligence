@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T12:23:14+00:00",
+  "generated_at": "2026-12-17T00:34:45+00:00",
   "issuer": "Kootenai County",
   "issue_date_start": "2026-09-18",
   "issue_date_end": "2026-12-16",
@@ -1259,6 +1259,64 @@
       "work_scope": null
     },
     {
+      "key": "ID:KOOTENAI COUNTY:RES26-1644",
+      "state": "ID",
+      "issuer": "Kootenai County",
+      "permit_id": "RES26-1644",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-14",
+      "project_name": "NEW SFR | 1 STORY | 2677 SQ FT | 3 BDRM | 3.5 BATH | 816 SQ FT ATTACHED GARAGE | 793 SQ FT COVERED PATIO | SEWER | SNOW LOAD B/C 50/60 PSF",
+      "source_url": "https://ims.kcgov.us/ims/Reports?cat=Permits",
+      "named_parties": [],
+      "address": "5718 W Double Eagle Ct, Coeur D Alene, ID 83814",
+      "units": null,
+      "valuation": null,
+      "county": "Kootenai",
+      "city": null,
+      "jobsite_area": "unincorporated",
+      "geography_source_url": "https://www.kcgov.us/220/Building",
+      "field_evidence": {
+        "address": {
+          "source_name": "Kootenai County iMS reviewed issued dwellings",
+          "source_url": "https://ims.kcgov.us/ims/Reports?cat=Permits",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:KOOTENAI COUNTY:RES26-1645",
+      "state": "ID",
+      "issuer": "Kootenai County",
+      "permit_id": "RES26-1645",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-14",
+      "project_name": "NEW SFR | 1 STORY | 3023 SQ FT | 3 BDRM | 3.5 BATH |724 SQ FT ATTACHED GARAGE | 793 SQ FT COVERED PATIO | SEWER",
+      "source_url": "https://ims.kcgov.us/ims/Reports?cat=Permits",
+      "named_parties": [],
+      "address": "5736 W DOUBLE EAGLE CT, COEUR D ALENE , ID 83814",
+      "units": null,
+      "valuation": null,
+      "county": "Kootenai",
+      "city": null,
+      "jobsite_area": "unincorporated",
+      "geography_source_url": "https://www.kcgov.us/220/Building",
+      "field_evidence": {
+        "address": {
+          "source_name": "Kootenai County iMS reviewed issued dwellings",
+          "source_url": "https://ims.kcgov.us/ims/Reports?cat=Permits",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
+    },
+    {
       "key": "ID:KOOTENAI COUNTY:RES26-1665",
       "state": "ID",
       "issuer": "Kootenai County",
@@ -1492,6 +1550,35 @@
       "work_scope": null
     },
     {
+      "key": "ID:KOOTENAI COUNTY:RES26-1707",
+      "state": "ID",
+      "issuer": "Kootenai County",
+      "permit_id": "RES26-1707",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-02",
+      "project_name": "NEW SFR |1 STORY | 2,559 SQ FT | 2 BDRM | 2 BATH | 1,501 SQ FT ATTACHED GARAGE | 204 SQ FT COVERED PATIO | 220 SQ FT COVERED PORCH | 100 SQ FT PORCH | SEPTIC",
+      "source_url": "https://ims.kcgov.us/ims/Reports?cat=Permits",
+      "named_parties": [],
+      "address": "2512 N CORBIN RD, POST FALLS, ID 83854",
+      "units": null,
+      "valuation": null,
+      "county": "Kootenai",
+      "city": null,
+      "jobsite_area": "unincorporated",
+      "geography_source_url": "https://www.kcgov.us/220/Building",
+      "field_evidence": {
+        "address": {
+          "source_name": "Kootenai County iMS reviewed issued dwellings",
+          "source_url": "https://ims.kcgov.us/ims/Reports?cat=Permits",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
+    },
+    {
       "key": "ID:KOOTENAI COUNTY:RES26-1734",
       "state": "ID",
       "issuer": "Kootenai County",
@@ -1524,6 +1611,35 @@
       },
       "building_subtype": null,
       "work_scope": null
+    },
+    {
+      "key": "ID:KOOTENAI COUNTY:RES26-1759",
+      "state": "ID",
+      "issuer": "Kootenai County",
+      "permit_id": "RES26-1759",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-02",
+      "project_name": "NEW SFR | 2 STORY | 5,428 SQ FT |5 BDRM | 5.5 BATH | 892 SQ FT GARAGE | 631 SQ FT COVERED DECK | SEPTIC",
+      "source_url": "https://ims.kcgov.us/ims/Reports?cat=Permits",
+      "named_parties": [],
+      "address": "24908 [TEMP] N ELLINGTON CT, ATHOL, ID 83801",
+      "units": null,
+      "valuation": null,
+      "county": "Kootenai",
+      "city": null,
+      "jobsite_area": "unincorporated",
+      "geography_source_url": "https://www.kcgov.us/220/Building",
+      "field_evidence": {
+        "address": {
+          "source_name": "Kootenai County iMS reviewed issued dwellings",
+          "source_url": "https://ims.kcgov.us/ims/Reports?cat=Permits",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:KOOTENAI COUNTY:RES26-1776",
@@ -1798,6 +1914,64 @@
       "work_scope": null
     },
     {
+      "key": "ID:KOOTENAI COUNTY:RES26-1858",
+      "state": "ID",
+      "issuer": "Kootenai County",
+      "permit_id": "RES26-1858",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-15",
+      "project_name": "NEW SFR | 2 STORY | 1897 SQ FT | 4 BDRM | 2.5 BATH | 761 SQ FT ATTACHED GARAGE | 261 SQ FT COVERED DECK | SEPTIC",
+      "source_url": "https://ims.kcgov.us/ims/Reports?cat=Permits",
+      "named_parties": [],
+      "address": "30364 [TEMP] N Archer Road, Rathdrum, ID 83858",
+      "units": null,
+      "valuation": null,
+      "county": "Kootenai",
+      "city": null,
+      "jobsite_area": "unincorporated",
+      "geography_source_url": "https://www.kcgov.us/220/Building",
+      "field_evidence": {
+        "address": {
+          "source_name": "Kootenai County iMS reviewed issued dwellings",
+          "source_url": "https://ims.kcgov.us/ims/Reports?cat=Permits",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:KOOTENAI COUNTY:RES26-1878",
+      "state": "ID",
+      "issuer": "Kootenai County",
+      "permit_id": "RES26-1878",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-14",
+      "project_name": "NEW SFR |2 STORY | 3,568 SQ FT | 3 BDRM |4 BATH | 1,178 SQ FT GARAGE | 544 SQ FT COVERED PATIO | SEPTIC",
+      "source_url": "https://ims.kcgov.us/ims/Reports?cat=Permits",
+      "named_parties": [],
+      "address": "32766 [TEMP] N LEONARD LOOP, ATHOL, ID 83801",
+      "units": null,
+      "valuation": null,
+      "county": "Kootenai",
+      "city": null,
+      "jobsite_area": "unincorporated",
+      "geography_source_url": "https://www.kcgov.us/220/Building",
+      "field_evidence": {
+        "address": {
+          "source_name": "Kootenai County iMS reviewed issued dwellings",
+          "source_url": "https://ims.kcgov.us/ims/Reports?cat=Permits",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
+    },
+    {
       "key": "ID:KOOTENAI COUNTY:RES26-1902",
       "state": "ID",
       "issuer": "Kootenai County",
@@ -1864,6 +2038,35 @@
       },
       "building_subtype": null,
       "work_scope": null
+    },
+    {
+      "key": "ID:KOOTENAI COUNTY:RES26-1975",
+      "state": "ID",
+      "issuer": "Kootenai County",
+      "permit_id": "RES26-1975",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-14",
+      "project_name": "NEW SFR | 2762 SQ FT | ATTACHED GARAGE 1016 SQ FT | COVERED PATIO/NO DECK 706 SQ FT | 1 STORY | 3 BR | 2.5 BA | SEPTIC | 60PSF SNOW",
+      "source_url": "https://ims.kcgov.us/ims/Reports?cat=Permits",
+      "named_parties": [],
+      "address": "31028 [TEMP] N LEWELLEN CREEK RD, Athol, ID 83801",
+      "units": null,
+      "valuation": null,
+      "county": "Kootenai",
+      "city": null,
+      "jobsite_area": "unincorporated",
+      "geography_source_url": "https://www.kcgov.us/220/Building",
+      "field_evidence": {
+        "address": {
+          "source_name": "Kootenai County iMS reviewed issued dwellings",
+          "source_url": "https://ims.kcgov.us/ims/Reports?cat=Permits",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
     }
   ]
 }

@@ -5,7 +5,7 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 import unittest
 
-from idaho_permits.collectors.nampa_commercial import apply_reviewed_nampa_commercial
+from idaho_permits.collectors.nampa_commercial import SOURCE, apply_reviewed_nampa_commercial
 from idaho_permits.collectors.nampa_css import PROGRESS_SOURCE
 from idaho_permits.nampa_case_details import enrich_reviewed_nampa_cases
 from idaho_permits.progress import PermitProgress
@@ -22,6 +22,46 @@ ORIGINAL_FIELDS = ('issue_date', 'issued_flag', 'stage', 'received_date', 'sourc
 
 
 class NampaCaseDetailsTest(unittest.TestCase):
+    def test_december_commercial_facts_enrich_only_verified_existing_issues(self):
+        archive = json.loads((REPO / 'data/nampa-reviewed-december-commercial-case-details.json').read_text('utf-8'))
+        cases = archive['cases']
+        observed = '2026-12-07T18:30:00+00:00'
+        reviewed = '2026-12-16T17:11:00+00:00'
+        progress = PermitProgress()
+        enrich_reviewed_nampa_cases(REPO, progress, reviewed)
+        self.assertEqual(progress.permits, {})
+
+        for case in cases:
+            progress.observe(SOURCE, case['source_url'], [
+                dict(issuer='Nampa', state='ID', permit_id=case['permit_id'], source_url=case['source_url'],
+                     record_kind='building_permit', stage='issued', issued_flag=True,
+                     issue_date=case['issue_date']),
+            ], observed)
+
+        before = deepcopy(progress.permits)
+        enrich_reviewed_nampa_cases(REPO, progress, observed)
+        self.assertEqual(progress.permits, before)
+        enrich_reviewed_nampa_cases(REPO, progress, reviewed)
+        values = {'COM-05596-2026': (900000, '3800', 'Double R Construction'),
+                  'COM-05648-2026': (7050000, '36200', 'Adler Industrial Construction')}
+        self.assertEqual(set(progress.permits), set(before))
+        for case in cases:
+            key = f'ID:NAMPA:{case["permit_id"]}'
+            row = progress.permits[key]
+            contractor, = [party['name'] for party in row['named_parties'] if party['role'] == 'contractor']
+            self.assertEqual((row['valuation'], row['source_evidence']['new_building_square_feet'], contractor),
+                             values[case['permit_id']])
+            self.assertEqual(row['field_evidence']['valuation']['source_url'], case['source_url'])
+            self.assertEqual({field: row[field] for field in ORIGINAL_FIELDS},
+                             {field: before[key][field] for field in ORIGINAL_FIELDS})
+        enriched = deepcopy(progress.permits)
+        enrich_reviewed_nampa_cases(REPO, progress, reviewed)
+        self.assertEqual(progress.permits, enriched)
+        gas = progress.permits['ID:NAMPA:COM-05648-2026']
+        self.assertEqual(gas['source_evidence']['related_foundation_permit'], 'COM-05642-2026')
+        self.assertEqual(gas['source_evidence']['related_foundation_issue_date'], '2026-11-05')
+        self.assertNotIn('ID:NAMPA:COM-05642-2026', progress.permits)
+
     def test_residential_review_enriches_only_the_same_issued_case(self):
         review = '2026-12-15T18:00:00+00:00'
         url = 'https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/75ff133a-6355-4a63-ba7b-26e47ad7ce77'

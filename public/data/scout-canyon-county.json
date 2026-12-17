@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T12:23:14+00:00",
+  "generated_at": "2026-12-17T00:34:45+00:00",
   "issuer": "Canyon County",
   "issue_date_start": "2026-09-18",
   "issue_date_end": "2026-12-16",
@@ -3483,7 +3483,7 @@
       "issuer": "Canyon County",
       "permit_id": "BP2026-0741",
       "record_kind": "building_permit",
-      "stage": "issued",
+      "stage": "closed",
       "issued_flag": true,
       "issue_date": "2026-10-16",
       "project_name": "16X16 SUNROOM ADDITION TO PRIMARY RESIDENCE",
@@ -5145,7 +5145,7 @@
       "stage": "issued",
       "issued_flag": true,
       "issue_date": "2026-11-06",
-      "project_name": "REPLACEMENT RESIDENCE - SW MFH ***Revision needs picked up before inspections*** Revisions picked up in office 11/30/26 HB",
+      "project_name": "REPLACEMENT RESIDENCE - SW MFH",
       "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0816%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor%2CBP_SubType%2CBP_Classficiation&returnGeometry=false&f=pjson",
       "named_parties": [
         {
@@ -6349,6 +6349,47 @@
       "field_evidence": null,
       "building_subtype": "residential_unspecified",
       "work_scope": "unspecified"
+    },
+    {
+      "key": "ID:CANYON COUNTY:BP2026-0885",
+      "state": "ID",
+      "issuer": "Canyon County",
+      "permit_id": "BP2026-0885",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-15",
+      "project_name": "NEW SFR W/ ATTACHED GARAGE",
+      "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0885%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor%2CBP_SubType%2CBP_Classficiation&returnGeometry=false&f=pjson",
+      "named_parties": [
+        {
+          "name": "REINHART GERRY",
+          "role": "contractor",
+          "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1/query?where=BP_PermitNumber+%3D+%27BP2026-0885%27&outFields=BP_PermitNumber%2CBP_Status%2CBP_Approval_Status%2CBP_ReceivedDate%2CBP_Building_Review_Result%2CBP_Building_Review_ResultDate%2CPemitIssued%2CPermitIssuedDate%2CBP_DateClosed%2CBP_ProjectInfo%2CBP_Contractor%2CBP_SubType%2CBP_Classficiation&returnGeometry=false&f=pjson",
+          "source_role": "BP_Contractor"
+        }
+      ],
+      "address": "3617 E LEWIS LN, Nampa",
+      "units": null,
+      "valuation": 284885.04,
+      "county": "Canyon",
+      "city": null,
+      "jobsite_area": null,
+      "geography_source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+      "field_evidence": {
+        "address": {
+          "source_name": "Canyon County DSD Building Permit Tracker",
+          "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+          "basis": "exact_opportunity_match"
+        },
+        "valuation": {
+          "source_name": "Canyon County DSD Building Permit Tracker",
+          "source_url": "https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1",
+          "basis": "exact_opportunity_match"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:CANYON COUNTY:BP2026-0887",

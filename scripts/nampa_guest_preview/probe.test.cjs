@@ -15,6 +15,15 @@ test('reconciles a larger official residential page by count and unique permit I
   a.throws(()=>validate([...rows.slice(0,26),rows[0]],27,period));
 });
 test('reject foreign links, dates outside scope and misleading status',()=>{for(const y of [{url:'https://other.invalid/#/permit/fake'},{issued:'11/28/2026'},{status:'Approved - Ready to Issue'},{type:'Trade'}])a.throws(()=>validate([{...r,...y}],1,period));});
+test('reconciles the dated approval exclusion only in the residential search',()=>{
+  const approved={...r,id:'RES-99999-2026',status:'Approved - Ready to Issue'};
+  a.deepEqual(validate([r,approved],2,period,TYPE,true),[r,approved]);
+  a.throws(()=>validate([r,approved],2,period,TYPE));
+  a.throws(()=>validate([r,{...approved,issued:'11/28/2026'}],2,period,TYPE,true));
+  a.throws(()=>validate([r,{...approved,status:'Pending'}],2,period,TYPE,true));
+  const commercialType='Commercial New Building Shell';
+  a.throws(()=>validate([{...approved,id:'COM-99999-2026',type:commercialType}],1,period,commercialType,true));
+});
 test('does not infer contractor from other roles or from ambiguity',()=>{for(const contractors of [[],['Builder A','Builder B']])a.equal(mergeDetail(r,{...d,contractors}).contractor,null);});
 test('reject restoration, denied identity, invalid calendar dates and overly broad scans',()=>{a.throws(()=>mergeDetail(r,{...d,scope:'NEW SFD - FIRE DAMAGE RESTORATION'}));a.throws(()=>mergeDetail(r,{...d,id:'RES-00000-2026'}));a.throws(()=>iso('02/30/2026'));a.throws(()=>windowOf('01/01/2025','01/08/2025'));});
 test('keeps verified case evidence when another detail is unavailable',async()=>{

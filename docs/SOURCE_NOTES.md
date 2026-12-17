@@ -49,6 +49,19 @@ On recovery, validate all accepted issue dates against the requested window and
 deduplicate by permit key. Recovery is fixture-tested, not live-confirmed.
 
 
+### Kootenai County reviewed iMS issue dates
+
+The County's public guest Permit Activity report verifies six new detached homes
+across two separate Date Issued searches on December 2 and December 14, 2026.
+The reviewed intake records the original issue dates, row numbers, workbook
+hashes and matched County case links. The workbook supplies the published issue
+date and snapshot status. The linked case may also show a later milestone.
+An existing-structure conversion and a re-roof remain outside the
+primary building scope. The weekly County PDF source keeps its own freshness.
+The six reviewed records appear in Permit Progress and its exports.
+[County jurisdiction](https://www.kcgov.us/220/Building) ·
+[Public iMS reports](https://ims.kcgov.us/ims/Reports?cat=Permits)
+
 ### Nampa reviewed residential history
 
 The November 9–15 and November 16–22 Civic Access issue-date searches returned
@@ -71,6 +84,13 @@ and parcel. Open the City Plan case's Attachments tab for the April 29 decision 
 and the A1.0 plans and elevations. The A1.0 title block says 2409 Sundance Rd.
 The City Plan Locations tab and the issued permit both list 2450 W Karcher Rd.
 The November 18 building issue date comes from the building permit.
+The December 7 Vintage Rose Event Center and Intermountain Gas Building cases
+include City-reported valuation, jobsite, new building area, and the registered
+contractor organization. Their City case records also identify the documented
+applicant, designer and ownership roles. The Intermountain Gas detail links its
+separate foundation-only sub-record issued November 5. The facts enrich two
+previously published issues. The recurring two-class acquisition scope stays the
+same.
 
 ### Eagle and Nampa collector scope
 - Eagle: ingest new identities only from the official iWorQ listing/detail path and only with an explicitly labeled issue date, never a generic listing or application date. Keep existing Eagle rows in their existing history and publication paths even if a new detail response disagrees. Any correction/removal of historical leads is separate. An unavailable portal is not evidence of zero permits.

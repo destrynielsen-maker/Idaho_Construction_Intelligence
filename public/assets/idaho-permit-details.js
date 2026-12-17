@@ -82,10 +82,15 @@
   }
 
   function actions(record) {
-    const link = bestLink(record);
+    const link = eagleReportLink(record) || bestLink(record);
     const id = escape(idOf(record));
     const number = link.url ? `<a href="${escape(link.url)}" target="_blank" rel="noopener noreferrer" title="${escape(link.label)}">${id}</a>` : id;
     return `${number}<br><a href="${escape(window.PermitUI.detailHref(keyOf(record)))}">View details</a><br><span class="muted">${escape(link.label)}</span>`;
+  }
+
+  function eagleReportLink(record) {
+    const url = window.IdahoDashboardRecords?.eagleWeeklyReportUrl?.(record);
+    return url ? {url, label:'Open official weekly issuance report', rank:3} : null;
   }
 
   function details(key) {
@@ -94,13 +99,15 @@
     const opportunity = entry.opportunity, progress = entry.progress;
     const record = opportunity || progress, raw = opportunity?.raw || {};
     const facts = progress ? window.IdahoDashboardRecords?.projectLedgerRecord(progress, opportunity, labels) : opportunity;
-    const link = bestLink(record);
+    const eagleReport = eagleReportLink(progress);
+    const link = eagleReport || bestLink(record);
     const verified = progress?.issued_flag === true ? progress.issue_date : labels.evidenceDate?.(opportunity || {}, 'issued');
     const caseFacts = progress?.source_evidence?.case_details_reviewed_at ? progress.source_evidence : null;
-    const parties = (progress?.named_parties || []).map(party => ({
-      name: party.name || party.company || party.party_name,
-      role: (caseFacts && party.source_role) || party.role || party.party_role
-    }));
+    const parties = (progress?.named_parties || [])
+      .filter(party => !eagleReport || safe(party.source_url) === eagleReport.url).map(party => ({
+        name: party.name || party.company || party.party_name,
+        role: ((caseFacts || eagleReport) && party.source_role) || party.role || party.party_role
+      }));
     const caseEvidence = progress?.record_kind === 'planning' ? progress.matched_case_evidence : null;
     const designReview = progress?.source_evidence?.caldwell_design_review_case;
     const designReviewUrl = safe(progress?.source_evidence?.caldwell_design_review_url);
@@ -108,6 +115,10 @@
     const relatedReviewUrl = safe(caseFacts?.related_design_review_url);
     if (relatedReviewUrl && caseFacts.related_design_review_case) {
       documents.push({label: `City design review ${caseFacts.related_design_review_case} · Attachments`, source_url: relatedReviewUrl});
+    }
+    const foundationUrl = safe(caseFacts?.related_foundation_url);
+    if (foundationUrl && caseFacts.related_foundation_permit) {
+      documents.push({label: `Foundation-only permit ${caseFacts.related_foundation_permit}`, source_url: foundationUrl});
     }
     const issuePanel = safe(progress?.source_evidence?.caldwell_report_issue_url);
     if (issuePanel) {
@@ -130,7 +141,7 @@
     for (const party of caseEvidence?.named_parties || []) {
       parties.push({name: party.name, role: party.source_role});
     }
-    for (const role of ['contractor', 'owner', 'developer', 'architect']) {
+    for (const role of eagleReport ? [] : ['contractor', 'owner', 'developer', 'architect']) {
       if (opportunity?.[role] && !parties.some(p => p.name === opportunity[role])) parties.push({name: opportunity[role], role: role === 'contractor' ? labels.contractorEvidence?.(opportunity) || 'Reported contractor' : 'Source-reported ' + role});
     }
     return {
@@ -142,9 +153,11 @@
       classification: facts?.permit_type || opportunity?.permit_type || progress?.source_evidence?.permit_type,
       units: facts ? facts.units : progress?.units ?? opportunity?.units,
       valuation: facts ? facts.valuation : progress?.valuation ?? opportunity?.valuation, score: opportunity?.score,
-      description: caseFacts?.reported_scope_of_work || raw.description || raw.project_description
-        || opportunity?.building_use || progress?.source_evidence?.description || progress?.source_evidence?.caldwell_planning_description,
-      evidenceUrl: link.url, evidenceLabel: link.label, sourceUrl: safe(record.source_url), sourceLabel: 'Open original source',
+      description: eagleReport ? progress.source_evidence?.description : caseFacts?.reported_scope_of_work
+        || raw.description || raw.project_description || opportunity?.building_use || progress?.source_evidence?.description
+        || progress?.source_evidence?.caldwell_planning_description,
+      evidenceUrl: link.url, evidenceLabel: link.label, sourceUrl: safe(record.source_url),
+      sourceLabel: eagleReport ? 'Open earlier listing evidence' : 'Open original source',
       linkNote: link.rank < 4 ? 'The agency link is a report, dataset or portal. Use the displayed permit number to locate its entry; a permanent individual permit page was not supplied.' : 'The official agency may change access or availability. Collected details remain available here.',
       parties, documents,
       facts: [['Jobsite city', facts?.city], ['Jobsite county', facts?.county],
@@ -167,12 +180,15 @@
           ['Parcel number', caseFacts.parcel_number],
           ['New building area (sq ft)', caseFacts.new_building_square_feet],
           ['Total building area (sq ft)', caseFacts.total_building_square_feet],
+          ['Foundation permit issue date', caseFacts.related_foundation_issue_date],
           ['Design review status', caseFacts.related_design_review_status],
           ['Design review decision date', caseFacts.related_design_review_decision_date],
           ['Opened design review attachments', caseFacts.related_design_review_attachments],
           ['Design review drawing title-block address', caseFacts.related_design_review_drawing_address]] : []),
+        ...(eagleReport && !parties.length ? [['Contractor in weekly report', null]] : []),
         ['Listing source date', opportunity?.issued_date],
-        ['Listing date evidence', opportunity ? labels.evidence?.(opportunity) : null], ['Source', record.source_name],
+        ['Listing date evidence', opportunity ? labels.evidence?.(opportunity) : null],
+        ['Source', eagleReport ? progress.source_name : record.source_name],
         ['Last observed', progress?.last_observed_at || opportunity?.last_seen_at]],
       collectedRecord: {...(opportunity ? {construction_opportunity: opportunity} : {}), ...(progress ? {permit_progress: progress} : {})}
     };
