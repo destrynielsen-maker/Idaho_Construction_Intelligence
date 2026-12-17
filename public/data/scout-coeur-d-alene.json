@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T06:39:04+00:00",
+  "generated_at": "2026-12-17T07:02:21+00:00",
   "issuer": "Coeur d'Alene",
-  "issue_date_start": "2026-09-18",
-  "issue_date_end": "2026-12-16",
+  "issue_date_start": "2026-09-19",
+  "issue_date_end": "2026-12-17",
   "permits": [
     {
       "key": "ID:COEUR D'ALENE:148974-B",
@@ -359,6 +359,47 @@
       "work_scope": null
     },
     {
+      "key": "ID:COEUR D'ALENE:152754-B",
+      "state": "ID",
+      "issuer": "Coeur d'Alene",
+      "permit_id": "152754-B",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-09-21",
+      "project_name": "SFD W/GARAGE",
+      "source_url": "https://building.cdaid.org/Permits?permitNum=152754-B",
+      "named_parties": [
+        {
+          "name": "Stam Structures",
+          "role": "contractor",
+          "source_url": "https://building.cdaid.org/Permits?permitNum=152754-B",
+          "source_role": "Contractor"
+        }
+      ],
+      "address": "1125 E SPOKANE AVE",
+      "units": null,
+      "valuation": 180416.0,
+      "county": "Kootenai",
+      "city": "Coeur d'Alene",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cdaid.org/government/departments/building-services/reports/",
+      "field_evidence": {
+        "address": {
+          "source_name": "Coeur d'Alene reviewed historical building cases",
+          "source_url": "https://building.cdaid.org/Permits?permitNum=152754-B",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Coeur d'Alene reviewed historical building cases",
+          "source_url": "https://building.cdaid.org/Permits?permitNum=152754-B",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
+    },
+    {
       "key": "ID:COEUR D'ALENE:152926-B",
       "state": "ID",
       "issuer": "Coeur d'Alene",
@@ -495,6 +536,47 @@
       "work_scope": null
     },
     {
+      "key": "ID:COEUR D'ALENE:153090-B",
+      "state": "ID",
+      "issuer": "Coeur d'Alene",
+      "permit_id": "153090-B",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-09-25",
+      "project_name": "SFD W/ Garage",
+      "source_url": "https://building.cdaid.org/Permits?permitNum=153090-B",
+      "named_parties": [
+        {
+          "name": "SORBONNE HOMES LLC",
+          "role": "contractor",
+          "source_url": "https://building.cdaid.org/Permits?permitNum=153090-B",
+          "source_role": "Contractor"
+        }
+      ],
+      "address": "7471 N GIRARD CIR",
+      "units": null,
+      "valuation": 403865.0,
+      "county": "Kootenai",
+      "city": "Coeur d'Alene",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cdaid.org/government/departments/building-services/reports/",
+      "field_evidence": {
+        "address": {
+          "source_name": "Coeur d'Alene reviewed historical building cases",
+          "source_url": "https://building.cdaid.org/Permits?permitNum=153090-B",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Coeur d'Alene reviewed historical building cases",
+          "source_url": "https://building.cdaid.org/Permits?permitNum=153090-B",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
+    },
+    {
       "key": "ID:COEUR D'ALENE:153091-B",
       "state": "ID",
       "issuer": "Coeur d'Alene",
@@ -611,6 +693,47 @@
       "work_scope": null
     },
     {
+      "key": "ID:COEUR D'ALENE:153155-B",
+      "state": "ID",
+      "issuer": "Coeur d'Alene",
+      "permit_id": "153155-B",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-09-25",
+      "project_name": "SFD W/GARAGE",
+      "source_url": "https://building.cdaid.org/Permits?permitNum=153155-B",
+      "named_parties": [
+        {
+          "name": "SORBONNE HOMES LLC",
+          "role": "contractor",
+          "source_url": "https://building.cdaid.org/Permits?permitNum=153155-B",
+          "source_role": "Contractor"
+        }
+      ],
+      "address": "7432 N GIRARD CIR",
+      "units": null,
+      "valuation": 497119.0,
+      "county": "Kootenai",
+      "city": "Coeur d'Alene",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cdaid.org/government/departments/building-services/reports/",
+      "field_evidence": {
+        "address": {
+          "source_name": "Coeur d'Alene reviewed historical building cases",
+          "source_url": "https://building.cdaid.org/Permits?permitNum=153155-B",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Coeur d'Alene reviewed historical building cases",
+          "source_url": "https://building.cdaid.org/Permits?permitNum=153155-B",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
+    },
+    {
       "key": "ID:COEUR D'ALENE:153159-B",
       "state": "ID",
       "issuer": "Coeur d'Alene",
@@ -707,6 +830,47 @@
       "field_evidence": null,
       "building_subtype": null,
       "work_scope": null
+    },
+    {
+      "key": "ID:COEUR D'ALENE:153199-B",
+      "state": "ID",
+      "issuer": "Coeur d'Alene",
+      "permit_id": "153199-B",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-09-21",
+      "project_name": "SFD W/GARAGE",
+      "source_url": "https://building.cdaid.org/Permits?permitNum=153199-B",
+      "named_parties": [
+        {
+          "name": "ARCHITERRA HOMES LLC",
+          "role": "contractor",
+          "source_url": "https://building.cdaid.org/Permits?permitNum=153199-B",
+          "source_role": "Contractor"
+        }
+      ],
+      "address": "4507 W HIDE AWAY LN",
+      "units": null,
+      "valuation": 304328.0,
+      "county": "Kootenai",
+      "city": "Coeur d'Alene",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cdaid.org/government/departments/building-services/reports/",
+      "field_evidence": {
+        "address": {
+          "source_name": "Coeur d'Alene reviewed historical building cases",
+          "source_url": "https://building.cdaid.org/Permits?permitNum=153199-B",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Coeur d'Alene reviewed historical building cases",
+          "source_url": "https://building.cdaid.org/Permits?permitNum=153199-B",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:COEUR D'ALENE:153214-B",
@@ -869,6 +1033,47 @@
       },
       "building_subtype": null,
       "work_scope": null
+    },
+    {
+      "key": "ID:COEUR D'ALENE:153301-B",
+      "state": "ID",
+      "issuer": "Coeur d'Alene",
+      "permit_id": "153301-B",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-09-21",
+      "project_name": "SFD W/GARAGE",
+      "source_url": "https://building.cdaid.org/Permits?permitNum=153301-B",
+      "named_parties": [
+        {
+          "name": "ARCHITERRA HOMES LLC",
+          "role": "contractor",
+          "source_url": "https://building.cdaid.org/Permits?permitNum=153301-B",
+          "source_role": "Contractor"
+        }
+      ],
+      "address": "6537 N JAMYN ST",
+      "units": null,
+      "valuation": 272718.0,
+      "county": "Kootenai",
+      "city": "Coeur d'Alene",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://www.cdaid.org/government/departments/building-services/reports/",
+      "field_evidence": {
+        "address": {
+          "source_name": "Coeur d'Alene reviewed historical building cases",
+          "source_url": "https://building.cdaid.org/Permits?permitNum=153301-B",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Coeur d'Alene reviewed historical building cases",
+          "source_url": "https://building.cdaid.org/Permits?permitNum=153301-B",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:COEUR D'ALENE:153311-B",
