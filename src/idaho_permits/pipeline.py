@@ -15,6 +15,7 @@ from .collectors.caldwell_reviewed import apply_reviewed_caldwell
 from .collectors.canyon_county import CanyonCountyPermitCollector
 from .collectors.driggs import ISSUER as DRIGGS, SOURCE as DRIGGS_SOURCE, DriggsPlanningCollector
 from .collectors.coeur_dalene import CoeurDAleneCollector
+from .collectors.coeur_cases import CoeurCaseCollector, ISSUER as CDA, SOURCE as CDA_CASES
 from .collectors.eagle import EaglePermitCollector
 from .collectors.eagle_reports import DIRECTORY as EAGLE_REPORT_DIRECTORY, SOURCE as EAGLE_REPORT_SOURCE
 from .collectors.elmore_county import ISSUER as ELMORE_COUNTY, SOURCE as ELMORE_COUNTY_SOURCE, ElmoreCountyPlanningCollector
@@ -92,6 +93,7 @@ PROGRESS_EVENTS = {
     'issued': ('issued', 'issue_date', 'latest_issued_date'),
 }
 SCOPED_PROGRESS_SOURCES = {
+    CDA_CASES: (CDA, CDA_CASES),
     'Canyon County': ('Canyon County', 'Canyon County DSD Building Permit Tracker'),
     'Boise': ('Boise', 'Boise Development Tracker (planning cases)'),
     DRIGGS: (DRIGGS, DRIGGS_SOURCE),
@@ -157,6 +159,7 @@ def _verify_progress_only(issuer, result, kind):
 COLLECTORS=[BoiseDevelopmentCollector(),BoiseIssuedPermitCollector(),EaglePermitCollector(),CanyonCountyPermitCollector(),CaldwellCompassCollector(),CoeurDAleneCollector(),KootenaiCountyCollector(),PostFallsPermitCollector(),PostFallsMonthlyReportCollector(),MeridianCollector(),MeridianGISCollector(),NampaPermitCollector(),NampaCommercialCollector(),GardenCityPermitCollector(),HaileyPermitCollector(),BlackfootPermitCollector(),MoscowPermitCollector(),BannockCountyPermitCollector(),HaydenPermitCollector(),AdaCountyApplicationCollector(),TwinFallsCityPermitCollector(),TwinFallsCityGISCollector(),JeromePermitCollector(),BinghamCountyPermitCollector(),EmmettApprovalCollector(),JeffersonCountyApplicationCollector(),VictorPlanningCollector(),IdahoFallsPermitCollector(),KetchumApplicationCollector(),ValleyCountyPlanningCollector(),ElmoreCountyPlanningCollector(),McCallPlanningCollector(),RexburgCouncilPlanningCollector(),BonnevillePlanningCollector()]
 COLLECTORS.append(DriggsPlanningCollector())
 COLLECTORS.append(KootenaiDailyCollector())
+COLLECTORS.append(CoeurCaseCollector())
 
 def _site_base_url():
     x=os.getenv('SITE_BASE_URL','').strip()
@@ -175,7 +178,10 @@ def run(root: Path):
         progress_only = getattr(c, 'progress_only', False) is True
         progress_kind = getattr(c, 'progress_kind', 'application')
         try:
-            r=c.collect()
+            if c.name == CDA_CASES:
+                r = c.collect(retained=progress.permits, reports=existing)
+            else:
+                r = c.collect()
             nampa_empty = (
                 c.name == NAMPA_ISSUER and r.progress_source_name == NAMPA_RESIDENTIAL_SOURCE
                 and r.progress_complete and r.progress == []
@@ -193,7 +199,7 @@ def run(root: Path):
                 omitted_count = sum(p.jurisdiction == c.name and p.key not in current_keys
                                     and (source_names is None or p.source_name in source_names)
                                     for p in existing.values())
-            if c.name in {TWIN_FALLS_GIS, POST_FALLS, POST_FALLS_MONTHLY}:
+            if c.name in {TWIN_FALLS_GIS, POST_FALLS, POST_FALLS_MONTHLY, CDA}:
                 for permit in r.permits:
                     prior = existing.get(permit.key)
                     stored = progress.permits.get(permit.key, {})
@@ -256,7 +262,7 @@ def run(root: Path):
                                     or prior and prior != row['source_evidence']['application_complete_date']):
                                 raise ValueError('Conflicting Ketchum milestone evidence requires review')
                     if c.name in {NAMPA_COMMERCIAL_COLLECTOR, MERIDIAN_GIS_COLLECTOR, TWIN_FALLS_GIS, KOOTENAI_DAILY, KOOTENAI,
-                                  POST_FALLS, POST_FALLS_MONTHLY}:
+                                  POST_FALLS, POST_FALLS_MONTHLY, CDA}:
                         # A narrower issue-date check cannot replace an existing verified source.
                         progress_rows = []
                         for row in r.progress:
