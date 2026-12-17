@@ -30,6 +30,7 @@ EXPECTED_COLLECTORS = (
     'Twin Falls Cityworks', 'Jerome',
     'Bingham County', 'Emmett', 'Jefferson County', 'Victor', 'Idaho Falls', 'Ketchum', 'Valley County', 'Elmore County', 'McCall', 'Rexburg',
     'Bonneville County', 'Driggs', 'Kootenai County iMS daily issued buildings',
+    "Coeur d'Alene individual issued dwelling cases",
 )
 
 def keyed(rows):
@@ -53,7 +54,10 @@ class ReplayCollector:
     def __init__(self, original, rows, attempts, omitted, failed):
         self.__dict__.update(name=original.name, replace_jurisdiction=getattr(original,'replace_jurisdiction',False),
                              rows=rows, attempts=attempts, omitted=omitted, failed=failed)
-    def collect(self):
+    def collect(self, *, retained=None, reports=None):
+        if self.name == "Coeur d'Alene individual issued dwelling cases":
+            if not isinstance(retained, dict) or not isinstance(reports, dict):
+                raise AssertionError('Expected the progress and report histories for City case discovery')
         self.attempts.append(self.name)
         if self.name in self.failed:
             raise TimeoutError('Fixture: no source response')
