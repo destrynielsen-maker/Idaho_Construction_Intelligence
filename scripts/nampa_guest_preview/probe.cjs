@@ -8,6 +8,8 @@ const COMMERCIAL_TYPE = {
   shell: 'Commercial New Building Shell',
   completeWithTenant: 'Commercial New Complete Building With Tenant',
 };
+const DEFAULT_TIMEOUT_MS = 10000;
+const RESIDENTIAL_SEARCH_TIMEOUT_MS = 20000;
 const RESIDENTIAL_RESULT_LIMIT = 50;
 const COMMERCIAL_RESULT_LIMIT = 25;
 const COMMERCIAL_ID = /^COM-\d+-20\d{2}$/;
@@ -93,7 +95,8 @@ async function run(from,to,type=TYPE) {
   let providerError=false;
   try {
     const page=await browser.newPage();
-    page.setDefaultTimeout(10000);
+    // One residential form submission. Allow the public search and pager to finish rendering.
+    page.setDefaultTimeout(type === TYPE ? RESIDENTIAL_SEARCH_TIMEOUT_MS : DEFAULT_TIMEOUT_MS);
     page.on('response', response => {
       if (new URL(response.url()).origin !== HOST ||
           !['document', 'xhr', 'fetch'].includes(response.request().resourceType())) return;
@@ -167,6 +170,7 @@ async function run(from,to,type=TYPE) {
       return {id:a.textContent.trim(),url:a.href};
     }), permitId.source);
     validate(rows,count,period,type,type===TYPE);
+    if (type === TYPE) page.setDefaultTimeout(DEFAULT_TIMEOUT_MS); // Keep every case detail bounded as before.
     const approvalConflicts = type===TYPE
       ? rows.filter(row=>row.status===APPROVED_BEFORE_ISSUANCE).map(row=>row.id) : [];
     const nonIssued = new Set(approvalConflicts);
