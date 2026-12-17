@@ -201,7 +201,7 @@ def run(root: Path):
                 omitted_count = sum(p.jurisdiction == c.name and p.key not in current_keys
                                     and (source_names is None or p.source_name in source_names)
                                     for p in existing.values())
-            if c.name in {TWIN_FALLS_GIS, POST_FALLS, POST_FALLS_MONTHLY, CDA}:
+            if c.name in {TWIN_FALLS_GIS, POST_FALLS, POST_FALLS_MONTHLY, CDA, MoscowPermitCollector.name}:
                 for permit in r.permits:
                     prior = existing.get(permit.key)
                     stored = progress.permits.get(permit.key, {})

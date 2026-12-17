@@ -96,6 +96,13 @@ jobs:
           PYTHONPATH: src
       - name: Verify published counts, details and official evidence links
         run: node --test tests/test_permit_progress_ui.cjs tests/test_dashboard_records.cjs tests/test_dashboard_projection.cjs tests/test_permit_ui.cjs
+      - name: Check the City of Moscow issued reports, roles and retained history
+        if: >-
+          github.event.pull_request.head.repo.full_name == github.repository &&
+          github.head_ref == 'fix/moscow-monthly-timeout'
+        env:
+          PYTHONPATH: src
+        run: python tests/verify_moscow_reports.py
       - name: Verify independent Coeur d’Alene cases and ledger retention
         if: >-
           github.event.pull_request.head.repo.full_name == github.repository &&
