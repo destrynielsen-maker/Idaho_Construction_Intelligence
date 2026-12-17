@@ -1,9 +1,14 @@
 import unittest
+from copy import deepcopy
 from datetime import date
+import json
+from pathlib import Path
+from tempfile import TemporaryDirectory
 from unittest.mock import patch
 
 from idaho_permits.classify import classify_permit
 from idaho_permits.collectors.twin_falls_city import TwinFallsCityPermitCollector
+from idaho_permits.progress import PermitProgress
 
 
 OCTOBER = date(2026, 10, 1)
@@ -25,11 +30,99 @@ def row(number, kind, work, contractor='Example Contractor LLC', issued='10/27/2
 
 
 DETACHED = 'Single-family Residential (detached)'
+DUPLEX = 'Duplex (2-family dwelling on one lot)'
+TOWNHOUSE = 'Townhouse (3+ single family attached)'
 
 
 class TwinFallsCityTests(unittest.TestCase):
     def setUp(self):
         self.collector = TwinFallsCityPermitCollector()
+
+    def _collect(self, sections):
+        body = ''.join(''.join(records) + f'Total # of Permits: {len(records)}\n' for records in sections)
+        index = b'<a href="/Archive/ViewFile/Item/3493">2026 October</a>'
+        with patch('idaho_permits.collectors.twin_falls_city.pdf_layout', return_value=[page(body)]), \
+                patch('idaho_permits.collectors.monthly_reports._get', side_effect=[index, b'%PDF-1.4']), \
+                patch('idaho_permits.collectors.monthly_reports.sleep'):
+            return self.collector.collect(TODAY)
+
+    def test_issued_classes_and_units_stay_with_their_own_sites(self):
+        result = self._collect([
+            [row('26-1001', 'Multi-Family', 'New 4 plex')],
+            [row('26-1002', DUPLEX, 'Example Duplex').replace('100 Example', '99 & 101 Example')],
+            [row('26-1003', TOWNHOUSE, 'Example (5 townhomes)').replace('Avenue', 'Avenue #1'),
+             row('26-1004', TOWNHOUSE, 'Example (5 townhomes)').replace('Avenue', 'Avenue #2')],
+        ])
+        self.assertEqual([p.units for p in result.permits], [4, 2, None, None])
+        self.assertEqual(len({p.address for p in result.permits}), 4)
+        for p, evidence in zip(result.permits, result.progress):
+            self.assertTrue(classify_permit(p).qualifies)
+            self.assertEqual(p.classification, 'MULTIFAMILY')
+            self.assertEqual(evidence['issue_date'], '2026-10-27')
+            self.assertEqual(evidence['named_parties'], [
+                dict(name='Example Contractor LLC', role='contractor', source_role='Contractor',
+                     source_url=URL + '#page=1')])
+            self.assertIsNone(p.owner)
+        ledger = PermitProgress()
+        ledger.observe(result.progress_source_name, result.source_url, result.progress,
+                       '2026-11-01T15:00:00+00:00', complete=True)
+        self.assertEqual([p['building_subtype'] for p in ledger.permits.values()],
+                         ['multifamily', 'multifamily', 'townhome', 'townhome'])
+
+    def test_parent_and_incomplete_scope_are_not_primary_buildings(self):
+        pair = row('26-1001', DUPLEX, 'Example LLC-Duplex-Phase 2').replace('100 Example', '99 & 101 Example')
+        for other in (
+            pair + '                                                            Parent\n',
+            pair + '                                                            garage only\n',
+            pair.replace('Example LLC-Duplex-Phase 2', 'Existing duplex'),
+            pair.replace('99 & 101 Example', '100 Example'),
+            row('26-1002', 'Multi-Family', '4 plex remodel'),
+            row('26-1003', 'Multi-Family', 'New 4 plex') + '                                                            Revision\n',
+            row('26-1004', 'Multi-Family', 'New detached garage'),
+            row('26-1005', TOWNHOUSE, 'Example (5 townhomes)'),
+            row('26-1006', TOWNHOUSE, 'Addition (5 townhomes)').replace('Avenue', 'Avenue #4'),
+        ):
+            with self.subTest(record=other):
+                self.assertEqual(self._collect([[other]]).permits, [])
+        for invalid in ([pair, pair], [pair.replace('99 & 101 Example Avenue', 'unknown')]):
+            with self.assertRaises(ValueError):
+                self._collect([invalid])
+        mixed = pair.replace('Example Contractor LLC', 'Owner / Example Homes')
+        rejected = self._collect([[mixed]])
+        self.assertIsNone(rejected.permits[0].contractor)
+        self.assertEqual(rejected.progress[0]['named_parties'], [])
+
+    def test_old_monthly_name_preserves_one_source_and_existing_events(self):
+        result = self._collect([[row('26-1001', DETACHED, 'New single family dwelling')]])
+        legacy = 'Twin Falls monthly issued detached-dwelling reports'
+        ledger = PermitProgress()
+        first = '2026-11-01T15:00:00+00:00'
+        ledger.observe(legacy, result.source_url, result.progress, first, complete=True)
+        event = {'event_id': 'older-event', 'source_name': legacy}
+        record, = ledger.permits.values()
+        record['changes'] = [event]
+        other = deepcopy(result.progress)
+        other[0].update(issuer='Twin Falls County', permit_id='COUNTY-26-1001')
+        ledger.observe(legacy, result.source_url, other, first, complete=True)
+        with TemporaryDirectory() as work:
+            path = Path(work)/'ledger.json'
+            ledger.save(path, Path(work)/'public.json')
+            ledger = PermitProgress.load(path)
+            self.assertEqual(ledger.sources['ID', 'TWIN FALLS', legacy]['last_successful_refresh'], first)
+            self.assertEqual(ledger.permits[record['key']]['source_name'], legacy)
+            with self.assertRaises(ValueError):
+                ledger.observe(result.progress_source_name, result.source_url, result.progress,
+                               '2026-11-02T15:00:00+00:00', complete=False)
+            self.assertEqual(ledger.permits[record['key']]['source_name'], legacy)
+            self.assertIn(('ID', 'TWIN FALLS COUNTY', legacy), ledger.sources)
+            ledger.observe(result.progress_source_name, result.source_url, result.progress,
+                           '2026-11-02T15:00:00+00:00', complete=True)
+            ledger.save(path, Path(work)/'public.json')
+            self.assertEqual(len(json.loads(path.read_bytes())['sources']), 2)
+            saved = PermitProgress.load(path).permits[record['key']]
+            self.assertEqual(saved['changes'], [event])
+            self.assertEqual(saved['first_observed_at'], first)
+            self.assertEqual(saved['source_name'], result.progress_source_name)
 
     def test_normalizes_official_archive_labels_only(self):
         self.assertEqual(self.collector.report_month('Most Recent Item 2026 October', URL), OCTOBER)

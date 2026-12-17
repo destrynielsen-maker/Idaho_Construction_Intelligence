@@ -18,7 +18,9 @@ from .collectors.caldwell_reviewed import (
     reviewed_secondary_use_and_work,
 )
 from .collectors.canyon_work import classify_canyon_work
-from .collectors.city_issued_roles import VERSION as CITY_ROLE_VERSION, reported_use as city_reported_use
+from .collectors.city_issued_roles import (
+    TWIN_FALLS_MONTHLY, VERSION as CITY_ROLE_VERSION, reported_use as city_reported_use,
+)
 from .collectors.coeur_history import VERSION as CDA_REVIEWED, reviewed_use as coeur_reviewed_use
 from .collectors.coeur_cases import CASE as CDA_CASE, ISSUER as CDA, PROJECT as CDA_PROJECT, VERSION as CDA_VERSION
 from .collectors.kootenai_daily import VERSION as KOOTENAI_DAILY_VERSION, new_building_use
@@ -551,8 +553,15 @@ class PermitProgress:
         pending_permits = {key: _refresh_row(self.permits.get(key), row, now, complete=complete)
                            for key, row in observed.items()}
         pending_sources = {}
+        # A successful City archive refresh expands the existing source. An offline
+        # replay or failed collection must leave all prior labels and rows alone.
+        monthly = ('ID', 'TWIN FALLS', TWIN_FALLS_MONTHLY)
+        legacy = ('ID', 'TWIN FALLS', 'Twin Falls monthly issued detached-dwelling reports')
+        rename = monthly in groups and legacy in self.sources
+        if rename and (not complete or monthly in self.sources):
+            raise ValueError('Cannot reconcile Twin Falls monthly report history')
         for key, group in groups.items():
-            old = self.sources.get(key, {})
+            old = self.sources.get(legacy if rename and key == monthly else key, {})
             issuer = old.get('issuer') or (group[0]['issuer'] if group else default_issuer[1])
             observed_dates = [row[field] for row in group for field in DATE_FIELDS if row[field] is not None]
             latest_official = max(filter(None, [*observed_dates, official, old.get('latest_official_record_date')]),
@@ -572,6 +581,12 @@ class PermitProgress:
                 last_successful_refresh=last_success, latest_date_covered=newest, latest_official_record_date=latest_official,
                 coverage_start=interval_start, coverage_end=interval_end)
 
+        if rename:
+            del self.sources[legacy]
+            for key, previous in self.permits.items():
+                if ((previous['state'], previous['issuer'].upper(), previous['source_name']) == legacy
+                        and key not in pending_permits):
+                    pending_permits[key] = {**previous, 'source_name': TWIN_FALLS_MONTHLY}
         self.permits.update(pending_permits)
         self.sources.update(pending_sources)
 
