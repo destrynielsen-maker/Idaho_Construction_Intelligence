@@ -79,6 +79,9 @@
 
   function bestLink(record) {
     const entry = registry.get(keyOf(record)) || {};
+    if (entry.progress?.progress_evidence_version === 'kootenai-reviewed-weeklies-v1') {
+      return evidenceLink(entry.progress);
+    }
     return [record, entry.progress, entry.opportunity].filter(Boolean).map(evidenceLink)
       .sort((a, b) => b.rank - a.rank)[0];
   }
@@ -114,6 +117,10 @@
     const designReview = progress?.source_evidence?.caldwell_design_review_case;
     const designReviewUrl = safe(progress?.source_evidence?.caldwell_design_review_url);
     const documents = [...(caseEvidence?.documents || [])];
+    const countyWeekly = progress?.progress_evidence_version === 'kootenai-reviewed-weeklies-v1';
+    if (countyWeekly && safe(progress.source_url) && progress.source_url !== link.url) {
+      documents.push({label: 'County report · Start of permit entry', source_url: safe(progress.source_url)});
+    }
     const relatedReviewUrl = safe(caseFacts?.related_design_review_url);
     if (relatedReviewUrl && caseFacts.related_design_review_case) {
       documents.push({label: `City design review ${caseFacts.related_design_review_case} · Attachments`, source_url: relatedReviewUrl});
@@ -145,11 +152,11 @@
       parties.push({name: party.name, role: party.source_role});
     }
     const reviewedCityCase = ['coeur-reviewed-cases-v1', 'city-issued-contractor-v1'].includes(progress?.progress_evidence_version);
-    for (const role of eagleReport || reviewedCityCase ? [] : ['contractor', 'owner', 'developer', 'architect']) {
+    for (const role of eagleReport || reviewedCityCase || countyWeekly ? [] : ['contractor', 'owner', 'developer', 'architect']) {
       if (opportunity?.[role] && !parties.some(p => p.name === opportunity[role])) parties.push({name: opportunity[role], role: role === 'contractor' ? labels.contractorEvidence?.(opportunity) || 'Reported contractor' : 'Source-reported ' + role});
     }
     return {
-      title: record.project_name || opportunity?.address || idOf(record), id: idOf(record),
+      title: countyWeekly ? progress.project_name : record.project_name || opportunity?.address || idOf(record), id: idOf(record),
       issuer: record.jurisdiction || record.issuer,
       milestone: progress ? labels.stages?.[progress.stage] || progress.stage : labels.evidence?.(record),
       officialDate: verified || null,
@@ -157,7 +164,8 @@
       classification: facts?.permit_type || opportunity?.permit_type || progress?.source_evidence?.permit_type,
       units: facts ? facts.units : progress?.units ?? opportunity?.units,
       valuation: facts ? facts.valuation : progress?.valuation ?? opportunity?.valuation, score: opportunity?.score,
-      description: eagleReport ? progress.source_evidence?.description : caseFacts?.reported_scope_of_work
+      description: countyWeekly ? progress.source_evidence.reported_scope_of_work
+        : eagleReport ? progress.source_evidence?.description : caseFacts?.reported_scope_of_work
         || raw.description || raw.project_description || opportunity?.building_use || progress?.source_evidence?.description
         || progress?.source_evidence?.caldwell_planning_description,
       evidenceUrl: link.url, evidenceLabel: link.label, sourceUrl: safe(record.source_url),

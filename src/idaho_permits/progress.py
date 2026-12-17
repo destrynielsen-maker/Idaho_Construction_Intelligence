@@ -22,6 +22,7 @@ from .collectors.city_issued_roles import VERSION as CITY_ROLE_VERSION, reported
 from .collectors.coeur_history import VERSION as CDA_REVIEWED, reviewed_use as coeur_reviewed_use
 from .collectors.coeur_cases import CASE as CDA_CASE, ISSUER as CDA, PROJECT as CDA_PROJECT, VERSION as CDA_VERSION
 from .collectors.kootenai_daily import VERSION as KOOTENAI_DAILY_VERSION, new_building_use
+from .collectors.kootenai_weekly_review import VERSION as WEEKLY_VERSION, reviewed_use as weekly_use
 from .collectors.kootenai_reviewed import (
     ISSUER as KOOTENAI_ISSUER, NEW_DWELLING as KOOTENAI_NEW_DWELLING,
     PORTAL as KOOTENAI_PORTAL, VERSION as KOOTENAI_REVIEWED_VERSION,
@@ -233,6 +234,10 @@ def _work_fields(row):
     if row['state'] != 'ID' or row['record_kind'] != 'building_permit':
         return {}
     issuer, version = row['issuer'], row['progress_evidence_version']
+    if ((issuer, version) == (KOOTENAI_ISSUER, WEEKLY_VERSION) and row['issued_flag'] is True and row['issue_date']
+            and re.fullmatch(r'https://kcgov\.us/Archive/ViewFile/Item/\d+#page=[1-9]\d*', row['source_url'])):
+        if use := weekly_use(row['source_evidence'], row['project_name']):
+            return {'building_subtype': use, 'work_scope': 'new_construction'}
     if ((issuer, version) == (CDA, CDA_REVIEWED) and row['issued_flag'] is True and row['issue_date']
             and row['source_url'] == CDA_CASE + row['permit_id']):
         if use := coeur_reviewed_use(row['source_evidence'].get('permit_subtype'), row['project_name']):
