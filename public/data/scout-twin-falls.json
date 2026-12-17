@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T08:31:44+00:00",
+  "generated_at": "2026-12-17T08:51:39+00:00",
   "issuer": "Twin Falls",
   "issue_date_start": "2026-09-19",
   "issue_date_end": "2026-12-17",
@@ -132,7 +132,14 @@
       "issue_date": "2026-10-07",
       "project_name": null,
       "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=3",
-      "named_parties": [],
+      "named_parties": [
+        {
+          "name": "Hayden Homes Idaho LLC",
+          "role": "contractor",
+          "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=3",
+          "source_role": "Contractor"
+        }
+      ],
       "address": "562 Upland Ave",
       "units": null,
       "valuation": 274479.2,
@@ -152,8 +159,8 @@
           "basis": "source_reported"
         }
       },
-      "building_subtype": null,
-      "work_scope": null
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:TWIN FALLS:26-2454",
@@ -253,7 +260,14 @@
       "issue_date": "2026-09-25",
       "project_name": null,
       "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3492#page=7",
-      "named_parties": [],
+      "named_parties": [
+        {
+          "name": "Hayden Homes Idaho LLC",
+          "role": "contractor",
+          "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3492#page=7",
+          "source_role": "Contractor"
+        }
+      ],
       "address": "570 Upland Ave",
       "units": null,
       "valuation": 419667.0,
@@ -273,8 +287,8 @@
           "basis": "source_reported"
         }
       },
-      "building_subtype": null,
-      "work_scope": null
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:TWIN FALLS:26-2514",
@@ -287,7 +301,14 @@
       "issue_date": "2026-09-25",
       "project_name": null,
       "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3492#page=7",
-      "named_parties": [],
+      "named_parties": [
+        {
+          "name": "Hayden Homes Idaho LLC",
+          "role": "contractor",
+          "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3492#page=7",
+          "source_role": "Contractor"
+        }
+      ],
       "address": "1686 Harris Way",
       "units": null,
       "valuation": 229034.5,
@@ -307,8 +328,8 @@
           "basis": "source_reported"
         }
       },
-      "building_subtype": null,
-      "work_scope": null
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:TWIN FALLS:26-2526",
@@ -321,7 +342,14 @@
       "issue_date": "2026-09-28",
       "project_name": null,
       "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3492#page=7",
-      "named_parties": [],
+      "named_parties": [
+        {
+          "name": "Zernickow Family Investments, Inc",
+          "role": "contractor",
+          "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3492#page=7",
+          "source_role": "Contractor"
+        }
+      ],
       "address": "1399 Haizlee Way",
       "units": null,
       "valuation": 308296.0,
@@ -341,8 +369,8 @@
           "basis": "source_reported"
         }
       },
-      "building_subtype": null,
-      "work_scope": null
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:TWIN FALLS:26-2527",
@@ -355,7 +383,14 @@
       "issue_date": "2026-10-01",
       "project_name": null,
       "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=3",
-      "named_parties": [],
+      "named_parties": [
+        {
+          "name": "Zernickow Family Investments, Inc",
+          "role": "contractor",
+          "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=3",
+          "source_role": "Contractor"
+        }
+      ],
       "address": "1427 Haizlee Way",
       "units": null,
       "valuation": 301245.3,
@@ -375,8 +410,8 @@
           "basis": "source_reported"
         }
       },
-      "building_subtype": null,
-      "work_scope": null
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:TWIN FALLS:26-2646",
@@ -389,7 +424,14 @@
       "issue_date": "2026-10-07",
       "project_name": null,
       "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=3",
-      "named_parties": [],
+      "named_parties": [
+        {
+          "name": "Hayden Homes Idaho LLC",
+          "role": "contractor",
+          "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=3",
+          "source_role": "Contractor"
+        }
+      ],
       "address": "546 Upland Ave",
       "units": null,
       "valuation": 317188.3,
@@ -409,8 +451,8 @@
           "basis": "source_reported"
         }
       },
-      "building_subtype": null,
-      "work_scope": null
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:TWIN FALLS:26-2647",
@@ -423,7 +465,14 @@
       "issue_date": "2026-10-16",
       "project_name": null,
       "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=3",
-      "named_parties": [],
+      "named_parties": [
+        {
+          "name": "Hayden Homes Idaho LLC",
+          "role": "contractor",
+          "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=3",
+          "source_role": "Contractor"
+        }
+      ],
       "address": "1676 Harris Way",
       "units": null,
       "valuation": 269665.5,
@@ -443,8 +492,8 @@
           "basis": "source_reported"
         }
       },
-      "building_subtype": null,
-      "work_scope": null
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:TWIN FALLS:26-2690",
@@ -457,7 +506,14 @@
       "issue_date": "2026-10-06",
       "project_name": null,
       "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=3",
-      "named_parties": [],
+      "named_parties": [
+        {
+          "name": "Zernickow Family Investments, Inc",
+          "role": "contractor",
+          "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=3",
+          "source_role": "Contractor"
+        }
+      ],
       "address": "1497 Haizlee Way",
       "units": null,
       "valuation": 299582.08,
@@ -477,8 +533,8 @@
           "basis": "source_reported"
         }
       },
-      "building_subtype": null,
-      "work_scope": null
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:TWIN FALLS:26-2692",
@@ -491,7 +547,14 @@
       "issue_date": "2026-10-02",
       "project_name": null,
       "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=4",
-      "named_parties": [],
+      "named_parties": [
+        {
+          "name": "WOLVERTON HOMES LLC",
+          "role": "contractor",
+          "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=4",
+          "source_role": "Contractor"
+        }
+      ],
       "address": "961 Kenbrook Loop",
       "units": null,
       "valuation": 289986.1,
@@ -511,8 +574,8 @@
           "basis": "source_reported"
         }
       },
-      "building_subtype": null,
-      "work_scope": null
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:TWIN FALLS:26-2693",
@@ -525,7 +588,14 @@
       "issue_date": "2026-10-02",
       "project_name": null,
       "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=4",
-      "named_parties": [],
+      "named_parties": [
+        {
+          "name": "WOLVERTON HOMES LLC",
+          "role": "contractor",
+          "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=4",
+          "source_role": "Contractor"
+        }
+      ],
       "address": "965 Kenbrook Loop",
       "units": null,
       "valuation": 295252.0,
@@ -545,8 +615,8 @@
           "basis": "source_reported"
         }
       },
-      "building_subtype": null,
-      "work_scope": null
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:TWIN FALLS:26-2694",
@@ -559,7 +629,14 @@
       "issue_date": "2026-10-02",
       "project_name": null,
       "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=4",
-      "named_parties": [],
+      "named_parties": [
+        {
+          "name": "WOLVERTON HOMES LLC",
+          "role": "contractor",
+          "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=4",
+          "source_role": "Contractor"
+        }
+      ],
       "address": "969 Kenbrook Loop",
       "units": null,
       "valuation": 291554.0,
@@ -579,8 +656,8 @@
           "basis": "source_reported"
         }
       },
-      "building_subtype": null,
-      "work_scope": null
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:TWIN FALLS:26-2700",
@@ -593,7 +670,14 @@
       "issue_date": "2026-10-02",
       "project_name": null,
       "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=4",
-      "named_parties": [],
+      "named_parties": [
+        {
+          "name": "WOLVERTON HOMES LLC",
+          "role": "contractor",
+          "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=4",
+          "source_role": "Contractor"
+        }
+      ],
       "address": "3038 Orion Ave",
       "units": null,
       "valuation": 295222.6,
@@ -613,8 +697,8 @@
           "basis": "source_reported"
         }
       },
-      "building_subtype": null,
-      "work_scope": null
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:TWIN FALLS:26-2701",
@@ -627,7 +711,14 @@
       "issue_date": "2026-10-02",
       "project_name": null,
       "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=4",
-      "named_parties": [],
+      "named_parties": [
+        {
+          "name": "WOLVERTON HOMES LLC",
+          "role": "contractor",
+          "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=4",
+          "source_role": "Contractor"
+        }
+      ],
       "address": "3041 Orion Ave",
       "units": null,
       "valuation": 289986.1,
@@ -647,8 +738,8 @@
           "basis": "source_reported"
         }
       },
-      "building_subtype": null,
-      "work_scope": null
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:TWIN FALLS:26-2708",
@@ -661,7 +752,14 @@
       "issue_date": "2026-10-08",
       "project_name": null,
       "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=4",
-      "named_parties": [],
+      "named_parties": [
+        {
+          "name": "Highline Homes, LLC",
+          "role": "contractor",
+          "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=4",
+          "source_role": "Contractor"
+        }
+      ],
       "address": "643 Canyon Falls Dr",
       "units": null,
       "valuation": 342401.2,
@@ -681,8 +779,8 @@
           "basis": "source_reported"
         }
       },
-      "building_subtype": null,
-      "work_scope": null
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:TWIN FALLS:26-2715",
@@ -695,7 +793,14 @@
       "issue_date": "2026-10-02",
       "project_name": null,
       "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=5",
-      "named_parties": [],
+      "named_parties": [
+        {
+          "name": "Josh Ruf Custom Homes LLC",
+          "role": "contractor",
+          "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=5",
+          "source_role": "Contractor"
+        }
+      ],
       "address": "3076 Capricorn Ave",
       "units": null,
       "valuation": 303216.1,
@@ -715,8 +820,8 @@
           "basis": "source_reported"
         }
       },
-      "building_subtype": null,
-      "work_scope": null
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:TWIN FALLS:26-2716",
@@ -729,7 +834,14 @@
       "issue_date": "2026-10-02",
       "project_name": null,
       "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=5",
-      "named_parties": [],
+      "named_parties": [
+        {
+          "name": "WOLVERTON HOMES LLC",
+          "role": "contractor",
+          "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=5",
+          "source_role": "Contractor"
+        }
+      ],
       "address": "3027 Orion Ave",
       "units": null,
       "valuation": 288603.9,
@@ -749,8 +861,8 @@
           "basis": "source_reported"
         }
       },
-      "building_subtype": null,
-      "work_scope": null
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:TWIN FALLS:26-2732",
@@ -763,7 +875,14 @@
       "issue_date": "2026-10-02",
       "project_name": null,
       "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=5",
-      "named_parties": [],
+      "named_parties": [
+        {
+          "name": "WOLVERTON HOMES LLC",
+          "role": "contractor",
+          "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=5",
+          "source_role": "Contractor"
+        }
+      ],
       "address": "1155 Frank Henry Rd",
       "units": null,
       "valuation": 324003.6,
@@ -783,8 +902,8 @@
           "basis": "source_reported"
         }
       },
-      "building_subtype": null,
-      "work_scope": null
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:TWIN FALLS:26-2734",
@@ -797,7 +916,14 @@
       "issue_date": "2026-10-02",
       "project_name": null,
       "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=5",
-      "named_parties": [],
+      "named_parties": [
+        {
+          "name": "WOLVERTON HOMES LLC",
+          "role": "contractor",
+          "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=5",
+          "source_role": "Contractor"
+        }
+      ],
       "address": "1187 Frank Henry Rd",
       "units": null,
       "valuation": 463989.3,
@@ -817,8 +943,8 @@
           "basis": "source_reported"
         }
       },
-      "building_subtype": null,
-      "work_scope": null
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:TWIN FALLS:26-2738",
@@ -831,7 +957,14 @@
       "issue_date": "2026-10-19",
       "project_name": null,
       "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=5",
-      "named_parties": [],
+      "named_parties": [
+        {
+          "name": "WOLVERTON HOMES LLC",
+          "role": "contractor",
+          "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=5",
+          "source_role": "Contractor"
+        }
+      ],
       "address": "1011 Falls Ave W",
       "units": null,
       "valuation": 280144.0,
@@ -851,8 +984,8 @@
           "basis": "source_reported"
         }
       },
-      "building_subtype": null,
-      "work_scope": null
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:TWIN FALLS:26-2787",
@@ -894,7 +1027,14 @@
       "issue_date": "2026-10-19",
       "project_name": null,
       "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=6",
-      "named_parties": [],
+      "named_parties": [
+        {
+          "name": "WOLVERTON HOMES LLC",
+          "role": "contractor",
+          "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=6",
+          "source_role": "Contractor"
+        }
+      ],
       "address": "887 Summer Mist Dr",
       "units": null,
       "valuation": 261094.01,
@@ -914,8 +1054,8 @@
           "basis": "source_reported"
         }
       },
-      "building_subtype": null,
-      "work_scope": null
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:TWIN FALLS:26-2908",
@@ -928,7 +1068,14 @@
       "issue_date": "2026-10-26",
       "project_name": null,
       "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=6",
-      "named_parties": [],
+      "named_parties": [
+        {
+          "name": "Western Sky Homes",
+          "role": "contractor",
+          "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=6",
+          "source_role": "Contractor"
+        }
+      ],
       "address": "995 Siphon St",
       "units": null,
       "valuation": 352936.5,
@@ -948,8 +1095,8 @@
           "basis": "source_reported"
         }
       },
-      "building_subtype": null,
-      "work_scope": null
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:TWIN FALLS:26-2918",
@@ -962,7 +1109,14 @@
       "issue_date": "2026-10-28",
       "project_name": null,
       "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=6",
-      "named_parties": [],
+      "named_parties": [
+        {
+          "name": "Jensen & Jensen Construction",
+          "role": "contractor",
+          "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=6",
+          "source_role": "Contractor"
+        }
+      ],
       "address": "2093 Harrison St S",
       "units": null,
       "valuation": 331428.9,
@@ -982,8 +1136,8 @@
           "basis": "source_reported"
         }
       },
-      "building_subtype": null,
-      "work_scope": null
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:TWIN FALLS:26-2933",
@@ -996,7 +1150,14 @@
       "issue_date": "2026-10-19",
       "project_name": null,
       "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=6",
-      "named_parties": [],
+      "named_parties": [
+        {
+          "name": "WOLVERTON HOMES LLC",
+          "role": "contractor",
+          "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=6",
+          "source_role": "Contractor"
+        }
+      ],
       "address": "931 Canal St",
       "units": null,
       "valuation": 364602.2,
@@ -1016,8 +1177,8 @@
           "basis": "source_reported"
         }
       },
-      "building_subtype": null,
-      "work_scope": null
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:TWIN FALLS:26-2948",
@@ -1349,7 +1510,14 @@
       "issue_date": "2026-10-23",
       "project_name": null,
       "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=6",
-      "named_parties": [],
+      "named_parties": [
+        {
+          "name": "Hayden Homes Idaho LLC",
+          "role": "contractor",
+          "source_url": "https://www.tfid.org/Archive/ViewFile/Item/3493#page=6",
+          "source_role": "Contractor"
+        }
+      ],
       "address": "572 Brads Pl",
       "units": null,
       "valuation": 281427.47,
@@ -1369,8 +1537,8 @@
           "basis": "source_reported"
         }
       },
-      "building_subtype": null,
-      "work_scope": null
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:TWIN FALLS:26-3003",
@@ -1403,8 +1571,8 @@
           "basis": "source_reported"
         }
       },
-      "building_subtype": null,
-      "work_scope": null
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:TWIN FALLS:26-3045",

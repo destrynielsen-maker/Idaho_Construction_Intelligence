@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T08:31:44+00:00",
+  "generated_at": "2026-12-17T08:51:39+00:00",
   "issuer": "Hayden",
   "issue_date_start": "2026-09-19",
   "issue_date_end": "2026-12-17",
@@ -14,7 +14,7 @@
       "stage": "issued",
       "issued_flag": true,
       "issue_date": "2026-09-22",
-      "project_name": null,
+      "project_name": "SINGLE FAMILY RESIDENCE",
       "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued09-2026.pdf?t=202610061042560#page=2",
       "named_parties": [],
       "address": "871 W BASSETT LN",
@@ -26,18 +26,18 @@
       "geography_source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued09-2026.pdf?t=202610061042560#page=2",
       "field_evidence": {
         "address": {
-          "source_name": "City of Hayden issued building permit report",
+          "source_name": "Hayden monthly issued new-building reports",
           "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued09-2026.pdf?t=202610061042560#page=2",
-          "basis": "exact_opportunity_match"
+          "basis": "source_reported"
         },
         "valuation": {
-          "source_name": "City of Hayden issued building permit report",
+          "source_name": "Hayden monthly issued new-building reports",
           "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued09-2026.pdf?t=202610061042560#page=2",
-          "basis": "exact_opportunity_match"
+          "basis": "source_reported"
         }
       },
-      "building_subtype": null,
-      "work_scope": null
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:HAYDEN:PB26-0240",
@@ -48,9 +48,16 @@
       "stage": "issued",
       "issued_flag": true,
       "issue_date": "2026-09-28",
-      "project_name": null,
+      "project_name": "COMMERCIAL WAREHOUSE & OFFICE",
       "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued09-2026.pdf?t=202610061042560#page=1",
-      "named_parties": [],
+      "named_parties": [
+        {
+          "name": "ELA CONSTRUCTION LLC",
+          "role": "contractor",
+          "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued09-2026.pdf?t=202610061042560#page=1",
+          "source_role": "Contractor"
+        }
+      ],
       "address": "10126 N TARYNE ST",
       "units": null,
       "valuation": 745463.19,
@@ -60,18 +67,18 @@
       "geography_source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued09-2026.pdf?t=202610061042560#page=1",
       "field_evidence": {
         "address": {
-          "source_name": "City of Hayden issued building permit report",
+          "source_name": "Hayden monthly issued new-building reports",
           "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued09-2026.pdf?t=202610061042560#page=1",
-          "basis": "exact_opportunity_match"
+          "basis": "source_reported"
         },
         "valuation": {
-          "source_name": "City of Hayden issued building permit report",
+          "source_name": "Hayden monthly issued new-building reports",
           "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued09-2026.pdf?t=202610061042560#page=1",
-          "basis": "exact_opportunity_match"
+          "basis": "source_reported"
         }
       },
-      "building_subtype": null,
-      "work_scope": null
+      "building_subtype": "commercial",
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:HAYDEN:PB26-0294",
@@ -82,9 +89,16 @@
       "stage": "issued",
       "issued_flag": true,
       "issue_date": "2026-09-22",
-      "project_name": null,
+      "project_name": "SINGLE FAMILY RESIDENCE",
       "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued09-2026.pdf?t=202610061042560#page=2",
-      "named_parties": [],
+      "named_parties": [
+        {
+          "name": "RAINEY DESIGN GROUP LLC",
+          "role": "contractor",
+          "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued09-2026.pdf?t=202610061042560#page=2",
+          "source_role": "Contractor"
+        }
+      ],
       "address": "13003 N CLIFFSIDE PKWY",
       "units": null,
       "valuation": 203927.28,
@@ -94,18 +108,18 @@
       "geography_source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued09-2026.pdf?t=202610061042560#page=2",
       "field_evidence": {
         "address": {
-          "source_name": "City of Hayden issued building permit report",
+          "source_name": "Hayden monthly issued new-building reports",
           "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued09-2026.pdf?t=202610061042560#page=2",
-          "basis": "exact_opportunity_match"
+          "basis": "source_reported"
         },
         "valuation": {
-          "source_name": "City of Hayden issued building permit report",
+          "source_name": "Hayden monthly issued new-building reports",
           "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued09-2026.pdf?t=202610061042560#page=2",
-          "basis": "exact_opportunity_match"
+          "basis": "source_reported"
         }
       },
-      "building_subtype": null,
-      "work_scope": null
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:HAYDEN:PB26-0394",
@@ -116,9 +130,16 @@
       "stage": "issued",
       "issued_flag": true,
       "issue_date": "2026-10-22",
-      "project_name": null,
+      "project_name": "SINGLE FAMILY RESIDENCE",
       "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=2",
-      "named_parties": [],
+      "named_parties": [
+        {
+          "name": "ANTHEM PACIFIC HOMES LLC",
+          "role": "contractor",
+          "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=2",
+          "source_role": "Contractor"
+        }
+      ],
       "address": "969 E STEEPLE CHASE RD",
       "units": null,
       "valuation": 424895.76,
@@ -138,8 +159,8 @@
           "basis": "source_reported"
         }
       },
-      "building_subtype": null,
-      "work_scope": null
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:HAYDEN:PB26-0401",
@@ -150,9 +171,16 @@
       "stage": "issued",
       "issued_flag": true,
       "issue_date": "2026-10-02",
-      "project_name": null,
+      "project_name": "SINGLE FAMILY RESIDENCE",
       "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=2",
-      "named_parties": [],
+      "named_parties": [
+        {
+          "name": "RAINEY DESIGN GROUP LLC",
+          "role": "contractor",
+          "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=2",
+          "source_role": "Contractor"
+        }
+      ],
       "address": "317 E PENSTEMON RD",
       "units": null,
       "valuation": 237703.05,
@@ -172,8 +200,8 @@
           "basis": "source_reported"
         }
       },
-      "building_subtype": null,
-      "work_scope": null
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:HAYDEN:PB26-0415",
@@ -184,7 +212,7 @@
       "stage": "issued",
       "issued_flag": true,
       "issue_date": "2026-10-02",
-      "project_name": null,
+      "project_name": "SINGLE FAMILY RESIDENCE",
       "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=2",
       "named_parties": [],
       "address": "12469 N ROCKING R RD",
@@ -206,8 +234,8 @@
           "basis": "source_reported"
         }
       },
-      "building_subtype": null,
-      "work_scope": null
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:HAYDEN:PB26-0434",
@@ -218,9 +246,16 @@
       "stage": "issued",
       "issued_flag": true,
       "issue_date": "2026-10-22",
-      "project_name": null,
+      "project_name": "SINGLE FAMILY RESIDENCE",
       "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=2",
-      "named_parties": [],
+      "named_parties": [
+        {
+          "name": "ANTHEM PACIFIC HOMES LLC",
+          "role": "contractor",
+          "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=2",
+          "source_role": "Contractor"
+        }
+      ],
       "address": "1030 E STEEPLE CHASE RD",
       "units": null,
       "valuation": 470164.68,
@@ -240,8 +275,8 @@
           "basis": "source_reported"
         }
       },
-      "building_subtype": null,
-      "work_scope": null
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:HAYDEN:PB26-0441",
@@ -252,9 +287,16 @@
       "stage": "issued",
       "issued_flag": true,
       "issue_date": "2026-10-22",
-      "project_name": null,
+      "project_name": "CARRINGTON STORAGE BLDG 9, PHASE 2",
       "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=1",
-      "named_parties": [],
+      "named_parties": [
+        {
+          "name": "VIKING CONSTRUCTION INC - ID",
+          "role": "contractor",
+          "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=1",
+          "source_role": "Contractor"
+        }
+      ],
       "address": "10200 N CARRINGTON ST",
       "units": null,
       "valuation": 147200.0,
@@ -274,8 +316,8 @@
           "basis": "source_reported"
         }
       },
-      "building_subtype": null,
-      "work_scope": null
+      "building_subtype": "commercial",
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:HAYDEN:PB26-0442",
@@ -286,9 +328,16 @@
       "stage": "issued",
       "issued_flag": true,
       "issue_date": "2026-10-22",
-      "project_name": null,
+      "project_name": "CARRINGTON STORAGE BLDG 10, PHASE 2",
       "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=1",
-      "named_parties": [],
+      "named_parties": [
+        {
+          "name": "VIKING CONSTRUCTION INC - ID",
+          "role": "contractor",
+          "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=1",
+          "source_role": "Contractor"
+        }
+      ],
       "address": "10200 N CARRINGTON ST",
       "units": null,
       "valuation": 220800.0,
@@ -308,8 +357,8 @@
           "basis": "source_reported"
         }
       },
-      "building_subtype": null,
-      "work_scope": null
+      "building_subtype": "commercial",
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:HAYDEN:PB26-0443",
@@ -320,9 +369,16 @@
       "stage": "issued",
       "issued_flag": true,
       "issue_date": "2026-10-22",
-      "project_name": null,
+      "project_name": "CARRINGTON STORAGE BLDG 11, PHASE 2",
       "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=1",
-      "named_parties": [],
+      "named_parties": [
+        {
+          "name": "VIKING CONSTRUCTION INC - ID",
+          "role": "contractor",
+          "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=1",
+          "source_role": "Contractor"
+        }
+      ],
       "address": "10200 N CARRINGTON ST",
       "units": null,
       "valuation": 110400.0,
@@ -342,8 +398,8 @@
           "basis": "source_reported"
         }
       },
-      "building_subtype": null,
-      "work_scope": null
+      "building_subtype": "commercial",
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:HAYDEN:PB26-0444",
@@ -354,9 +410,16 @@
       "stage": "issued",
       "issued_flag": true,
       "issue_date": "2026-10-22",
-      "project_name": null,
+      "project_name": "CARRINGTON STORAGE BLDG 12, PHASE 2",
       "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=1",
-      "named_parties": [],
+      "named_parties": [
+        {
+          "name": "VIKING CONSTRUCTION INC - ID",
+          "role": "contractor",
+          "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=1",
+          "source_role": "Contractor"
+        }
+      ],
       "address": "10200 N CARRINGTON ST",
       "units": null,
       "valuation": 198700.0,
@@ -376,8 +439,8 @@
           "basis": "source_reported"
         }
       },
-      "building_subtype": null,
-      "work_scope": null
+      "building_subtype": "commercial",
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:HAYDEN:PB26-0445",
@@ -388,9 +451,16 @@
       "stage": "issued",
       "issued_flag": true,
       "issue_date": "2026-10-22",
-      "project_name": null,
+      "project_name": "CARRINGTON STORAGE BLDG 13, PHASE 2",
       "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=1",
-      "named_parties": [],
+      "named_parties": [
+        {
+          "name": "VIKING CONSTRUCTION INC - ID",
+          "role": "contractor",
+          "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=1",
+          "source_role": "Contractor"
+        }
+      ],
       "address": "10200 N CARRINGTON ST",
       "units": null,
       "valuation": 110400.0,
@@ -410,8 +480,8 @@
           "basis": "source_reported"
         }
       },
-      "building_subtype": null,
-      "work_scope": null
+      "building_subtype": "commercial",
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:HAYDEN:PB26-0446",
@@ -422,9 +492,16 @@
       "stage": "issued",
       "issued_flag": true,
       "issue_date": "2026-10-22",
-      "project_name": null,
+      "project_name": "CARRINGTON STORAGE BLDG 14, PHASE 2",
       "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=1",
-      "named_parties": [],
+      "named_parties": [
+        {
+          "name": "VIKING CONSTRUCTION INC - ID",
+          "role": "contractor",
+          "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=1",
+          "source_role": "Contractor"
+        }
+      ],
       "address": "10200 N CARRINGTON ST",
       "units": null,
       "valuation": 147200.0,
@@ -444,8 +521,8 @@
           "basis": "source_reported"
         }
       },
-      "building_subtype": null,
-      "work_scope": null
+      "building_subtype": "commercial",
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:HAYDEN:PB26-0447",
@@ -456,9 +533,16 @@
       "stage": "issued",
       "issued_flag": true,
       "issue_date": "2026-10-22",
-      "project_name": null,
+      "project_name": "CARRINGTON STORAGE BLDG 15, PHASE 2",
       "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=1",
-      "named_parties": [],
+      "named_parties": [
+        {
+          "name": "VIKING CONSTRUCTION INC - ID",
+          "role": "contractor",
+          "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=1",
+          "source_role": "Contractor"
+        }
+      ],
       "address": "10200 N CARRINGTON ST",
       "units": null,
       "valuation": 73600.0,
@@ -478,8 +562,8 @@
           "basis": "source_reported"
         }
       },
-      "building_subtype": null,
-      "work_scope": null
+      "building_subtype": "commercial",
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:HAYDEN:PB26-0448",
@@ -490,9 +574,16 @@
       "stage": "issued",
       "issued_flag": true,
       "issue_date": "2026-10-22",
-      "project_name": null,
+      "project_name": "CARRINGTON STORAGE BLDG 16, PHASE 3",
       "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=1",
-      "named_parties": [],
+      "named_parties": [
+        {
+          "name": "VIKING CONSTRUCTION INC - ID",
+          "role": "contractor",
+          "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=1",
+          "source_role": "Contractor"
+        }
+      ],
       "address": "10200 N CARRINGTON ST",
       "units": null,
       "valuation": 255300.0,
@@ -512,8 +603,8 @@
           "basis": "source_reported"
         }
       },
-      "building_subtype": null,
-      "work_scope": null
+      "building_subtype": "commercial",
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:HAYDEN:PB26-0449",
@@ -524,9 +615,16 @@
       "stage": "issued",
       "issued_flag": true,
       "issue_date": "2026-10-22",
-      "project_name": null,
+      "project_name": "CARRINGTON STORAGE BLDG 17, PHASE 3",
       "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=1",
-      "named_parties": [],
+      "named_parties": [
+        {
+          "name": "VIKING CONSTRUCTION INC - ID",
+          "role": "contractor",
+          "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=1",
+          "source_role": "Contractor"
+        }
+      ],
       "address": "10200 N CARRINGTON ST",
       "units": null,
       "valuation": 218800.0,
@@ -546,8 +644,8 @@
           "basis": "source_reported"
         }
       },
-      "building_subtype": null,
-      "work_scope": null
+      "building_subtype": "commercial",
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:HAYDEN:PB26-0450",
@@ -558,9 +656,16 @@
       "stage": "issued",
       "issued_flag": true,
       "issue_date": "2026-10-22",
-      "project_name": null,
+      "project_name": "CARRINGTON STORAGE BLDG 18, PHASE 3",
       "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=1",
-      "named_parties": [],
+      "named_parties": [
+        {
+          "name": "VIKING CONSTRUCTION INC - ID",
+          "role": "contractor",
+          "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=1",
+          "source_role": "Contractor"
+        }
+      ],
       "address": "10200 N CARRINGTON ST",
       "units": null,
       "valuation": 255300.0,
@@ -580,8 +685,8 @@
           "basis": "source_reported"
         }
       },
-      "building_subtype": null,
-      "work_scope": null
+      "building_subtype": "commercial",
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:HAYDEN:PB26-0451",
@@ -592,9 +697,16 @@
       "stage": "issued",
       "issued_flag": true,
       "issue_date": "2026-10-22",
-      "project_name": null,
+      "project_name": "CARRINGTON STORAGE BLDG 19, PHASE 3",
       "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=1",
-      "named_parties": [],
+      "named_parties": [
+        {
+          "name": "VIKING CONSTRUCTION INC - ID",
+          "role": "contractor",
+          "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=1",
+          "source_role": "Contractor"
+        }
+      ],
       "address": "10200 N CARRINGTON ST",
       "units": null,
       "valuation": 145900.0,
@@ -614,8 +726,8 @@
           "basis": "source_reported"
         }
       },
-      "building_subtype": null,
-      "work_scope": null
+      "building_subtype": "commercial",
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:HAYDEN:PB26-0452",
@@ -626,9 +738,16 @@
       "stage": "issued",
       "issued_flag": true,
       "issue_date": "2026-10-22",
-      "project_name": null,
+      "project_name": "CARRINGTON STORAGE BLDG 20, PHASE 2",
       "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=1",
-      "named_parties": [],
+      "named_parties": [
+        {
+          "name": "VIKING CONSTRUCTION INC - ID",
+          "role": "contractor",
+          "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=1",
+          "source_role": "Contractor"
+        }
+      ],
       "address": "10200 N CARRINGTON ST",
       "units": null,
       "valuation": 73600.0,
@@ -648,8 +767,8 @@
           "basis": "source_reported"
         }
       },
-      "building_subtype": null,
-      "work_scope": null
+      "building_subtype": "commercial",
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:HAYDEN:PB26-0453",
@@ -660,9 +779,16 @@
       "stage": "issued",
       "issued_flag": true,
       "issue_date": "2026-10-22",
-      "project_name": null,
+      "project_name": "CARRINGTON STORAGE BLDG 21, PHASE 3",
       "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=1",
-      "named_parties": [],
+      "named_parties": [
+        {
+          "name": "VIKING CONSTRUCTION INC - ID",
+          "role": "contractor",
+          "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=1",
+          "source_role": "Contractor"
+        }
+      ],
       "address": "10200 N CARRINGTON ST",
       "units": null,
       "valuation": 109400.0,
@@ -682,8 +808,8 @@
           "basis": "source_reported"
         }
       },
-      "building_subtype": null,
-      "work_scope": null
+      "building_subtype": "commercial",
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:HAYDEN:PB26-0454",
@@ -694,9 +820,16 @@
       "stage": "issued",
       "issued_flag": true,
       "issue_date": "2026-10-22",
-      "project_name": null,
+      "project_name": "CARRINGTON STORAGE BLDG 22, PHASE 3",
       "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=1",
-      "named_parties": [],
+      "named_parties": [
+        {
+          "name": "VIKING CONSTRUCTION INC - ID",
+          "role": "contractor",
+          "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=1",
+          "source_role": "Contractor"
+        }
+      ],
       "address": "10200 N CARRINGTON ST",
       "units": null,
       "valuation": 109400.0,
@@ -716,8 +849,8 @@
           "basis": "source_reported"
         }
       },
-      "building_subtype": null,
-      "work_scope": null
+      "building_subtype": "commercial",
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:HAYDEN:PB26-0455",
@@ -728,9 +861,16 @@
       "stage": "issued",
       "issued_flag": true,
       "issue_date": "2026-10-22",
-      "project_name": null,
+      "project_name": "CARRINGTON STORAGE BLDG 23, PHASE 3",
       "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=1",
-      "named_parties": [],
+      "named_parties": [
+        {
+          "name": "VIKING CONSTRUCTION INC - ID",
+          "role": "contractor",
+          "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=1",
+          "source_role": "Contractor"
+        }
+      ],
       "address": "10200 N CARRINGTON ST",
       "units": null,
       "valuation": 72900.0,
@@ -750,8 +890,8 @@
           "basis": "source_reported"
         }
       },
-      "building_subtype": null,
-      "work_scope": null
+      "building_subtype": "commercial",
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:HAYDEN:PB26-0470",
@@ -762,9 +902,16 @@
       "stage": "issued",
       "issued_flag": true,
       "issue_date": "2026-10-16",
-      "project_name": null,
+      "project_name": "BLACKWOLF HOMES TOWNHOME LOT 9 BLK 1",
       "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=2",
-      "named_parties": [],
+      "named_parties": [
+        {
+          "name": "BLACKWOLF HOMES & DEVELOPMENT INC",
+          "role": "contractor",
+          "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=2",
+          "source_role": "Contractor"
+        }
+      ],
       "address": "206 E LOBO LOOP",
       "units": null,
       "valuation": 205679.14,
@@ -784,8 +931,8 @@
           "basis": "source_reported"
         }
       },
-      "building_subtype": null,
-      "work_scope": null
+      "building_subtype": "townhome",
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:HAYDEN:PB26-0471",
@@ -796,9 +943,16 @@
       "stage": "issued",
       "issued_flag": true,
       "issue_date": "2026-10-16",
-      "project_name": null,
+      "project_name": "BLACKWOLF HOMES TOWNHOME LOT 10 BLK 1",
       "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=2",
-      "named_parties": [],
+      "named_parties": [
+        {
+          "name": "BLACKWOLF HOMES & DEVELOPMENT INC",
+          "role": "contractor",
+          "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=2",
+          "source_role": "Contractor"
+        }
+      ],
       "address": "198 E LOBO LOOP",
       "units": null,
       "valuation": 205679.14,
@@ -818,8 +972,8 @@
           "basis": "source_reported"
         }
       },
-      "building_subtype": null,
-      "work_scope": null
+      "building_subtype": "townhome",
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:HAYDEN:PB26-0478",
@@ -830,9 +984,16 @@
       "stage": "issued",
       "issued_flag": true,
       "issue_date": "2026-11-03",
-      "project_name": null,
+      "project_name": "SINGLE FAMILY RESIDENCE",
       "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued11-2026.pdf?t=202612030754240#page=2",
-      "named_parties": [],
+      "named_parties": [
+        {
+          "name": "RAINEY DESIGN GROUP LLC",
+          "role": "contractor",
+          "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued11-2026.pdf?t=202612030754240#page=2",
+          "source_role": "Contractor"
+        }
+      ],
       "address": "288 E GROSBEAK AVE",
       "units": null,
       "valuation": 343957.62,
@@ -852,8 +1013,8 @@
           "basis": "source_reported"
         }
       },
-      "building_subtype": null,
-      "work_scope": null
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:HAYDEN:PB26-0484",
@@ -864,9 +1025,16 @@
       "stage": "issued",
       "issued_flag": true,
       "issue_date": "2026-10-22",
-      "project_name": null,
+      "project_name": "SINGLE FAMILY RESIDENCE",
       "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=2",
-      "named_parties": [],
+      "named_parties": [
+        {
+          "name": "ALL VENTURE DRAFTING",
+          "role": "contractor",
+          "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued10-2026.pdf?t=202611031526330#page=2",
+          "source_role": "Contractor"
+        }
+      ],
       "address": "11936 N STINSON DR",
       "units": null,
       "valuation": 281764.44,
@@ -886,8 +1054,8 @@
           "basis": "source_reported"
         }
       },
-      "building_subtype": null,
-      "work_scope": null
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:HAYDEN:PB26-0494",
@@ -898,9 +1066,16 @@
       "stage": "issued",
       "issued_flag": true,
       "issue_date": "2026-11-04",
-      "project_name": null,
+      "project_name": "SINGLE FAMILY RESIDENCE",
       "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued11-2026.pdf?t=202612030754240#page=2",
-      "named_parties": [],
+      "named_parties": [
+        {
+          "name": "ANTHEM PACIFIC HOMES LLC",
+          "role": "contractor",
+          "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued11-2026.pdf?t=202612030754240#page=2",
+          "source_role": "Contractor"
+        }
+      ],
       "address": "471 E SANDMYRTLE AVE",
       "units": null,
       "valuation": 399042.31,
@@ -920,8 +1095,8 @@
           "basis": "source_reported"
         }
       },
-      "building_subtype": null,
-      "work_scope": null
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:HAYDEN:PB26-0509",
@@ -932,9 +1107,16 @@
       "stage": "issued",
       "issued_flag": true,
       "issue_date": "2026-11-13",
-      "project_name": null,
+      "project_name": "SINGLE FAMILY RESIDENCE",
       "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued11-2026.pdf?t=202612030754240#page=2",
-      "named_parties": [],
+      "named_parties": [
+        {
+          "name": "ANTHEM PACIFIC HOMES LLC",
+          "role": "contractor",
+          "source_url": "https://cms2.revize.com/revize/haydenid/Docs/Government/Departments/Building/Reports/PermitsIssued11-2026.pdf?t=202612030754240#page=2",
+          "source_role": "Contractor"
+        }
+      ],
       "address": "489 E SANDMYRTLE AVE",
       "units": null,
       "valuation": 440130.39,
@@ -954,8 +1136,8 @@
           "basis": "source_reported"
         }
       },
-      "building_subtype": null,
-      "work_scope": null
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
     }
   ]
 }
