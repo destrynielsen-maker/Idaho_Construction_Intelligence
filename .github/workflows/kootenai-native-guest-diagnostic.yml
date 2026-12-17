@@ -1,7 +1,7 @@
 name: Kootenai guest export diagnostic (read only)
 on:
   pull_request:
-    types: [opened]
+    types: [opened, synchronize]
     paths:
       - '.github/workflows/kootenai-native-guest-diagnostic.yml'
       - 'scripts/kootenai_native_guest_diagnostic/**'
