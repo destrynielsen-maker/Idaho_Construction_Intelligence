@@ -2,10 +2,11 @@
 
 from calendar import month_name
 from datetime import date
+from hashlib import sha256
 import re
 from urllib.parse import urlsplit
 
-from .issued_progress import issued_progress
+from .city_issued_roles import city_issued_record
 from .monthly_reports import MonthlyReportCollector, pdf_layout, report_date, valuation
 
 
@@ -34,6 +35,7 @@ FUTURE_TENANT_WORK = re.compile(r'\bto be built out under\s+separate tenant impr
 
 class HaydenPermitCollector(MonthlyReportCollector):
     name = 'Hayden'
+    report_limit = 3
     county = 'Kootenai'
     source_name = 'City of Hayden issued building permit report'
     landing_url = 'https://www.haydenid.gov/departments/building/index.php'
@@ -59,7 +61,7 @@ class HaydenPermitCollector(MonthlyReportCollector):
 
     def collect(self, today=None):
         result = super().collect(today)
-        result.progress = [issued_progress(permit) for permit in result.permits]
+        result.progress = [city_issued_record(permit) for permit in result.permits]
         result.progress_complete = True
         result.progress_source_name = 'Hayden monthly issued new-building reports'
         return result
@@ -117,4 +119,9 @@ class HaydenPermitCollector(MonthlyReportCollector):
                     permits.append(self.make_permit(number, issued, kind, address, f'{url}#page={page_number}',
                         category, city=self.name, project_name=project, contractor=contractor,
                         valuation=valuation(ending['value']), raw=raw))
+        if not observed:
+            raise ValueError('Hayden monthly report has no itemized permits')
+        digest = sha256(data).hexdigest()
+        for permit in permits:
+            permit.raw['source_pdf_sha256'] = digest
         return permits, observed

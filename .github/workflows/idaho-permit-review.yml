@@ -96,6 +96,13 @@ jobs:
           PYTHONPATH: src
       - name: Verify published counts, details and official evidence links
         run: node --test tests/test_permit_progress_ui.cjs tests/test_dashboard_records.cjs tests/test_dashboard_projection.cjs tests/test_permit_ui.cjs
+      - name: Check Hayden and Twin Falls municipal report roles and retained history
+        if: >-
+          github.event.pull_request.head.repo.full_name == github.repository &&
+          github.head_ref == 'feat/idaho-monthly-roles'
+        env:
+          PYTHONPATH: src
+        run: python tests/verify_city_issued_roles.py
       - name: Check the City of Moscow issued reports, roles and retained history
         if: >-
           github.event.pull_request.head.repo.full_name == github.repository &&
