@@ -15,6 +15,7 @@ from .collectors.caldwell_reviewed import apply_reviewed_caldwell
 from .collectors.canyon_county import CanyonCountyPermitCollector
 from .collectors.driggs import ISSUER as DRIGGS, SOURCE as DRIGGS_SOURCE, DriggsPlanningCollector
 from .collectors.coeur_dalene import CoeurDAleneCollector
+from .collectors.coeur_cases import CoeurCaseCollector, ISSUER as CDA, SOURCE as CDA_CASES
 from .collectors.eagle import EaglePermitCollector
 from .collectors.eagle_reports import DIRECTORY as EAGLE_REPORT_DIRECTORY, SOURCE as EAGLE_REPORT_SOURCE
 from .collectors.elmore_county import ISSUER as ELMORE_COUNTY, SOURCE as ELMORE_COUNTY_SOURCE, ElmoreCountyPlanningCollector
@@ -30,7 +31,9 @@ from .collectors.ketchum import ISSUER as KETCHUM, SOURCE as KETCHUM_SOURCE, Ket
 from .collectors.jefferson_county import JeffersonCountyApplicationCollector
 from .collectors.jerome import JeromePermitCollector
 from .collectors.kootenai_county import KootenaiCountyCollector
-from .collectors.kootenai_reviewed import apply_reviewed_kootenai
+from .collectors.kootenai_daily import SOURCE as KOOTENAI_DAILY, KootenaiDailyCollector
+from .collectors.kootenai_history import SOURCE as KOOTENAI_HISTORY, apply_reviewed_history
+from .collectors.kootenai_reviewed import ISSUER as KOOTENAI, SOURCE as KOOTENAI_REVIEWED, apply_reviewed_kootenai
 from .collectors.mccall import ISSUER as MCCALL, SOURCE as MCCALL_SOURCE, McCallPlanningCollector
 from .collectors.meridian_gis import COLLECTOR as MERIDIAN_GIS_COLLECTOR, SOURCE as MERIDIAN_GIS_SOURCE, MeridianGISCollector
 from .collectors.moscow import MoscowPermitCollector
@@ -91,6 +94,7 @@ PROGRESS_EVENTS = {
     'issued': ('issued', 'issue_date', 'latest_issued_date'),
 }
 SCOPED_PROGRESS_SOURCES = {
+    CDA_CASES: (CDA, CDA_CASES),
     'Canyon County': ('Canyon County', 'Canyon County DSD Building Permit Tracker'),
     'Boise': ('Boise', 'Boise Development Tracker (planning cases)'),
     DRIGGS: (DRIGGS, DRIGGS_SOURCE),
@@ -102,6 +106,7 @@ SCOPED_PROGRESS_SOURCES = {
     TWIN_FALLS_GIS: (TWIN_FALLS_ISSUER, TWIN_FALLS_GIS_SOURCE),
     POST_FALLS_MONTHLY: (POST_FALLS, POST_FALLS_MONTHLY_SOURCE),
     KETCHUM: (KETCHUM, KETCHUM_SOURCE),
+    KOOTENAI_DAILY: (KOOTENAI, KOOTENAI_DAILY),
     VALLEY_COUNTY: (VALLEY_COUNTY, VALLEY_COUNTY_SOURCE),
     ELMORE_COUNTY: (ELMORE_COUNTY, ELMORE_COUNTY_SOURCE),
     MCCALL: (MCCALL, MCCALL_SOURCE),
@@ -154,6 +159,8 @@ def _verify_progress_only(issuer, result, kind):
 
 COLLECTORS=[BoiseDevelopmentCollector(),BoiseIssuedPermitCollector(),EaglePermitCollector(),CanyonCountyPermitCollector(),CaldwellCompassCollector(),CoeurDAleneCollector(),KootenaiCountyCollector(),PostFallsPermitCollector(),PostFallsMonthlyReportCollector(),MeridianCollector(),MeridianGISCollector(),NampaPermitCollector(),NampaCommercialCollector(),GardenCityPermitCollector(),HaileyPermitCollector(),BlackfootPermitCollector(),MoscowPermitCollector(),BannockCountyPermitCollector(),HaydenPermitCollector(),AdaCountyApplicationCollector(),TwinFallsCityPermitCollector(),TwinFallsCityGISCollector(),JeromePermitCollector(),BinghamCountyPermitCollector(),EmmettApprovalCollector(),JeffersonCountyApplicationCollector(),VictorPlanningCollector(),IdahoFallsPermitCollector(),KetchumApplicationCollector(),ValleyCountyPlanningCollector(),ElmoreCountyPlanningCollector(),McCallPlanningCollector(),RexburgCouncilPlanningCollector(),BonnevillePlanningCollector()]
 COLLECTORS.append(DriggsPlanningCollector())
+COLLECTORS.append(KootenaiDailyCollector())
+COLLECTORS.append(CoeurCaseCollector())
 
 def _site_base_url():
     x=os.getenv('SITE_BASE_URL','').strip()
@@ -172,7 +179,10 @@ def run(root: Path):
         progress_only = getattr(c, 'progress_only', False) is True
         progress_kind = getattr(c, 'progress_kind', 'application')
         try:
-            r=c.collect()
+            if c.name == CDA_CASES:
+                r = c.collect(retained=progress.permits, reports=existing)
+            else:
+                r = c.collect()
             nampa_empty = (
                 c.name == NAMPA_ISSUER and r.progress_source_name == NAMPA_RESIDENTIAL_SOURCE
                 and r.progress_complete and r.progress == []
@@ -190,7 +200,7 @@ def run(root: Path):
                 omitted_count = sum(p.jurisdiction == c.name and p.key not in current_keys
                                     and (source_names is None or p.source_name in source_names)
                                     for p in existing.values())
-            if c.name in {TWIN_FALLS_GIS, POST_FALLS, POST_FALLS_MONTHLY}:
+            if c.name in {TWIN_FALLS_GIS, POST_FALLS, POST_FALLS_MONTHLY, CDA}:
                 for permit in r.permits:
                     prior = existing.get(permit.key)
                     stored = progress.permits.get(permit.key, {})
@@ -236,6 +246,14 @@ def run(root: Path):
                     coverage_end = coverage_end or r.latest_issued_date  # legacy latest-date display only
                 try:
                     progress_rows = r.progress
+                    if c.name == KOOTENAI_DAILY:
+                        observed_ids = {row['permit_id'] for row in r.progress}
+                        for previous_row in progress.permits.values():
+                            if (previous_row['source_name'] in {KOOTENAI_DAILY, KOOTENAI_REVIEWED, KOOTENAI_HISTORY}
+                                    and r.progress_coverage_start <= previous_row['issue_date'] <= r.progress_coverage_end
+                                    and previous_row['permit_id'] not in observed_ids):
+                                raise ValueError('County report omitted a previously verified issue within its date window')
+                        status['latest_official_record_date'] = r.progress_latest_record_date
                     if c.name == KETCHUM:
                         for row in progress_rows:
                             key = f"ID:{issuer.upper()}:{row['permit_id']}"
@@ -244,12 +262,14 @@ def run(root: Path):
                             if (old and old.get('source_name') != progress_source
                                     or prior and prior != row['source_evidence']['application_complete_date']):
                                 raise ValueError('Conflicting Ketchum milestone evidence requires review')
-                    if c.name in {NAMPA_COMMERCIAL_COLLECTOR, MERIDIAN_GIS_COLLECTOR, TWIN_FALLS_GIS,
-                                  POST_FALLS, POST_FALLS_MONTHLY}:
+                    if c.name in {NAMPA_COMMERCIAL_COLLECTOR, MERIDIAN_GIS_COLLECTOR, TWIN_FALLS_GIS, KOOTENAI_DAILY, KOOTENAI,
+                                  POST_FALLS, POST_FALLS_MONTHLY, CDA}:
                         # A narrower issue-date check cannot replace an existing verified source.
                         progress_rows = []
                         for row in r.progress:
                             current = progress.permits.get(f"ID:{issuer.upper()}:{row['permit_id']}", {})
+                            if c.name == KOOTENAI_DAILY and current.get('issue_date') and current['issue_date'] != row['issue_date']:
+                                raise ValueError('County report conflicts with retained issuance evidence')
                             if current.get('source_name') != progress_source and current.get('issue_date'):
                                 if current['issue_date'] != row['issue_date']:
                                     raise ValueError(f'{c.name} case conflicts with retained issue evidence')
@@ -301,6 +321,8 @@ def run(root: Path):
         statuses.append(caldwell_status)
     if kootenai_status := apply_reviewed_kootenai(root, progress, now):
         statuses.append(kootenai_status)
+    if kootenai_history := apply_reviewed_history(root, progress, now):
+        statuses.append(kootenai_history)
     if caldwell_planning_status := apply_reviewed_caldwell_planning(root, progress, now):
         statuses.append(caldwell_planning_status)
     if bonner_status := apply_reviewed_bonner_planning(root, progress, now):

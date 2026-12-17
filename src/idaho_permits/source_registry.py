@@ -4,6 +4,7 @@ from .collectors.elmore_county import LANDING as ELMORE_PLANNING
 from .collectors.idaho_falls import LAYER_URL as IDAHO_FALLS_LAYER
 from .collectors.ketchum import LANDING as KETCHUM_REPORTS
 from .collectors.kootenai_reviewed import PORTAL as KOOTENAI_IMS
+from .collectors.coeur_cases import INDEX as CDA_INDEX
 from .collectors.rexburg import LANDING as REXBURG_AGENDAS
 from .collectors.caldwell_reviewed import ARCHIVE_URL as CALDWELL_BUILDING_REPORTS
 from .collectors.fruitland_reviewed import ARCHIVE_URL as FRUITLAND_ARCHIVE
@@ -22,8 +23,11 @@ SOURCES = [
  {'market':'Meridian','grade':'A+','mode':'automated-report','url':'https://about.meridiancity.org/community-development/building/construction-reports/','use':'Weekly construction reports'},
  {'market':'Nampa','grade':'A+','mode':'automated-report','url':'https://www.cityofnampa.us/427/Permit-Reports','use':'Weekly permit activity and commercial review status'},
  {'market':"Coeur d'Alene",'grade':'A+','mode':'automated-pdf','url':'https://building.cdaid.org/Reports/IssuedPermits','use':'City 45-day issued permit report; form submission returns a PDF'},
+ {'market':"Coeur d'Alene dwelling cases",'grade':'A partial','mode':'automated-gis','url':CDA_INDEX,'use':'City-issued detached homes with garages discovered through County Assessor filings and verified on individual City cases.'},
  {'market':'Kootenai County','grade':'A+','mode':'automated-pdf','url':'https://kcgov.us/Archive/44','use':'Weekly county building permit archive'},
- {'market':'Kootenai County iMS','grade':'A reviewed issue dates','mode':'manual-review','url':KOOTENAI_IMS,'use':'Six reviewed County-issued new detached homes on December 2 and 14, 2026. Weekly PDF collection is reported separately.'},
+ {'market':'Kootenai County iMS','grade':'A reviewed issue dates','mode':'manual-review','url':KOOTENAI_IMS,'use':'Seven reviewed County-issued detached homes on December 2, 14 and 15, 2026.'},
+ {'market':'Kootenai County historical iMS','grade':'A reviewed issue dates','mode':'manual-review','url':KOOTENAI_IMS,'use':'November 26 through December 13, 2026. Twelve detached homes and three storage buildings. Two previously reviewed December 2 homes are retained separately.'},
+ {'market':'Kootenai County iMS daily','grade':'A issued register','mode':'automated-report','url':KOOTENAI_IMS,'use':'Rolling three-day Date Issued export and direct case links for new detached homes and selected commercial structures in Permit Progress.'},
  {'market':'Hayden','grade':'A','mode':'automated-pdf','url':'https://www.haydenid.gov/departments/building/index.php','use':'City monthly issued permit reports for explicit new single-family dwellings, townhomes and commercial buildings'},
  {'market':'Boise','grade':'A+ early lead','mode':'automated-gis','url':'https://services1.arcgis.com/WHM6qC35aMtyAAlN/ArcGIS/rest/services/Development_Tracker_Open_Data/FeatureServer/0','use':'Daily active planning/development tracker; early project leads before building permit issuance'},
  {'market':'Boise Issued Building Permits','grade':'A+','mode':'automated-portal','url':'https://permits.cityofboise.org/CitizenAccess/Cap/CapHome.aspx?module=Building','use':'Anonymous City of Boise Accela search for issued 402-404 residential, 502 commercial and 506 multifamily building permits; detail pages provide authoritative issue date, valuation, contractor, units and building area'},

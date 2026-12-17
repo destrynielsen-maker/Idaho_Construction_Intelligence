@@ -66,6 +66,10 @@ SOURCE_SCOPES = {
         "Kootenai", "building.cdaid.org", r"/Reports/IssuedPermits",
         "https://building.cdaid.org/Reports/IssuedPermits", city="Coeur d'Alene",
     ),
+    ("Coeur d'Alene", "Coeur d'Alene individual issued dwelling cases"): SourceScope(
+        "Kootenai", "building.cdaid.org", r"/Permits",
+        "https://www.cdaid.org/government/departments/building-services/reports/", city="Coeur d'Alene",
+    ),
     ("Eagle", "City of Eagle weekly building permit report"): SourceScope(
         "Ada", "lf.cityofeagle.org", r"/WebLink/DocView\.aspx",
         "https://www.cityofeagle.org/DocumentCenter/View/6164#page=1", city="Eagle",
@@ -103,6 +107,14 @@ SOURCE_SCOPES = {
     ),
     ("Kootenai County", "Kootenai County weekly building permit report"): SourceScope(
         "Kootenai", "kcgov.us", r"/Archive/ViewFile/Item/\d+",
+        "https://www.kcgov.us/220/Building", unincorporated=True,
+    ),
+    ("Kootenai County", "Kootenai County iMS reviewed historical issues"): SourceScope(
+        "Kootenai", "ims.kcgov.us", r"/ims/Reports",
+        "https://www.kcgov.us/220/Building", unincorporated=True,
+    ),
+    ("Kootenai County", "Kootenai County iMS daily issued buildings"): SourceScope(
+        "Kootenai", "ims.kcgov.us", r"/ims/Reports",
         "https://www.kcgov.us/220/Building", unincorporated=True,
     ),
     ("Kootenai County", "Kootenai County iMS reviewed issued dwellings"): SourceScope(

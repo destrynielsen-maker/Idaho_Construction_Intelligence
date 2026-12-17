@@ -7,6 +7,7 @@ from .collectors.caldwell_reviewed import COLLECTOR as CALDWELL_REVIEWED, SOURCE
 from .collectors.canyon_progress import LAYER_URL as CANYON_TRACKER, canyon_utc_civil
 from .collectors.driggs import ISSUER as DRIGGS
 from .collectors.fruitland_reviewed import ISSUER as FRUITLAND, SOURCE as FRUITLAND_SOURCE
+from .collectors.coeur_cases import SOURCE as CDA_CASES
 from .collectors.elmore_county import ISSUER as ELMORE_COUNTY
 from .collectors.bonneville import ISSUER as BONNEVILLE
 from .collectors.bonner_planning_reviewed import ISSUER as BONNER
@@ -15,6 +16,8 @@ from .collectors.tetonia_pinnacle_reviewed import COLLECTOR as TETONIA_PINNACLE,
 from .collectors.rexburg import ISSUER as REXBURG
 from .collectors.idaho_falls import SOURCE as IDAHO_FALLS_SOURCE
 from .collectors.ketchum import ISSUER as KETCHUM
+from .collectors.kootenai_daily import SOURCE as KOOTENAI_DAILY
+from .collectors.kootenai_history import SOURCE as KOOTENAI_HISTORY
 from .collectors.kootenai_reviewed import COLLECTOR as KOOTENAI_REVIEWED, SOURCE as KOOTENAI_REVIEWED_SOURCE
 from .collectors.mccall import ISSUER as MCCALL
 from .collectors.meridian_gis import COLLECTOR as MERIDIAN_GIS_COLLECTOR
@@ -39,8 +42,11 @@ SOURCES = {
                         {CALDWELL_REVIEWED_SOURCE}),
     FRUITLAND: ('fruitland-reviewed-issues', 'City of Fruitland reviewed reports', 'issued', {FRUITLAND_SOURCE}),
     "Coeur d'Alene": ('coeur-dalene', "Coeur d’Alene", 'issued', {"Coeur d'Alene Issued Permits"}),
+    CDA_CASES: ('coeur-dalene-issued-cases', CDA_CASES, 'issued', set()),
     'Kootenai County': ('kootenai-county', 'Kootenai County', 'issued', {'Kootenai County weekly building permit report'}),
     KOOTENAI_REVIEWED: ('kootenai-reviewed-issued', KOOTENAI_REVIEWED_SOURCE, 'issued', set()),
+    KOOTENAI_DAILY: ('kootenai-daily-issued', KOOTENAI_DAILY, 'issued', set()),
+    KOOTENAI_HISTORY: ('kootenai-history-issued', KOOTENAI_HISTORY, 'issued', set()),
     'Hayden': ('hayden', 'Hayden', 'issued', {'City of Hayden issued building permit report'}),
     'Twin Falls': ('twin-falls-city', 'City of Twin Falls', 'issued', {'City of Twin Falls monthly issued building permit report'}),
     TWIN_FALLS_GIS: ('twin-falls-city-gis', 'City of Twin Falls Cityworks', 'issued', {TWIN_FALLS_GIS_SOURCE}),
@@ -86,7 +92,9 @@ COVERAGE = {
     'Canyon County': 'Unincorporated Canyon County · county permits',
     'Caldwell': 'Caldwell · regional development review',
     "Coeur d'Alene": 'City of Coeur d’Alene · building permits',
+    CDA_CASES: 'City of Coeur d’Alene · partial detached-home coverage using Assessor filings and City issue dates',
     'Kootenai County': 'Unincorporated Kootenai County · weekly permit reports',
+    KOOTENAI_DAILY: 'Kootenai County · rolling three-day iMS report for new detached and selected commercial buildings',
     'Hayden': 'City of Hayden · monthly issued new homes, townhomes and commercial buildings',
     'Twin Falls': 'City of Twin Falls · monthly issued detached single-family homes',
     TWIN_FALLS_GIS: 'City of Twin Falls · previous-month primary building permits and current-month open commercial and multifamily permits',
@@ -196,7 +204,8 @@ def reporting_report(statuses, observations, permits, original_ids, previous, no
             continue
         ident,label,kind,source_names=SOURCES[name]
         if name in {CALDWELL_REVIEWED, FRUITLAND, BONNER, POST_FALLS_MAPLEWOOD, NAMPA_COMMERCIAL_REVIEWED,
-                    NAMPA_RESIDENTIAL_REVIEWED, TETONIA_PINNACLE, CALDWELL_PLANNING, KOOTENAI_REVIEWED}:
+                    NAMPA_RESIDENTIAL_REVIEWED, TETONIA_PINNACLE, CALDWELL_PLANNING, KOOTENAI_REVIEWED,
+                    KOOTENAI_HISTORY}:
             date_field = 'latest_planning_date' if kind == 'planning' else 'latest_issued_date'
             official_date = validated(status[date_field], today)
             reviewed = status['manual_review_at']
@@ -219,7 +228,7 @@ def reporting_report(statuses, observations, permits, original_ids, previous, no
         has_evidence=bool(observed or report_date or (name == 'Idaho Falls' and status.get('progress_success_at'))
                           or (name == TWIN_FALLS_GIS and status.get('report_period_end')))
         scoped_success = ((name == NAMPA_COMMERCIAL_COLLECTOR and state == 'degraded'
-                           or name in {KETCHUM, ELMORE_COUNTY, MCCALL, BONNEVILLE} and state in {'degraded', 'stale'})
+                           or name in {KETCHUM, ELMORE_COUNTY, MCCALL, BONNEVILLE, CDA_CASES} and state in {'degraded', 'stale'})
                           and bool(status.get('progress_success_at')))
         verified_nampa_empty = (
             name == 'Nampa' and state == 'degraded' and status.get('progress_success_at')
@@ -229,7 +238,11 @@ def reporting_report(statuses, observations, permits, original_ids, previous, no
         partial=state in {'degraded','stale'} and (has_evidence or verified_nampa_empty)
         succeeded=state=='ok' and has_evidence
         if progress_only:
-            if kind == 'application':
+            if name == KOOTENAI_DAILY:
+                report_date = validated(status.get('latest_official_record_date'), today)
+            elif name == CDA_CASES:
+                report_date = validated(status.get('latest_issued_date'), today)
+            elif kind == 'application':
                 report_date = validated(status.get('latest_application_date'), today)
             elif kind == 'approval':
                 report_date = validated(status.get('latest_review_date'), today)

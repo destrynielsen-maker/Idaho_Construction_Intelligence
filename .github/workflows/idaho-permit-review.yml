@@ -13,6 +13,31 @@ on:
 permissions:
   contents: read
 jobs:
+  kootenai-daily-issued:
+    name: Kootenai County guest register and exact issued cases
+    if: >-
+      github.event.pull_request.head.repo.full_name == github.repository &&
+      (github.head_ref == 'feat/kootenai-daily-issued' ||
+       github.head_ref == 'fix/kootenai-history-and-status')
+    runs-on: ubuntu-latest
+    timeout-minutes: 9
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements.txt
+      - name: Reuse the production browser dependency and runner tools
+        run: |
+          command -v google-chrome
+          command -v 7z || command -v 7zz
+          npm install --ignore-scripts --no-save --no-audit --no-fund --package-lock=false playwright@1.62.1
+      - name: Reconcile the official register twice and replay the retained ledger
+        env:
+          PYTHONPATH: src
+        run: python tests/test_kootenai_daily.py --official
   bannock-arimo-official-source:
     name: Bannock County Arimo issued report controls
     if: >-
@@ -71,6 +96,13 @@ jobs:
           PYTHONPATH: src
       - name: Verify published counts, details and official evidence links
         run: node --test tests/test_permit_progress_ui.cjs tests/test_dashboard_records.cjs tests/test_dashboard_projection.cjs tests/test_permit_ui.cjs
+      - name: Verify independent Coeur d’Alene cases and ledger retention
+        if: >-
+          github.event.pull_request.head.repo.full_name == github.repository &&
+          github.head_ref == 'fix/coeur-public-report-http500-retry'
+        env:
+          PYTHONPATH: src
+        run: python tests/test_coeur_cases.py --official
       - name: Verify Idaho dashboard geography and CSV behavior
         if: github.head_ref == 'feat/idaho-county-city-autocomplete'
         run: |
