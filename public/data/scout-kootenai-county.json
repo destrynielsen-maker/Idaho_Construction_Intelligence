@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T05:42:19+00:00",
+  "generated_at": "2026-12-17T05:54:15+00:00",
   "issuer": "Kootenai County",
   "issue_date_start": "2026-09-18",
   "issue_date_end": "2026-12-16",
@@ -27,6 +27,93 @@
       "field_evidence": {
         "address": {
           "source_name": "Kootenai County iMS daily issued buildings",
+          "source_url": "https://ims.kcgov.us/ims/Reports?cat=Permits",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "commercial",
+      "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:KOOTENAI COUNTY:COM26-0090",
+      "state": "ID",
+      "issuer": "Kootenai County",
+      "permit_id": "COM26-0090",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-03",
+      "project_name": "NEW STORAGE BLDG #4 | Windmill Storage North LLC",
+      "source_url": "https://ims.kcgov.us/ims/Reports?cat=Permits",
+      "named_parties": [],
+      "address": "8291 N Daisy Ln, Post Falls, ID 83854",
+      "units": null,
+      "valuation": null,
+      "county": "Kootenai",
+      "city": null,
+      "jobsite_area": "unincorporated",
+      "geography_source_url": "https://www.kcgov.us/220/Building",
+      "field_evidence": {
+        "address": {
+          "source_name": "Kootenai County iMS reviewed historical issues",
+          "source_url": "https://ims.kcgov.us/ims/Reports?cat=Permits",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "commercial",
+      "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:KOOTENAI COUNTY:COM26-0091",
+      "state": "ID",
+      "issuer": "Kootenai County",
+      "permit_id": "COM26-0091",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-03",
+      "project_name": "NEW STORAGE BLDG #5 | Windmill Storage North LLC",
+      "source_url": "https://ims.kcgov.us/ims/Reports?cat=Permits",
+      "named_parties": [],
+      "address": "8291 N Daisy Ln, Post Falls, ID 83854",
+      "units": null,
+      "valuation": null,
+      "county": "Kootenai",
+      "city": null,
+      "jobsite_area": "unincorporated",
+      "geography_source_url": "https://www.kcgov.us/220/Building",
+      "field_evidence": {
+        "address": {
+          "source_name": "Kootenai County iMS reviewed historical issues",
+          "source_url": "https://ims.kcgov.us/ims/Reports?cat=Permits",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "commercial",
+      "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:KOOTENAI COUNTY:COM26-0092",
+      "state": "ID",
+      "issuer": "Kootenai County",
+      "permit_id": "COM26-0092",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-03",
+      "project_name": "NEW STORAGE BLDG #7 | Windmill Storage North LLC",
+      "source_url": "https://ims.kcgov.us/ims/Reports?cat=Permits",
+      "named_parties": [],
+      "address": "8291 N Daisy Ln, Post Falls, ID 83854",
+      "units": null,
+      "valuation": null,
+      "county": "Kootenai",
+      "city": null,
+      "jobsite_area": "unincorporated",
+      "geography_source_url": "https://www.kcgov.us/220/Building",
+      "field_evidence": {
+        "address": {
+          "source_name": "Kootenai County iMS reviewed historical issues",
           "source_url": "https://ims.kcgov.us/ims/Reports?cat=Permits",
           "basis": "source_reported"
         }
@@ -101,6 +188,35 @@
       },
       "building_subtype": null,
       "work_scope": null
+    },
+    {
+      "key": "ID:KOOTENAI COUNTY:RES26-0229",
+      "state": "ID",
+      "issuer": "Kootenai County",
+      "permit_id": "RES26-0229",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-01",
+      "project_name": "NEW SFR | 3 STORY | 6681 SQ FT | 4 BDRM | 5 BATH | 704 SQ FT ATTACHED GARAGE | 750 SQ FT OPEN DECK | 1100 SQ FT COVERED DECK | SEPTIC",
+      "source_url": "https://ims.kcgov.us/ims/Reports?cat=Permits",
+      "named_parties": [],
+      "address": "3696 [TEMP] S WESTWAY DR, COEUR D ALENE , ID 83814",
+      "units": null,
+      "valuation": null,
+      "county": "Kootenai",
+      "city": null,
+      "jobsite_area": "unincorporated",
+      "geography_source_url": "https://www.kcgov.us/220/Building",
+      "field_evidence": {
+        "address": {
+          "source_name": "Kootenai County iMS reviewed historical issues",
+          "source_url": "https://ims.kcgov.us/ims/Reports?cat=Permits",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:KOOTENAI COUNTY:RES26-0473",
@@ -407,6 +523,35 @@
       },
       "building_subtype": null,
       "work_scope": null
+    },
+    {
+      "key": "ID:KOOTENAI COUNTY:RES26-1299",
+      "state": "ID",
+      "issuer": "Kootenai County",
+      "permit_id": "RES26-1299",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-11",
+      "project_name": "NEW SFR | 2 STORY | 5600 SQ FT | 5 BR | 4 BA | CARPORT/PATIO COVER NO DECK 1211 SQ FT |",
+      "source_url": "https://ims.kcgov.us/ims/Reports?cat=Permits",
+      "named_parties": [],
+      "address": "16277 N Mountain View Rd, Rathdrum, ID 83858",
+      "units": null,
+      "valuation": null,
+      "county": "Kootenai",
+      "city": null,
+      "jobsite_area": "unincorporated",
+      "geography_source_url": "https://www.kcgov.us/220/Building",
+      "field_evidence": {
+        "address": {
+          "source_name": "Kootenai County iMS reviewed historical issues",
+          "source_url": "https://ims.kcgov.us/ims/Reports?cat=Permits",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:KOOTENAI COUNTY:RES26-1321",
@@ -1637,6 +1782,93 @@
       "work_scope": "new_construction"
     },
     {
+      "key": "ID:KOOTENAI COUNTY:RES26-1710",
+      "state": "ID",
+      "issuer": "Kootenai County",
+      "permit_id": "RES26-1710",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-08",
+      "project_name": "NEW SFR | 2 STORY | 3,562 SQ FT | 4 BDRM | 4.5 BATH | 892 SQ FT GARAGE | 421 SQ FT PATIO COVERED DECK | SEPTIC",
+      "source_url": "https://ims.kcgov.us/ims/Reports?cat=Permits",
+      "named_parties": [],
+      "address": "25260 N ELLINGTON CT, ATHOL, ID 83801",
+      "units": null,
+      "valuation": null,
+      "county": "Kootenai",
+      "city": null,
+      "jobsite_area": "unincorporated",
+      "geography_source_url": "https://www.kcgov.us/220/Building",
+      "field_evidence": {
+        "address": {
+          "source_name": "Kootenai County iMS reviewed historical issues",
+          "source_url": "https://ims.kcgov.us/ims/Reports?cat=Permits",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:KOOTENAI COUNTY:RES26-1718",
+      "state": "ID",
+      "issuer": "Kootenai County",
+      "permit_id": "RES26-1718",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-11-30",
+      "project_name": "NEW SFR | 2 STORY | 4678 SQ FT | 4 BDRM | 5 BATH | 605 SQ FT ATTACHED GARAGE | 919 SQ FT OPEN DECK | 978 SQ FT COVERED DECK | 181 SQ FT UNFINISHED | SEWER",
+      "source_url": "https://ims.kcgov.us/ims/Reports?cat=Permits",
+      "named_parties": [],
+      "address": "14933 S CHALK HILL DR, COEUR D ALENE, ID 83814",
+      "units": null,
+      "valuation": null,
+      "county": "Kootenai",
+      "city": null,
+      "jobsite_area": "unincorporated",
+      "geography_source_url": "https://www.kcgov.us/220/Building",
+      "field_evidence": {
+        "address": {
+          "source_name": "Kootenai County iMS reviewed historical issues",
+          "source_url": "https://ims.kcgov.us/ims/Reports?cat=Permits",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:KOOTENAI COUNTY:RES26-1727",
+      "state": "ID",
+      "issuer": "Kootenai County",
+      "permit_id": "RES26-1727",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-11-30",
+      "project_name": "NEW SFR | 3 STORY | 2891 SQ FT | 3 BDRM | 2.5 BATH | 899 SQ FT ATTACHED GARAGE | 260 SQ FT OPEN DECK | 353 SQ FT COVERED DECK | 234 SQ FT FINISHED STORAGE | SEWER",
+      "source_url": "https://ims.kcgov.us/ims/Reports?cat=Permits",
+      "named_parties": [],
+      "address": "17610 E NORTH SHORE LN, BAYVIEW, ID 83803",
+      "units": null,
+      "valuation": null,
+      "county": "Kootenai",
+      "city": null,
+      "jobsite_area": "unincorporated",
+      "geography_source_url": "https://www.kcgov.us/220/Building",
+      "field_evidence": {
+        "address": {
+          "source_name": "Kootenai County iMS reviewed historical issues",
+          "source_url": "https://ims.kcgov.us/ims/Reports?cat=Permits",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
+    },
+    {
       "key": "ID:KOOTENAI COUNTY:RES26-1734",
       "state": "ID",
       "issuer": "Kootenai County",
@@ -1669,6 +1901,35 @@
       },
       "building_subtype": null,
       "work_scope": null
+    },
+    {
+      "key": "ID:KOOTENAI COUNTY:RES26-1743",
+      "state": "ID",
+      "issuer": "Kootenai County",
+      "permit_id": "RES26-1743",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-03",
+      "project_name": "NEW SFR |1 STORY |1,606 SQ FT | 2 BDRM | 2 BATH | 1,092 SQ FT GARAGE | 240 SQ FT PATIO COVERED DECK | | SEPTIC",
+      "source_url": "https://ims.kcgov.us/ims/Reports?cat=Permits",
+      "named_parties": [],
+      "address": "8568 W STEELHEAD ST, , 83876",
+      "units": null,
+      "valuation": null,
+      "county": "Kootenai",
+      "city": null,
+      "jobsite_area": "unincorporated",
+      "geography_source_url": "https://www.kcgov.us/220/Building",
+      "field_evidence": {
+        "address": {
+          "source_name": "Kootenai County iMS reviewed historical issues",
+          "source_url": "https://ims.kcgov.us/ims/Reports?cat=Permits",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:KOOTENAI COUNTY:RES26-1759",
@@ -2059,6 +2320,64 @@
       "work_scope": "new_construction"
     },
     {
+      "key": "ID:KOOTENAI COUNTY:RES26-1887",
+      "state": "ID",
+      "issuer": "Kootenai County",
+      "permit_id": "RES26-1887",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-08",
+      "project_name": "NEW SFR | 1 STORY | 3053 SQ FT | 3 BDRM | 2.5 BATH | 589 SQ FT ATTACHED GARAGE | 432 SQ FT COVERED PATIO | SEPTIC",
+      "source_url": "https://ims.kcgov.us/ims/Reports?cat=Permits",
+      "named_parties": [],
+      "address": "5779 [TEMP] W Wendland Way, Spirit Lake, ID",
+      "units": null,
+      "valuation": null,
+      "county": "Kootenai",
+      "city": null,
+      "jobsite_area": "unincorporated",
+      "geography_source_url": "https://www.kcgov.us/220/Building",
+      "field_evidence": {
+        "address": {
+          "source_name": "Kootenai County iMS reviewed historical issues",
+          "source_url": "https://ims.kcgov.us/ims/Reports?cat=Permits",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:KOOTENAI COUNTY:RES26-1888",
+      "state": "ID",
+      "issuer": "Kootenai County",
+      "permit_id": "RES26-1888",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-03",
+      "project_name": "NEW SFR | 1 STORY | 2,785 SQ FT | 3 BDRM | 2.5 BATH | 987 SQ FT GARAGE | 361 SQ FT COVERED PATIO | SEPTIC",
+      "source_url": "https://ims.kcgov.us/ims/Reports?cat=Permits",
+      "named_parties": [],
+      "address": "32858 N CLAGSTONE RD, ATHOL, ID 83801",
+      "units": null,
+      "valuation": null,
+      "county": "Kootenai",
+      "city": null,
+      "jobsite_area": "unincorporated",
+      "geography_source_url": "https://www.kcgov.us/220/Building",
+      "field_evidence": {
+        "address": {
+          "source_name": "Kootenai County iMS reviewed historical issues",
+          "source_url": "https://ims.kcgov.us/ims/Reports?cat=Permits",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
+    },
+    {
       "key": "ID:KOOTENAI COUNTY:RES26-1902",
       "state": "ID",
       "issuer": "Kootenai County",
@@ -2125,6 +2444,122 @@
       },
       "building_subtype": null,
       "work_scope": null
+    },
+    {
+      "key": "ID:KOOTENAI COUNTY:RES26-1919",
+      "state": "ID",
+      "issuer": "Kootenai County",
+      "permit_id": "RES26-1919",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-01",
+      "project_name": "NEW SFR | 3242 SQ FT | ATTACHED GARAGE 1192 SQ FT | COVERED PATIO/PORCH 558 SQ FT | 1 STORY | 3 BR | 2.5 BA | SEPTIC | 60PSF SNOW",
+      "source_url": "https://ims.kcgov.us/ims/Reports?cat=Permits",
+      "named_parties": [],
+      "address": "30396 [TEMP] N Lewellen Creek Road, Athol, ID 83801",
+      "units": null,
+      "valuation": null,
+      "county": "Kootenai",
+      "city": null,
+      "jobsite_area": "unincorporated",
+      "geography_source_url": "https://www.kcgov.us/220/Building",
+      "field_evidence": {
+        "address": {
+          "source_name": "Kootenai County iMS reviewed historical issues",
+          "source_url": "https://ims.kcgov.us/ims/Reports?cat=Permits",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:KOOTENAI COUNTY:RES26-1928",
+      "state": "ID",
+      "issuer": "Kootenai County",
+      "permit_id": "RES26-1928",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-10",
+      "project_name": "NEW SFR | 2 STORY | 4030 SQ FT |4 BDRM | 3.5 BATH | 1200 SQ FT ATTACHED GARAGE | 625 SQ FT COVERED DECK | SEWER",
+      "source_url": "https://ims.kcgov.us/ims/Reports?cat=Permits",
+      "named_parties": [],
+      "address": "11295 [TEMP] N Patty Drive, Hayden Lake, ID",
+      "units": null,
+      "valuation": null,
+      "county": "Kootenai",
+      "city": null,
+      "jobsite_area": "unincorporated",
+      "geography_source_url": "https://www.kcgov.us/220/Building",
+      "field_evidence": {
+        "address": {
+          "source_name": "Kootenai County iMS reviewed historical issues",
+          "source_url": "https://ims.kcgov.us/ims/Reports?cat=Permits",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:KOOTENAI COUNTY:RES26-1943",
+      "state": "ID",
+      "issuer": "Kootenai County",
+      "permit_id": "RES26-1943",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-11-30",
+      "project_name": "NEW SFR | 2 STORY | 2353 SQ FT | 4 BDRM | 2 BATH | 1385 SQ FT ATTACHED GARAGE | 457 SQ FT COVERED DECK | SEPTIC",
+      "source_url": "https://ims.kcgov.us/ims/Reports?cat=Permits",
+      "named_parties": [],
+      "address": "24229 N Eclipse rd, rathdrum, ID 83858",
+      "units": null,
+      "valuation": null,
+      "county": "Kootenai",
+      "city": null,
+      "jobsite_area": "unincorporated",
+      "geography_source_url": "https://www.kcgov.us/220/Building",
+      "field_evidence": {
+        "address": {
+          "source_name": "Kootenai County iMS reviewed historical issues",
+          "source_url": "https://ims.kcgov.us/ims/Reports?cat=Permits",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:KOOTENAI COUNTY:RES26-1949",
+      "state": "ID",
+      "issuer": "Kootenai County",
+      "permit_id": "RES26-1949",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-08",
+      "project_name": "NEW SFR | 1 STORY | 3030 SQ FT | 4 BDRM | 3.5 BATH | 1150 SQ FT ATTACHED GARAGE | 400 SQ FT COVERED PATIO | SEPTIC | SNOW CAT C",
+      "source_url": "https://ims.kcgov.us/ims/Reports?cat=Permits",
+      "named_parties": [],
+      "address": "11121 E Highway 54, Athol, ID 83801",
+      "units": null,
+      "valuation": null,
+      "county": "Kootenai",
+      "city": null,
+      "jobsite_area": "unincorporated",
+      "geography_source_url": "https://www.kcgov.us/220/Building",
+      "field_evidence": {
+        "address": {
+          "source_name": "Kootenai County iMS reviewed historical issues",
+          "source_url": "https://ims.kcgov.us/ims/Reports?cat=Permits",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:KOOTENAI COUNTY:RES26-1975",
