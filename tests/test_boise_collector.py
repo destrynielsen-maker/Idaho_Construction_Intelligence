@@ -3,6 +3,8 @@ from datetime import date
 from unittest.mock import patch
 
 import requests
+from urllib3.exceptions import MaxRetryError
+from urllib3.response import HTTPResponse
 
 from idaho_permits.classify import classify_permit
 from idaho_permits.collectors.boise import BoiseDevelopmentCollector, BoiseIssuedPermitCollector, permit_from_feature
@@ -231,6 +233,52 @@ class BoiseCollectorTests(unittest.TestCase):
         self.assertIn('GET', retry.allowed_methods)
         self.assertIn('POST', retry.allowed_methods)
         self.assertEqual(set(retry.status_forcelist), {429, 500, 502, 503, 504})
+
+    def test_accela_gateway_backoff_keeps_one_retry_and_respects_retry_after(self):
+        with requests.Session() as session:
+            self.collector._configure_session(session)
+            url = self.collector.search_url
+            retry = session.get_adapter(url).max_retries
+            self.assertIsNot(retry, session.get_adapter('https://example.org/').max_retries)
+            self.assertFalse(retry.raise_on_status)
+            for method in ('GET', 'POST'):
+                for status in (502, 503, 504):
+                    for headers, seconds in (({}, 4), ({'Retry-After': '2'}, 2), ({'Retry-After': '9'}, 9)):
+                        with self.subTest(method=method, status=status, headers=headers):
+                            response = HTTPResponse(status=status, headers=headers)
+                            self.assertTrue(retry.is_retry(method, status))
+                            retry_once = retry.increment(method, url, response=response)
+                            with patch('time.sleep') as sleep:
+                                retry_once.sleep(response)
+                            sleep.assert_called_once_with(seconds)
+                            self.assertEqual((retry_once.total, retry_once.status), (0, 0))
+                            with self.assertRaises(MaxRetryError):
+                                retry_once.increment(method, url, response=response)
+
+    def test_accela_other_statuses_keep_existing_behavior(self):
+        with requests.Session() as session:
+            self.collector._configure_session(session)
+            url = self.collector.search_url
+            retry = session.get_adapter(url).max_retries
+            for status in (401, 403, 404):
+                self.assertFalse(retry.is_retry('GET', status, has_retry_after=True))
+            for status in (429, 500):
+                response = HTTPResponse(status=status)
+                self.assertTrue(retry.is_retry('GET', status))
+                self.assertEqual(retry.increment('GET', url, response=response).get_backoff_time(), 0)
+            self.assertFalse(retry.is_retry('PUT', 503))
+
+    def test_accela_final_gateway_error_fails_collection_instead_of_returning_zero(self):
+        row = self.row('Permit for construction of a new single family dwelling.')
+        failure = requests.Response()
+        failure.status_code = 503
+        failure.url = row['source_url']
+        with requests.Session() as session, patch.object(self.collector, '_search_type', return_value=[row]), \
+                patch.object(session, 'get', return_value=failure) as detail:
+            with self.assertRaises(requests.HTTPError) as error:
+                self.collector.collect(session)
+            self.assertIs(error.exception.response, failure)
+            detail.assert_called_once()
 
     def test_date_text_separates_received_from_issued_dates(self):
         self.assertEqual(self.collector._date_text('08/10/2026'), '2026-08-10')
