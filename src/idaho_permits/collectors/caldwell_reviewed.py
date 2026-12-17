@@ -21,12 +21,18 @@ REPORT_URL = "https://www.cityofcaldwell.org/files/assets/city/v/1/building/docu
 ARCHIVE_FILE = "data/caldwell-reviewed-archive.json"
 SUPPLEMENT_FILE = "data/caldwell-reviewed-november-supplement.json"
 EDITIONS_DIR = "data/caldwell-reviewed-editions"
+JUNE_REPORT_URL = "https://www.cityofcaldwell.org/files/assets/city/v/4/building/documents/permit-apps/june-2026.pdf"
+JUNE_REPORT_SHA256 = "42737cd6dfc4f2ae37e25f02d712a71dd042d14450dd6cac358eb2e12cb69dde"
 JULY_REPORT_URL = (
     "https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/"
     "july-2026-building-report.pdf"
 )
 JULY_REPORT_SHA256 = "0267505967f5a1c8dfb0319633eb38067fe4fc905e14a7be403ef3c332d37a19"
 SIX_PANEL_EDITIONS = {
+    "2026-06": {
+        "panel_layout": "june-2026-six-panel", "report_url": JUNE_REPORT_URL, "report_sha256": JUNE_REPORT_SHA256,
+        "pdf_pages": 246, "identity_pages": range(75, 82), "detached_label": "Single Family Dwelling",
+    },
     "2026-07": {
         "panel_layout": "july-2026-six-panel", "report_url": JULY_REPORT_URL, "report_sha256": JULY_REPORT_SHA256,
         "pdf_pages": 144, "identity_pages": range(20, 25), "detached_label": "Single Family Dwellin",
@@ -42,7 +48,7 @@ REVIEWED_PAGE = 16
 SCOPE = "New single-family dwelling"
 
 
-def reviewed_new_residential_use(description, structure_type=None, *, july_lot_prefix=False):
+def reviewed_new_residential_use(description, structure_type=None, *, edition=None):
     """Classify a primary building only when the reviewed work text supports it."""
     text = ' '.join(str(description or '').upper().split())
     if re.search(r'FIRE\s*WALL|\bREVISION\b|\bPLAN\s+MOD|OCCUPANCY GROUP|\bMANUAL J\b|\bFEE\b', text):
@@ -51,7 +57,9 @@ def reviewed_new_residential_use(description, structure_type=None, *, july_lot_p
         return "multifamily"
     explicit_detached = (structure_type == "Single Family Dwelling"
                          and text.startswith("RESIDENTIAL NEW CONSTRUCTION "))
-    lot_first_detached = (july_lot_prefix and structure_type == "Single Family Dwelling"
+    if edition == "2026-06" and structure_type == "Single Family Dwelling" and text == "CONSTRUCTION OF NEW SINGLE FAMILY DWELLING":
+        return "single_family"
+    lot_first_detached = (edition in {"2026-06", "2026-07"} and structure_type == "Single Family Dwelling"
                           and re.fullmatch(r"[0-9]+-[0-9]+ .+ - NEW SINGLE FAMILY DWELLING", text))
     if not explicit_detached and not lot_first_detached and not re.match(r'^NEW (?:SFD|SINGLE FAMILY DWELLING|TOWN\s*(?:HOME|HOUSE))\b', text):
         return None
@@ -350,8 +358,13 @@ def _reviewed_edition(path, generated):
             panels = row.get("evidence_panels")
             if six_panel:
                 span = review["pdf_pages"] // 6
-                expected = {"address": page + span, "description": page + 2 * span, "status": page + 3 * span,
-                            "contractor_units": page + 4 * span, "issue": page + 5 * span}
+                if review["edition"] == "2026-06":
+                    # June puts type before identity, contractor with status, and units with issuance.
+                    expected = {"type": page - span, "address": page + span, "description": page + 2 * span,
+                                "status": page + 3 * span, "issue": page + 4 * span}
+                else:
+                    expected = {"address": page + span, "description": page + 2 * span, "status": page + 3 * span,
+                                "contractor_units": page + 4 * span, "issue": page + 5 * span}
                 if page not in six_panel["identity_pages"] or panels != expected:
                     raise ValueError("Caldwell reviewed six-panel evidence is out of sequence.")
             elif panels is not None:
@@ -375,7 +388,7 @@ def _reviewed_edition(path, generated):
                     raise ValueError("Caldwell issued building use lacks a readable structure label.")
             design = row.get("matched_design_review")
             if primary:
-                use = reviewed_new_residential_use(description, structure_type, july_lot_prefix=july)
+                use = reviewed_new_residential_use(description, structure_type, edition=review["edition"])
                 required_units = 2 if use == "multifamily" else 1
                 scope = (use, "new_construction") if use and units == required_units and area > 0 and not design else None
             elif design:
@@ -482,9 +495,12 @@ def apply_reviewed_caldwell(root, existing, progress, generated_at):
                         fact_panels["address"] = panels["address"]
                         row["source_evidence"].update(
                             caldwell_report_address_url=panels["address"],
-                            caldwell_report_contractor_units_url=panels["contractor_units"],
                             caldwell_report_structure_as_printed=permit.raw["source_structure_as_printed"],
                         )
+                    if "contractor_units" in panels:
+                        row["source_evidence"]["caldwell_report_contractor_units_url"] = panels["contractor_units"]
+                    if "type" in panels:
+                        row["source_evidence"]["caldwell_report_type_url"] = panels["type"]
                     for field, link in fact_panels.items():
                         if field in row["field_evidence"]:
                             row["field_evidence"][field] = {**evidence, "source_url": link}

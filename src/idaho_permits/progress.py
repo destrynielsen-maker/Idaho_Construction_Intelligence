@@ -13,7 +13,7 @@ from zoneinfo import ZoneInfo
 from .collectors.bonneville import AGENDA_URL as BONNEVILLE_AGENDA_URL
 from .collectors.bonner_planning_reviewed import AGENDA_URL as BONNER_AGENDA_URL
 from .collectors.caldwell_reviewed import (
-    JULY_REPORT_SHA256, JULY_REPORT_URL, REPORT_URL as CALDWELL_REPORT_URL,
+    SIX_PANEL_EDITIONS, REPORT_URL as CALDWELL_REPORT_URL,
     reviewed_commercial_design_scope, reviewed_edition_pdf, reviewed_new_residential_use,
     reviewed_secondary_use_and_work,
 )
@@ -63,7 +63,7 @@ SOURCE_EVIDENCE_FIELDS = {'BP_ReceivedDate', 'BP_Building_Review_Result', 'BP_Bu
                           'caldwell_design_review_case', 'caldwell_design_review_url',
                           'caldwell_report_description_url', 'caldwell_report_issue_url',
                           'caldwell_report_address_url', 'caldwell_report_contractor_units_url',
-                          'caldwell_report_structure_as_printed',
+                          'caldwell_report_structure_as_printed', 'caldwell_report_type_url',
                           'caldwell_planning_case_date', 'caldwell_planning_description',
                           'parcel_number', 'reported_applied_date', 'reported_expiration_date',
                           'reported_case_status', 'reported_valuation', 'case_details_reviewed_at',
@@ -263,10 +263,11 @@ def _work_fields(row):
             if scope:
                 return {'building_subtype': scope[0], 'work_scope': scope[1]}
         else:
-            july_source = (row['source_url'].startswith(JULY_REPORT_URL + '#page=')
-                           and evidence.get('pdf_sha256') == JULY_REPORT_SHA256)
+            edition = next((name for name, source in SIX_PANEL_EDITIONS.items()
+                            if row['source_url'].startswith(source['report_url'] + '#page=')
+                            and evidence.get('pdf_sha256') == source['report_sha256']), None)
             if use := reviewed_new_residential_use(
-                    row['project_name'], evidence.get('permit_type'), july_lot_prefix=july_source):
+                    row['project_name'], evidence.get('permit_type'), edition=edition):
                 return {'building_subtype': use, 'work_scope': 'new_construction'}
     return {}
 
