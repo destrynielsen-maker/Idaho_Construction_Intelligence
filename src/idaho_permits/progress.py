@@ -469,13 +469,6 @@ def _refresh_row(old, row, now, *, complete):
     return stored
 
 
-def _stored_source_name(state, issuer, name):
-    # One unchanged City archive. Keep a single refresh history when its label expands.
-    if (state, issuer, name) == ('ID', 'Twin Falls', 'Twin Falls monthly issued detached-dwelling reports'):
-        return TWIN_FALLS_MONTHLY
-    return name
-
-
 class PermitProgress:
     def __init__(self):
         self.permits = {}
@@ -498,7 +491,7 @@ class PermitProgress:
             key = row['key']
             if key != record.get('key') or key in ledger.permits or not isinstance(record.get('changes'), list):
                 raise ValueError('Invalid or duplicate permit progress ledger identity')
-            name = _stored_source_name(row['state'], row['issuer'], record.get('source_name'))
+            name = record.get('source_name')
             first = record.get('first_observed_at')
             if first and _timestamp(first) > stamp:
                 raise ValueError('Permit was first observed after its last observation')
@@ -509,7 +502,7 @@ class PermitProgress:
             if not isinstance(record, dict):
                 raise ValueError('Invalid permit progress ledger source')
             state, issuer = _identity(record.get('state'), record.get('issuer'))
-            name = _stored_source_name(state, issuer, _text(record.get('source_name')))
+            name = _text(record.get('source_name'))
             key = state, issuer.upper(), name
             success = record.get('last_successful_refresh')
             if key in ledger.sources:
@@ -560,8 +553,15 @@ class PermitProgress:
         pending_permits = {key: _refresh_row(self.permits.get(key), row, now, complete=complete)
                            for key, row in observed.items()}
         pending_sources = {}
+        # A successful City archive refresh expands the existing source. An offline
+        # replay or failed collection must leave all prior labels and rows alone.
+        monthly = ('ID', 'TWIN FALLS', TWIN_FALLS_MONTHLY)
+        legacy = ('ID', 'TWIN FALLS', 'Twin Falls monthly issued detached-dwelling reports')
+        rename = monthly in groups and legacy in self.sources
+        if rename and (not complete or monthly in self.sources):
+            raise ValueError('Cannot reconcile Twin Falls monthly report history')
         for key, group in groups.items():
-            old = self.sources.get(key, {})
+            old = self.sources.get(legacy if rename and key == monthly else key, {})
             issuer = old.get('issuer') or (group[0]['issuer'] if group else default_issuer[1])
             observed_dates = [row[field] for row in group for field in DATE_FIELDS if row[field] is not None]
             latest_official = max(filter(None, [*observed_dates, official, old.get('latest_official_record_date')]),
@@ -581,6 +581,12 @@ class PermitProgress:
                 last_successful_refresh=last_success, latest_date_covered=newest, latest_official_record_date=latest_official,
                 coverage_start=interval_start, coverage_end=interval_end)
 
+        if rename:
+            del self.sources[legacy]
+            for key, previous in self.permits.items():
+                if ((previous['state'], previous['issuer'].upper(), previous['source_name']) == legacy
+                        and key not in pending_permits):
+                    pending_permits[key] = {**previous, 'source_name': TWIN_FALLS_MONTHLY}
         self.permits.update(pending_permits)
         self.sources.update(pending_sources)
 

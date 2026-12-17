@@ -108,7 +108,12 @@ class TwinFallsCityTests(unittest.TestCase):
             path = Path(work)/'ledger.json'
             ledger.save(path, Path(work)/'public.json')
             ledger = PermitProgress.load(path)
-            self.assertEqual(ledger.sources['ID', 'TWIN FALLS', result.progress_source_name]['last_successful_refresh'], first)
+            self.assertEqual(ledger.sources['ID', 'TWIN FALLS', legacy]['last_successful_refresh'], first)
+            self.assertEqual(ledger.permits[record['key']]['source_name'], legacy)
+            with self.assertRaises(ValueError):
+                ledger.observe(result.progress_source_name, result.source_url, result.progress,
+                               '2026-11-02T15:00:00+00:00', complete=False)
+            self.assertEqual(ledger.permits[record['key']]['source_name'], legacy)
             self.assertIn(('ID', 'TWIN FALLS COUNTY', legacy), ledger.sources)
             ledger.observe(result.progress_source_name, result.source_url, result.progress,
                            '2026-11-02T15:00:00+00:00', complete=True)
