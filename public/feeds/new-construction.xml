@@ -7,28 +7,19 @@
     <atom:link href="https://destrynielsen-maker.github.io/Idaho_Construction_Intelligence/feeds/new-construction.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 17 Dec 2026 12:42:18 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 18:41:55 +0000</lastBuildDate>
+    <item>
+      <title>[35] Canyon County: NEW ENG STEEL FABRICATED BUILDING 82,600 SQ FT — 18541 LURRE LN, Caldwell   836070000</title>
+      <link>https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1</link>
+      <description>Building review approved, issuance not recorded | COMMERCIAL | DALE BINNING ARCHITECT | 0 | Official building review date: 2026-12-16</description>
+      <guid isPermaLink="false">ID:CANYON COUNTY:BP2026-0937</guid>
+      <pubDate>Thu, 17 Dec 2026 18:19:26 +0000</pubDate>
+    </item>
     <item>
       <title>[20] Boise: Samara 7.2 — 9013 W CARMINA ST, Boise ID 83709</title>
       <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00W8X&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
       <description>Issued | SINGLE_FAMILY | SI CONSTRUCTION LLC | 220,000 | Official issue date: 2026-12-16</description>
       <guid isPermaLink="false">ID:BOISE:BLD26-03220</guid>
-      <pubDate>Wed, 16 Dec 2026 16:37:30 +0000</pubDate>
-    </item>
-    <item>
-      <title>[20] Canyon County: A new residence with an attached carriage house (garage) as part of a multi-permit application for the new residence and its accessory structures. | Purpose: A single family residence for the owner. | Type of Materials: Stud framing with steel support where needed&#13;
-ONLINE TEMPORARY REFERENCE ID:  202600537 — 22000 TEN DAVIS RD, Parma   836600000</title>
-      <link>https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1</link>
-      <description>Application under review | SINGLE_FAMILY | ALLES AND BLUMM ARCHITECTS INC. | 0 | Official received date: 2026-12-16</description>
-      <guid isPermaLink="false">ID:CANYON COUNTY:BP2026-0934</guid>
-      <pubDate>Wed, 16 Dec 2026 16:37:30 +0000</pubDate>
-    </item>
-    <item>
-      <title>[20] Canyon County: A new carriage house (garage) as part of a multi-permit application for a new residence and its accessory structures. | Purpose: Garage for the new residence | Type of Materials: Wood stud framing&#13;
-ONLINE TEMPORARY REFERENCE ID:  202600539 — 22000 TEN DAVIS RD, Parma   836600000</title>
-      <link>https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1</link>
-      <description>Application under review | SINGLE_FAMILY | ALLES AND BLUMM ARCHITECTS INC. | 0 | Official received date: 2026-12-16</description>
-      <guid isPermaLink="false">ID:CANYON COUNTY:BP2026-0935</guid>
       <pubDate>Wed, 16 Dec 2026 16:37:30 +0000</pubDate>
     </item>
     <item>
@@ -1411,6 +1402,13 @@ NOTE:  Jay Gibbons, Director indicated to have the permit accepted without pavin
       <description>Issued | SINGLE_FAMILY | Contractor unknown | 750,000 | Official issue date: 2026-11-24</description>
       <guid isPermaLink="false">ID:GARDEN CITY:BLDFY2026-0148</guid>
       <pubDate>Sat, 12 Dec 2026 06:53:56 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Caldwell: NEW SFD - MAPLE HILL #4 — 11290 ROCK FACE LOOP</title>
+      <link>https://www.cityofcaldwell.org/files/assets/city/v/1/building/documents/permit-apps/november-2026-building-report.pdf#page=17</link>
+      <description>Issued | SINGLE_FAMILY | KB Home Idaho LLC | 318,333 | Official issue date: 2026-11-24</description>
+      <guid isPermaLink="false">ID:CALDWELL:BR26-001479</guid>
+      <pubDate>Sun, 13 Dec 2026 06:25:57 +0000</pubDate>
     </item>
   </channel>
 </rss>

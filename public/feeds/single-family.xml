@@ -7,28 +7,12 @@
     <atom:link href="https://destrynielsen-maker.github.io/Idaho_Construction_Intelligence/feeds/single-family.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 17 Dec 2026 12:42:18 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 18:41:55 +0000</lastBuildDate>
     <item>
       <title>[20] Boise: Samara 7.2 — 9013 W CARMINA ST, Boise ID 83709</title>
       <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00W8X&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
       <description>Issued | SINGLE_FAMILY | SI CONSTRUCTION LLC | 220,000 | Official issue date: 2026-12-16</description>
       <guid isPermaLink="false">ID:BOISE:BLD26-03220</guid>
-      <pubDate>Wed, 16 Dec 2026 16:37:30 +0000</pubDate>
-    </item>
-    <item>
-      <title>[20] Canyon County: A new residence with an attached carriage house (garage) as part of a multi-permit application for the new residence and its accessory structures. | Purpose: A single family residence for the owner. | Type of Materials: Stud framing with steel support where needed&#13;
-ONLINE TEMPORARY REFERENCE ID:  202600537 — 22000 TEN DAVIS RD, Parma   836600000</title>
-      <link>https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1</link>
-      <description>Application under review | SINGLE_FAMILY | ALLES AND BLUMM ARCHITECTS INC. | 0 | Official received date: 2026-12-16</description>
-      <guid isPermaLink="false">ID:CANYON COUNTY:BP2026-0934</guid>
-      <pubDate>Wed, 16 Dec 2026 16:37:30 +0000</pubDate>
-    </item>
-    <item>
-      <title>[20] Canyon County: A new carriage house (garage) as part of a multi-permit application for a new residence and its accessory structures. | Purpose: Garage for the new residence | Type of Materials: Wood stud framing&#13;
-ONLINE TEMPORARY REFERENCE ID:  202600539 — 22000 TEN DAVIS RD, Parma   836600000</title>
-      <link>https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1</link>
-      <description>Application under review | SINGLE_FAMILY | ALLES AND BLUMM ARCHITECTS INC. | 0 | Official received date: 2026-12-16</description>
-      <guid isPermaLink="false">ID:CANYON COUNTY:BP2026-0935</guid>
       <pubDate>Wed, 16 Dec 2026 16:37:30 +0000</pubDate>
     </item>
     <item>
@@ -1411,6 +1395,20 @@ NOTE:  Jay Gibbons, Director indicated to have the permit accepted without pavin
       <description>Issued | SINGLE_FAMILY | COREY BARTON HOMES INC | 402,922 | Official issue date: 2026-11-19</description>
       <guid isPermaLink="false">ID:CALDWELL:BR26-001455</guid>
       <pubDate>Sun, 13 Dec 2026 06:25:57 +0000</pubDate>
+    </item>
+    <item>
+      <title>[15] Twin Falls: New single-family building — 546 Full Moon Way</title>
+      <link>https://cityworks.tfid.org/Cityworks/gis/2/1/rest/services/qe/FeatureServer/57/query?where=CaseNumber%20%3D%20%2726-3190%27&amp;outFields=CaObjectId%2CCaseNumber%2CDateIssued%2CIsIssued%2CCaseStatus%2CLocation%2CCaseTypeDesc%2CSubTypeDesc%2CBusCaseDesc%2CCaseName%2CProjectDesc&amp;returnGeometry=false&amp;f=pjson</link>
+      <description>Issued | SINGLE_FAMILY | Contractor unknown | 0 | Official issue date: 2026-11-19</description>
+      <guid isPermaLink="false">ID:TWIN FALLS:26-3190</guid>
+      <pubDate>Thu, 10 Dec 2026 21:19:40 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Eagle: New Home — 31026 N Swire Green Way</title>
+      <link>https://portal.iworq.net/EAGLE/permit/600/29959277</link>
+      <description>Issued | SINGLE_FAMILY | AVIMOR DEVELOPMENT LLC | 0 | Official issue date: 2026-12-08</description>
+      <guid isPermaLink="false">ID:EAGLE:269461</guid>
+      <pubDate>Wed, 18 Nov 2026 18:20:11 +0000</pubDate>
     </item>
   </channel>
 </rss>

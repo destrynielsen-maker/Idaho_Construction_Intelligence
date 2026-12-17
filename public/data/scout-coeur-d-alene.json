@@ -1,10 +1,44 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T12:22:22+00:00",
+  "generated_at": "2026-12-17T18:19:26+00:00",
   "issuer": "Coeur d'Alene",
   "issue_date_start": "2026-09-19",
   "issue_date_end": "2026-12-17",
   "permits": [
+    {
+      "key": "ID:COEUR D'ALENE:144509-B",
+      "state": "ID",
+      "issuer": "Coeur d'Alene",
+      "permit_id": "144509-B",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-17",
+      "project_name": null,
+      "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+      "named_parties": [],
+      "address": "125 E LOCUST AVE",
+      "units": null,
+      "valuation": 20000.0,
+      "county": "Kootenai",
+      "city": "Coeur d'Alene",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+      "field_evidence": {
+        "address": {
+          "source_name": "Coeur d'Alene Issued Permits",
+          "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Coeur d'Alene Issued Permits",
+          "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
+    },
     {
       "key": "ID:COEUR D'ALENE:148974-B",
       "state": "ID",

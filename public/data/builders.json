@@ -402,6 +402,12 @@
     "valuation_total": 625114.24
   },
   {
+    "contractor": "DALE BINNING ARCHITECT",
+    "count": 2,
+    "score_total": 77,
+    "valuation_total": 1500000.0
+  },
+  {
     "contractor": "BENWAY QUALITY HOMES INC",
     "count": 3,
     "score_total": 75,
@@ -708,12 +714,6 @@
     "valuation_total": 1250000.0
   },
   {
-    "contractor": "DALE BINNING ARCHITECT",
-    "count": 1,
-    "score_total": 42,
-    "valuation_total": 1500000.0
-  },
-  {
     "contractor": "BLACK PLATINUM",
     "count": 1,
     "score_total": 42,
@@ -976,12 +976,6 @@
     "count": 2,
     "score_total": 40,
     "valuation_total": 261559.32
-  },
-  {
-    "contractor": "ALLES AND BLUMM ARCHITECTS INC.",
-    "count": 2,
-    "score_total": 40,
-    "valuation_total": 0
   },
   {
     "contractor": "PEARMAN CONTRACTING LLC",
