@@ -16,6 +16,7 @@ from .collectors.rexburg import ISSUER as REXBURG
 from .collectors.idaho_falls import SOURCE as IDAHO_FALLS_SOURCE
 from .collectors.ketchum import ISSUER as KETCHUM
 from .collectors.kootenai_daily import SOURCE as KOOTENAI_DAILY
+from .collectors.kootenai_history import SOURCE as KOOTENAI_HISTORY
 from .collectors.kootenai_reviewed import COLLECTOR as KOOTENAI_REVIEWED, SOURCE as KOOTENAI_REVIEWED_SOURCE
 from .collectors.mccall import ISSUER as MCCALL
 from .collectors.meridian_gis import COLLECTOR as MERIDIAN_GIS_COLLECTOR
@@ -43,6 +44,7 @@ SOURCES = {
     'Kootenai County': ('kootenai-county', 'Kootenai County', 'issued', {'Kootenai County weekly building permit report'}),
     KOOTENAI_REVIEWED: ('kootenai-reviewed-issued', KOOTENAI_REVIEWED_SOURCE, 'issued', set()),
     KOOTENAI_DAILY: ('kootenai-daily-issued', KOOTENAI_DAILY, 'issued', set()),
+    KOOTENAI_HISTORY: ('kootenai-history-issued', KOOTENAI_HISTORY, 'issued', set()),
     'Hayden': ('hayden', 'Hayden', 'issued', {'City of Hayden issued building permit report'}),
     'Twin Falls': ('twin-falls-city', 'City of Twin Falls', 'issued', {'City of Twin Falls monthly issued building permit report'}),
     TWIN_FALLS_GIS: ('twin-falls-city-gis', 'City of Twin Falls Cityworks', 'issued', {TWIN_FALLS_GIS_SOURCE}),
@@ -199,7 +201,8 @@ def reporting_report(statuses, observations, permits, original_ids, previous, no
             continue
         ident,label,kind,source_names=SOURCES[name]
         if name in {CALDWELL_REVIEWED, FRUITLAND, BONNER, POST_FALLS_MAPLEWOOD, NAMPA_COMMERCIAL_REVIEWED,
-                    NAMPA_RESIDENTIAL_REVIEWED, TETONIA_PINNACLE, CALDWELL_PLANNING, KOOTENAI_REVIEWED}:
+                    NAMPA_RESIDENTIAL_REVIEWED, TETONIA_PINNACLE, CALDWELL_PLANNING, KOOTENAI_REVIEWED,
+                    KOOTENAI_HISTORY}:
             date_field = 'latest_planning_date' if kind == 'planning' else 'latest_issued_date'
             official_date = validated(status[date_field], today)
             reviewed = status['manual_review_at']

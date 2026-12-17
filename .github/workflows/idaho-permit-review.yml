@@ -17,7 +17,8 @@ jobs:
     name: Kootenai County guest register and exact issued cases
     if: >-
       github.event.pull_request.head.repo.full_name == github.repository &&
-      github.head_ref == 'feat/kootenai-daily-issued'
+      (github.head_ref == 'feat/kootenai-daily-issued' ||
+       github.head_ref == 'fix/kootenai-history-and-status')
     runs-on: ubuntu-latest
     timeout-minutes: 9
     steps:

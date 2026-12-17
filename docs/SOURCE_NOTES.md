@@ -73,10 +73,25 @@ the case links only. A missing link for a qualifying row, a restricted response
 or an unreconciled report fails the batch and keeps prior records available.
 
 Permit Progress includes explicitly new detached houses and selected new
-commercial structures with documented office, warehouse or retail scope.
+commercial structures with documented office, warehouse, retail or new
+storage building scope. A search returning one case can open its detail page.
+The page must match the issued date. When the visible list omits a qualifying
+case, the public Permit Number search can resolve up to five missing links.
+Finaled agricultural exemptions and building exterior work count only toward
+report reconciliation when the original Issued column is dated.
 This window can miss corrections outside three days. The weekly PDF and
 reviewed editions retain their own history and separate source-health rows.
 This collector adds no opportunity or RSS entries.
+
+### Kootenai County reviewed historical windows
+
+The six November 26 through December 13, 2026 reports contain 60 issued
+building rows. The review adds 12 detached homes and three commercial
+storage buildings. Two December 2 homes retain the earlier review. An as-built
+unit and a canopy remain outside the primary-building scope. Each storage
+building has its own permit and official case link. COM26-0092 carries the
+reported area and conflicting printed dimensions as separate evidence.
+The reviewed history has its own manual source-health entry.
 
 ### Nampa reviewed residential history
 

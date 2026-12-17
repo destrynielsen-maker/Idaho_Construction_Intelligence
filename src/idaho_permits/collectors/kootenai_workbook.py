@@ -123,11 +123,15 @@ def parse_rows(rows, start, end):
             continue
         issued = datetime.strptime(cells[5], '%m/%d/%y').date()
         address, scope = rows[index + 1][2], rows[index + 2][2]
+        # The Milestone cell can advance while the separate Issued column retains
+        # the original date. These two excluded classes still count in the report.
+        finaled_exclusion = (cells[4] == 'Finaled' and category == 'RESIDENTIAL BUILDING'
+                             and subtype in {'BUILDING EXTERIOR', 'AG EXEMPT'})
         if (not category or not subtype or not number.startswith(category[:3]) or number in permits
-                or cells[4] != 'Issued' or not start <= issued <= end
+                or (cells[4] != 'Issued' and not finaled_exclusion) or not start <= issued <= end
                 or not address or not scope or NUMBER.fullmatch(address) or NUMBER.fullmatch(scope)):
             raise ValueError('Unverified County identity, issuance or scope')
-        permits[number] = dict(permit_id=number, issue_date=issued.isoformat(), row=index + 1,
+        permits[number] = dict(permit_id=number, issue_date=issued.isoformat(), row=index + 1, milestone=cells[4],
                                permit_type=category, permit_subtype=subtype, address=address, scope=scope)
     if (totals != [len(permits)]
             or Counter(row['permit_type'] for row in permits.values()) != types

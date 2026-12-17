@@ -105,6 +105,10 @@ SOURCE_SCOPES = {
         "Kootenai", "kcgov.us", r"/Archive/ViewFile/Item/\d+",
         "https://www.kcgov.us/220/Building", unincorporated=True,
     ),
+    ("Kootenai County", "Kootenai County iMS reviewed historical issues"): SourceScope(
+        "Kootenai", "ims.kcgov.us", r"/ims/Reports",
+        "https://www.kcgov.us/220/Building", unincorporated=True,
+    ),
     ("Kootenai County", "Kootenai County iMS daily issued buildings"): SourceScope(
         "Kootenai", "ims.kcgov.us", r"/ims/Reports",
         "https://www.kcgov.us/220/Building", unincorporated=True,
