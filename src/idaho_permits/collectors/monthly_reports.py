@@ -105,6 +105,11 @@ class MonthlyReportCollector:
     crawl_delay = 0
     scope = 'explicit new-building classes only'
     track_issued_progress = False
+    report_limit = 2
+    retry_timeout = False
+
+    def progress_row(self, permit):
+        return issued_progress(permit)
 
     def report_month(self, label, url):
         raise NotImplementedError
@@ -128,7 +133,22 @@ class MonthlyReportCollector:
     def collect(self, today=None):
         today = today or date.today()
         started = monotonic()
-        index = _get(self.landing_url, limit=1_200_000)
+        retried = False
+
+        def download(url, **options):
+            nonlocal started, retried
+            try:
+                return _get(url, **options)
+            except TimeoutError:
+                # One same-URL retry per collection, never for a publisher response.
+                if not self.retry_timeout or retried:
+                    raise
+                retried = True
+                sleep(self.crawl_delay)
+                started = monotonic()
+                return _get(url, **options)
+
+        index = download(self.landing_url, limit=1_200_000)
         parser = _ReportLinks()
         parser.feed(index.decode('utf-8-sig'))
         reports = {}
@@ -142,7 +162,7 @@ class MonthlyReportCollector:
         if not reports:
             raise ValueError('No recognized monthly permit reports on publisher index')
 
-        selected = sorted(reports, reverse=True)[:2]
+        selected = sorted(reports, reverse=True)[:self.report_limit]
         if any(len(reports[period]) != 1 for period in selected):
             raise ValueError('Conflicting publisher report links for one month')
         permits, observed = [], {}
@@ -153,7 +173,7 @@ class MonthlyReportCollector:
             started = monotonic()
             (url,) = reports[period]
             try:
-                data = _get(url)
+                data = download(url)
             except HTTPError as error:
                 if not self.can_repeat_report_request(error, url):
                     raise
@@ -179,13 +199,15 @@ class MonthlyReportCollector:
             f'{len(permits)} accepted ({self.scope}); last issue {latest.isoformat()}.',
             status='stale' if (today - end).days > 60 else 'ok', latest_issued_date=latest.isoformat(),
             report_period_end=end.isoformat())
+        if retried:
+            result.note += ' Recovered after one same-URL timeout retry.'
         if self.track_issued_progress:
             if any(permit.jurisdiction != self.name or permit.status != 'Issued'
                    or (permit.raw or {}).get('issue_date_verified') is not True
                    or observed.get(permit.permit_number) is None
                    or observed[permit.permit_number].isoformat() != permit.issued_date for permit in permits):
                 raise ValueError('Permit Progress requires verified issuer and issue date evidence for each permit')
-            result.progress = [issued_progress(permit) for permit in permits]
+            result.progress = [self.progress_row(permit) for permit in permits]
             result.progress_complete = True
             result.progress_source_name = self.source_name
             result.progress_coverage_end = (end if end <= today else latest).isoformat()

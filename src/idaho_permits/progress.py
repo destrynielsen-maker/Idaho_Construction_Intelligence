@@ -25,6 +25,7 @@ from .collectors.kootenai_reviewed import (
     ISSUER as KOOTENAI_ISSUER, NEW_DWELLING as KOOTENAI_NEW_DWELLING,
     PORTAL as KOOTENAI_PORTAL, VERSION as KOOTENAI_REVIEWED_VERSION,
 )
+from .collectors.moscow import REPORT as MOSCOW_REPORT, VERSION as MOSCOW_VERSION, WORK as MOSCOW_WORK
 from .collectors.nampa_css import (
     RESIDENTIAL_VERSION as NAMPA_RESIDENTIAL_VERSION,
     REVIEWED_VERSION as NAMPA_RESIDENTIAL_REVIEWED_VERSION,
@@ -240,6 +241,10 @@ def _work_fields(row):
             and CDA_PROJECT.fullmatch(row['project_name'] or '')
             and row['source_evidence'].get('permit_subtype') == 'Single-Family'):
         return {'building_subtype': 'single_family', 'work_scope': 'new_construction'}
+    if ((issuer, version) == ('Moscow', MOSCOW_VERSION) and row['issued_flag'] is True and row['issue_date']
+            and MOSCOW_REPORT.fullmatch(row['source_url'])):
+        if use := MOSCOW_WORK.get(row['source_evidence'].get('permit_type')):
+            return {'building_subtype': use, 'work_scope': 'new_construction'}
     if (issuer, version) == ('Canyon County', 'canyon-tracker-v1'):
         evidence = row['source_evidence']
         return classify_canyon_work(row['project_name'], evidence.get('BP_SubType'), evidence.get('BP_Classficiation'))
