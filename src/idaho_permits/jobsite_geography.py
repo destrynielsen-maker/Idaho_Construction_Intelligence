@@ -109,6 +109,10 @@ SOURCE_SCOPES = {
         "Blaine", "ketchumidaho.gov", r"/DocumentCenter/View/\d+/[^/]*Construction-Activity-Report[^/]*",
         "https://ketchumidaho.gov/225/Construction-Activity-Report", city="Ketchum",
     ),
+    ("Kootenai County", "Kootenai County reviewed weekly issues"): SourceScope(
+        "Kootenai", "kcgov.us", r"/Archive/ViewFile/Item/\d+",
+        "https://www.kcgov.us/220/Building", unincorporated=True, fragment=r"page=[1-9]\d*",
+    ),
     ("Kootenai County", "Kootenai County weekly building permit report"): SourceScope(
         "Kootenai", "kcgov.us", r"/Archive/ViewFile/Item/\d+",
         "https://www.kcgov.us/220/Building", unincorporated=True,

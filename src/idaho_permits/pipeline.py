@@ -34,6 +34,7 @@ from .collectors.jerome import JeromePermitCollector
 from .collectors.kootenai_county import KootenaiCountyCollector
 from .collectors.kootenai_daily import SOURCE as KOOTENAI_DAILY, KootenaiDailyCollector
 from .collectors.kootenai_history import SOURCE as KOOTENAI_HISTORY, apply_reviewed_history
+from .collectors.kootenai_weekly_review import apply_weekly_review
 from .collectors.kootenai_reviewed import ISSUER as KOOTENAI, SOURCE as KOOTENAI_REVIEWED, apply_reviewed_kootenai
 from .collectors.mccall import ISSUER as MCCALL, SOURCE as MCCALL_SOURCE, McCallPlanningCollector
 from .collectors.meridian_gis import COLLECTOR as MERIDIAN_GIS_COLLECTOR, SOURCE as MERIDIAN_GIS_SOURCE, MeridianGISCollector
@@ -327,6 +328,8 @@ def run(root: Path):
         statuses.append(kootenai_status)
     if kootenai_history := apply_reviewed_history(root, progress, now):
         statuses.append(kootenai_history)
+    if weekly_review := apply_weekly_review(root, existing, progress, now):
+        statuses.append(weekly_review)
     if caldwell_planning_status := apply_reviewed_caldwell_planning(root, progress, now):
         statuses.append(caldwell_planning_status)
     if bonner_status := apply_reviewed_bonner_planning(root, progress, now):
