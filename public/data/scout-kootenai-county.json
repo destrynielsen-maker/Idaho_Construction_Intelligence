@@ -1,10 +1,51 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T08:51:39+00:00",
+  "generated_at": "2026-12-17T09:11:49+00:00",
   "issuer": "Kootenai County",
   "issue_date_start": "2026-09-19",
   "issue_date_end": "2026-12-17",
   "permits": [
+    {
+      "key": "ID:KOOTENAI COUNTY:COM26-0036",
+      "state": "ID",
+      "issuer": "Kootenai County",
+      "permit_id": "COM26-0036",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-09-22",
+      "project_name": "NEW OFFICE BLDG W/SHOP",
+      "source_url": "https://kcgov.us/Archive/ViewFile/Item/3580#page=1",
+      "named_parties": [
+        {
+          "name": "Pro Builders General Contractors, LLC",
+          "role": "contractor",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3580#page=1",
+          "source_role": "Contractor"
+        }
+      ],
+      "address": "9374 N MCGUIRE RD",
+      "units": null,
+      "valuation": 2747248.0,
+      "county": "Kootenai",
+      "city": null,
+      "jobsite_area": "unincorporated",
+      "geography_source_url": "https://www.kcgov.us/220/Building",
+      "field_evidence": {
+        "address": {
+          "source_name": "Kootenai County reviewed weekly issues",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3580#page=1",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Kootenai County reviewed weekly issues",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3580#page=1",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "commercial",
+      "work_scope": "new_construction"
+    },
     {
       "key": "ID:KOOTENAI COUNTY:COM26-0067",
       "state": "ID",
@@ -219,6 +260,47 @@
       "work_scope": "new_construction"
     },
     {
+      "key": "ID:KOOTENAI COUNTY:RES26-0334",
+      "state": "ID",
+      "issuer": "Kootenai County",
+      "permit_id": "RES26-0334",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-05",
+      "project_name": "NEW SFR",
+      "source_url": "https://kcgov.us/Archive/ViewFile/Item/3596#page=1",
+      "named_parties": [
+        {
+          "name": "INLAND CONSTRUCTION CORPORATION",
+          "role": "contractor",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3596#page=1",
+          "source_role": "Contractor"
+        }
+      ],
+      "address": "10882 W Thompson Rd",
+      "units": null,
+      "valuation": 129901.2,
+      "county": "Kootenai",
+      "city": null,
+      "jobsite_area": "unincorporated",
+      "geography_source_url": "https://www.kcgov.us/220/Building",
+      "field_evidence": {
+        "address": {
+          "source_name": "Kootenai County reviewed weekly issues",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3596#page=1",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Kootenai County reviewed weekly issues",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3596#page=1",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
+    },
+    {
       "key": "ID:KOOTENAI COUNTY:RES26-0473",
       "state": "ID",
       "issuer": "Kootenai County",
@@ -251,6 +333,47 @@
       },
       "building_subtype": null,
       "work_scope": null
+    },
+    {
+      "key": "ID:KOOTENAI COUNTY:RES26-0476",
+      "state": "ID",
+      "issuer": "Kootenai County",
+      "permit_id": "RES26-0476",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-01",
+      "project_name": "NEW SFR",
+      "source_url": "https://kcgov.us/Archive/ViewFile/Item/3586#page=1",
+      "named_parties": [
+        {
+          "name": "MOUNTAINVIEW CONTRACTORS LLC",
+          "role": "contractor",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3586#page=1",
+          "source_role": "Contractor"
+        }
+      ],
+      "address": "1104 [TEMP] S PALOMINO DR",
+      "units": null,
+      "valuation": 590743.76,
+      "county": "Kootenai",
+      "city": null,
+      "jobsite_area": "unincorporated",
+      "geography_source_url": "https://www.kcgov.us/220/Building",
+      "field_evidence": {
+        "address": {
+          "source_name": "Kootenai County reviewed weekly issues",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3586#page=1",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Kootenai County reviewed weekly issues",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3586#page=1",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:KOOTENAI COUNTY:RES26-0726",
@@ -321,6 +444,40 @@
       "work_scope": null
     },
     {
+      "key": "ID:KOOTENAI COUNTY:RES26-0749",
+      "state": "ID",
+      "issuer": "Kootenai County",
+      "permit_id": "RES26-0749",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-09-29",
+      "project_name": "NEW SFR",
+      "source_url": "https://kcgov.us/Archive/ViewFile/Item/3586#page=2",
+      "named_parties": [],
+      "address": "4648 [TEMP] S SCENIC DR",
+      "units": null,
+      "valuation": 1072625.02,
+      "county": "Kootenai",
+      "city": null,
+      "jobsite_area": "unincorporated",
+      "geography_source_url": "https://www.kcgov.us/220/Building",
+      "field_evidence": {
+        "address": {
+          "source_name": "Kootenai County reviewed weekly issues",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3586#page=2",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Kootenai County reviewed weekly issues",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3586#page=2",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
+    },
+    {
       "key": "ID:KOOTENAI COUNTY:RES26-0791",
       "state": "ID",
       "issuer": "Kootenai County",
@@ -353,6 +510,47 @@
       },
       "building_subtype": null,
       "work_scope": null
+    },
+    {
+      "key": "ID:KOOTENAI COUNTY:RES26-0877",
+      "state": "ID",
+      "issuer": "Kootenai County",
+      "permit_id": "RES26-0877",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-08",
+      "project_name": "NEW SFR",
+      "source_url": "https://kcgov.us/Archive/ViewFile/Item/3596#page=2",
+      "named_parties": [
+        {
+          "name": "EXCALIBUR GROUP LLC",
+          "role": "contractor",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3596#page=2",
+          "source_role": "Contractor"
+        }
+      ],
+      "address": "38721 (TEMP) S HIGHWAY 97",
+      "units": null,
+      "valuation": 1252341.09,
+      "county": "Kootenai",
+      "city": null,
+      "jobsite_area": "unincorporated",
+      "geography_source_url": "https://www.kcgov.us/220/Building",
+      "field_evidence": {
+        "address": {
+          "source_name": "Kootenai County reviewed weekly issues",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3596#page=2",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Kootenai County reviewed weekly issues",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3596#page=2",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:KOOTENAI COUNTY:RES26-0925",
@@ -389,6 +587,74 @@
       "work_scope": null
     },
     {
+      "key": "ID:KOOTENAI COUNTY:RES26-1179",
+      "state": "ID",
+      "issuer": "Kootenai County",
+      "permit_id": "RES26-1179",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-02",
+      "project_name": "NEW SFR",
+      "source_url": "https://kcgov.us/Archive/ViewFile/Item/3586#page=2",
+      "named_parties": [],
+      "address": "1645 E RIDDLE RD [TEMP]",
+      "units": null,
+      "valuation": 723410.84,
+      "county": "Kootenai",
+      "city": null,
+      "jobsite_area": "unincorporated",
+      "geography_source_url": "https://www.kcgov.us/220/Building",
+      "field_evidence": {
+        "address": {
+          "source_name": "Kootenai County reviewed weekly issues",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3586#page=2",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Kootenai County reviewed weekly issues",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3586#page=2",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:KOOTENAI COUNTY:RES26-1191",
+      "state": "ID",
+      "issuer": "Kootenai County",
+      "permit_id": "RES26-1191",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-09-30",
+      "project_name": "NEW SFR",
+      "source_url": "https://kcgov.us/Archive/ViewFile/Item/3586#page=2",
+      "named_parties": [],
+      "address": "1985 E Grandview Dr",
+      "units": null,
+      "valuation": 866046.84,
+      "county": "Kootenai",
+      "city": null,
+      "jobsite_area": "unincorporated",
+      "geography_source_url": "https://www.kcgov.us/220/Building",
+      "field_evidence": {
+        "address": {
+          "source_name": "Kootenai County reviewed weekly issues",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3586#page=2",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Kootenai County reviewed weekly issues",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3586#page=2",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
+    },
+    {
       "key": "ID:KOOTENAI COUNTY:RES26-1241",
       "state": "ID",
       "issuer": "Kootenai County",
@@ -421,6 +687,47 @@
       },
       "building_subtype": null,
       "work_scope": null
+    },
+    {
+      "key": "ID:KOOTENAI COUNTY:RES26-1242",
+      "state": "ID",
+      "issuer": "Kootenai County",
+      "permit_id": "RES26-1242",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-05",
+      "project_name": "NEW SFR",
+      "source_url": "https://kcgov.us/Archive/ViewFile/Item/3596#page=2",
+      "named_parties": [
+        {
+          "name": "MONARCH CUSTOM HOMES",
+          "role": "contractor",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3596#page=2",
+          "source_role": "Contractor"
+        }
+      ],
+      "address": "6201 [TEMP] W Sparrowhawk Drive",
+      "units": null,
+      "valuation": 705715.4,
+      "county": "Kootenai",
+      "city": null,
+      "jobsite_area": "unincorporated",
+      "geography_source_url": "https://www.kcgov.us/220/Building",
+      "field_evidence": {
+        "address": {
+          "source_name": "Kootenai County reviewed weekly issues",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3596#page=2",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Kootenai County reviewed weekly issues",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3596#page=2",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:KOOTENAI COUNTY:RES26-1263",
@@ -554,6 +861,47 @@
       "work_scope": "new_construction"
     },
     {
+      "key": "ID:KOOTENAI COUNTY:RES26-1318",
+      "state": "ID",
+      "issuer": "Kootenai County",
+      "permit_id": "RES26-1318",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-09",
+      "project_name": "NEW SFR",
+      "source_url": "https://kcgov.us/Archive/ViewFile/Item/3596#page=2",
+      "named_parties": [
+        {
+          "name": "ASPEN HOMES AND DEVELOPMENT",
+          "role": "contractor",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3596#page=2",
+          "source_role": "Contractor"
+        }
+      ],
+      "address": "755 (TEMP) N TUSCAN",
+      "units": null,
+      "valuation": 846900.6,
+      "county": "Kootenai",
+      "city": null,
+      "jobsite_area": "unincorporated",
+      "geography_source_url": "https://www.kcgov.us/220/Building",
+      "field_evidence": {
+        "address": {
+          "source_name": "Kootenai County reviewed weekly issues",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3596#page=2",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Kootenai County reviewed weekly issues",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3596#page=2",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
+    },
+    {
       "key": "ID:KOOTENAI COUNTY:RES26-1321",
       "state": "ID",
       "issuer": "Kootenai County",
@@ -586,6 +934,47 @@
       },
       "building_subtype": null,
       "work_scope": null
+    },
+    {
+      "key": "ID:KOOTENAI COUNTY:RES26-1326",
+      "state": "ID",
+      "issuer": "Kootenai County",
+      "permit_id": "RES26-1326",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-09-30",
+      "project_name": "NEW SFR",
+      "source_url": "https://kcgov.us/Archive/ViewFile/Item/3586#page=3",
+      "named_parties": [
+        {
+          "name": "FAIRBANKS CONSTRUCTION LLC",
+          "role": "contractor",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3586#page=3",
+          "source_role": "Contractor"
+        }
+      ],
+      "address": "7248 E Honeysuckle Rd",
+      "units": null,
+      "valuation": 696048.77,
+      "county": "Kootenai",
+      "city": null,
+      "jobsite_area": "unincorporated",
+      "geography_source_url": "https://www.kcgov.us/220/Building",
+      "field_evidence": {
+        "address": {
+          "source_name": "Kootenai County reviewed weekly issues",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3586#page=3",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Kootenai County reviewed weekly issues",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3586#page=3",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:KOOTENAI COUNTY:RES26-1343",
@@ -656,6 +1045,81 @@
       "work_scope": null
     },
     {
+      "key": "ID:KOOTENAI COUNTY:RES26-1370",
+      "state": "ID",
+      "issuer": "Kootenai County",
+      "permit_id": "RES26-1370",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-09-25",
+      "project_name": "NEW SFR",
+      "source_url": "https://kcgov.us/Archive/ViewFile/Item/3580#page=2",
+      "named_parties": [
+        {
+          "name": "PREMIER QUALITY HOMES INC",
+          "role": "contractor",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3580#page=2",
+          "source_role": "Contractor"
+        }
+      ],
+      "address": "11479 [TEMP] W MERIDIAN TRL",
+      "units": null,
+      "valuation": 1074901.68,
+      "county": "Kootenai",
+      "city": null,
+      "jobsite_area": "unincorporated",
+      "geography_source_url": "https://www.kcgov.us/220/Building",
+      "field_evidence": {
+        "address": {
+          "source_name": "Kootenai County reviewed weekly issues",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3580#page=2",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Kootenai County reviewed weekly issues",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3580#page=2",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:KOOTENAI COUNTY:RES26-1395",
+      "state": "ID",
+      "issuer": "Kootenai County",
+      "permit_id": "RES26-1395",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-09-22",
+      "project_name": "NEW SFR",
+      "source_url": "https://kcgov.us/Archive/ViewFile/Item/3580#page=2",
+      "named_parties": [],
+      "address": "37704 [TEMP] E Hayden Lake Road",
+      "units": null,
+      "valuation": 938483.27,
+      "county": "Kootenai",
+      "city": null,
+      "jobsite_area": "unincorporated",
+      "geography_source_url": "https://www.kcgov.us/220/Building",
+      "field_evidence": {
+        "address": {
+          "source_name": "Kootenai County reviewed weekly issues",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3580#page=2",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Kootenai County reviewed weekly issues",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3580#page=2",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
+    },
+    {
       "key": "ID:KOOTENAI COUNTY:RES26-1413",
       "state": "ID",
       "issuer": "Kootenai County",
@@ -688,6 +1152,47 @@
       },
       "building_subtype": null,
       "work_scope": null
+    },
+    {
+      "key": "ID:KOOTENAI COUNTY:RES26-1418",
+      "state": "ID",
+      "issuer": "Kootenai County",
+      "permit_id": "RES26-1418",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-09",
+      "project_name": "NEW SFR",
+      "source_url": "https://kcgov.us/Archive/ViewFile/Item/3596#page=3",
+      "named_parties": [
+        {
+          "name": "VIKING CONSTRUCTION",
+          "role": "contractor",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3596#page=3",
+          "source_role": "Contractor"
+        }
+      ],
+      "address": "26704 [TEMP] N Asulkan Street",
+      "units": null,
+      "valuation": 614685.01,
+      "county": "Kootenai",
+      "city": null,
+      "jobsite_area": "unincorporated",
+      "geography_source_url": "https://www.kcgov.us/220/Building",
+      "field_evidence": {
+        "address": {
+          "source_name": "Kootenai County reviewed weekly issues",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3596#page=3",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Kootenai County reviewed weekly issues",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3596#page=3",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:KOOTENAI COUNTY:RES26-1421",
@@ -860,6 +1365,47 @@
       "work_scope": null
     },
     {
+      "key": "ID:KOOTENAI COUNTY:RES26-1483",
+      "state": "ID",
+      "issuer": "Kootenai County",
+      "permit_id": "RES26-1483",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-07",
+      "project_name": "NEW SFR",
+      "source_url": "https://kcgov.us/Archive/ViewFile/Item/3596#page=4",
+      "named_parties": [
+        {
+          "name": "RSB CUSTOMS LLC",
+          "role": "contractor",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3596#page=4",
+          "source_role": "Contractor"
+        }
+      ],
+      "address": "21603 [TEMP] N Stonemason Way",
+      "units": null,
+      "valuation": 803892.84,
+      "county": "Kootenai",
+      "city": null,
+      "jobsite_area": "unincorporated",
+      "geography_source_url": "https://www.kcgov.us/220/Building",
+      "field_evidence": {
+        "address": {
+          "source_name": "Kootenai County reviewed weekly issues",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3596#page=4",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Kootenai County reviewed weekly issues",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3596#page=4",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
+    },
+    {
       "key": "ID:KOOTENAI COUNTY:RES26-1488",
       "state": "ID",
       "issuer": "Kootenai County",
@@ -1028,6 +1574,40 @@
       },
       "building_subtype": null,
       "work_scope": null
+    },
+    {
+      "key": "ID:KOOTENAI COUNTY:RES26-1513",
+      "state": "ID",
+      "issuer": "Kootenai County",
+      "permit_id": "RES26-1513",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-09-30",
+      "project_name": "NEW SFR",
+      "source_url": "https://kcgov.us/Archive/ViewFile/Item/3586#page=3",
+      "named_parties": [],
+      "address": "21555 [TEMP] N Stonemason Way",
+      "units": null,
+      "valuation": 519727.6,
+      "county": "Kootenai",
+      "city": null,
+      "jobsite_area": "unincorporated",
+      "geography_source_url": "https://www.kcgov.us/220/Building",
+      "field_evidence": {
+        "address": {
+          "source_name": "Kootenai County reviewed weekly issues",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3586#page=3",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Kootenai County reviewed weekly issues",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3586#page=3",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:KOOTENAI COUNTY:RES26-1519",
@@ -1302,6 +1882,47 @@
       "work_scope": null
     },
     {
+      "key": "ID:KOOTENAI COUNTY:RES26-1575",
+      "state": "ID",
+      "issuer": "Kootenai County",
+      "permit_id": "RES26-1575",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-05",
+      "project_name": "NEW SFR",
+      "source_url": "https://kcgov.us/Archive/ViewFile/Item/3596#page=4",
+      "named_parties": [
+        {
+          "name": "TIMBERED RIDGE HOMES LLC",
+          "role": "contractor",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3596#page=4",
+          "source_role": "Contractor"
+        }
+      ],
+      "address": "24400 [TEMP] N ECLIPSE RD",
+      "units": null,
+      "valuation": 599629.48,
+      "county": "Kootenai",
+      "city": null,
+      "jobsite_area": "unincorporated",
+      "geography_source_url": "https://www.kcgov.us/220/Building",
+      "field_evidence": {
+        "address": {
+          "source_name": "Kootenai County reviewed weekly issues",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3596#page=4",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Kootenai County reviewed weekly issues",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3596#page=4",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
+    },
+    {
       "key": "ID:KOOTENAI COUNTY:RES26-1583",
       "state": "ID",
       "issuer": "Kootenai County",
@@ -1334,6 +1955,47 @@
       },
       "building_subtype": null,
       "work_scope": null
+    },
+    {
+      "key": "ID:KOOTENAI COUNTY:RES26-1591",
+      "state": "ID",
+      "issuer": "Kootenai County",
+      "permit_id": "RES26-1591",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-05",
+      "project_name": "NEW SFR",
+      "source_url": "https://kcgov.us/Archive/ViewFile/Item/3596#page=4",
+      "named_parties": [
+        {
+          "name": "TIMBERED RIDGE HOMES LLC",
+          "role": "contractor",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3596#page=4",
+          "source_role": "Contractor"
+        }
+      ],
+      "address": "23302 N Eclipse Rd [TEMP]",
+      "units": null,
+      "valuation": 796510.38,
+      "county": "Kootenai",
+      "city": null,
+      "jobsite_area": "unincorporated",
+      "geography_source_url": "https://www.kcgov.us/220/Building",
+      "field_evidence": {
+        "address": {
+          "source_name": "Kootenai County reviewed weekly issues",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3596#page=4",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Kootenai County reviewed weekly issues",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3596#page=4",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:KOOTENAI COUNTY:RES26-1595",
@@ -1433,6 +2095,47 @@
       "work_scope": null
     },
     {
+      "key": "ID:KOOTENAI COUNTY:RES26-1637",
+      "state": "ID",
+      "issuer": "Kootenai County",
+      "permit_id": "RES26-1637",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-09",
+      "project_name": "NEW SFR",
+      "source_url": "https://kcgov.us/Archive/ViewFile/Item/3596#page=4",
+      "named_parties": [
+        {
+          "name": "TRU HOMES LLC",
+          "role": "contractor",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3596#page=5",
+          "source_role": "Contractor"
+        }
+      ],
+      "address": "27300 [TEMP] N Dawson Loop",
+      "units": null,
+      "valuation": 802113.0,
+      "county": "Kootenai",
+      "city": null,
+      "jobsite_area": "unincorporated",
+      "geography_source_url": "https://www.kcgov.us/220/Building",
+      "field_evidence": {
+        "address": {
+          "source_name": "Kootenai County reviewed weekly issues",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3596#page=4",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Kootenai County reviewed weekly issues",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3596#page=4",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
+    },
+    {
       "key": "ID:KOOTENAI COUNTY:RES26-1642",
       "state": "ID",
       "issuer": "Kootenai County",
@@ -1513,6 +2216,47 @@
         "address": {
           "source_name": "Kootenai County iMS reviewed issued dwellings",
           "source_url": "https://ims.kcgov.us/ims/Reports?cat=Permits",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:KOOTENAI COUNTY:RES26-1647",
+      "state": "ID",
+      "issuer": "Kootenai County",
+      "permit_id": "RES26-1647",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-10-09",
+      "project_name": "NEW SFR",
+      "source_url": "https://kcgov.us/Archive/ViewFile/Item/3596#page=5",
+      "named_parties": [
+        {
+          "name": "TIMBERED RIDGE HOMES LLC",
+          "role": "contractor",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3596#page=5",
+          "source_role": "Contractor"
+        }
+      ],
+      "address": "22409 N ECLIPSE RD",
+      "units": null,
+      "valuation": 643227.72,
+      "county": "Kootenai",
+      "city": null,
+      "jobsite_area": "unincorporated",
+      "geography_source_url": "https://www.kcgov.us/220/Building",
+      "field_evidence": {
+        "address": {
+          "source_name": "Kootenai County reviewed weekly issues",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3596#page=5",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Kootenai County reviewed weekly issues",
+          "source_url": "https://kcgov.us/Archive/ViewFile/Item/3596#page=5",
           "basis": "source_reported"
         }
       },
