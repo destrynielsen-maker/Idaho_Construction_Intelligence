@@ -8,7 +8,7 @@
     "RESIDENTIAL BUILDING",
     "COMMERCIAL BUILDING"
   ],
-  "reviewed_at": "2026-12-15T18:04:05+00:00",
+  "reviewed_at": "2026-12-16T17:20:28+00:00",
   "days": [
     {
       "issue_date": "2026-12-02",
@@ -107,6 +107,34 @@
           "address": "32766 [TEMP] N LEONARD LOOP, ATHOL, ID 83801",
           "scope": "NEW SFR |2 STORY | 3,568 SQ FT | 3 BDRM |4 BATH | 1,178 SQ FT GARAGE | 544 SQ FT COVERED PATIO | SEPTIC",
           "case_url": "https://ims.kcgov.us/ims/Base/Details?EncrID=705579795"
+        }
+      ]
+    },
+    {
+      "issue_date": "2026-12-15",
+      "workbook_sha256": "0dae7a9027001ce2313ccfb6e17ecf9607f9a1c16003b0a4ffa733633c62d414",
+      "printed_total": 2,
+      "rows": [
+        {
+          "row": 10,
+          "permit_id": "RES26-2023",
+          "issue_date": "2026-12-15",
+          "status": "Issued",
+          "permit_type": "RESIDENTIAL BUILDING",
+          "permit_subtype": "BUILDING EXTERIOR",
+          "address": "16986 S Citrine Dr, Coeur D Alene, ID 83814",
+          "scope": "TEAR OFF + RE-ROOF"
+        },
+        {
+          "row": 14,
+          "permit_id": "RES26-1858",
+          "issue_date": "2026-12-15",
+          "status": "Issued",
+          "permit_type": "RESIDENTIAL BUILDING",
+          "permit_subtype": "NEW ONE FAMILY DWELLING",
+          "address": "30364 [TEMP] N Archer Road, Rathdrum, ID 83858",
+          "scope": "NEW SFR | 2 STORY | 1897 SQ FT | 4 BDRM | 2.5 BATH | 761 SQ FT ATTACHED GARAGE | 261 SQ FT COVERED DECK | SEPTIC",
+          "case_url": "https://ims.kcgov.us/ims/Base/Details?EncrID=705579102"
         }
       ]
     }

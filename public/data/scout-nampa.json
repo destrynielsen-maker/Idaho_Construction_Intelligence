@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T17:59:19+00:00",
+  "generated_at": "2026-12-17T00:34:45+00:00",
   "issuer": "Nampa",
   "issue_date_start": "2026-09-18",
   "issue_date_end": "2026-12-16",
@@ -182,15 +182,51 @@
       "issue_date": "2026-12-07",
       "project_name": "Vintage Rose Event Center",
       "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/87b8c3b1-f308-4d49-8ae0-59d7074516bb",
-      "named_parties": [],
-      "address": null,
+      "named_parties": [
+        {
+          "name": "Studio H Architects",
+          "role": "applicant",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/87b8c3b1-f308-4d49-8ae0-59d7074516bb",
+          "source_role": "Applicant"
+        },
+        {
+          "name": "Studio H Architects",
+          "role": "architect",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/87b8c3b1-f308-4d49-8ae0-59d7074516bb",
+          "source_role": "Architect"
+        },
+        {
+          "name": "Vintage Rose Wedding & Event",
+          "role": "owner",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/87b8c3b1-f308-4d49-8ae0-59d7074516bb",
+          "source_role": "Owner 1"
+        },
+        {
+          "name": "Double R Construction",
+          "role": "contractor",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/87b8c3b1-f308-4d49-8ae0-59d7074516bb",
+          "source_role": "Registered Building Contractor"
+        }
+      ],
+      "address": "14105 N Nana Ln, Nampa, ID 83651",
       "units": null,
-      "valuation": null,
+      "valuation": 900000.0,
       "county": "Canyon",
       "city": "Nampa",
       "jobsite_area": "municipal",
       "geography_source_url": "https://www.cityofnampa.us/427/Permit-Reports",
-      "field_evidence": null,
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Nampa Civic Access permit detail",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/87b8c3b1-f308-4d49-8ae0-59d7074516bb",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Nampa Civic Access permit detail",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/87b8c3b1-f308-4d49-8ae0-59d7074516bb",
+          "basis": "source_reported"
+        }
+      },
       "building_subtype": null,
       "work_scope": null
     },
@@ -205,15 +241,75 @@
       "issue_date": "2026-12-07",
       "project_name": "Intermountain Gas Building",
       "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/38254853-86dc-4374-8181-05a8a6ca2fd0",
-      "named_parties": [],
-      "address": null,
+      "named_parties": [
+        {
+          "name": "Studio H Architects",
+          "role": "agency_to_notify",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/38254853-86dc-4374-8181-05a8a6ca2fd0",
+          "source_role": "Agency to Notify"
+        },
+        {
+          "name": "STUDIO H ARCHITECTS",
+          "role": "applicant",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/38254853-86dc-4374-8181-05a8a6ca2fd0",
+          "source_role": "Applicant"
+        },
+        {
+          "name": "Studio H Architects",
+          "role": "architect",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/38254853-86dc-4374-8181-05a8a6ca2fd0",
+          "source_role": "Architect"
+        },
+        {
+          "name": "Adler Industrial",
+          "role": "foreman",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/38254853-86dc-4374-8181-05a8a6ca2fd0",
+          "source_role": "Foreman"
+        },
+        {
+          "name": "Adler Industrial",
+          "role": "owner",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/38254853-86dc-4374-8181-05a8a6ca2fd0",
+          "source_role": "Owner 1"
+        },
+        {
+          "name": "Adler Industrial Construction",
+          "role": "contractor",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/38254853-86dc-4374-8181-05a8a6ca2fd0",
+          "source_role": "Registered Building Contractor"
+        },
+        {
+          "name": "SEC Idaho",
+          "role": "structural_engineer",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/38254853-86dc-4374-8181-05a8a6ca2fd0",
+          "source_role": "Structural Engineer"
+        },
+        {
+          "name": "Intermountain Gas Co.",
+          "role": "tenant",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/38254853-86dc-4374-8181-05a8a6ca2fd0",
+          "source_role": "Tenant"
+        }
+      ],
+      "address": "17805 N Gable Ave, Nampa, ID 83687",
       "units": null,
-      "valuation": null,
+      "valuation": 7050000.0,
       "county": "Canyon",
       "city": "Nampa",
       "jobsite_area": "municipal",
       "geography_source_url": "https://www.cityofnampa.us/427/Permit-Reports",
-      "field_evidence": null,
+      "field_evidence": {
+        "address": {
+          "source_name": "City of Nampa Civic Access permit detail",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/38254853-86dc-4374-8181-05a8a6ca2fd0",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "City of Nampa Civic Access permit detail",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/38254853-86dc-4374-8181-05a8a6ca2fd0",
+          "basis": "source_reported"
+        }
+      },
       "building_subtype": null,
       "work_scope": null
     },
@@ -3190,6 +3286,42 @@
       "work_scope": "new_construction"
     },
     {
+      "key": "ID:NAMPA:RES-19197-2026",
+      "state": "ID",
+      "issuer": "Nampa",
+      "permit_id": "RES-19197-2026",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-15",
+      "project_name": "NEW SFD LT26 BLK18 SPRING HOLLOW RANCH #5",
+      "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/d223ee47-6c4a-4a11-beb3-679e489e1780",
+      "named_parties": [
+        {
+          "name": "CBH Homes Inc",
+          "role": "contractor",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/d223ee47-6c4a-4a11-beb3-679e489e1780",
+          "source_role": "Registered Building Contractor"
+        }
+      ],
+      "address": "17647 N Veiled Peak Ave Nampa ID 83687",
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": "Nampa",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/d223ee47-6c4a-4a11-beb3-679e489e1780",
+      "field_evidence": {
+        "address": {
+          "source_name": "Nampa Civic Access (issued new dwellings only)",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/d223ee47-6c4a-4a11-beb3-679e489e1780",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
+    },
+    {
       "key": "ID:NAMPA:RES-19198-2026",
       "state": "ID",
       "issuer": "Nampa",
@@ -3356,6 +3488,71 @@
         "address": {
           "source_name": "Nampa Civic Access (issued new dwellings only)",
           "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/ec77aa25-42a3-4717-a4eb-38a0b371d400",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:NAMPA:RES-19206-2026",
+      "state": "ID",
+      "issuer": "Nampa",
+      "permit_id": "RES-19206-2026",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-16",
+      "project_name": "NEW SFD-GARAGE LT20 BLK10 SPRING HOLLOW RANCH #5",
+      "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/37f1968c-4f1c-4955-b825-896c720dc32b",
+      "named_parties": [
+        {
+          "name": "CBH Homes Inc",
+          "role": "contractor",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/37f1968c-4f1c-4955-b825-896c720dc32b",
+          "source_role": "Registered Building Contractor"
+        }
+      ],
+      "address": "17691 N Rendezvous Ave Nampa ID 83687",
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": "Nampa",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/37f1968c-4f1c-4955-b825-896c720dc32b",
+      "field_evidence": {
+        "address": {
+          "source_name": "Nampa Civic Access (issued new dwellings only)",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/37f1968c-4f1c-4955-b825-896c720dc32b",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:NAMPA:RES-19207-2026",
+      "state": "ID",
+      "issuer": "Nampa",
+      "permit_id": "RES-19207-2026",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-16",
+      "project_name": "NEW SFD LT21 BLK10 SPRING HOLLOW RANCH #5",
+      "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/95d1c89f-bd07-4e06-9f46-42c57694302c",
+      "named_parties": [],
+      "address": "17705 N Rendezvous Ave Nampa ID 83687",
+      "units": null,
+      "valuation": null,
+      "county": "Canyon",
+      "city": "Nampa",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/95d1c89f-bd07-4e06-9f46-42c57694302c",
+      "field_evidence": {
+        "address": {
+          "source_name": "Nampa Civic Access (issued new dwellings only)",
+          "source_url": "https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/95d1c89f-bd07-4e06-9f46-42c57694302c",
           "basis": "source_reported"
         }
       },

@@ -7,7 +7,7 @@
     <atom:link href="https://destrynielsen-maker.github.io/Idaho_Construction_Intelligence/feeds/new-construction.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 16 Dec 2026 18:20:13 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 00:55:15 +0000</lastBuildDate>
     <item>
       <title>[20] Boise: Samara 7.2 — 9013 W CARMINA ST, Boise ID 83709</title>
       <link>https://permits.cityofboise.org/CitizenAccess/Cap/CapDetail.aspx?Module=Building&amp;TabName=Building&amp;capID1=26CAP&amp;capID2=00000&amp;capID3=00W8X&amp;agencyCode=BOISE&amp;IsToShowInspection=</link>
@@ -30,6 +30,20 @@ ONLINE TEMPORARY REFERENCE ID:  202600539 — 22000 TEN DAVIS RD, Parma   836600
       <description>Application under review | SINGLE_FAMILY | ALLES AND BLUMM ARCHITECTS INC. | 0 | Official received date: 2026-12-16</description>
       <guid isPermaLink="false">ID:CANYON COUNTY:BP2026-0935</guid>
       <pubDate>Wed, 16 Dec 2026 16:37:30 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Nampa: NEW SFD-GARAGE LT20 BLK10 SPRING HOLLOW RANCH #5 — 17691 N Rendezvous Ave Nampa ID 83687</title>
+      <link>https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/37f1968c-4f1c-4955-b825-896c720dc32b</link>
+      <description>Issued | SINGLE_FAMILY | CBH Homes Inc | Valuation not reported | Official issue date: 2026-12-16</description>
+      <guid isPermaLink="false">ID:NAMPA:RES-19206-2026</guid>
+      <pubDate>Wed, 16 Dec 2026 18:46:21 +0000</pubDate>
+    </item>
+    <item>
+      <title>[15] Nampa: NEW SFD LT21 BLK10 SPRING HOLLOW RANCH #5 — 17705 N Rendezvous Ave Nampa ID 83687</title>
+      <link>https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/95d1c89f-bd07-4e06-9f46-42c57694302c</link>
+      <description>Issued | SINGLE_FAMILY | Contractor unknown | Valuation not reported | Official issue date: 2026-12-16</description>
+      <guid isPermaLink="false">ID:NAMPA:RES-19207-2026</guid>
+      <pubDate>Wed, 16 Dec 2026 19:11:14 +0000</pubDate>
     </item>
     <item>
       <title>[20] Nampa: NEW SFD LT15 BLK14 Franklin Village #5 — 17079 N Yorktown Way Nampa ID 83687</title>
@@ -149,6 +163,13 @@ ONLINE TEMPORARY REFERENCE ID:  202600539 — 22000 TEN DAVIS RD, Parma   836600
       <description>Issued | SINGLE_FAMILY | CBH Homes Inc | Valuation not reported | Official issue date: 2026-12-15</description>
       <guid isPermaLink="false">ID:NAMPA:RES-19205-2026</guid>
       <pubDate>Wed, 16 Dec 2026 17:33:28 +0000</pubDate>
+    </item>
+    <item>
+      <title>[20] Nampa: NEW SFD LT26 BLK18 SPRING HOLLOW RANCH #5 — 17647 N Veiled Peak Ave Nampa ID 83687</title>
+      <link>https://nampaid-energovpub.tylerhost.net/Apps/SelfService#/permit/d223ee47-6c4a-4a11-beb3-679e489e1780</link>
+      <description>Issued | SINGLE_FAMILY | CBH Homes Inc | Valuation not reported | Official issue date: 2026-12-15</description>
+      <guid isPermaLink="false">ID:NAMPA:RES-19197-2026</guid>
+      <pubDate>Wed, 16 Dec 2026 19:36:30 +0000</pubDate>
     </item>
     <item>
       <title>[15] Nampa: NEW SFD LT32 BLK18 SPRING HOLLOW RANCH #5 — 5422 E Hunt Divide St Nampa ID 83687</title>
@@ -1389,27 +1410,6 @@ NOTE:  Jay Gibbons, Director indicated to have the permit accepted without pavin
       <link>https://storage.googleapis.com/juniper-media-library/464/2026/12/November 2026-1.csv</link>
       <description>Issued | SINGLE_FAMILY | Contractor unknown | 750,000 | Official issue date: 2026-11-24</description>
       <guid isPermaLink="false">ID:GARDEN CITY:BLDFY2026-0148</guid>
-      <pubDate>Sat, 12 Dec 2026 06:53:56 +0000</pubDate>
-    </item>
-    <item>
-      <title>[20] Garden City: New single-family building — 417 E LOTUS LN</title>
-      <link>https://storage.googleapis.com/juniper-media-library/464/2026/12/November 2026-1.csv</link>
-      <description>Issued | SINGLE_FAMILY | Contractor unknown | 750,000 | Official issue date: 2026-11-24</description>
-      <guid isPermaLink="false">ID:GARDEN CITY:BLDFY2027-0009</guid>
-      <pubDate>Sat, 12 Dec 2026 06:53:56 +0000</pubDate>
-    </item>
-    <item>
-      <title>[20] Garden City: New single-family building — 421 E LOTUS LN</title>
-      <link>https://storage.googleapis.com/juniper-media-library/464/2026/12/November 2026-1.csv</link>
-      <description>Issued | SINGLE_FAMILY | Contractor unknown | 750,000 | Official issue date: 2026-11-24</description>
-      <guid isPermaLink="false">ID:GARDEN CITY:BLDFY2027-0010</guid>
-      <pubDate>Sat, 12 Dec 2026 06:53:56 +0000</pubDate>
-    </item>
-    <item>
-      <title>[20] Garden City: New single-family building — 425 E LOTUS LN</title>
-      <link>https://storage.googleapis.com/juniper-media-library/464/2026/12/November 2026-1.csv</link>
-      <description>Issued | SINGLE_FAMILY | Contractor unknown | 750,000 | Official issue date: 2026-11-24</description>
-      <guid isPermaLink="false">ID:GARDEN CITY:BLDFY2027-0011</guid>
       <pubDate>Sat, 12 Dec 2026 06:53:56 +0000</pubDate>
     </item>
   </channel>
