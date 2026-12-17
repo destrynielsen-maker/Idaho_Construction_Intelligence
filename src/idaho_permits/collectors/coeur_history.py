@@ -78,7 +78,7 @@ def apply_reviewed_coeur(root, reports, progress, generated_at):
         if not current:
             pending.append(row)
         elif current['issue_date'] != row['issue_date'] or current['issued_flag'] is not True:
-            raise ValueError('Conflicting retained Coeur dâ€™Alene issue')
+            raise ValueError('Conflicting retained City issue')
     if pending:
         progress.observe(SOURCE, REPORT_URL, pending, reviewed.isoformat(), latest_official_record_date=latest)
     retained = sum(progress.permits[key]['source_name'] == SOURCE for key in cases)
@@ -87,7 +87,7 @@ def apply_reviewed_coeur(root, reports, progress, generated_at):
         last_attempt_at=reviewed.isoformat(), latest_issued_date=latest, records_seen=len(cases),
         qualifying_records=0, progress_retained_records=retained, progress_issuer=ISSUER,
         progress_source_name=SOURCE, progress_only=True, progress_complete=False,
-        note='Partial historical review, July 30â€“September 25, 2026. City issued 13 detached homes, five duplex, '
-             'three townhouse, one apartment building and one commercial shell permit in this selection. '
+        note='Partial historical review, July 30 through September 25, 2026. Reviewed 13 detached '
+             'home permits, five duplex permits, three townhouse permits, one apartment permit and one commercial shell. '
              'Current automated reports have separate source health.',
     )
