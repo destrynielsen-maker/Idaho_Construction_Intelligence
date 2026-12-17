@@ -16,7 +16,7 @@ GROUPS = {
     'Annexations', 'Appeals', 'Conditional Use Permits', 'Design Review',
     'Site Development Permits', 'Subdivisions', 'Zone Changes',
 }
-CASE = re.compile(r'^([A-Z]{2,3}\d{2}-\d+)\s+(.+)$')
+CASE = re.compile(r'^([A-Z]{2,3}\d{2}-\d+(?:-[A-Z])?)\s+(.+)$')
 STATUS_CASES = {'AX25-1'}
 CASE_SLUGS = {'SUB22-1': 'sub221'}
 EXTERNAL_JOBSITE = re.compile(r'\b(?:AOI|Teton County)\b', re.I)
@@ -86,9 +86,22 @@ def read_cases(html):
             url = urlsplit(urljoin(INDEX, links[0]))
             slug = CASE_SLUGS.get(number, number.lower())
             if (url.scheme != 'https' or url.netloc != 'driggsidaho.org' or url.query or url.fragment
-                    or url.path.rstrip('/') != f'/projects/{slug}' or number in cases):
+                    or number in cases):
                 raise ValueError(f'Driggs case {number} has a conflicting official identity')
-            cases[number] = (title, group, INDEX + slug + '/')
+            path = url.path.rstrip('/')
+            if path == f'/projects/{slug}':
+                evidence = INDEX + slug + '/'
+            elif (number == 'AX26-2' and group == 'Annexations' and title == 'Tributary Master Plan - Phase XV'
+                  and path == '/projects/sub26-2'):
+                # The City lists the annexation separately but links both cases to the subdivision.
+                # Only the index identifies the annexation by its own case number.
+                evidence = INDEX
+            else:
+                raise ValueError(f'Driggs case {number} has a conflicting official identity')
+            cases[number] = (title, group, evidence)
+    if 'AX26-2' in cases and cases['AX26-2'][2] == INDEX:
+        if cases.get('SUB26-2') != ('Tributary - North Highland Ph XV', 'Subdivisions', INDEX + 'sub26-2/'):
+            raise ValueError('Driggs case AX26-2 lacks the matching Tributary subdivision listing')
     if groups_seen != GROUPS or not cases:
         raise ValueError('Driggs official project index is missing planning case groups')
     return cases
