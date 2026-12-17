@@ -1,10 +1,39 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T05:06:56+00:00",
+  "generated_at": "2026-12-17T05:31:04+00:00",
   "issuer": "Kootenai County",
   "issue_date_start": "2026-09-18",
   "issue_date_end": "2026-12-16",
   "permits": [
+    {
+      "key": "ID:KOOTENAI COUNTY:COM26-0067",
+      "state": "ID",
+      "issuer": "Kootenai County",
+      "permit_id": "COM26-0067",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-16",
+      "project_name": "NEW STRUCTURE | 80X120 SQ FT | 9600 SQ FT | OFFICE 400 SQ FT | BREAKROOM 540 SQ FT | 1 BATHROOM |",
+      "source_url": "https://ims.kcgov.us/ims/Reports?cat=Permits",
+      "named_parties": [],
+      "address": "2653 (TEMP) N BECK RD, Post Falls, ID 83854",
+      "units": null,
+      "valuation": null,
+      "county": "Kootenai",
+      "city": null,
+      "jobsite_area": "unincorporated",
+      "geography_source_url": "https://www.kcgov.us/220/Building",
+      "field_evidence": {
+        "address": {
+          "source_name": "Kootenai County iMS daily issued buildings",
+          "source_url": "https://ims.kcgov.us/ims/Reports?cat=Permits",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "commercial",
+      "work_scope": "new_construction"
+    },
     {
       "key": "ID:KOOTENAI COUNTY:RES25-1609",
       "state": "ID",
@@ -1196,6 +1225,35 @@
       "work_scope": null
     },
     {
+      "key": "ID:KOOTENAI COUNTY:RES26-1619",
+      "state": "ID",
+      "issuer": "Kootenai County",
+      "permit_id": "RES26-1619",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-16",
+      "project_name": "NEW SFR | 2 STORY | 4092 SQ FT | 2 BR | 3 BA | GARAGE 678 SQ FT | OPEN DECK 454 SQ FT | COVERED DECK 500 SQ FT | SEPTIC | SNOW LOAD 40PSF",
+      "source_url": "https://ims.kcgov.us/ims/Reports?cat=Permits",
+      "named_parties": [],
+      "address": "21088 S Four Echoes Rd, Worley, ID 83876",
+      "units": null,
+      "valuation": null,
+      "county": "Kootenai",
+      "city": null,
+      "jobsite_area": "unincorporated",
+      "geography_source_url": "https://www.kcgov.us/220/Building",
+      "field_evidence": {
+        "address": {
+          "source_name": "Kootenai County iMS daily issued buildings",
+          "source_url": "https://ims.kcgov.us/ims/Reports?cat=Permits",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
+    },
+    {
       "key": "ID:KOOTENAI COUNTY:RES26-1634",
       "state": "ID",
       "issuer": "Kootenai County",
@@ -1878,6 +1936,35 @@
       },
       "building_subtype": null,
       "work_scope": null
+    },
+    {
+      "key": "ID:KOOTENAI COUNTY:RES26-1847",
+      "state": "ID",
+      "issuer": "Kootenai County",
+      "permit_id": "RES26-1847",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-16",
+      "project_name": "NEW SFR | 1 STORY | 2652 SQ FT | ATTACHED GARAGE 1215 SQ FT | COVERED DECK 969 SQ FT | 3 BR | 3 BA | SEPTIC",
+      "source_url": "https://ims.kcgov.us/ims/Reports?cat=Permits",
+      "named_parties": [],
+      "address": "1369 S Starlight Drive, Post Falls, ID",
+      "units": null,
+      "valuation": null,
+      "county": "Kootenai",
+      "city": null,
+      "jobsite_area": "unincorporated",
+      "geography_source_url": "https://www.kcgov.us/220/Building",
+      "field_evidence": {
+        "address": {
+          "source_name": "Kootenai County iMS daily issued buildings",
+          "source_url": "https://ims.kcgov.us/ims/Reports?cat=Permits",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:KOOTENAI COUNTY:RES26-1853",
