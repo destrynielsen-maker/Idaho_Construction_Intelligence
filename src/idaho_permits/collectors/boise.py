@@ -117,6 +117,16 @@ class BoiseDevelopmentCollector:
         )
 
 
+class _BoiseGatewayRetry(Retry):
+    """Space the existing Accela retry. Retry.sleep handles Retry-After first."""
+
+    def get_backoff_time(self) -> float:
+        delay = super().get_backoff_time()
+        if len(self.history) == 1 and self.history[0].status in (502, 503, 504):
+            return max(4.0, delay)
+        return delay
+
+
 class BoiseIssuedPermitCollector:
     """Official issued new-construction building permits from Boise Accela Citizen Access."""
 
@@ -209,7 +219,7 @@ class BoiseIssuedPermitCollector:
         )
 
     def _configure_session(self, session: requests.Session) -> None:
-        retry = Retry(
+        retry = _BoiseGatewayRetry(
             total=self.transient_retry_total,
             connect=self.transient_retry_total,
             read=self.transient_retry_total,
