@@ -15,6 +15,7 @@ from .collectors.caldwell_reviewed import apply_reviewed_caldwell
 from .collectors.canyon_county import CanyonCountyPermitCollector
 from .collectors.driggs import ISSUER as DRIGGS, SOURCE as DRIGGS_SOURCE, DriggsPlanningCollector
 from .collectors.coeur_dalene import CoeurDAleneCollector
+from .collectors.coeur_history import apply_reviewed_coeur
 from .collectors.coeur_cases import CoeurCaseCollector, ISSUER as CDA, SOURCE as CDA_CASES
 from .collectors.eagle import EaglePermitCollector
 from .collectors.eagle_reports import DIRECTORY as EAGLE_REPORT_DIRECTORY, SOURCE as EAGLE_REPORT_SOURCE
@@ -317,6 +318,8 @@ def run(root: Path):
             statuses.append(failure)
     if archive_status := apply_reviewed_archive(root, existing, progress, now):
         statuses.append(archive_status)
+    if coeur_status := apply_reviewed_coeur(root, existing, progress, now):
+        statuses.append(coeur_status)
     if caldwell_status := apply_reviewed_caldwell(root, existing, progress, now):
         statuses.append(caldwell_status)
     if kootenai_status := apply_reviewed_kootenai(root, progress, now):

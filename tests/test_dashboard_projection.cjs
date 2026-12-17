@@ -121,3 +121,13 @@ test('canonical building facts and precision agree in both results views', () =>
   }
   assert.equal(summarize([data.building[0], data.opportunities[0]]).valuation, 2.008);
 });
+
+test('reviewed City issues do not promote an opportunity placeholder to a contractor', () => {
+  const shared = {key: "ID:COEUR D'ALENE:152695-B"};
+  const building = ledger('152695-B', {...shared, issuer: "Coeur d'Alene", named_parties: [],
+    progress_evidence_version: 'coeur-reviewed-cases-v1'});
+  const lead = opportunity('152695-B', {...shared, jurisdiction: "Coeur d'Alene", contractor: 'HOMEOWNER'});
+  const data = datasets({permits: [building]}, {permits: [lead]});
+  assert.equal(data.building[0].contractor, '');
+  assert.equal(data.opportunities[0].contractor, 'HOMEOWNER');
+});

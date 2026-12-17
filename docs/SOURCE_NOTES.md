@@ -196,3 +196,17 @@ panel page numbers. When the issue column has a date on an Under Review row, rec
 printed value separately from the official issue date and withhold the row.
 
 Review the proposed IDs against the persisted ledger. Replay with the existing acceptance checks before release. Record which edition was newly obtained, which permits were backfilled, the latest verified official issue date, and any coverage still missing.
+
+### Coeur d’Alene reviewed historical cases
+
+A December 16, 2026 review matched 23 archived primary building permits to the City's
+[public permit records](https://building.cdaid.org/Permits?permitNum=151974-B). The
+selection spans July 30 to September 25. It covers 13 detached homes, five duplex
+permits, three townhouse permits, one apartment building and one commercial shell.
+Building counts and housing units cannot be inferred from the number of permits.
+
+Only exact issuance dates from City case pages qualify. Contractor names require
+the City's Contractor role and agreement with the report. Two cases have no confirmed
+name. Trade permits, accessory projects and remodels are excluded. Nine IDs already
+appeared among opportunities. The review adds building records without changing the
+opportunity rules. Replaying this manifest does not extend automated source freshness.

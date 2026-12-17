@@ -128,7 +128,8 @@
       ? useClassifications[record.building_subtype] : '';
     const permitType = ledgerType || match?.permit_type || '';
     const eagleReport = eagleWeeklyReportUrl(record);
-    const contractorListing = eagleReport ? null : match;
+    // Reviewed City roles come from the individual case. A report placeholder is not a name.
+    const contractorListing = eagleReport || record.progress_evidence_version === 'coeur-reviewed-cases-v1' ? null : match;
     const parties = eagleReport ? (record.named_parties || []).filter(party => officialLink(party.source_url) === eagleReport)
       : record.named_parties;
     const namedParty = contractorFromLedger(parties);

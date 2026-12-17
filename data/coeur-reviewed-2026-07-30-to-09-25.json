@@ -1,0 +1,237 @@
+{
+  "issuer": "Coeur d'Alene",
+  "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+  "reviewed_at": "2026-12-16T21:46:42-08:00",
+  "cases": [
+    {
+      "permit_id": "152686-B",
+      "issue_date": "2026-07-30",
+      "status": "Issued",
+      "permit_subtype": "Single-Family",
+      "project": "SFD W/GARAGE",
+      "address": "4471 W ANDESITE WY",
+      "valuation": "$334194.00",
+      "contractor": "ARCHITERRA HOMES LLC"
+    },
+    {
+      "permit_id": "151488-B",
+      "issue_date": "2026-08-04",
+      "status": "Issued",
+      "permit_subtype": "Duplex",
+      "project": "DUPLEX W/GARAGE",
+      "address": "7679 N MOCHA LP",
+      "valuation": "$360000.00",
+      "contractor": "HALLMARK HOMES II LLC"
+    },
+    {
+      "permit_id": "151559-B",
+      "issue_date": "2026-08-04",
+      "status": "Issued",
+      "permit_subtype": "Duplex",
+      "project": "DUPLEX W/GARAGE",
+      "address": "4521 W BRESLIN CIR",
+      "valuation": "$372660.00",
+      "contractor": "HVAC DESIGN SERVICES"
+    },
+    {
+      "permit_id": "151560-B",
+      "issue_date": "2026-08-04",
+      "status": "Issued",
+      "permit_subtype": "Duplex",
+      "project": "DUPLEX W/GARAGE",
+      "address": "4490 W SHEDHORN AVE",
+      "valuation": "$372660.00",
+      "contractor": "ARCHITERRA HOMES LLC"
+    },
+    {
+      "permit_id": "151561-B",
+      "issue_date": "2026-08-04",
+      "status": "Issued",
+      "permit_subtype": "Duplex",
+      "project": "DUPLEX W/GARAGE",
+      "address": "4539 W BRESLIN CIR",
+      "valuation": "$391600.00",
+      "contractor": "ARCHITERRA HOMES LLC"
+    },
+    {
+      "permit_id": "152271-B",
+      "issue_date": "2026-08-07",
+      "status": "Issued",
+      "permit_subtype": "Town House",
+      "project": "Townhouse Building A",
+      "address": "2709 N 14TH PL",
+      "valuation": "$667646.48",
+      "contractor": "DAUM CONSTRUCTION"
+    },
+    {
+      "permit_id": "152272-B",
+      "issue_date": "2026-08-07",
+      "status": "Issued",
+      "permit_subtype": "Town House",
+      "project": "Townhouse Building B",
+      "address": "2715 N 14TH PL",
+      "valuation": "$667646.48",
+      "contractor": "DAUM CONSTRUCTION"
+    },
+    {
+      "permit_id": "152274-B",
+      "issue_date": "2026-08-07",
+      "status": "Issued",
+      "permit_subtype": "Town House",
+      "project": "Townhouse Building C",
+      "address": "2727 N 14TH PL",
+      "valuation": "$667646.48",
+      "contractor": "DAUM CONSTRUCTION"
+    },
+    {
+      "permit_id": "152517-B",
+      "issue_date": "2026-08-07",
+      "status": "Issued",
+      "permit_subtype": "Single-Family",
+      "project": "SFD W/GARAGE",
+      "address": "1703 E NETTLETON GULCH RD",
+      "valuation": "$299238.00",
+      "contractor": "CLEARWATER HOMES, LLC"
+    },
+    {
+      "permit_id": "152518-B",
+      "issue_date": "2026-08-07",
+      "status": "Issued",
+      "permit_subtype": "Single-Family",
+      "project": "SFD W/GARAGE",
+      "address": "1709 E NETTLETON GULCH RD",
+      "valuation": "$225000.00",
+      "contractor": "CLEARWATER HOMES, LLC"
+    },
+    {
+      "permit_id": "148975-B",
+      "issue_date": "2026-08-13",
+      "status": "Issued",
+      "permit_subtype": "Multi-Family",
+      "project": "RIVERS EDGE 4 STORY APT BLDG #20",
+      "address": "3344 W SELTICE WY",
+      "valuation": "$3221778.70",
+      "contractor": "LANZCE G DOUGLASS, INC"
+    },
+    {
+      "permit_id": "152373-B",
+      "issue_date": "2026-08-13",
+      "status": "Issued",
+      "permit_subtype": "Single-Family",
+      "project": "SFD W/GARAGE",
+      "address": "961 N ARMSTRONG DR",
+      "valuation": "$550000.00",
+      "contractor": "NORTHERN DREAM HOMES LLC"
+    },
+    {
+      "permit_id": "152695-B",
+      "issue_date": "2026-08-17",
+      "status": "Issued",
+      "permit_subtype": "Duplex",
+      "project": "DUPLEX W/GARAGE",
+      "address": "412 W LINDEN AVE",
+      "valuation": "$450000.00",
+      "contractor": null
+    },
+    {
+      "permit_id": "152874-B",
+      "issue_date": "2026-08-25",
+      "status": "Issued",
+      "permit_subtype": "Single-Family",
+      "project": "SFD W/GARAGE",
+      "address": "4535 W ANDESITE WY",
+      "valuation": "$334194.00",
+      "contractor": "ARCHITERRA HOMES LLC"
+    },
+    {
+      "permit_id": "153024-B",
+      "issue_date": "2026-08-25",
+      "status": "Issued",
+      "permit_subtype": "Single-Family",
+      "project": "SFD W/ Garage",
+      "address": "4513 W ANDESITE WY",
+      "valuation": "$353269.00",
+      "contractor": "ARCHITERRA HOMES LLC"
+    },
+    {
+      "permit_id": "152606-B",
+      "issue_date": "2026-09-10",
+      "status": "Issued",
+      "permit_subtype": "Single-Family",
+      "project": "SFD W/GARAGE",
+      "address": "1708 E NETTLETON GULCH RD",
+      "valuation": "$261068.00",
+      "contractor": null
+    },
+    {
+      "permit_id": "151974-B",
+      "issue_date": "2026-09-14",
+      "status": "Issued",
+      "permit_subtype": "Commercial",
+      "project": "COMMERCIAL SHELL BUILDING - DELORES DEPOT",
+      "address": "1570 W TILFORD LN",
+      "valuation": "$1500000.00",
+      "contractor": "WOOD BOAT BUILDERS LLC"
+    },
+    {
+      "permit_id": "153025-B",
+      "issue_date": "2026-09-15",
+      "status": "Issued",
+      "permit_subtype": "Single-Family",
+      "project": "SFD W/GARAGE",
+      "address": "4477 W HIDE AWAY LN",
+      "valuation": "$270974.00",
+      "contractor": "ARCHITERRA HOMES LLC"
+    },
+    {
+      "permit_id": "152754-B",
+      "issue_date": "2026-09-21",
+      "status": "Issued",
+      "permit_subtype": "Single-Family",
+      "project": "SFD W/GARAGE",
+      "address": "1125 E SPOKANE AVE",
+      "valuation": "$180416.00",
+      "contractor": "Stam Structures"
+    },
+    {
+      "permit_id": "153199-B",
+      "issue_date": "2026-09-21",
+      "status": "Issued",
+      "permit_subtype": "Single-Family",
+      "project": "SFD W/GARAGE",
+      "address": "4507 W HIDE AWAY LN",
+      "valuation": "$304328.00",
+      "contractor": "ARCHITERRA HOMES LLC"
+    },
+    {
+      "permit_id": "153301-B",
+      "issue_date": "2026-09-21",
+      "status": "Issued",
+      "permit_subtype": "Single-Family",
+      "project": "SFD W/GARAGE",
+      "address": "6537 N JAMYN ST",
+      "valuation": "$272718.00",
+      "contractor": "ARCHITERRA HOMES LLC"
+    },
+    {
+      "permit_id": "153090-B",
+      "issue_date": "2026-09-25",
+      "status": "Issued",
+      "permit_subtype": "Single-Family",
+      "project": "SFD W/ Garage",
+      "address": "7471 N GIRARD CIR",
+      "valuation": "$403865.00",
+      "contractor": "SORBONNE HOMES LLC"
+    },
+    {
+      "permit_id": "153155-B",
+      "issue_date": "2026-09-25",
+      "status": "Issued",
+      "permit_subtype": "Single-Family",
+      "project": "SFD W/GARAGE",
+      "address": "7432 N GIRARD CIR",
+      "valuation": "$497119.00",
+      "contractor": "SORBONNE HOMES LLC"
+    }
+  ]
+}
