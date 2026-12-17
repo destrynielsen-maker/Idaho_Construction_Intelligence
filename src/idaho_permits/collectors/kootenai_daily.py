@@ -26,10 +26,12 @@ def new_building_use(category, subtype, scope):
         return None
     if category == 'RESIDENTIAL BUILDING' and subtype == NEW_DWELLING and re.match(r'NEW SFR\b', scope, re.I):
         return 'single_family'
-    if (category == 'COMMERCIAL BUILDING' and subtype == 'STRUCTURE'
-            and re.match(r'NEW STRUCTURE\b', scope, re.I)
-            and re.search(r'\b(?:OFFICE|RETAIL|WAREHOUSE)\b', scope, re.I)):
-        return 'commercial'
+    if category == 'COMMERCIAL BUILDING' and subtype == 'STRUCTURE':
+        if re.match(r'NEW STORAGE BLDG\b', scope, re.I):
+            return 'commercial'
+        if (re.match(r'NEW STRUCTURE\b', scope, re.I)
+                and re.search(r'\b(?:OFFICE|RETAIL|WAREHOUSE)\b', scope, re.I)):
+            return 'commercial'
     return None
 
 
@@ -40,6 +42,8 @@ def project_report(rows, digest, links, start, end):
         scope = ' '.join(row['scope'].split())
         if not new_building_use(category, subtype, scope):
             continue
+        if row['milestone'] != 'Issued':
+            raise ValueError('Missing County issuance milestone')
         number, issued = row['permit_id'], row['issue_date']
         url = links.get(issued, {}).get(number, '')
         if not CASE_LINK.fullmatch(url) or url in seen_links:
@@ -67,6 +71,16 @@ def project_report(rows, digest, links, start, end):
     )
 
 
+def _guest_links(folder, start, end, cases=None):
+    command = ['node', str(BROWSER), start.isoformat(), end.isoformat()]
+    if cases:
+        command.append(json.dumps(cases))
+    browser = subprocess.run(command, cwd=folder, capture_output=True, check=True, timeout=200)
+    if not 2 <= len(browser.stdout) <= 256_000:
+        raise ValueError('Invalid County case link response')
+    return json.loads(browser.stdout)
+
+
 class KootenaiDailyCollector:
     name = SOURCE
     landing_url = PORTAL
@@ -78,14 +92,19 @@ class KootenaiDailyCollector:
         start = end - timedelta(days=2)
         try:
             with TemporaryDirectory() as folder:
-                browser = subprocess.run(
-                    ['node', str(BROWSER), start.isoformat(), end.isoformat()],
-                    cwd=folder, capture_output=True, check=True, timeout=200,
-                )
-                if not 2 <= len(browser.stdout) <= 256_000:
-                    raise ValueError('Invalid County case link response')
-                links = json.loads(browser.stdout)
+                links = _guest_links(folder, start, end)
                 rows, digest = read_workbook(Path(folder) / 'report.xls', start, end)
+                # The visible issue-date list can end before the last building case.
+                # Look up only missing workbook IDs through the guest Permit Number form.
+                missing = [(row['issue_date'], row['permit_id']) for row in rows
+                           if new_building_use(row['permit_type'], row['permit_subtype'], row['scope'])
+                           and row['permit_id'] not in links.get(row['issue_date'], {})]
+                if len(missing) > 5:
+                    raise ValueError('County case-link gap exceeds the bounded lookup')
+                if missing:
+                    exact = _guest_links(folder, start, end, missing)
+                    for day, permit in missing:
+                        links[day][permit] = exact[permit]
             return project_report(rows, digest, links, start, end)
         except subprocess.CalledProcessError as error:
             # Expose only the script's fixed stage/status messages. Never retain guest response bodies.

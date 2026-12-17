@@ -29,15 +29,20 @@ async function setDates(page, startSelector, endSelector, start, finish) {
   allowed();
 }
 
-async function findLinks(page, day) {
+async function findLinks(page, day, permit = null) {
   // The workbook alone supplies the complete inventory. Find3 supplies evidence URLs.
   stage = 'issued-date case links';
   const response = await page.goto(origin + '/ims/Find3?cat=Permits', {waitUntil: 'domcontentloaded', timeout});
   allowed();
   assert.ok(response.ok());
-  await page.locator('#find3SearchCriteria_0__find3Definition_StoredProcedureName')
-    .selectOption({label: 'Issued Date'}, {timeout});
-  await setDates(page, 'input.DateSearchStart:visible', 'input.DateSearchEnd:visible', day, day);
+  const criteria = page.locator('#find3SearchCriteria_0__find3Definition_StoredProcedureName');
+  if (permit) {
+    await criteria.selectOption({label: 'Permit Number'}, {timeout});
+    await page.locator('input.iMSSearchInput:visible').fill(permit, {timeout});
+  } else {
+    await criteria.selectOption({label: 'Issued Date'}, {timeout});
+    await setDates(page, 'input.DateSearchStart:visible', 'input.DateSearchEnd:visible', day, day);
+  }
   const submit = page.locator('button[type="submit"].btn-success:visible');
   assert.match(await submit.innerText(), /Search/i);
   const [navigation] = await Promise.all([
@@ -48,7 +53,27 @@ async function findLinks(page, day) {
   allowed();
   assert.ok(navigation.ok());
   await page.waitForLoadState('domcontentloaded', {timeout});
-  const path = new URL(page.url()).pathname;
+  const url = new URL(page.url());
+  assert.equal(url.origin, origin);
+  const path = url.pathname;
+  if (permit) assert.equal(path, '/ims/Base/Details');
+  if (path === '/ims/Base/Details') {
+    // A one-result date search opens the case instead of showing a list.
+    assert.match(url.search, /^\?EncrID=\d+$/);
+    const labels = await page.locator('h1,h2,h3,h4,h5').allInnerTexts();
+    const ids = labels.map(label => label.trim()).filter(label => /^(?:RES|COM)\d{2}-\d{3,5}$/.test(label));
+    if (!ids.length && !permit) return {}; // A single trade case has no building link to match.
+    assert.equal(ids.length, 1);
+    if (permit) assert.equal(ids[0], permit);
+    stage = 'single case issue date';
+    const issued = (await page.locator('body').innerText()).split('\n')
+      .map(line => line.trim().match(/^Issued\s+(\d{1,2})\/(\d{1,2})\/(20\d\d)$/))
+      .filter(Boolean);
+    const [year, month, date] = day.split('-').map(Number);
+    assert.ok(issued.length && issued.every(match => Number(match[1]) === month && Number(match[2]) === date &&
+      Number(match[3]) === year));
+    return {[ids[0]]: url.href};
+  }
   if (path === '/ims/Find3') {
     // Blank dates can occur inside a window that includes other days with issued cases.
     await page.getByText('No Results Found. Please Try Again.', {exact: true}).waitFor({timeout});
@@ -100,6 +125,20 @@ async function acquire() {
     stage = 'guest confirmation';
     await page.waitForURL(origin + '/ims', {timeout});
     allowed();
+    if (process.argv[4]) {
+      const cases = JSON.parse(process.argv[4]);
+      assert.ok(Array.isArray(cases) && cases.length >= 1 && cases.length <= 5);
+      const verified = {};
+      for (const [day, permit] of cases) {
+        assert.match(permit, /^(?:RES|COM)\d{2}-\d{3,5}$/);
+        assert.ok(day >= begin && day <= end);
+        const match = await findLinks(page, day, permit);
+        allowed();
+        verified[permit] = match[permit];
+      }
+      console.log(JSON.stringify(verified));
+      return;
+    }
     stage = 'permit catalog';
     const reports = await page.goto(origin + '/ims/Reports?cat=Permits', {
       waitUntil: 'domcontentloaded', timeout,
