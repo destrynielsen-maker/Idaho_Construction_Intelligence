@@ -17,6 +17,7 @@ jobs:
        github.head_ref == 'fix/nampa-commercial-coverage' ||
        github.head_ref == 'fix/nampa-residential-result-pages' ||
        github.head_ref == 'fix/nampa-residential-approval-conflicts' ||
+       github.head_ref == 'fix/nampa-residential-readiness' ||
        github.head_ref == 'fix/nampa-residential-result-reliability')
     runs-on: ubuntu-latest
     timeout-minutes: 9
@@ -317,3 +318,8 @@ jobs:
           additions = progress.permits.keys() - identities.keys()
           print(f'Verified {len(returned)} official issue IDs, {len(additions)} additions against this baseline, '
                 f'complete window: {result.progress_complete}. Public files were untouched.')
+      - name: Reconcile the December 11 through 17 residential search and replay without publishing
+        if: github.head_ref == 'fix/nampa-residential-readiness'
+        env:
+          PYTHONPATH: src
+        run: python tests/verify_nampa_readiness.py

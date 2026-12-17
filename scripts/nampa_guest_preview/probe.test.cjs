@@ -55,3 +55,50 @@ test('reports bounded residential reasons without exposing browser error text', 
   ];
   for (const [error, expected] of cases) a.equal(residentialFailureCode(error), expected);
 });
+
+test('only the residential search waits longer, never a second submission or slower detail', async t => {
+  const {run, COMMERCIAL_TYPE}=require('./probe.cjs');
+  const {chromium}=require('playwright');
+  let timeout, url, response, delay, status, searches, details;
+  const fail=()=>{throw Object.assign(Error('mock wait'),{name:'TimeoutError'});};
+  const page={
+    setDefaultTimeout(ms){timeout=ms;},
+    on(event,handler){if(event==='response')response=handler;},
+    async goto(location){
+      url=location;
+      if (location===r.url) { details++; a.equal(timeout,10000); }
+    },
+    url:()=>url, title:async()=>'Permit search',
+    locator(selector){return {...field,innerText:async()=>selector.endsWith('IssuedDate')?d.issued:d.scope};},
+    getByRole(role,options){
+      if(role==='button' && String(options.name).includes('Search'))return {click:async()=>{searches++;}};
+      if(role==='row')return {evaluateAll:async()=>d.contractors};
+      return field;
+    },
+    getByText(label){return typeof label==='string'?{...field,isVisible:async()=>false}:field;},
+  };
+  const field={
+    locator(){return this;},filter(){return this;},first(){return this;},nth(){return this;},getByText(){return this;},
+    async click(){},async waitFor(){},async selectOption(){},async press(){},async getAttribute(){return null;},
+    async fill(value){this.value=value;},async inputValue(){return this.value;},async isVisible(){return true;},
+    async innerText(){return 'Found 1 result';},async evaluateAll(){return [r];},
+    or(){return {first:()=>({waitFor:async()=>{
+      if(status)response({url:()=>url,request:()=>({resourceType:()=>'xhr'}),status:()=>status});
+      if(delay>timeout)fail();
+    }})};},
+  };
+  t.mock.method(chromium,'launch',async()=>({newPage:async()=>page,close:async()=>{}}));
+  async function check(type,ms,http,reason){
+    delay=ms; status=http; searches=details=0;
+    const result=run('11/23/2026','11/27/2026',type);
+    if(reason)await a.rejects(result,e=>residentialFailureCode(e)===reason);
+    else a.deepEqual((await result).rows,[mergeDetail(r,d)]);
+    a.equal(searches,1);
+    a.equal(details,reason?0:1);
+  }
+  await check(TYPE,15000,null,null);
+  await check(TYPE,20001,null,'browser-timeout');
+  await check(COMMERCIAL_TYPE.shell,10001,null,'browser-timeout');
+  await check(TYPE,21000,503,'provider-error');
+  for(const code of [401,403,429])await check(TYPE,21000,code,'access-restricted');
+});
