@@ -40,9 +40,22 @@ async function findLinks(page, day) {
   await setDates(page, 'input.DateSearchStart:visible', 'input.DateSearchEnd:visible', day, day);
   const submit = page.locator('button[type="submit"].btn-success:visible');
   assert.match(await submit.innerText(), /Search/i);
-  await submit.click({timeout});
-  await page.waitForURL(origin + '/ims/Find3/Results*', {timeout});
+  const [navigation] = await Promise.all([
+    page.waitForResponse(reply => fromCounty(reply) && reply.request().isNavigationRequest() &&
+      (reply.status() < 300 || reply.status() >= 400), {timeout}),
+    submit.click({timeout}),
+  ]);
   allowed();
+  assert.ok(navigation.ok());
+  await page.waitForLoadState('domcontentloaded', {timeout});
+  const path = new URL(page.url()).pathname;
+  if (path === '/ims/Find3') {
+    // Blank dates can occur inside a window that includes other days with issued cases.
+    await page.getByText('No Results Found. Please Try Again.', {exact: true}).waitFor({timeout});
+    assert.equal(await page.locator('a[href*="/Base/Details"]').count(), 0);
+    return {};
+  }
+  assert.equal(path, '/ims/Find3/Results');
   return page.evaluate(() => {
     const links = {};
     for (const label of document.querySelectorAll('body *')) {

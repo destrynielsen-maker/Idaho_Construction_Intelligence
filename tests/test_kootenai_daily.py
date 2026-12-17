@@ -137,4 +137,8 @@ def verify_publication(first, second):
 
 if __name__ == '__main__' and sys.argv[1:] == ['--official']:
     live = KootenaiDailyCollector()
+    weekend = live.collect(today=START)
+    assert weekend.progress_coverage_start == '2026-12-12'
+    assert {row['permit_id'] for row in weekend.progress} == {
+        number for number, (day, _) in CONTROLS.items() if day == START.isoformat()}
     verify_publication(live.collect(today=END), live.collect(today=END))

@@ -91,7 +91,7 @@ class KootenaiDailyCollector:
             # Expose only the script's fixed stage/status messages. Never retain guest response bodies.
             reason = error.stderr.decode('utf-8', errors='replace').strip()
             if not re.fullmatch(r'County (?:guest report stopped|restricted normal guest report access) '
-                                r'at [A-Za-z ]+ \([a-zA-Z0-9_:, ]+\)\.', reason):
+                                r'at [A-Za-z -]+ \([a-zA-Z0-9_:, ]+\)\.', reason):
                 reason = 'County browser or native workbook extraction failed.'
             raise RuntimeError(f'iMS {start} through {end}. {reason}') from error
         except (OSError, subprocess.SubprocessError, ValueError, TypeError, AttributeError,
