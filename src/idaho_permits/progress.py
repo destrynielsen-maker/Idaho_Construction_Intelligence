@@ -18,6 +18,7 @@ from .collectors.caldwell_reviewed import (
     reviewed_secondary_use_and_work,
 )
 from .collectors.canyon_work import classify_canyon_work
+from .collectors.kootenai_daily import VERSION as KOOTENAI_DAILY_VERSION, new_building_use
 from .collectors.kootenai_reviewed import (
     ISSUER as KOOTENAI_ISSUER, NEW_DWELLING as KOOTENAI_NEW_DWELLING,
     PORTAL as KOOTENAI_PORTAL, VERSION as KOOTENAI_REVIEWED_VERSION,
@@ -235,6 +236,10 @@ def _work_fields(row):
     if ((issuer, version) == ('Nampa', NAMPA_RESIDENTIAL_REVIEWED_VERSION)
             and row['source_evidence'].get('permit_type') == 'New single-family dwelling'):
         return {'building_subtype': 'single_family', 'work_scope': 'new_construction'}
+    if (issuer, version) == (KOOTENAI_ISSUER, KOOTENAI_DAILY_VERSION) and row['source_url'] == KOOTENAI_PORTAL:
+        evidence = row['source_evidence']
+        if use := new_building_use(evidence.get('permit_type'), evidence.get('permit_subtype'), row['project_name'] or ''):
+            return {'building_subtype': use, 'work_scope': 'new_construction'}
     if ((issuer, version) == (KOOTENAI_ISSUER, KOOTENAI_REVIEWED_VERSION)
             and row['source_url'] == KOOTENAI_PORTAL
             and row['source_evidence'].get('permit_subtype') == KOOTENAI_NEW_DWELLING):
