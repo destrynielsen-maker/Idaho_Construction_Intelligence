@@ -398,3 +398,78 @@ if (process.env.REVIEWED_COUNTY_DATA) {
     }
   });
 }
+
+test('Cityworks opportunities agree with issued building IDs, Mountain dates, details and filtered CSV', async () => {
+  const {context,element}=runner({withDetails:true});
+  await context.boot();
+  const expected=payload.permits.filter(p=>p.jurisdiction==='Idaho Falls' && p.source_name==='City of Idaho Falls Cityworks GIS');
+  const verified=new Map(progress.permits.filter(p=>p.issuer==='Idaho Falls' && p.record_kind==='building_permit' &&
+    p.issued_flag===true && p.stage==='issued').map(p=>[p.key,p.issue_date]));
+  assert.ok(expected.length>=51 && verified.size>=52);
+  choose(element,'record-view','opportunities');
+  choose(element,'jurisdiction','Idaho Falls');
+  choose(element,'evidence','issued');
+  for(const period of ['0','30','90','365']){
+    choose(element,'days',period);
+    const end=context.mountainToday(), start=context.dateCutoff(Number(period),end);
+    const targets=expected.filter(p=>!start || (p.issued_date>=start && p.issued_date<=end));
+    const rows=exported(context);
+    assert.deepEqual(rows.map(r=>r.key).sort(),targets.map(p=>p.key).sort());
+    for(const row of rows){
+      assert.equal(row.date_evidence,'issued');
+      assert.equal(row.verified_issue_date,verified.get(row.key));
+      assert.equal(row.source_date,row.verified_issue_date);
+      assert.equal(row.observed_stage,'PERMITTED');
+    }
+  }
+  choose(element,'days','0');
+  const p=expected.find(p=>p.permit_number==='COM26-00002');
+  assert.equal(context.evidenceDate(p,'issued'),'2026-12-08');
+  assert.equal(context.evidenceDate(p,'application received'),'');
+  assert.ok(!matching(context).includes('ID:IDAHO FALLS:RES26-00380'));
+  const detail=context.window.IdahoPermitDetails.details(p.key).collectedRecord;
+  assert.equal(detail.construction_opportunity.issued_date,verified.get(p.key));
+  assert.match(element('rows').innerHTML,/Verified issued/);
+  choose(element,'evidence','unverified');
+  assert.deepEqual(matching(context),[]);
+});
+
+test('Cityworks verification requires exact source, case, type, original issuance and independent ledger', async () => {
+  const {context}=runner();
+  await context.boot();
+  const p=payload.permits.find(p=>p.key==='ID:IDAHO FALLS:COM26-00002');
+  const row=progress.permits.find(r=>r.key===p.key);
+  const check=(o,l)=>context.verifiedFallsIssue(o,l);
+  assert.ok(check(p,row));
+  assert.equal(context.evidence({...p,source_name:'Meridian permit report'}),'unverified');
+  for(const changes of [
+    {key:'ID:OTHER:'+p.permit_number},{state:'WA'},{jurisdiction:'Twin Falls'},{source_name:'Other'},
+    {permit_number:'COM26-99999'},{permit_type:'Res New Construction Permit'},{qualifies:false},
+    {issued_date:'2026-12-03'},{stage:'PLANNING'},{status:'VOID'},
+    {source_url:p.source_url.replace('FeatureServer/52','FeatureServer/53')},
+    {source_url:p.source_url.replace('app04.','other.')},{source_url:p.source_url+'&where=1%3D1'},
+    {source_url:p.source_url.replace(p.permit_number,'COM26-99999')},
+  ])assert.equal(check({...p,...changes},row),false);
+  for(const change of [
+    {issue_date_verified:1},{issue_date_verified:false},{official_case_object_id:null},
+    {official_case_object_id:0},{official_permit_type:'Alteration'},{official_status:'VOID'},
+    {official_issue_timestamp_ms:'1796765502000'},{official_issue_timestamp_ms:8.7e15},
+    {official_issue_timestamp_ms:Date.parse('2026-12-08T06:59:59Z')},
+  ])assert.equal(check({...p,raw:{...p.raw,...change}},row),false);
+  for(const change of [
+    {issuer:'Other'},{state:'OR'},{record_kind:'planning'},{permit_id:'OTHER'},{key:'other'},
+    {issued_flag:1},{issue_date:'2026-12-03'},{source_status:'CANCELLED'},{stage:'closed'},
+    {source_disposition:'void'},{closed_date:'2026-12-09'},{evidence_conflicts:['date']},
+    {source_name:'Other'},{source_url:''},{source_status_url:''},
+  ])assert.equal(check(p,{...row,...change}),false);
+  const start=Date.parse('2026-12-08T07:00:00Z');
+  assert.ok(check({...p,raw:{...p.raw,official_issue_timestamp_ms:start}},row));
+  for(const [ledger,offers] of [
+    [[],[p]],[[row,row],[p]],[[row],[p,p]],[[row],[p,{...p,key:'other'}]],
+    [[row],[p,{...p,source_name:'Other',jurisdiction:'Other'}]],
+  ])assert.ok(!context.indexFallsIssues(ledger,offers).has(p.key));
+  const fetcher=async url=>({ok:!url.startsWith('data/permit-progress.json'),json:async()=>fixture(url)});
+  const missing=runner({fetcher});
+  await missing.context.boot();
+  assert.equal(missing.context.evidence(p),'unverified');
+});

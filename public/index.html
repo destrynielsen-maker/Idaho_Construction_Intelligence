@@ -363,10 +363,58 @@ let permitGeography=null;
 const PAGE_SIZE=100;
 const MT='America/Boise';
 function mt(s){return s?new Date(s).toLocaleString('en-US',{timeZone:MT})+' MT':'Unknown'}
+const fallsSource='City of Idaho Falls Cityworks GIS';
+let fallsIssues=new Map();
+
+function indexFallsIssues(ledger,opportunities){
+  // A duplicated ID or case object is ambiguous. Rebuild after either snapshot arrives.
+  const building=new Map(), counts=new Map(), objects=new Map();
+  for(const row of ledger){
+    if(typeof row.key!=='string' || !row.key.startsWith('ID:IDAHO FALLS:'))continue;
+    building.set(row.key,building.has(row.key)?null:row);
+  }
+  for(const p of opportunities){
+    if(building.has(p.key))counts.set(p.key,(counts.get(p.key)||0)+1);
+    if(p.source_name!==fallsSource && p.jurisdiction!=='Idaho Falls')continue;
+    const id=p.raw?.official_case_object_id;
+    objects.set(id,(objects.get(id)||0)+1);
+  }
+  return new Map(opportunities.filter(p=>p.source_name===fallsSource && counts.get(p.key)===1
+    && objects.get(p.raw?.official_case_object_id)===1 && building.get(p.key)).map(p=>[p.key,building.get(p.key)]));
+}
+
+function verifiedFallsIssue(p,row){
+  const raw=p.raw||{}, number=p.permit_number, ms=raw.official_issue_timestamp_ms;
+  const published=typeof generatedAt==='string'?Date.parse(generatedAt):NaN;
+  const type=p.permit_type;
+  const prefix=type==='Res New Construction Permit'?'RES':type==='Com New Construction Permit'?'COM':'';
+  if(!row || p.state!=='ID' || p.jurisdiction!=='Idaho Falls' || p.stage!=='PERMITTED' ||
+     p.source_name!==fallsSource || p.qualifies!==true || !prefix || type!==raw.official_permit_type ||
+     typeof number!=='string' || !/^(?:RES|COM)\d{2}-\d{5}$/.test(number) || !number.startsWith(prefix) ||
+     p.key!=='ID:IDAHO FALLS:'+number || raw.issue_date_verified!==true ||
+     !Number.isSafeInteger(raw.official_case_object_id) || raw.official_case_object_id<=0 ||
+     !Number.isSafeInteger(ms) || ms<=0 || !Number.isFinite(published) ||
+     ms>published || mountainToday(new Date(ms))!==p.issued_date ||
+     !['ISSUED','ISSUED2','READY_CLS'].includes(p.status) || p.status!==raw.official_status)return false;
+  const link=new URL('https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query');
+  link.searchParams.set('where',"CaseNumber = '"+number+"'");
+  link.searchParams.set('outFields','CaObjectId,CaseNumber,CaseGroup,CaseTypeDesc,CaseStatus,IsIssued,DateIssued,DateAccepted,BusCaseDesc,CaseName,ProjectDesc,Location');
+  link.searchParams.set('returnGeometry','false');
+  link.searchParams.set('f','pjson');
+  return p.source_url===link.href && row.source_url===link.href && row.source_status_url===link.href &&
+    row.source_name===fallsSource && row.key===p.key && row.permit_id===number && row.state==='ID' &&
+    row.issuer==='Idaho Falls' && row.record_kind==='building_permit' && row.stage==='issued' &&
+    row.issued_flag===true && row.issue_date===p.issued_date && row.source_status===p.status &&
+    row.closed_date===null && row.source_disposition===null && Array.isArray(row.evidence_conflicts) &&
+    row.evidence_conflicts.length===0;
+}
 function evidence(p){
   const raw=p.raw||{}, d=p.issued_date||'', src=p.source_name||'';
   const iso=/^\d{4}-\d{2}-\d{2}$/.test(d)&&Number.isFinite(dateValue(d))&&new Date(dateValue(d)).toISOString().slice(0,10)===d&&(!generatedAt||d<=generatedAt.slice(0,10));
   if(!iso)return 'unverified';
+  if(src===fallsSource || p.jurisdiction==='Idaho Falls' || String(p.key).startsWith('ID:IDAHO FALLS:')){
+    return verifiedFallsIssue(p,fallsIssues.get(p.key))?'issued':'unverified';
+  }
   if(src==='Boise Development Tracker'||src==='COMPASS Development Review')return 'planning';
   if(src==='Canyon County DSD Building Permit Tracker')return 'application received';
   if(src==='Eagle iWorQ Permit Portal'||src==='City of Eagle weekly building permit report')return raw.issue_date_verified===true?'issued':'unverified';
@@ -1008,6 +1056,7 @@ async function boot(){
   window.addEventListener?.('hashchange',openSecondaryHash);
   openSecondaryHash();
   const publish=()=>{
+    fallsIssues=indexFallsIssues(progressPayload?.permits||[],opportunityPayload?.permits||[]);
     activeData=window.IdahoDashboardRecords.datasets(progressPayload,opportunityPayload,{evidence,contractorEvidence});
     updateView();
   };
