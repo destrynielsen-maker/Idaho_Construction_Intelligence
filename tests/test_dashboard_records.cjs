@@ -297,6 +297,31 @@ test('native portal links remain bound to their issuer and supplied case identit
   assert.ok(api.evidenceLink({...eagle, raw: {...eagle.raw, listing: {...eagle.raw.listing, permit_number: 'WRONG-ID'}}}).rank < 5);
 });
 
+test('details show a supported scope independently of building use and preserve issuance', () => {
+  const {api, lookup} = detailsRuntime();
+  const row = {key: 'ID:MERIDIAN:FIXTURE', issuer: 'Meridian', permit_id: 'FIXTURE',
+    record_kind: 'building_permit', stage: 'issued', issued_flag: true, issue_date: '2026-12-01',
+    source_url: 'https://example.invalid/', work_scope: 'new_construction'};
+  api.register('progress', [row]);
+  const check = () => {
+    const detail = lookup(row.key);
+    assert.equal(detail.officialDate, row.issue_date);
+    const facts = new Map(detail.facts);
+    assert.equal(facts.get('Work scope'), 'New construction');
+    assert.equal(facts.has('Building use'), false);
+  };
+  check();
+  api.register('opportunity', [{key: row.key, permit_number: row.permit_id, jurisdiction: row.issuer,
+    stage: 'PERMITTED', source_url: row.source_url}]);
+  check();
+  for (const work_scope of [null, 'unreviewed', 'constructor', ['new_construction'], {toString: 'bad'}]) {
+    api.register('progress', [{...row, building_subtype: 'single_family', work_scope}]);
+    const facts = new Map(lookup(row.key).facts);
+    assert.equal(facts.get('Building use'), 'Single-family');
+    assert.equal(facts.has('Work scope'), false);
+  }
+});
+
 test('Canyon work scope filters the matching export and preserves official stage in details', async () => {
   const examples = new Map([
     ['BP2023-0982', ['single_family', 'new_construction']],

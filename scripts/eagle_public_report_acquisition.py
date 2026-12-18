@@ -79,15 +79,17 @@ def _at_directory(current, requested, robots):
 
 def _visible_links(page, robots):
     links = set()
+    visible = 0
     for frame in page.frames:
         rows = frame.locator("a[href]").evaluate_all(
             "(els)=>els.filter(e=>e.getClientRects().length).map(e=>[(e.innerText||e.textContent||'').trim(),e.href])"
         )
+        visible += len(rows)
         for label, href in rows:
             label = " ".join(label.split())
             if label and len(label) <= 100 and any(public_href(href, robots, kind) for kind in ("Browse", "DocView")):
                 links.add((label, href))
-    return links
+    return links, visible
 
 
 def _folder_links(links, label, robots):
@@ -98,13 +100,17 @@ def _directory(page, url, phase, guard, robots, ready):
     """Read a normal public directory once, then wait for stable visible links."""
     if not allowed_url(url, robots):
         raise RuntimeError("robots policy prohibits report acquisition")
+    status = None
     if not _at_directory(page.url, url, robots):
-        page.goto(url, wait_until="domcontentloaded", timeout=15000)
+        response = page.goto(url, wait_until="domcontentloaded", timeout=15000)
+        if response is not None and type(response.status) is int and 100 <= response.status <= 599:
+            status = response.status
     links, previous, settled = set(), None, False
     deadline = monotonic() + DIRECTORY_POLLS * DIRECTORY_WAIT_MS / 1000
     for attempt in range(DIRECTORY_POLLS):
         guard()
-        links = _visible_links(page, robots) if _at_directory(page.url, url, robots) else set()
+        at_directory = _at_directory(page.url, url, robots)
+        links, visible = _visible_links(page, robots) if at_directory else (set(), None)
         if links == previous and ready(links):
             settled = True
             break
@@ -115,6 +121,9 @@ def _directory(page, url, phase, guard, robots, ready):
     print(json.dumps({"eagle_discovery": {
         "phase": phase,
         "directory_id": _document_id(url),
+        "http_status": status,
+        "at_directory": at_directory,
+        "visible_anchors": visible,
         "links": len(links),
         "dated_reports": sum(report_date(label) is not None and public_href(href, robots, "DocView")
                              for label, href in links),

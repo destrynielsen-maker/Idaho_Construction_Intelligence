@@ -101,8 +101,44 @@ class EagleDiscoveryTests(unittest.TestCase):
         self.assertEqual(page.visits, [acquisition.PUBLIC_ENTRY, acquisition.FOLDER, REPORTS, YEAR])
         self.assertEqual(len(result), 2)
         self.assertEqual(diagnostic_lines(output.getvalue())[0],
-                         {'phase':'entry', 'directory_id':None, 'links':1, 'dated_reports':0, 'ready':False})
+                         {'phase':'entry', 'directory_id':None, 'links':1, 'dated_reports':0, 'ready':False,
+                          'http_status':None, 'at_directory':True, 'visible_anchors':1})
         self.assertNotIn('Owner information', output.getvalue())
+
+    def test_unavailable_directory_distinguishes_location_and_visible_links_without_another_request(self):
+        from types import SimpleNamespace
+
+        for at_directory, rows, expected in [
+            (True, [], 'expected location, 0 visible anchors'),
+            (True, [('private label', 'https://example.invalid/?private')], 'expected location, 1 visible anchors'),
+            (False, [], 'unexpected location'),
+        ]:
+            with self.subTest(expected=expected):
+                page = _DirectoryPage({acquisition.FOLDER: [rows]})
+                def navigate(url, **options):
+                    page.visits.append(url)
+                    page.url = url if at_directory else WELCOME
+                    return SimpleNamespace(status=200)
+                page.goto = navigate
+                with redirect_stdout(StringIO()) as output, self.assertRaises(acquisition.DirectoryNotReady):
+                    acquisition._follow_folder(page, acquisition.FOLDER, 'building-permits',
+                                               'Building Permit Reports', lambda: None, None)
+                self.assertEqual(page.visits, [acquisition.FOLDER])
+                self.assertNotIn('private', output.getvalue())
+                error = CalledProcessError(1, ['browser'], output=output.getvalue())
+                detail = _acquisition_failure(error)
+                self.assertIn('0 links, 0 dated, waiting, HTTP 200, ' + expected, detail)
+                self.assertNotIn('private', detail)
+
+    def test_invalid_diagnostic_values_never_reach_the_failure_summary(self):
+        for status, location, count in [('private', 'private', 'private'), (True, 1, True), (999, True, -1),
+                                        (99, True, 100001), (200.5, False, 1)]:
+            line = json.dumps({'eagle_discovery': {'phase':'entry', 'directory_id':None, 'links':0,
+                              'dated_reports':0, 'ready':False, 'http_status':status, 'at_directory':location,
+                              'visible_anchors':count}})
+            message = _acquisition_failure(CalledProcessError(1, ['browser'], output=line))
+            self.assertEqual(message, 'public archive browser step did not complete; discovery entry/root: '
+                                      '0 links, 0 dated, waiting')
 
     def test_publisher_policy_and_browser_restriction_stop_before_following_links(self):
         week = ('Building Permit Report - 11-16-2026', document(816425))
