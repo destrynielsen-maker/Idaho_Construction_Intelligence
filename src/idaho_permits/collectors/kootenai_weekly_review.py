@@ -1,4 +1,5 @@
 """Reviewed Kootenai County weekly issues already present in opportunity history."""
+from dataclasses import replace
 from datetime import date, datetime, timedelta
 from hashlib import sha256
 import json
@@ -80,6 +81,101 @@ def verified_issues(archive, saved):
     return issues
 
 
+# The bounded review identified wrapped fields and a missing jobsite. Match
+# exact retained evidence and accept only the original or fully corrected case.
+# These fingerprints avoid copying private owner text into source or test data.
+_REVIEWED_FIELDS = {
+    'RES26-0220': (
+        'c61d65096d0c7707bc32461a12773c43bf4c94b58ef0a1e6373d2e2ea5c61f0e',
+        '56cb3da4ab363c5dbdee4a46165f81887f8d32892bfa5880e801d61be7ad86a4',
+    ),
+    'RES26-0714': (
+        '081ebef1e343ba787d68c2b99c2753c55f8555bc787defcfd4bb78ab7c5e9e86',
+        'dd8c4b44b7fa60d8afd9d79c5df61a572776f74bafda8dff67282e3bb95aae4c',
+    ),
+    'RES26-0870': (
+        'd8df41dedaf9fac25df4dcf85481012d17ff36a19f10bc8b6092c6ad54d2ceab',
+        'ee189974e1dd4fdf3d81e17bab7f8635728e46d266a9ca9bce8fc96d234ec806',
+    ),
+    'RES26-1176': (
+        '58421720b3dae85b468fd6dc88218526827b13bb43523ec95af9eed176e42da3',
+        'cf4e3e2ac7d7e4605286a901520f6c9932eeee7e545ab202b2ba17e2d015b18d',
+    ),
+    'RES26-1463': (
+        '4a9fc42c0d30b824a91b351dd4b267d2db6d63fbbf0c9174954c950ebe137b3c',
+        '6a1a65db1fbd457df2475683fde28e449bed1e6ac6358f377950a4839c53d11a',
+    ),
+}
+_JOB_SITES = {
+    'RES26-0714': '12823 N STRAHORN RD [TEMP]',
+    'RES26-1176': '10806 ( temp) PINT HAYDEN DRIVE',
+    'RES26-0220': '5150( TEMP) S STATELINE ROAD',
+}
+
+
+def _fingerprint(permit):
+    data = [permit.key, permit.source_name, permit.source_url, permit.issued_date, permit.status,
+            permit.project_name, permit.address, permit.owner, permit.contractor, permit.valuation,
+            permit.raw.get('context')]
+    return sha256(json.dumps(data, ensure_ascii=False, separators=(',', ':')).encode()).hexdigest()
+
+
+def _reviewed_fields(archive, saved, ledger):
+    if any(f'ID:KOOTENAI COUNTY:{n}' in ledger.permits for n in HELD):
+        raise ValueError('Excluded County scope entered Permit Progress. Reconcile before publication.')
+    excluded = {x['id']: (doc, x) for doc in archive['reports'] for x in doc['excluded']}
+    updates = {}
+    reviewed = set()
+    for number, (original, corrected) in _REVIEWED_FIELDS.items():
+        doc, case = excluded[number]
+        key = f'ID:KOOTENAI COUNTY:{number}'
+        permit = saved.get(key)
+        if (not permit or permit.key != key or permit.state != 'ID' or permit.jurisdiction != ISSUER
+                or permit.permit_number != number or permit.source_url != doc['url']
+                or permit.stage != 'PERMITTED' or permit.permit_type != 'New Single Family'
+                or not isinstance(permit.raw, dict)):
+            raise ValueError(f'County opportunity identity changed since review: {number}')
+        observed = _fingerprint(permit)
+        reviewed.add(observed == corrected)
+        raw = dict(record_type='RESIDENTIAL BUILDING', subtype='NEW ONE FAMILY',
+                   status='Issued', context=permit.raw.get('context'))
+        provenance = dict(pdf_sha256=doc['sha256'], page=case['page'],
+                          issue_page=2 if number == 'RES26-0714' else case['page'],
+                          review_scope='Existing opportunity fields only', exclusion=case['reason'])
+        if observed == corrected:
+            raw['weekly_field_review'] = provenance
+        if observed not in {original, corrected} or raw != permit.raw:
+            raise ValueError(f'County opportunity changed since its weekly review: {number}')
+        if number in _JOB_SITES:
+            item = replace(permit, address=_JOB_SITES[number])
+        elif number == 'RES26-0870':
+            # Lower contractor line wraps inside the role column, page 1.
+            firm = permit.contractor if observed == corrected else permit.contractor + ' CONSTRUCTION'
+            item = replace(permit, contractor=firm)
+        elif number == 'RES26-1463':
+            # Item 3580, p. 3. No jobsite printed. The fee was read as
+            # valuation, the valuation as owner, and owner text as address.
+            item = replace(permit, address='', owner=None, valuation=580771.78)
+        else:
+            raise ValueError('Unsupported County opportunity correction')
+        if _fingerprint(item) != corrected:
+            raise ValueError(f'Unexpected corrected County opportunity: {number}')
+        updates[key] = replace(item, raw={**item.raw, 'weekly_field_review': provenance})
+    if len(reviewed) != 1:
+        raise ValueError('Partial County review requires reconciliation')
+    return updates
+
+
+def public_opportunity(permit):
+    # Preserve the source context in the historic model. Do not reproduce
+    # the displaced owner text as public detail or a project title.
+    if (permit.key == 'ID:KOOTENAI COUNTY:RES26-1463'
+            and 'weekly_field_review' in permit.raw):
+        return replace(permit, raw={k: v for k, v in permit.raw.items() if k != 'context'},
+                       project_name=permit.project_name.split('|', 1)[0].strip())
+    return permit
+
+
 def apply_weekly_review(root, saved, ledger, now):
     path = root / ARCHIVE
     if not path.exists():
@@ -92,6 +188,7 @@ def apply_weekly_review(root, saved, ledger, now):
     if datetime.fromisoformat(now) < stamp:
         return None
     issues = verified_issues(archive, saved)
+    updates = _reviewed_fields(archive, saved, ledger)
     latest = max(row['issue_date'] for row in issues.values())
     additions = []
     for key, row in issues.items():
@@ -102,6 +199,7 @@ def apply_weekly_review(root, saved, ledger, now):
             raise ValueError('Conflicting Kootenai County issue in Permit Progress')
     if additions:
         ledger.observe(SOURCE, INDEX, additions, stamp.isoformat(), latest_official_record_date=latest)
+    saved.update(updates)
     return dict(source=SOURCE, source_url=INDEX, status='manual', manual_review_at=stamp.isoformat(),
                 last_attempt_at=stamp.isoformat(), latest_issued_date=latest, records_seen=96, qualifying_records=0,
                 progress_retained_records=sum(ledger.permits[k]['source_name'] == SOURCE for k in issues),

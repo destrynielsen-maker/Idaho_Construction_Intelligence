@@ -20,9 +20,7 @@ from idaho_permits.storage import load_permits
 from verify_moscow_reports import ROOT, feeds, permits
 
 
-def verify():
-    archive = json.loads((ROOT / ARCHIVE).read_bytes())
-    expected = verified_issues(archive, load_permits(ROOT / 'data/permits.json'))
+def checked_documents(archive):
     for doc in archive['reports']:
         blob = monthly_reports._get(doc['url'], limit=5_000_000)
         assert sha256(blob).hexdigest() == doc['sha256'], doc['url']
@@ -35,7 +33,15 @@ def verify():
             assert number in pages[case['page']-1], number
             assert re.search(rf'\b0?{day.month}/0?{day.day}/{day.year}\b', pages[case['issue_page']-1]), number
             assert 'Issued' in pages[case['status_page']-1], number
+        yield doc, pdf
         sleep(0.6)
+
+
+def verify():
+    archive = json.loads((ROOT / ARCHIVE).read_bytes())
+    expected = verified_issues(archive, load_permits(ROOT / 'data/permits.json'))
+    for _ in checked_documents(archive):
+        pass
     with TemporaryDirectory() as tmp, patch.object(pipeline, 'COLLECTORS', []):
         root = Path(tmp)
         (root / 'data').mkdir()

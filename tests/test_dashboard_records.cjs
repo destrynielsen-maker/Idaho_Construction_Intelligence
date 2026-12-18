@@ -369,3 +369,32 @@ test('monthly City reports do not backfill a withheld contractor with a mixed co
   assert.equal(model.projectLedgerRecord({...p,progress_evidence_version:null,named_parties:[]},candidate).contractor,
     'Unverified contact');
 });
+
+if (process.env.REVIEWED_COUNTY_DATA) {
+  test('reviewed opportunities match detail, mobile rows and filtered CSV', async () => {
+    const data = JSON.parse(fs.readFileSync(process.env.REVIEWED_COUNTY_DATA));
+    const fetcher = async url => ({ok: true, json: async () =>
+      url.startsWith('data/permits.json') ? data : fixture(url)});
+    const {context, element} = runner({withDetails: true, fetcher});
+    await context.boot();
+    choose(element, 'record-view', 'opportunities');
+    const corrected = data.permits.filter(p => p.raw?.weekly_field_review);
+    assert.equal(corrected.length, 5);
+    for (const p of corrected) {
+      element('search').value = p.permit_number;
+      element('search').events.input();
+      const row = exported(context).find(r => r.key === p.key);
+      assert.ok(row && row.verified_issue_date === p.issued_date && row.source_url === p.source_url);
+      assert.ok(row.site_address === p.address && row.project_name === p.project_name);
+      assert.ok(row.reported_contractor === (p.contractor || '') && Number(row.valuation) === p.valuation);
+      const html = element('rows').innerHTML;
+      assert.ok(html.includes(p.permit_number) && html.includes('data-label="Reported builder"'));
+      if (p.address) assert.ok(html.includes(p.address));
+      const detail = context.window.IdahoPermitDetails.details(p.key).collectedRecord.construction_opportunity;
+      assert.ok(detail.address === p.address && detail.contractor === p.contractor && detail.valuation === p.valuation);
+      if (p.permit_number === 'RES26-1463') {
+        assert.ok(!row.site_address && !detail.owner && !detail.raw.context && !row.project_name.includes('|'));
+      }
+    }
+  });
+}
