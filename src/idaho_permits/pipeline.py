@@ -34,7 +34,7 @@ from .collectors.jerome import JeromePermitCollector
 from .collectors.kootenai_county import KootenaiCountyCollector
 from .collectors.kootenai_daily import SOURCE as KOOTENAI_DAILY, KootenaiDailyCollector
 from .collectors.kootenai_history import SOURCE as KOOTENAI_HISTORY, apply_reviewed_history
-from .collectors.kootenai_weekly_review import apply_weekly_review
+from .collectors.kootenai_weekly_review import apply_weekly_review, public_opportunity
 from .collectors.kootenai_reviewed import ISSUER as KOOTENAI, SOURCE as KOOTENAI_REVIEWED, apply_reviewed_kootenai
 from .collectors.mccall import ISSUER as MCCALL, SOURCE as MCCALL_SOURCE, McCallPlanningCollector
 from .collectors.meridian_gis import COLLECTOR as MERIDIAN_GIS_COLLECTOR, SOURCE as MERIDIAN_GIS_SOURCE, MeridianGISCollector
@@ -349,10 +349,11 @@ def run(root: Path):
     _verify_progress_history(previous_progress, progress.permits)
     reporting = reporting_report(statuses,observations,permits,original_ids,previous,now)
     save_permits(store,permits,now)
-    write_public_data(root/'public',permits,statuses,now,reporting)
+    published = [public_opportunity(item) for item in permits]
+    write_public_data(root/'public',published,statuses,now,reporting)
     enrich_building_fields(progress, permits)
     progress.save(progress_store, root/'public'/'data'/'permit-progress.json')
     write_progress_exports(root/'public', progress, statuses, reporting, now)
-    write_all_feeds(root/'public'/'feeds', permits, _site_base_url(), progress=progress.permits,
+    write_all_feeds(root/'public'/'feeds', published, _site_base_url(), progress=progress.permits,
                     publication_path=root/'data'/'rss-publications.json', generated_at=now)
     return {'generated_at':now,'total_collected_this_run':total,'total_stored':len(permits),'qualifying_stored':sum(p.qualifies for p in permits),'sources':statuses}
