@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T03:56:49+00:00",
+  "generated_at": "2026-12-18T05:01:48+00:00",
   "issuer": "Meridian",
   "issue_date_start": "2026-09-19",
   "issue_date_end": "2026-12-17",
@@ -199,7 +199,7 @@
         }
       },
       "building_subtype": null,
-      "work_scope": null
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:MERIDIAN:C-NEW-2026-0051",
@@ -292,7 +292,7 @@
         }
       },
       "building_subtype": null,
-      "work_scope": null
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:MERIDIAN:C-SHELL-2026-0023",
@@ -4175,7 +4175,7 @@
         }
       },
       "building_subtype": null,
-      "work_scope": null
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-0947",
@@ -5147,7 +5147,7 @@
         }
       },
       "building_subtype": null,
-      "work_scope": null
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-0992",
@@ -5176,7 +5176,7 @@
         }
       },
       "building_subtype": null,
-      "work_scope": null
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-0994",
@@ -5246,7 +5246,7 @@
         }
       },
       "building_subtype": null,
-      "work_scope": null
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-0997",
@@ -5316,7 +5316,7 @@
         }
       },
       "building_subtype": null,
-      "work_scope": null
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-0999",
@@ -5345,7 +5345,7 @@
         }
       },
       "building_subtype": null,
-      "work_scope": null
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-1000",
@@ -5397,7 +5397,7 @@
         }
       },
       "building_subtype": null,
-      "work_scope": null
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-1003",
@@ -5467,7 +5467,7 @@
         }
       },
       "building_subtype": null,
-      "work_scope": null
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-1006",
@@ -5496,7 +5496,7 @@
         }
       },
       "building_subtype": null,
-      "work_scope": null
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-1013",
@@ -5525,7 +5525,7 @@
         }
       },
       "building_subtype": null,
-      "work_scope": null
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-1014",
@@ -5636,7 +5636,7 @@
         }
       },
       "building_subtype": null,
-      "work_scope": null
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-1017",
@@ -5665,7 +5665,7 @@
         }
       },
       "building_subtype": null,
-      "work_scope": null
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-1018",
@@ -5694,7 +5694,7 @@
         }
       },
       "building_subtype": null,
-      "work_scope": null
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-1019",
@@ -5723,7 +5723,7 @@
         }
       },
       "building_subtype": null,
-      "work_scope": null
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-1021",
@@ -5752,7 +5752,7 @@
         }
       },
       "building_subtype": null,
-      "work_scope": null
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-1022",
@@ -5781,7 +5781,7 @@
         }
       },
       "building_subtype": null,
-      "work_scope": null
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-1023",
@@ -5810,7 +5810,7 @@
         }
       },
       "building_subtype": null,
-      "work_scope": null
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-1024",
@@ -5839,7 +5839,7 @@
         }
       },
       "building_subtype": null,
-      "work_scope": null
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-1025",
@@ -5868,7 +5868,7 @@
         }
       },
       "building_subtype": null,
-      "work_scope": null
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-1026",
@@ -5897,7 +5897,7 @@
         }
       },
       "building_subtype": null,
-      "work_scope": null
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-1027",
@@ -5926,7 +5926,7 @@
         }
       },
       "building_subtype": null,
-      "work_scope": null
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-1028",
@@ -5955,7 +5955,7 @@
         }
       },
       "building_subtype": null,
-      "work_scope": null
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-1029",
@@ -5984,7 +5984,7 @@
         }
       },
       "building_subtype": null,
-      "work_scope": null
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-1030",
@@ -6013,7 +6013,7 @@
         }
       },
       "building_subtype": null,
-      "work_scope": null
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-1031",
@@ -6042,7 +6042,7 @@
         }
       },
       "building_subtype": null,
-      "work_scope": null
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-1032",
@@ -6071,7 +6071,7 @@
         }
       },
       "building_subtype": null,
-      "work_scope": null
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-1033",
@@ -6100,7 +6100,7 @@
         }
       },
       "building_subtype": null,
-      "work_scope": null
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-1035",
@@ -6129,7 +6129,7 @@
         }
       },
       "building_subtype": null,
-      "work_scope": null
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-1036",
@@ -6158,7 +6158,7 @@
         }
       },
       "building_subtype": null,
-      "work_scope": null
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-1037",
@@ -6187,7 +6187,7 @@
         }
       },
       "building_subtype": null,
-      "work_scope": null
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-1042",
@@ -6216,7 +6216,7 @@
         }
       },
       "building_subtype": null,
-      "work_scope": null
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-1043",
@@ -6245,7 +6245,7 @@
         }
       },
       "building_subtype": null,
-      "work_scope": null
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-1044",
@@ -6274,7 +6274,7 @@
         }
       },
       "building_subtype": null,
-      "work_scope": null
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-1045",
@@ -6303,7 +6303,7 @@
         }
       },
       "building_subtype": null,
-      "work_scope": null
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-1046",
@@ -6332,7 +6332,7 @@
         }
       },
       "building_subtype": null,
-      "work_scope": null
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-1047",
@@ -6361,7 +6361,7 @@
         }
       },
       "building_subtype": null,
-      "work_scope": null
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-1050",
@@ -6390,7 +6390,7 @@
         }
       },
       "building_subtype": null,
-      "work_scope": null
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-1051",
@@ -6419,7 +6419,7 @@
         }
       },
       "building_subtype": null,
-      "work_scope": null
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-1052",
@@ -6448,7 +6448,7 @@
         }
       },
       "building_subtype": null,
-      "work_scope": null
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-1053",
@@ -6477,7 +6477,7 @@
         }
       },
       "building_subtype": null,
-      "work_scope": null
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-1054",
@@ -6506,7 +6506,7 @@
         }
       },
       "building_subtype": null,
-      "work_scope": null
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-1055",
@@ -6535,7 +6535,7 @@
         }
       },
       "building_subtype": null,
-      "work_scope": null
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-1056",
@@ -6564,7 +6564,7 @@
         }
       },
       "building_subtype": null,
-      "work_scope": null
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-1057",
@@ -6593,7 +6593,7 @@
         }
       },
       "building_subtype": null,
-      "work_scope": null
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-1058",
@@ -6622,7 +6622,7 @@
         }
       },
       "building_subtype": null,
-      "work_scope": null
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-1059",
@@ -6651,7 +6651,7 @@
         }
       },
       "building_subtype": null,
-      "work_scope": null
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-1060",
@@ -6680,7 +6680,7 @@
         }
       },
       "building_subtype": null,
-      "work_scope": null
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-1061",
@@ -6709,7 +6709,7 @@
         }
       },
       "building_subtype": null,
-      "work_scope": null
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-1062",
@@ -6738,7 +6738,7 @@
         }
       },
       "building_subtype": null,
-      "work_scope": null
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-1063",
@@ -6767,7 +6767,7 @@
         }
       },
       "building_subtype": null,
-      "work_scope": null
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-1064",
@@ -6796,7 +6796,7 @@
         }
       },
       "building_subtype": null,
-      "work_scope": null
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-1065",
@@ -6825,7 +6825,7 @@
         }
       },
       "building_subtype": null,
-      "work_scope": null
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-1066",
@@ -6854,7 +6854,7 @@
         }
       },
       "building_subtype": null,
-      "work_scope": null
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-1067",
@@ -6883,7 +6883,7 @@
         }
       },
       "building_subtype": null,
-      "work_scope": null
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-1068",
@@ -6912,7 +6912,7 @@
         }
       },
       "building_subtype": null,
-      "work_scope": null
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-1069",
@@ -6941,7 +6941,7 @@
         }
       },
       "building_subtype": null,
-      "work_scope": null
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-1070",
@@ -6970,7 +6970,7 @@
         }
       },
       "building_subtype": null,
-      "work_scope": null
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-1071",
@@ -6999,7 +6999,7 @@
         }
       },
       "building_subtype": null,
-      "work_scope": null
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-1072",
@@ -7028,7 +7028,7 @@
         }
       },
       "building_subtype": null,
-      "work_scope": null
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-1073",
@@ -7057,7 +7057,7 @@
         }
       },
       "building_subtype": null,
-      "work_scope": null
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-1074",
@@ -7086,7 +7086,7 @@
         }
       },
       "building_subtype": null,
-      "work_scope": null
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-1075",
@@ -7115,7 +7115,7 @@
         }
       },
       "building_subtype": null,
-      "work_scope": null
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-1076",
@@ -7144,7 +7144,7 @@
         }
       },
       "building_subtype": null,
-      "work_scope": null
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-1077",
@@ -7173,7 +7173,7 @@
         }
       },
       "building_subtype": null,
-      "work_scope": null
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-1078",
@@ -7202,7 +7202,7 @@
         }
       },
       "building_subtype": null,
-      "work_scope": null
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-1079",
@@ -7231,7 +7231,7 @@
         }
       },
       "building_subtype": null,
-      "work_scope": null
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-1091",
@@ -7260,7 +7260,7 @@
         }
       },
       "building_subtype": null,
-      "work_scope": null
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:MERIDIAN:R-NEW-2026-1092",
@@ -7289,7 +7289,7 @@
         }
       },
       "building_subtype": null,
-      "work_scope": null
+      "work_scope": "new_construction"
     },
     {
       "key": "ID:MERIDIAN:R-PATIO-2026-0116",
