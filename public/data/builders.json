@@ -200,8 +200,8 @@
   {
     "contractor": "DAUM CONSTRUCTION",
     "count": 5,
-    "score_total": 195,
-    "valuation_total": 2606878.3
+    "score_total": 200,
+    "valuation_total": 3178793.53
   },
   {
     "contractor": "PERRYMAN CONSTRUCTION MANAGEMENT INC",
@@ -1704,12 +1704,6 @@
     "valuation_total": 321893.16
   },
   {
-    "contractor": "CHENEY FOUR LAKES",
-    "count": 1,
-    "score_total": 20,
-    "valuation_total": 271614.63
-  },
-  {
     "contractor": "MACHADO CONSTRUCTION LLC",
     "count": 1,
     "score_total": 20,
@@ -2602,5 +2596,11 @@
     "count": 1,
     "score_total": 20,
     "valuation_total": 0
+  },
+  {
+    "contractor": "CHENEY FOUR LAKES CONSTRUCTION",
+    "count": 1,
+    "score_total": 20,
+    "valuation_total": 271614.63
   }
 ]
