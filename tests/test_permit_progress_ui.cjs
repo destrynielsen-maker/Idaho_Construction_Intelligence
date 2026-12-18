@@ -368,6 +368,127 @@ test('source health dates use exact issuer and source when two Nampa classes sha
 });
 
 
+test('Coeur d’Alene keeps the failed report, discovery filings and manual issues separate', () => {
+  const { context } = runtime();
+  vm.runInContext("Date.now=()=>Date.parse('2026-12-18T03:10:00Z')",context);
+  const city = "Coeur d'Alene";
+  const generated_at = '2026-12-18T02:40:11+00:00', reviewed = '2026-12-16T21:46:42-08:00';
+  const report = 'https://building.cdaid.org/Reports/IssuedPermits';
+  const index = 'https://map.kcgov.us/arcgis/rest/services/Assessor_Layers/MapServer/19';
+  const cases = city + ' individual issued dwelling cases', archive = city + ' reviewed historical building cases';
+  const snapshot = {
+    generated_at,
+    collector_status: [
+      {source: city, source_url: report, status: 'error', records_seen: 0},
+      {source: cases, source_url: index, status: 'degraded', progress_issuer: city, progress_source_name: cases,
+        progress_only: true, progress_retained_records: 12, records_seen: 0,
+        progress_complete: true, progress_success_at: '2026-12-18T02:59:53+00:00'},
+      {source: archive, source_url: report, status: 'manual', progress_issuer: city, progress_source_name: archive,
+        progress_only: true, progress_retained_records: 23, records_seen: 23, manual_review_at: reviewed, latest_issued_date: '2026-09-25'},
+    ],
+    reporting_v1: {schema_version: 1, generated_at, sources: [
+      {id: 'coeur-dalene', label: 'Coeur d’Alene', mode: 'automatic', collection_outcome: 'error',
+        last_attempt_at: generated_at, latest_date_kind: 'issued', latest_authoritative_date: '2026-12-17',
+        date_provenance: 'prior_success', retained_records: 391, observed_records: null},
+      {id: 'coeur-dalene-issued-cases', label: cases, mode: 'automatic', collection_outcome: 'unknown',
+        last_attempt_at: generated_at, last_success_at: '2026-12-18T02:59:53+00:00',
+        latest_date_kind: 'issued', latest_authoritative_date: '2026-10-09',
+        retained_records: 12, observed_records: 0},
+      {id: 'coeur-dalene-reviewed-cases', label: archive, mode: 'manual', collection_outcome: 'manual_only',
+        last_attempt_at: reviewed, last_success_at: reviewed, latest_date_kind: 'issued',
+        latest_authoritative_date: '2026-09-25', retained_records: 23, observed_records: 23},
+    ]},
+    source_health: [
+      {source_name: city + ' Issued Permits', source_url: report, status: 'failed',
+        last_attempt_at: generated_at, last_successful_refresh: '2026-12-17T18:37:10+00:00',
+        latest_official_record_date: '2026-12-17', latest_qualifying_issued_permit_date: '2026-12-17'},
+      {source_name: cases, source_url: index, status: 'partial',
+        last_attempt_at: generated_at, last_successful_refresh: '2026-12-18T02:59:53+00:00',
+        latest_official_record_date: '2026-11-30', latest_qualifying_issued_permit_date: '2026-10-09'},
+      {source_name: archive, source_url: report, status: 'manual', last_attempt_at: reviewed,
+        last_successful_refresh: null, latest_official_record_date: '2026-09-25', latest_qualifying_issued_permit_date: '2026-09-25'},
+    ].map(row => ({...row, state: 'ID', issuer: city, record_kind: 'building_permit'})),
+  };
+  const cards = data => context.sourceCardData(data).slice(0,3).map(card => context.sourceCard(card,data));
+  const [bulk, partial, manual] = cards(snapshot);
+  assert.match(bulk,/Issue date age<\/dt><dd>0 days at snapshot \(MT\)/);
+  const invalid=structuredClone(snapshot);
+  invalid.collector_status[0].progress_error='Conflicting issue dates';
+  invalid.collector_status[0].status='ok';
+  assert.match(cards(invalid)[0],/Collection failed/);
+  assert.doesNotMatch(cards(invalid)[0],/2026-/);
+  const incomplete=structuredClone(snapshot);
+  incomplete.collector_status[1].progress_complete=false;
+  delete incomplete.collector_status[1].progress_success_at;
+  incomplete.reporting_v1.sources[1].observed_records=null;
+  incomplete.source_health[1].last_successful_refresh='2026-12-17T12:00:00+00:00';
+  assert.match(cards(incomplete)[1],/Partial collection/);
+  assert.match(cards(incomplete)[1],/New City issues verified this attempt<\/dt><dd>Unknown/);
+  const recovered=structuredClone(snapshot);
+  Object.assign(recovered.collector_status[0],{status:'ok',progress_complete:true,progress_issuer:city,progress_source_name:city+' Issued Permits'});
+  Object.assign(recovered.reporting_v1.sources[0],{collection_outcome:'success',observed_records:51,date_provenance:'current_report'});
+  Object.assign(recovered.source_health[0],{status:'successful',last_successful_refresh:'2026-12-18T02:56:00+00:00'});
+  assert.match(cards(recovered)[0],/Collection succeeded/);
+  recovered.source_health[0].last_successful_refresh='2099-01-01T00:00:00Z';
+  assert.match(cards(recovered)[0],/Collection unverified/);
+  assert.match(bulk, /Collection failed/);
+  assert.match(bulk, /Latest qualifying permit issue date<\/dt><dd>2026-12-17/);
+  assert.ok(bulk.includes('Last successful refresh</dt><dd>'+context.safeTimestamp(snapshot.source_health[0].last_successful_refresh)));
+  assert.match(bulk, /Observed this attempt<\/dt><dd>Not collected/);
+  assert.doesNotMatch(bulk, /2026-09-25|2026-10-09|2026-11-30/);
+  assert.match(partial, /Partial collection/);
+  assert.match(partial, /Latest source date \(includes discovery\)<\/dt><dd>2026-11-30/);
+  assert.match(partial, /Latest qualifying permit issue date<\/dt><dd>2026-10-09/);
+  assert.match(partial, /New City issues verified this attempt<\/dt><dd>0/);
+  assert.match(partial, /Retained historical records<\/dt><dd>12/);
+  assert.match(manual, /Manual review only/);
+  assert.ok(manual.includes('Last manual review</dt><dd>'+context.safeTimestamp(reviewed)));
+  assert.match(manual, /Reviewed archive rows<\/dt><dd>23/);
+  assert.match(manual, /Latest qualifying permit issue date<\/dt><dd>2026-09-25/);
+  assert.doesNotMatch(manual, /Last successful|2026-12-17/);
+
+  for (const [i, change] of [
+    [0, s => s.source_health.shift()], [0, s => s.source_health.push({...s.source_health[0]})],
+    [0, s => s.collector_status[0].progress_source_name = archive],
+    [0, s => s.source_health[0].issuer = 'Other'], [0, s => s.source_health[0].state = 'WA'],
+    [0, s => s.source_health[0].record_kind = 'planning'], [1, s => s.collector_status[1].source_url = report],
+    [1, s => s.source_health[1].latest_qualifying_issued_permit_date = '2026-11-31'],
+    [1, s => s.source_health[1].last_successful_refresh = '2099-12-18T03:00:00Z'],
+    [1, s => s.collector_status[1].progress_success_at = null],
+    [1, s => s.reporting_v1.generated_at = reviewed], [2, s => s.reporting_v1.sources[2].mode = 'automatic'],
+    [2, s => s.reporting_v1.sources.push({...s.reporting_v1.sources[2]})],
+  ]) {
+    const copy = structuredClone(snapshot);
+    change(copy);
+    const html = cards(copy)[i];
+    assert.match(html, i===0 ? /Collection failed/ : /Collection unverified/);
+    assert.doesNotMatch(html, /2026-|Collection succeeded|Manual review only/);
+  }
+});
+
+test('manually reviewed issues stay out of configured automatic checks, even with a mismatched snapshot', () => {
+  const {context}=runtime();
+  const generated_at='2026-12-17T04:10:00Z', reviewed='2026-12-10T04:00:00Z';
+  for(const [source,id] of [
+    ['Caldwell City reviewed building reports','caldwell-reviewed-issues'],
+    ['Kootenai County iMS reviewed issued dwellings','kootenai-reviewed-issued'],
+    ['Kootenai County iMS reviewed historical issues','kootenai-history-issued'],
+    ['Kootenai County reviewed weekly issues','kootenai-weekly-reviewed'],
+    ['Nampa reviewed November commercial permits','nampa-reviewed-commercial-issues'],
+    ['Nampa reviewed November new detached homes','nampa-reviewed-residential-issues'],
+  ]){
+    const row={id,mode:'manual',collection_outcome:'manual_only',observed_records:2,last_attempt_at:reviewed,last_success_at:reviewed};
+    const data={generated_at,collector_status:[{source,status:'manual',records_seen:2,manual_review_at:reviewed}],
+      reporting_v1:{schema_version:1,generated_at,sources:[row]}};
+    const read=()=>context.sourceCardData(data)[0];
+    assert.equal(read().mode,'manual');
+    assert.match(context.sourceCard(read(),data),/Manual review only/);
+    data.reporting_v1.generated_at=reviewed;
+    assert.equal(read().mode,'manual');
+    assert.match(context.sourceCard(read(),data),/Collection unverified/);
+  }
+});
+
 test('jobsite geography uses explicit fields and verified single-county collection scope', () => {
   const location = runtime().context.getJobsiteGeography;
   const find = row => ({...location(row)});
