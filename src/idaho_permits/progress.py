@@ -473,6 +473,7 @@ class PermitProgress:
     def __init__(self):
         self.permits = {}
         self.sources = {}
+        self.saved_new_construction = set()
 
     @classmethod
     def load(cls, path):
@@ -491,6 +492,12 @@ class PermitProgress:
             key = row['key']
             if key != record.get('key') or key in ledger.permits or not isinstance(record.get('changes'), list):
                 raise ValueError('Invalid or duplicate permit progress ledger identity')
+            # A prior publication is only a retention prerequisite. Recheck
+            # the exact GIS evidence after all current observations.
+            if (record.get('work_scope') == 'new_construction' and row.get('address')
+                    and row['issuer'] in {'Meridian', 'Idaho Falls'}
+                    and row.get('field_evidence', {}).get('address', {}).get('basis') == 'source_reported'):
+                ledger.saved_new_construction.add(key)
             name = record.get('source_name')
             first = record.get('first_observed_at')
             if first and _timestamp(first) > stamp:
