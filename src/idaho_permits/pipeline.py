@@ -68,6 +68,7 @@ from .dashboard import write_public_data
 from .feeds import write_all_feeds
 from .nampa_case_details import enrich_reviewed_nampa_cases
 from .permit_facts import enrich_building_fields
+from .gis_scope import SOURCES as GIS_SCOPES, apply_reviewed_scopes
 from .progress import DATE_FIELDS, PermitProgress
 from .progress_exports import write_progress_exports
 from .reporting import SOURCES, prior_status, reporting_report
@@ -177,6 +178,7 @@ def run(root: Path):
     progress_store = root/'data'/'permit-progress.json'
     progress = PermitProgress.load(progress_store)
     previous_progress = dict(progress.permits)
+    gis_batches = []
     for c in COLLECTORS:
         progress_only = getattr(c, 'progress_only', False) is True
         progress_kind = getattr(c, 'progress_kind', 'application')
@@ -290,6 +292,8 @@ def run(root: Path):
                         status['status'] = 'error'
                         status['note'] = status['progress_error']
                 else:
+                    if c.name in GIS_SCOPES and r.source == c.name and r.status == 'ok' and r.progress_complete:
+                        gis_batches.append((r, progress_rows, observed_at))
                     if nampa_empty:
                         status['progress_success_at'] = observed_at
                     if progress_only:
@@ -352,6 +356,7 @@ def run(root: Path):
     published = [public_opportunity(item) for item in permits]
     write_public_data(root/'public',published,statuses,now,reporting)
     enrich_building_fields(progress, permits)
+    apply_reviewed_scopes(progress, permits, gis_batches, now)
     progress.save(progress_store, root/'public'/'data'/'permit-progress.json')
     write_progress_exports(root/'public', progress, statuses, reporting, now)
     write_all_feeds(root/'public'/'feeds', published, _site_base_url(), progress=progress.permits,
