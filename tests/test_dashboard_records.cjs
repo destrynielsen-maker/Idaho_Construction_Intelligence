@@ -206,12 +206,12 @@ test('later opportunity data refreshes already visible progress links without ch
   assert.match(element('progress-building-rows').innerHTML, /portal\.iworq\.net\/EAGLE\/permit\/600\/29732469/);
 });
 
-function detailsRuntime() {
+function detailsRuntime(onDisplay = () => {}) {
   let lookup;
   const window = {IdahoDashboardRecords: model, PermitUI: {
     safeExternalUrl(value) {try {const u = new URL(value); return /^https?:$/.test(u.protocol) && !u.username && !u.password && ![...u.searchParams.keys()].some(k => /token|signature/i.test(k)) ? u.href : null;} catch {return null;}},
     detailHref: key => '#permit/' + encodeURIComponent(key),
-    installDetails(callback) {lookup = callback; return () => {};}
+    installDetails(callback) {lookup = callback; onDisplay(lookup); return () => onDisplay(lookup);}
   }};
   vm.runInNewContext(fs.readFileSync(path.join(root, 'public/assets/idaho-permit-details.js'), 'utf8'), {window, URL, URLSearchParams});
   return {api: window.IdahoPermitDetails, lookup: key => lookup(key)};
@@ -472,4 +472,32 @@ test('Cityworks verification requires exact source, case, type, original issuanc
   const missing=runner({fetcher});
   await missing.context.boot();
   assert.equal(missing.context.evidence(p),'unverified');
+  const malformed=runner({fetcher:async url=>({ok:true,json:async()=>url.startsWith('data/permits.json')
+    ? {...payload,generated_at:123} : fixture(url)})});
+  await malformed.context.boot();
+  assert.equal(malformed.context.evidence(p),'unverified');
+});
+
+test('deep-linked Cityworks details refresh during registration in either snapshot order',async()=>{
+  const key='ID:IDAHO FALLS:COM26-00002';
+  for(const second of ['data/permit-progress.json','data/permits.json']){
+    const seen=[];
+    let release;
+    const gate=new Promise(resolve=>{release=resolve;});
+    const {context}=runner({fetcher:async url=>{
+      if(url.startsWith(second))await gate;
+      return {ok:true,json:async()=>fixture(url)};
+    }});
+    context.window.IdahoPermitDetails=detailsRuntime(read=>{
+      seen.push(Object.fromEntries(read(key).facts)['Listing date evidence']);
+    }).api;
+    const pending=context.boot();
+    await new Promise(resolve=>setImmediate(resolve));
+    assert.equal(seen.length,1);
+    assert.notEqual(seen[0],'issued');
+    release();
+    await pending;
+    assert.equal(seen.length,2);
+    assert.equal(seen[1],'issued');
+  }
 });
