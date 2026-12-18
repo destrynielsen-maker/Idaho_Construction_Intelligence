@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T12:22:55+00:00",
+  "generated_at": "2026-12-18T18:21:19+00:00",
   "issuer": "Coeur d'Alene",
   "issue_date_start": "2026-09-20",
   "issue_date_end": "2026-12-18",
@@ -2832,6 +2832,40 @@
       "work_scope": null
     },
     {
+      "key": "ID:COEUR D'ALENE:153879-B",
+      "state": "ID",
+      "issuer": "Coeur d'Alene",
+      "permit_id": "153879-B",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-17",
+      "project_name": null,
+      "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+      "named_parties": [],
+      "address": "2003 Kootenai Health WY",
+      "units": null,
+      "valuation": 280000.0,
+      "county": "Kootenai",
+      "city": "Coeur d'Alene",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+      "field_evidence": {
+        "address": {
+          "source_name": "Coeur d'Alene Issued Permits",
+          "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Coeur d'Alene Issued Permits",
+          "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
+    },
+    {
       "key": "ID:COEUR D'ALENE:153886-B",
       "state": "ID",
       "issuer": "Coeur d'Alene",
@@ -3084,6 +3118,74 @@
       "address": "4408 N MEADOW RANCH AVE",
       "units": null,
       "valuation": 8400.0,
+      "county": "Kootenai",
+      "city": "Coeur d'Alene",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+      "field_evidence": {
+        "address": {
+          "source_name": "Coeur d'Alene Issued Permits",
+          "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Coeur d'Alene Issued Permits",
+          "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
+    },
+    {
+      "key": "ID:COEUR D'ALENE:154010-B",
+      "state": "ID",
+      "issuer": "Coeur d'Alene",
+      "permit_id": "154010-B",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-17",
+      "project_name": null,
+      "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+      "named_parties": [],
+      "address": "1305 N GOVERNMENT WY",
+      "units": null,
+      "valuation": 8000.0,
+      "county": "Kootenai",
+      "city": "Coeur d'Alene",
+      "jobsite_area": "municipal",
+      "geography_source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+      "field_evidence": {
+        "address": {
+          "source_name": "Coeur d'Alene Issued Permits",
+          "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+          "basis": "source_reported"
+        },
+        "valuation": {
+          "source_name": "Coeur d'Alene Issued Permits",
+          "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": null,
+      "work_scope": null
+    },
+    {
+      "key": "ID:COEUR D'ALENE:154016-B",
+      "state": "ID",
+      "issuer": "Coeur d'Alene",
+      "permit_id": "154016-B",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-18",
+      "project_name": null,
+      "source_url": "https://building.cdaid.org/Reports/IssuedPermits",
+      "named_parties": [],
+      "address": "728 N A ST",
+      "units": null,
+      "valuation": 1814.19,
       "county": "Kootenai",
       "city": "Coeur d'Alene",
       "jobsite_area": "municipal",

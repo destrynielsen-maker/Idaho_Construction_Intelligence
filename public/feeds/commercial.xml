@@ -7,7 +7,7 @@
     <atom:link href="https://destrynielsen-maker.github.io/Idaho_Construction_Intelligence/feeds/commercial.xml" rel="self"/>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Fri, 18 Dec 2026 12:42:31 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 18:42:04 +0000</lastBuildDate>
     <item>
       <title>[30] Idaho Falls: Com New Construction Permit — 1757 Pickering St</title>
       <link>https://app04.cityworksonline.com/CLIENT_IdahoFallsID/gis/1/1/rest/services/qe/FeatureServer/52/query?where=CaseNumber+%3D+%27COM26-00111%27&amp;outFields=CaObjectId%2CCaseNumber%2CCaseGroup%2CCaseTypeDesc%2CCaseStatus%2CIsIssued%2CDateIssued%2CDateAccepted%2CBusCaseDesc%2CCaseName%2CProjectDesc%2CLocation&amp;returnGeometry=false&amp;f=pjson</link>
@@ -16,7 +16,8 @@
       <pubDate>Fri, 18 Dec 2026 00:34:55 +0000</pubDate>
     </item>
     <item>
-      <title>[35] Canyon County: NEW ENG STEEL FABRICATED BUILDING 82,600 SQ FT — 18541 LURRE LN, Caldwell   836070000</title>
+      <title>[35] Canyon County: NEW COMMERCIAL ENG. STEEL FABRICATED BUILDING&#13;
+**Not to be issued until unpermitted structure remedied** — 18541 LURRE LN, Caldwell   836070000</title>
       <link>https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1</link>
       <description>Building review approved, issuance not recorded | COMMERCIAL | DALE BINNING ARCHITECT | 0 | Official building review date: 2026-12-16</description>
       <guid isPermaLink="false">ID:CANYON COUNTY:BP2026-0937</guid>
@@ -620,9 +621,10 @@ Changed contact to Property Owner/Contractor that was originally the architect (
       <pubDate>Mon, 24 Aug 2026 23:58:20 +0000</pubDate>
     </item>
     <item>
-      <title>[35] Canyon County: NEW CELL TOWER — 353 HWY 45, Melba   83641</title>
+      <title>[35] Canyon County: NEW CELL TOWER&#13;
+Permit extended to 4/19/27 HB — 353 HWY 45, Melba   83641</title>
       <link>https://maps.canyonco.org/arcgisserver/rest/services/DSD/Building_Permits_NEW_2023/FeatureServer/1</link>
-      <description>Closed | COMMERCIAL | WHITE CLOUD COMMUNICATIONS INC | 65,000 | Official closure date: 2026-12-08</description>
+      <description>Issued | COMMERCIAL | WHITE CLOUD COMMUNICATIONS INC | 65,000 | Official issue date: 2026-05-13</description>
       <guid isPermaLink="false">ID:CANYON COUNTY:BP2026-0109</guid>
       <pubDate>Mon, 24 Aug 2026 23:58:20 +0000</pubDate>
     </item>
