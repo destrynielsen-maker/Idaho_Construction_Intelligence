@@ -190,7 +190,17 @@ def _acquisition_failure(error):
                 or any(type(value) is not int or not 0 <= value <= 100_000 for value in (links, reports))
                 or type(ready) is not bool or reports > links):
             continue
-        summaries.append(f"{phase}/{directory or 'root'}: {links} links, {reports} dated, {'ready' if ready else 'waiting'}")
+        summary = f"{phase}/{directory or 'root'}: {links} links, {reports} dated, {'ready' if ready else 'waiting'}"
+        if not ready:
+            status = item.get("http_status")
+            visible = item.get("visible_anchors")
+            if type(status) is int and 100 <= status <= 599:
+                summary += f", HTTP {status}"
+            if item.get("at_directory") is False and visible is None and not links:
+                summary += ", unexpected location"
+            elif item.get("at_directory") is True and type(visible) is int and links <= visible <= 100_000:
+                summary += f", expected location, {visible} visible anchors"
+        summaries.append(summary)
     return reason + ("; discovery " + " | ".join(summaries[-4:]) if summaries else "")
 
 

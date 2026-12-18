@@ -175,10 +175,10 @@
       facts: [['Jobsite city', facts?.city], ['Jobsite county', facts?.county],
         ['Jobsite area', facts?.jobsite_area === 'unincorporated' ? 'Unincorporated'
           : facts?.jobsite_area === 'municipal' ? 'Municipal' : null],
-        ...(facts?.building_subtype ? [
-          ['Building use', window.IdahoDashboardRecords.buildingUseLabels[facts.building_subtype]],
-          ['Work scope', window.IdahoDashboardRecords.workScopeLabels[facts.work_scope]],
-        ] : []),
+        ...(typeof facts?.building_subtype === 'string' && Object.hasOwn(window.IdahoDashboardRecords.buildingUseLabels, facts.building_subtype)
+          ? [['Building use', window.IdahoDashboardRecords.buildingUseLabels[facts.building_subtype]]] : []),
+        ...(typeof facts?.work_scope === 'string' && Object.hasOwn(window.IdahoDashboardRecords.workScopeLabels, facts.work_scope)
+          ? [['Work scope', window.IdahoDashboardRecords.workScopeLabels[facts.work_scope]]] : []),
         ['Unit-count source', facts?.units == null ? null : facts?.units_origin],
         ['Reported square footage', issuePanel && progress?.source_evidence?.caldwell_reported_square_feet],
         ['Reported valuation source', facts?.valuation_origin],
