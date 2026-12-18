@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T20:59:29+00:00",
+  "generated_at": "2026-12-18T00:34:55+00:00",
   "issuer": "Kootenai County",
   "issue_date_start": "2026-09-19",
   "issue_date_end": "2026-12-17",
@@ -3114,6 +3114,35 @@
       "field_evidence": {
         "address": {
           "source_name": "Kootenai County iMS reviewed historical issues",
+          "source_url": "https://ims.kcgov.us/ims/Reports?cat=Permits",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:KOOTENAI COUNTY:RES26-1898",
+      "state": "ID",
+      "issuer": "Kootenai County",
+      "permit_id": "RES26-1898",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-17",
+      "project_name": "NEW SFR | 5165 SQ FT | 2 STORY | GARAGE 1093 SQ FT | 3 BR | 2.5 BA | OPEN DECK 1640 SQ FT | COVERED DECK 112 SQ FT | SEPTIC | 50PSF |",
+      "source_url": "https://ims.kcgov.us/ims/Reports?cat=Permits",
+      "named_parties": [],
+      "address": "5198 S Arrow Rd, Harrison, ID 83833",
+      "units": null,
+      "valuation": null,
+      "county": "Kootenai",
+      "city": null,
+      "jobsite_area": "unincorporated",
+      "geography_source_url": "https://www.kcgov.us/220/Building",
+      "field_evidence": {
+        "address": {
+          "source_name": "Kootenai County iMS daily issued buildings",
           "source_url": "https://ims.kcgov.us/ims/Reports?cat=Permits",
           "basis": "source_reported"
         }
