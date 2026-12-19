@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T18:21:19+00:00",
+  "generated_at": "2026-12-19T00:33:50+00:00",
   "issuer": "Kootenai County",
   "issue_date_start": "2026-09-20",
   "issue_date_end": "2026-12-18",
@@ -3356,6 +3356,35 @@
       "field_evidence": {
         "address": {
           "source_name": "Kootenai County iMS reviewed issued dwellings",
+          "source_url": "https://ims.kcgov.us/ims/Reports?cat=Permits",
+          "basis": "source_reported"
+        }
+      },
+      "building_subtype": "single_family",
+      "work_scope": "new_construction"
+    },
+    {
+      "key": "ID:KOOTENAI COUNTY:RES26-2021",
+      "state": "ID",
+      "issuer": "Kootenai County",
+      "permit_id": "RES26-2021",
+      "record_kind": "building_permit",
+      "stage": "issued",
+      "issued_flag": true,
+      "issue_date": "2026-12-18",
+      "project_name": "NEW SFR | 2 STORY | 4343 SQ FT | 6 BDRM | 4 BATH | 821 SQ FT ATTACHED GARAGE | 492 SQ FT COVERED PATIO | SEPTIC",
+      "source_url": "https://ims.kcgov.us/ims/Reports?cat=Permits",
+      "named_parties": [],
+      "address": "23954 [TEMP] N Eclipse Road, Rathdrum, ID 83858",
+      "units": null,
+      "valuation": null,
+      "county": "Kootenai",
+      "city": null,
+      "jobsite_area": "unincorporated",
+      "geography_source_url": "https://www.kcgov.us/220/Building",
+      "field_evidence": {
+        "address": {
+          "source_name": "Kootenai County iMS daily issued buildings",
           "source_url": "https://ims.kcgov.us/ims/Reports?cat=Permits",
           "basis": "source_reported"
         }
